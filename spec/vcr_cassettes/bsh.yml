@@ -1,0 +1,1623 @@
+---
+http_interactions:
+- request:
+    method: post
+    uri: https://www.bankofalbania.org/kursiexp.php?ln=2
+    body:
+      encoding: ASCII-8BIT
+      string: exp_type=csv&exp_startDate=13.11.2026&exp_endDate=16.11.2026&exp_pubcat=1%2C1
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Content-Type:
+      - application/x-www-form-urlencoded
+      Host:
+      - www.bankofalbania.org
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Sun, 13 Dec 2026 01:15:19 GMT
+      Content-Type:
+      - application/vnd.ms-excel
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      Server:
+      - cloudflare
+      Content-Security-Policy:
+      - 'default-src ''none''; frame-src ''self'' https://www.google.com https://maps.google.com
+        https://www.youtube.com; img-src ''self'' blob: data:; script-src ''strict-dynamic''
+        ''nonce-ls91q4MdTDL3D/B8GNPunw=='' blob: data:; style-src ''self'' ''nonce-ls91q4MdTDL3D/B8GNPunw=='';
+        font-src ''self''; base-uri ''self''; form-action ''self''; connect-src ''self''
+        https://www.google-analytics.com https://www.googletagmanager.com; frame-ancestors
+        ''self'''
+      - frame-ancestors 'self'
+      Content-Disposition:
+      - attachment; filename=Exchange Rates.csv
+      Expires:
+      - Mon, 26 Jul 1997 05:00:00 GMT
+      Cache-Control:
+      - cache, must-revalidate
+      Pragma:
+      - public
+      Set-Cookie:
+      - PHPSESSID=jvjq58nhd8k8e5f07ckououjeb; path=/; secure; HttpOnly
+      Last-Modified:
+      - Sun, 13 Dec 2026 01:15:19 GMT
+      X-Frame-Options:
+      - SAMEORIGIN
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains
+      X-Content-Type-Options:
+      - nosniff
+      X-Xss-Protection:
+      - 1; mode=block
+      Cf-Cache-Status:
+      - DYNAMIC
+      Cf-Ray:
+      - a6911df97b62dc76-FRA
+    body:
+      encoding: ASCII-8BIT
+      string: |
+        Exchange Rates
+        Interval,13.11.2026 - 16.11.2026
+        Currency,US Dollar (USD)
+        Date,Albanian Lek per  Foreign Currency Unit
+        13.11.2026,82.06
+        16.11.2026,82.35
+  recorded_at: Sun, 13 Dec 2026 01:15:19 GMT
+- request:
+    method: post
+    uri: https://www.bankofalbania.org/kursiexp.php?ln=2
+    body:
+      encoding: ASCII-8BIT
+      string: exp_type=csv&exp_startDate=13.11.2026&exp_endDate=16.11.2026&exp_pubcat=1%2C2
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Content-Type:
+      - application/x-www-form-urlencoded
+      Host:
+      - www.bankofalbania.org
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Sun, 13 Dec 2026 01:15:20 GMT
+      Content-Type:
+      - application/vnd.ms-excel
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      Server:
+      - cloudflare
+      Content-Security-Policy:
+      - 'default-src ''none''; frame-src ''self'' https://www.google.com https://maps.google.com
+        https://www.youtube.com; img-src ''self'' blob: data:; script-src ''strict-dynamic''
+        ''nonce-fa86BoOxfy3GRzmlMVh1/Q=='' blob: data:; style-src ''self'' ''nonce-fa86BoOxfy3GRzmlMVh1/Q=='';
+        font-src ''self''; base-uri ''self''; form-action ''self''; connect-src ''self''
+        https://www.google-analytics.com https://www.googletagmanager.com; frame-ancestors
+        ''self'''
+      - frame-ancestors 'self'
+      Content-Disposition:
+      - attachment; filename=Exchange Rates.csv
+      Expires:
+      - Mon, 26 Jul 1997 05:00:00 GMT
+      Cache-Control:
+      - cache, must-revalidate
+      Pragma:
+      - public
+      Set-Cookie:
+      - PHPSESSID=js67ku1hdscp3hdla0lotg246l; path=/; secure; HttpOnly
+      Last-Modified:
+      - Sun, 13 Dec 2026 01:15:19 GMT
+      X-Frame-Options:
+      - SAMEORIGIN
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains
+      X-Content-Type-Options:
+      - nosniff
+      X-Xss-Protection:
+      - 1; mode=block
+      Cf-Cache-Status:
+      - DYNAMIC
+      Cf-Ray:
+      - a6911dfa5a829fce-FRA
+    body:
+      encoding: ASCII-8BIT
+      string: |
+        Exchange Rates
+        Interval,13.11.2026 - 16.11.2026
+        Currency,Euro (EUR)
+        Date,Albanian Lek per  Foreign Currency Unit
+        13.11.2026,90.71
+        16.11.2026,90.67
+  recorded_at: Sun, 13 Dec 2026 01:15:20 GMT
+- request:
+    method: post
+    uri: https://www.bankofalbania.org/kursiexp.php?ln=2
+    body:
+      encoding: ASCII-8BIT
+      string: exp_type=csv&exp_startDate=13.11.2026&exp_endDate=16.11.2026&exp_pubcat=1%2C3
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Content-Type:
+      - application/x-www-form-urlencoded
+      Host:
+      - www.bankofalbania.org
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Sun, 13 Dec 2026 01:15:20 GMT
+      Content-Type:
+      - application/vnd.ms-excel
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      Server:
+      - cloudflare
+      Content-Security-Policy:
+      - 'default-src ''none''; frame-src ''self'' https://www.google.com https://maps.google.com
+        https://www.youtube.com; img-src ''self'' blob: data:; script-src ''strict-dynamic''
+        ''nonce-FWViSDCeqAk7MwKH5XzjuQ=='' blob: data:; style-src ''self'' ''nonce-FWViSDCeqAk7MwKH5XzjuQ=='';
+        font-src ''self''; base-uri ''self''; form-action ''self''; connect-src ''self''
+        https://www.google-analytics.com https://www.googletagmanager.com; frame-ancestors
+        ''self'''
+      - frame-ancestors 'self'
+      Content-Disposition:
+      - attachment; filename=Exchange Rates.csv
+      Expires:
+      - Mon, 26 Jul 1997 05:00:00 GMT
+      Cache-Control:
+      - cache, must-revalidate
+      Pragma:
+      - public
+      Set-Cookie:
+      - PHPSESSID=h43jp4q5j986ievvihvje05glv; path=/; secure; HttpOnly
+      Last-Modified:
+      - Sun, 13 Dec 2026 01:15:19 GMT
+      X-Frame-Options:
+      - SAMEORIGIN
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains
+      X-Content-Type-Options:
+      - nosniff
+      X-Xss-Protection:
+      - 1; mode=block
+      Cf-Cache-Status:
+      - DYNAMIC
+      Cf-Ray:
+      - a6911dfbcf6171df-FRA
+    body:
+      encoding: ASCII-8BIT
+      string: |
+        Exchange Rates
+        Interval,13.11.2026 - 16.11.2026
+        Currency,Great Britain Pound (GBP)
+        Date,Albanian Lek per  Foreign Currency Unit
+        13.11.2026,108.52
+        16.11.2026,108.68
+  recorded_at: Sun, 13 Dec 2026 01:15:20 GMT
+- request:
+    method: post
+    uri: https://www.bankofalbania.org/kursiexp.php?ln=2
+    body:
+      encoding: ASCII-8BIT
+      string: exp_type=csv&exp_startDate=13.11.2026&exp_endDate=16.11.2026&exp_pubcat=1%2C4
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Content-Type:
+      - application/x-www-form-urlencoded
+      Host:
+      - www.bankofalbania.org
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Sun, 13 Dec 2026 01:15:20 GMT
+      Content-Type:
+      - application/vnd.ms-excel
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      Server:
+      - cloudflare
+      Content-Security-Policy:
+      - 'default-src ''none''; frame-src ''self'' https://www.google.com https://maps.google.com
+        https://www.youtube.com; img-src ''self'' blob: data:; script-src ''strict-dynamic''
+        ''nonce-rr1TlcwbM+7lGt/tBic5fg=='' blob: data:; style-src ''self'' ''nonce-rr1TlcwbM+7lGt/tBic5fg=='';
+        font-src ''self''; base-uri ''self''; form-action ''self''; connect-src ''self''
+        https://www.google-analytics.com https://www.googletagmanager.com; frame-ancestors
+        ''self'''
+      - frame-ancestors 'self'
+      Content-Disposition:
+      - attachment; filename=Exchange Rates.csv
+      Expires:
+      - Mon, 26 Jul 1997 05:00:00 GMT
+      Cache-Control:
+      - cache, must-revalidate
+      Pragma:
+      - public
+      Set-Cookie:
+      - PHPSESSID=8o2i78t767u37o9les4p1qjlgj; path=/; secure; HttpOnly
+      Last-Modified:
+      - Sun, 13 Dec 2026 01:15:19 GMT
+      X-Frame-Options:
+      - SAMEORIGIN
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains
+      X-Content-Type-Options:
+      - nosniff
+      X-Xss-Protection:
+      - 1; mode=block
+      Cf-Cache-Status:
+      - DYNAMIC
+      Cf-Ray:
+      - a6911dfd0b81d269-FRA
+    body:
+      encoding: ASCII-8BIT
+      string: |
+        Exchange Rates
+        Interval,13.11.2026 - 16.11.2026
+        Currency,Swiss Franc (CHF)
+        Date,Albanian Lek per  Foreign Currency Unit
+        13.11.2026,98.02
+        16.11.2026,98.05
+  recorded_at: Sun, 13 Dec 2026 01:15:20 GMT
+- request:
+    method: post
+    uri: https://www.bankofalbania.org/kursiexp.php?ln=2
+    body:
+      encoding: ASCII-8BIT
+      string: exp_type=csv&exp_startDate=13.11.2026&exp_endDate=16.11.2026&exp_pubcat=1%2C14
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Content-Type:
+      - application/x-www-form-urlencoded
+      Host:
+      - www.bankofalbania.org
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Sun, 13 Dec 2026 01:15:20 GMT
+      Content-Type:
+      - application/vnd.ms-excel
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      Server:
+      - cloudflare
+      Content-Security-Policy:
+      - 'default-src ''none''; frame-src ''self'' https://www.google.com https://maps.google.com
+        https://www.youtube.com; img-src ''self'' blob: data:; script-src ''strict-dynamic''
+        ''nonce-Uq1Ch4ue5jYtEZwnwajNHw=='' blob: data:; style-src ''self'' ''nonce-Uq1Ch4ue5jYtEZwnwajNHw=='';
+        font-src ''self''; base-uri ''self''; form-action ''self''; connect-src ''self''
+        https://www.google-analytics.com https://www.googletagmanager.com; frame-ancestors
+        ''self'''
+      - frame-ancestors 'self'
+      Content-Disposition:
+      - attachment; filename=Exchange Rates.csv
+      Expires:
+      - Mon, 26 Jul 1997 05:00:00 GMT
+      Cache-Control:
+      - cache, must-revalidate
+      Pragma:
+      - public
+      Set-Cookie:
+      - PHPSESSID=strn80l7oeg2te95sea9d2nnhd; path=/; secure; HttpOnly
+      Last-Modified:
+      - Sun, 13 Dec 2026 01:15:19 GMT
+      X-Frame-Options:
+      - SAMEORIGIN
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains
+      X-Content-Type-Options:
+      - nosniff
+      X-Xss-Protection:
+      - 1; mode=block
+      Cf-Cache-Status:
+      - DYNAMIC
+      Cf-Ray:
+      - a6911dfdfbe99f2d-FRA
+    body:
+      encoding: ASCII-8BIT
+      string: |
+        Exchange Rates
+        Interval,13.11.2026 - 16.11.2026
+        Currency,Japanese Yen   (100) (JPY)
+        Date,Albanian Lek per  Foreign Currency Unit
+        13.11.2026,51.32
+        16.11.2026,51.60
+  recorded_at: Sun, 13 Dec 2026 01:15:20 GMT
+- request:
+    method: post
+    uri: https://www.bankofalbania.org/kursiexp.php?ln=2
+    body:
+      encoding: ASCII-8BIT
+      string: exp_type=csv&exp_startDate=13.11.2026&exp_endDate=16.11.2026&exp_pubcat=1%2C15
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Content-Type:
+      - application/x-www-form-urlencoded
+      Host:
+      - www.bankofalbania.org
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Sun, 13 Dec 2026 01:15:20 GMT
+      Content-Type:
+      - application/vnd.ms-excel
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      Server:
+      - cloudflare
+      Content-Security-Policy:
+      - 'default-src ''none''; frame-src ''self'' https://www.google.com https://maps.google.com
+        https://www.youtube.com; img-src ''self'' blob: data:; script-src ''strict-dynamic''
+        ''nonce-T2/ANh14VgAxv2DCjnv1yw=='' blob: data:; style-src ''self'' ''nonce-T2/ANh14VgAxv2DCjnv1yw=='';
+        font-src ''self''; base-uri ''self''; form-action ''self''; connect-src ''self''
+        https://www.google-analytics.com https://www.googletagmanager.com; frame-ancestors
+        ''self'''
+      - frame-ancestors 'self'
+      Content-Disposition:
+      - attachment; filename=Exchange Rates.csv
+      Expires:
+      - Mon, 26 Jul 1997 05:00:00 GMT
+      Cache-Control:
+      - cache, must-revalidate
+      Pragma:
+      - public
+      Set-Cookie:
+      - PHPSESSID=7b8oe30cb5sc50mo0h1547tt5l; path=/; secure; HttpOnly
+      Last-Modified:
+      - Sun, 13 Dec 2026 01:15:19 GMT
+      X-Frame-Options:
+      - SAMEORIGIN
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains
+      X-Content-Type-Options:
+      - nosniff
+      X-Xss-Protection:
+      - 1; mode=block
+      Cf-Cache-Status:
+      - DYNAMIC
+      Cf-Ray:
+      - a6911dff0acfdcbd-FRA
+    body:
+      encoding: ASCII-8BIT
+      string: |
+        Exchange Rates
+        Interval,13.11.2026 - 16.11.2026
+        Currency,Australian Dollar (AUD)
+        Date,Albanian Lek per  Foreign Currency Unit
+        13.11.2026,55.74
+        16.11.2026,55.65
+  recorded_at: Sun, 13 Dec 2026 01:15:20 GMT
+- request:
+    method: post
+    uri: https://www.bankofalbania.org/kursiexp.php?ln=2
+    body:
+      encoding: ASCII-8BIT
+      string: exp_type=csv&exp_startDate=13.11.2026&exp_endDate=16.11.2026&exp_pubcat=1%2C16
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Content-Type:
+      - application/x-www-form-urlencoded
+      Host:
+      - www.bankofalbania.org
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Sun, 13 Dec 2026 01:15:21 GMT
+      Content-Type:
+      - application/vnd.ms-excel
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      Server:
+      - cloudflare
+      Content-Security-Policy:
+      - 'default-src ''none''; frame-src ''self'' https://www.google.com https://maps.google.com
+        https://www.youtube.com; img-src ''self'' blob: data:; script-src ''strict-dynamic''
+        ''nonce-HmAibPizZXPHvrs6gWwo+A=='' blob: data:; style-src ''self'' ''nonce-HmAibPizZXPHvrs6gWwo+A=='';
+        font-src ''self''; base-uri ''self''; form-action ''self''; connect-src ''self''
+        https://www.google-analytics.com https://www.googletagmanager.com; frame-ancestors
+        ''self'''
+      - frame-ancestors 'self'
+      Content-Disposition:
+      - attachment; filename=Exchange Rates.csv
+      Expires:
+      - Mon, 26 Jul 1997 05:00:00 GMT
+      Cache-Control:
+      - cache, must-revalidate
+      Pragma:
+      - public
+      Set-Cookie:
+      - PHPSESSID=e8ien5fs1hvpt7oesk95odrpje; path=/; secure; HttpOnly
+      Last-Modified:
+      - Sun, 13 Dec 2026 01:15:20 GMT
+      X-Frame-Options:
+      - SAMEORIGIN
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains
+      X-Content-Type-Options:
+      - nosniff
+      X-Xss-Protection:
+      - 1; mode=block
+      Cf-Cache-Status:
+      - DYNAMIC
+      Cf-Ray:
+      - a6911dfffbc0d262-FRA
+    body:
+      encoding: ASCII-8BIT
+      string: |
+        Exchange Rates
+        Interval,13.11.2026 - 16.11.2026
+        Currency,Canadian Dollars (CAD)
+        Date,Albanian Lek per  Foreign Currency Unit
+        13.11.2026,57.54
+        16.11.2026,57.68
+  recorded_at: Sun, 13 Dec 2026 01:15:21 GMT
+- request:
+    method: post
+    uri: https://www.bankofalbania.org/kursiexp.php?ln=2
+    body:
+      encoding: ASCII-8BIT
+      string: exp_type=csv&exp_startDate=13.11.2026&exp_endDate=16.11.2026&exp_pubcat=1%2C17
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Content-Type:
+      - application/x-www-form-urlencoded
+      Host:
+      - www.bankofalbania.org
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Sun, 13 Dec 2026 01:15:21 GMT
+      Content-Type:
+      - application/vnd.ms-excel
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      Server:
+      - cloudflare
+      Content-Security-Policy:
+      - 'default-src ''none''; frame-src ''self'' https://www.google.com https://maps.google.com
+        https://www.youtube.com; img-src ''self'' blob: data:; script-src ''strict-dynamic''
+        ''nonce-Zm8yjChhb4W7ghOzlS+ymw=='' blob: data:; style-src ''self'' ''nonce-Zm8yjChhb4W7ghOzlS+ymw=='';
+        font-src ''self''; base-uri ''self''; form-action ''self''; connect-src ''self''
+        https://www.google-analytics.com https://www.googletagmanager.com; frame-ancestors
+        ''self'''
+      - frame-ancestors 'self'
+      Content-Disposition:
+      - attachment; filename=Exchange Rates.csv
+      Expires:
+      - Mon, 26 Jul 1997 05:00:00 GMT
+      Cache-Control:
+      - cache, must-revalidate
+      Pragma:
+      - public
+      Set-Cookie:
+      - PHPSESSID=r11lhmddbk7j80hrt7h4beb7ab; path=/; secure; HttpOnly
+      Last-Modified:
+      - Sun, 13 Dec 2026 01:15:20 GMT
+      X-Frame-Options:
+      - SAMEORIGIN
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains
+      X-Content-Type-Options:
+      - nosniff
+      X-Xss-Protection:
+      - 1; mode=block
+      Cf-Cache-Status:
+      - DYNAMIC
+      Cf-Ray:
+      - a6911e010bfc4d86-FRA
+    body:
+      encoding: ASCII-8BIT
+      string: |
+        Exchange Rates
+        Interval,13.11.2026 - 16.11.2026
+        Currency,Swedish Krona (SEK)
+        Date,Albanian Lek per  Foreign Currency Unit
+        13.11.2026,8.18
+        16.11.2026,8.18
+  recorded_at: Sun, 13 Dec 2026 01:15:21 GMT
+- request:
+    method: post
+    uri: https://www.bankofalbania.org/kursiexp.php?ln=2
+    body:
+      encoding: ASCII-8BIT
+      string: exp_type=csv&exp_startDate=13.11.2026&exp_endDate=16.11.2026&exp_pubcat=1%2C18
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Content-Type:
+      - application/x-www-form-urlencoded
+      Host:
+      - www.bankofalbania.org
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Sun, 13 Dec 2026 01:15:21 GMT
+      Content-Type:
+      - application/vnd.ms-excel
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      Server:
+      - cloudflare
+      Content-Security-Policy:
+      - 'default-src ''none''; frame-src ''self'' https://www.google.com https://maps.google.com
+        https://www.youtube.com; img-src ''self'' blob: data:; script-src ''strict-dynamic''
+        ''nonce-bK/gn4C9kqVp+wK64gTaGA=='' blob: data:; style-src ''self'' ''nonce-bK/gn4C9kqVp+wK64gTaGA=='';
+        font-src ''self''; base-uri ''self''; form-action ''self''; connect-src ''self''
+        https://www.google-analytics.com https://www.googletagmanager.com; frame-ancestors
+        ''self'''
+      - frame-ancestors 'self'
+      Content-Disposition:
+      - attachment; filename=Exchange Rates.csv
+      Expires:
+      - Mon, 26 Jul 1997 05:00:00 GMT
+      Cache-Control:
+      - cache, must-revalidate
+      Pragma:
+      - public
+      Set-Cookie:
+      - PHPSESSID=ngmfp221jb6mroek555omlgfbf; path=/; secure; HttpOnly
+      Last-Modified:
+      - Sun, 13 Dec 2026 01:15:20 GMT
+      X-Frame-Options:
+      - SAMEORIGIN
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains
+      X-Content-Type-Options:
+      - nosniff
+      X-Xss-Protection:
+      - 1; mode=block
+      Cf-Cache-Status:
+      - DYNAMIC
+      Cf-Ray:
+      - a6911e029ea3dc8c-FRA
+    body:
+      encoding: ASCII-8BIT
+      string: |
+        Exchange Rates
+        Interval,13.11.2026 - 16.11.2026
+        Currency,Norwegian Krone (NOK)
+        Date,Albanian Lek per  Foreign Currency Unit
+        13.11.2026,8.59
+        16.11.2026,8.59
+  recorded_at: Sun, 13 Dec 2026 01:15:21 GMT
+- request:
+    method: post
+    uri: https://www.bankofalbania.org/kursiexp.php?ln=2
+    body:
+      encoding: ASCII-8BIT
+      string: exp_type=csv&exp_startDate=13.11.2026&exp_endDate=16.11.2026&exp_pubcat=1%2C19
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Content-Type:
+      - application/x-www-form-urlencoded
+      Host:
+      - www.bankofalbania.org
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Sun, 13 Dec 2026 01:15:21 GMT
+      Content-Type:
+      - application/vnd.ms-excel
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      Server:
+      - cloudflare
+      Content-Security-Policy:
+      - 'default-src ''none''; frame-src ''self'' https://www.google.com https://maps.google.com
+        https://www.youtube.com; img-src ''self'' blob: data:; script-src ''strict-dynamic''
+        ''nonce-xtZVUvMwpouXQJwXifCWyg=='' blob: data:; style-src ''self'' ''nonce-xtZVUvMwpouXQJwXifCWyg=='';
+        font-src ''self''; base-uri ''self''; form-action ''self''; connect-src ''self''
+        https://www.google-analytics.com https://www.googletagmanager.com; frame-ancestors
+        ''self'''
+      - frame-ancestors 'self'
+      Content-Disposition:
+      - attachment; filename=Exchange Rates.csv
+      Expires:
+      - Mon, 26 Jul 1997 05:00:00 GMT
+      Cache-Control:
+      - cache, must-revalidate
+      Pragma:
+      - public
+      Set-Cookie:
+      - PHPSESSID=rqdt2efd7j8uj0iq5th2j004iv; path=/; secure; HttpOnly
+      Last-Modified:
+      - Sun, 13 Dec 2026 01:15:20 GMT
+      X-Frame-Options:
+      - SAMEORIGIN
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains
+      X-Content-Type-Options:
+      - nosniff
+      X-Xss-Protection:
+      - 1; mode=block
+      Cf-Cache-Status:
+      - DYNAMIC
+      Cf-Ray:
+      - a6911e038b73d2df-FRA
+    body:
+      encoding: ASCII-8BIT
+      string: |
+        Exchange Rates
+        Interval,13.11.2026 - 16.11.2026
+        Currency,Denmark Krone (DKK)
+        Date,Albanian Lek per  Foreign Currency Unit
+        13.11.2026,12.14
+        16.11.2026,12.13
+  recorded_at: Sun, 13 Dec 2026 01:15:21 GMT
+- request:
+    method: post
+    uri: https://www.bankofalbania.org/kursiexp.php?ln=2
+    body:
+      encoding: ASCII-8BIT
+      string: exp_type=csv&exp_startDate=13.11.2026&exp_endDate=16.11.2026&exp_pubcat=1%2C26
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Content-Type:
+      - application/x-www-form-urlencoded
+      Host:
+      - www.bankofalbania.org
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Sun, 13 Dec 2026 01:15:21 GMT
+      Content-Type:
+      - application/vnd.ms-excel
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      Server:
+      - cloudflare
+      Content-Security-Policy:
+      - 'default-src ''none''; frame-src ''self'' https://www.google.com https://maps.google.com
+        https://www.youtube.com; img-src ''self'' blob: data:; script-src ''strict-dynamic''
+        ''nonce-Q/VDhf9mVQUvNtaGgyRJdg=='' blob: data:; style-src ''self'' ''nonce-Q/VDhf9mVQUvNtaGgyRJdg=='';
+        font-src ''self''; base-uri ''self''; form-action ''self''; connect-src ''self''
+        https://www.google-analytics.com https://www.googletagmanager.com; frame-ancestors
+        ''self'''
+      - frame-ancestors 'self'
+      Content-Disposition:
+      - attachment; filename=Exchange Rates.csv
+      Expires:
+      - Mon, 26 Jul 1997 05:00:00 GMT
+      Cache-Control:
+      - cache, must-revalidate
+      Pragma:
+      - public
+      Set-Cookie:
+      - PHPSESSID=dcvcu1lp0track79b311mi8ui5; path=/; secure; HttpOnly
+      Last-Modified:
+      - Sun, 13 Dec 2026 01:15:20 GMT
+      X-Frame-Options:
+      - SAMEORIGIN
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains
+      X-Content-Type-Options:
+      - nosniff
+      X-Xss-Protection:
+      - 1; mode=block
+      Cf-Cache-Status:
+      - DYNAMIC
+      Cf-Ray:
+      - a6911e047833d2ca-FRA
+    body:
+      encoding: ASCII-8BIT
+      string: |
+        Exchange Rates
+        Interval,13.11.2026 - 16.11.2026
+        Currency,Special Drawing Rights (SDR)
+        Date,Albanian Lek per  Foreign Currency Unit
+        13.11.2026,110.72
+        16.11.2026,110.94
+  recorded_at: Sun, 13 Dec 2026 01:15:21 GMT
+- request:
+    method: post
+    uri: https://www.bankofalbania.org/kursiexp.php?ln=2
+    body:
+      encoding: ASCII-8BIT
+      string: exp_type=csv&exp_startDate=13.11.2026&exp_endDate=16.11.2026&exp_pubcat=1%2C27
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Content-Type:
+      - application/x-www-form-urlencoded
+      Host:
+      - www.bankofalbania.org
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Sun, 13 Dec 2026 01:15:21 GMT
+      Content-Type:
+      - application/vnd.ms-excel
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      Server:
+      - cloudflare
+      Content-Security-Policy:
+      - 'default-src ''none''; frame-src ''self'' https://www.google.com https://maps.google.com
+        https://www.youtube.com; img-src ''self'' blob: data:; script-src ''strict-dynamic''
+        ''nonce-vxOMD+zSc63FypGVFMc5QA=='' blob: data:; style-src ''self'' ''nonce-vxOMD+zSc63FypGVFMc5QA=='';
+        font-src ''self''; base-uri ''self''; form-action ''self''; connect-src ''self''
+        https://www.google-analytics.com https://www.googletagmanager.com; frame-ancestors
+        ''self'''
+      - frame-ancestors 'self'
+      Content-Disposition:
+      - attachment; filename=Exchange Rates.csv
+      Expires:
+      - Mon, 26 Jul 1997 05:00:00 GMT
+      Cache-Control:
+      - cache, must-revalidate
+      Pragma:
+      - public
+      Set-Cookie:
+      - PHPSESSID=5kuba1shtkp9fpqus2oo0e58sj; path=/; secure; HttpOnly
+      Last-Modified:
+      - Sun, 13 Dec 2026 01:15:21 GMT
+      X-Frame-Options:
+      - SAMEORIGIN
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains
+      X-Content-Type-Options:
+      - nosniff
+      X-Xss-Protection:
+      - 1; mode=block
+      Cf-Cache-Status:
+      - DYNAMIC
+      Cf-Ray:
+      - a6911e0569279199-FRA
+    body:
+      encoding: ASCII-8BIT
+      string: |
+        Exchange Rates
+        Interval,13.11.2026 - 16.11.2026
+        Currency,Gold(OZ 1) (XAU)
+        Date,Albanian Lek per  Foreign Currency Unit
+        13.11.2026,319655.70
+        16.11.2026,318323.10
+  recorded_at: Sun, 13 Dec 2026 01:15:21 GMT
+- request:
+    method: post
+    uri: https://www.bankofalbania.org/kursiexp.php?ln=2
+    body:
+      encoding: ASCII-8BIT
+      string: exp_type=csv&exp_startDate=13.11.2026&exp_endDate=16.11.2026&exp_pubcat=1%2C28
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Content-Type:
+      - application/x-www-form-urlencoded
+      Host:
+      - www.bankofalbania.org
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Sun, 13 Dec 2026 01:15:22 GMT
+      Content-Type:
+      - application/vnd.ms-excel
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      Server:
+      - cloudflare
+      Content-Security-Policy:
+      - 'default-src ''none''; frame-src ''self'' https://www.google.com https://maps.google.com
+        https://www.youtube.com; img-src ''self'' blob: data:; script-src ''strict-dynamic''
+        ''nonce-zHnabWHxzlZfpOKXtW5IwQ=='' blob: data:; style-src ''self'' ''nonce-zHnabWHxzlZfpOKXtW5IwQ=='';
+        font-src ''self''; base-uri ''self''; form-action ''self''; connect-src ''self''
+        https://www.google-analytics.com https://www.googletagmanager.com; frame-ancestors
+        ''self'''
+      - frame-ancestors 'self'
+      Content-Disposition:
+      - attachment; filename=Exchange Rates.csv
+      Expires:
+      - Mon, 26 Jul 1997 05:00:00 GMT
+      Cache-Control:
+      - cache, must-revalidate
+      Pragma:
+      - public
+      Set-Cookie:
+      - PHPSESSID=u9cjliurhs05tgmojqc529noj1; path=/; secure; HttpOnly
+      Last-Modified:
+      - Sun, 13 Dec 2026 01:15:21 GMT
+      X-Frame-Options:
+      - SAMEORIGIN
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains
+      X-Content-Type-Options:
+      - nosniff
+      X-Xss-Protection:
+      - 1; mode=block
+      Cf-Cache-Status:
+      - DYNAMIC
+      Cf-Ray:
+      - a6911e06ff0971b8-FRA
+    body:
+      encoding: ASCII-8BIT
+      string: |
+        Exchange Rates
+        Interval,13.11.2026 - 16.11.2026
+        Currency,Silver(OZ 1) (XAG)
+        Date,Albanian Lek per  Foreign Currency Unit
+        13.11.2026,4101.65
+        16.11.2026,3935.33
+  recorded_at: Sun, 13 Dec 2026 01:15:22 GMT
+- request:
+    method: post
+    uri: https://www.bankofalbania.org/kursiexp.php?ln=2
+    body:
+      encoding: ASCII-8BIT
+      string: exp_type=csv&exp_startDate=13.11.2026&exp_endDate=16.11.2026&exp_pubcat=1%2C29
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Content-Type:
+      - application/x-www-form-urlencoded
+      Host:
+      - www.bankofalbania.org
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Sun, 13 Dec 2026 01:15:22 GMT
+      Content-Type:
+      - application/vnd.ms-excel
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      Server:
+      - cloudflare
+      Content-Security-Policy:
+      - 'default-src ''none''; frame-src ''self'' https://www.google.com https://maps.google.com
+        https://www.youtube.com; img-src ''self'' blob: data:; script-src ''strict-dynamic''
+        ''nonce-v433Ahhqb7dVxUAjTO5piA=='' blob: data:; style-src ''self'' ''nonce-v433Ahhqb7dVxUAjTO5piA=='';
+        font-src ''self''; base-uri ''self''; form-action ''self''; connect-src ''self''
+        https://www.google-analytics.com https://www.googletagmanager.com; frame-ancestors
+        ''self'''
+      - frame-ancestors 'self'
+      Content-Disposition:
+      - attachment; filename=Exchange Rates.csv
+      Expires:
+      - Mon, 26 Jul 1997 05:00:00 GMT
+      Cache-Control:
+      - cache, must-revalidate
+      Pragma:
+      - public
+      Set-Cookie:
+      - PHPSESSID=t59bn0jmohd09t391b794csi5j; path=/; secure; HttpOnly
+      Last-Modified:
+      - Sun, 13 Dec 2026 01:15:21 GMT
+      X-Frame-Options:
+      - SAMEORIGIN
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains
+      X-Content-Type-Options:
+      - nosniff
+      X-Xss-Protection:
+      - 1; mode=block
+      Cf-Cache-Status:
+      - DYNAMIC
+      Cf-Ray:
+      - a6911e07ec1e3603-FRA
+    body:
+      encoding: ASCII-8BIT
+      string: |
+        Exchange Rates
+        Interval,13.11.2026 - 16.11.2026
+        Currency,Chinese Yuan (onshore) (CNY)
+        Date,Albanian Lek per  Foreign Currency Unit
+        13.11.2026,12.30
+        16.11.2026,12.35
+  recorded_at: Sun, 13 Dec 2026 01:15:22 GMT
+- request:
+    method: post
+    uri: https://www.bankofalbania.org/kursiexp.php?ln=2
+    body:
+      encoding: ASCII-8BIT
+      string: exp_type=csv&exp_startDate=13.11.2026&exp_endDate=16.11.2026&exp_pubcat=1%2C30
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Content-Type:
+      - application/x-www-form-urlencoded
+      Host:
+      - www.bankofalbania.org
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Sun, 13 Dec 2026 01:15:22 GMT
+      Content-Type:
+      - application/vnd.ms-excel
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      Server:
+      - cloudflare
+      Content-Security-Policy:
+      - 'default-src ''none''; frame-src ''self'' https://www.google.com https://maps.google.com
+        https://www.youtube.com; img-src ''self'' blob: data:; script-src ''strict-dynamic''
+        ''nonce-85zLJVukeLHEfjgMdx7sLg=='' blob: data:; style-src ''self'' ''nonce-85zLJVukeLHEfjgMdx7sLg=='';
+        font-src ''self''; base-uri ''self''; form-action ''self''; connect-src ''self''
+        https://www.google-analytics.com https://www.googletagmanager.com; frame-ancestors
+        ''self'''
+      - frame-ancestors 'self'
+      Content-Disposition:
+      - attachment; filename=Exchange Rates.csv
+      Expires:
+      - Mon, 26 Jul 1997 05:00:00 GMT
+      Cache-Control:
+      - cache, must-revalidate
+      Pragma:
+      - public
+      Set-Cookie:
+      - PHPSESSID=cfei7mn9q5n9dt20ms6ml576fh; path=/; secure; HttpOnly
+      Last-Modified:
+      - Sun, 13 Dec 2026 01:15:21 GMT
+      X-Frame-Options:
+      - SAMEORIGIN
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains
+      X-Content-Type-Options:
+      - nosniff
+      X-Xss-Protection:
+      - 1; mode=block
+      Cf-Cache-Status:
+      - DYNAMIC
+      Cf-Ray:
+      - a6911e08df211024-FRA
+    body:
+      encoding: ASCII-8BIT
+      string: |
+        Exchange Rates
+        Interval,13.11.2026 - 16.11.2026
+        Currency,Chinese Yuan (offshore) (CNH)
+        Date,Albanian Lek per  Foreign Currency Unit
+        13.11.2026,12.30
+        16.11.2026,12.35
+  recorded_at: Sun, 13 Dec 2026 01:15:22 GMT
+- request:
+    method: post
+    uri: https://www.bankofalbania.org/kursiexp.php?ln=2
+    body:
+      encoding: ASCII-8BIT
+      string: exp_type=csv&exp_startDate=13.11.2026&exp_endDate=16.11.2026&exp_pubcat=1%2C31
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Content-Type:
+      - application/x-www-form-urlencoded
+      Host:
+      - www.bankofalbania.org
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Sun, 13 Dec 2026 01:15:22 GMT
+      Content-Type:
+      - application/vnd.ms-excel
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      Server:
+      - cloudflare
+      Content-Security-Policy:
+      - 'default-src ''none''; frame-src ''self'' https://www.google.com https://maps.google.com
+        https://www.youtube.com; img-src ''self'' blob: data:; script-src ''strict-dynamic''
+        ''nonce-HJzV7225tyJpIVJFIAsNHg=='' blob: data:; style-src ''self'' ''nonce-HJzV7225tyJpIVJFIAsNHg=='';
+        font-src ''self''; base-uri ''self''; form-action ''self''; connect-src ''self''
+        https://www.google-analytics.com https://www.googletagmanager.com; frame-ancestors
+        ''self'''
+      - frame-ancestors 'self'
+      Content-Disposition:
+      - attachment; filename=Exchange Rates.csv
+      Expires:
+      - Mon, 26 Jul 1997 05:00:00 GMT
+      Cache-Control:
+      - cache, must-revalidate
+      Pragma:
+      - public
+      Set-Cookie:
+      - PHPSESSID=9kb5130itlf9cf9f9v6vbmr1se; path=/; secure; HttpOnly
+      Last-Modified:
+      - Sun, 13 Dec 2026 01:15:21 GMT
+      X-Frame-Options:
+      - SAMEORIGIN
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains
+      X-Content-Type-Options:
+      - nosniff
+      X-Xss-Protection:
+      - 1; mode=block
+      Cf-Cache-Status:
+      - DYNAMIC
+      Cf-Ray:
+      - a6911e09b98f3cc9-FRA
+    body:
+      encoding: ASCII-8BIT
+      string: |
+        Exchange Rates
+        Interval,13.11.2026 - 16.11.2026
+        Currency,Turkish Lira (TRY)
+        Date,Albanian Lek per  Foreign Currency Unit
+        13.11.2026,1.63
+        16.11.2026,1.63
+  recorded_at: Sun, 13 Dec 2026 01:15:22 GMT
+- request:
+    method: post
+    uri: https://www.bankofalbania.org/kursiexp.php?ln=2
+    body:
+      encoding: ASCII-8BIT
+      string: exp_type=csv&exp_startDate=13.11.2026&exp_endDate=16.11.2026&exp_pubcat=2%2C3
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Content-Type:
+      - application/x-www-form-urlencoded
+      Host:
+      - www.bankofalbania.org
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Sun, 13 Dec 2026 01:15:22 GMT
+      Content-Type:
+      - application/vnd.ms-excel
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      Server:
+      - cloudflare
+      Content-Security-Policy:
+      - 'default-src ''none''; frame-src ''self'' https://www.google.com https://maps.google.com
+        https://www.youtube.com; img-src ''self'' blob: data:; script-src ''strict-dynamic''
+        ''nonce-VXz+ACj+z+IVFA0WVin2Lg=='' blob: data:; style-src ''self'' ''nonce-VXz+ACj+z+IVFA0WVin2Lg=='';
+        font-src ''self''; base-uri ''self''; form-action ''self''; connect-src ''self''
+        https://www.google-analytics.com https://www.googletagmanager.com; frame-ancestors
+        ''self'''
+      - frame-ancestors 'self'
+      Content-Disposition:
+      - attachment; filename=Exchange Rates.csv
+      Expires:
+      - Mon, 26 Jul 1997 05:00:00 GMT
+      Cache-Control:
+      - cache, must-revalidate
+      Pragma:
+      - public
+      Set-Cookie:
+      - PHPSESSID=m97hbk5it80088s8vpuedhh1sp; path=/; secure; HttpOnly
+      Last-Modified:
+      - Sun, 13 Dec 2026 01:15:21 GMT
+      X-Frame-Options:
+      - SAMEORIGIN
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains
+      X-Content-Type-Options:
+      - nosniff
+      X-Xss-Protection:
+      - 1; mode=block
+      Cf-Cache-Status:
+      - DYNAMIC
+      Cf-Ray:
+      - a6911e0ad9a1bb4f-FRA
+    body:
+      encoding: ASCII-8BIT
+      string: |
+        Exchange Rates
+        Interval,13.11.2026 - 16.11.2026
+        Currency,Bulgarian Lev (BGN)
+        Date,Albanian Lek per  Foreign Currency Unit
+  recorded_at: Sun, 13 Dec 2026 01:15:22 GMT
+- request:
+    method: post
+    uri: https://www.bankofalbania.org/kursiexp.php?ln=2
+    body:
+      encoding: ASCII-8BIT
+      string: exp_type=csv&exp_startDate=13.11.2026&exp_endDate=16.11.2026&exp_pubcat=2%2C4
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Content-Type:
+      - application/x-www-form-urlencoded
+      Host:
+      - www.bankofalbania.org
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Sun, 13 Dec 2026 01:15:22 GMT
+      Content-Type:
+      - application/vnd.ms-excel
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      Server:
+      - cloudflare
+      Content-Security-Policy:
+      - 'default-src ''none''; frame-src ''self'' https://www.google.com https://maps.google.com
+        https://www.youtube.com; img-src ''self'' blob: data:; script-src ''strict-dynamic''
+        ''nonce-9x227Jxl8NjZM/iLqgQqmQ=='' blob: data:; style-src ''self'' ''nonce-9x227Jxl8NjZM/iLqgQqmQ=='';
+        font-src ''self''; base-uri ''self''; form-action ''self''; connect-src ''self''
+        https://www.google-analytics.com https://www.googletagmanager.com; frame-ancestors
+        ''self'''
+      - frame-ancestors 'self'
+      Content-Disposition:
+      - attachment; filename=Exchange Rates.csv
+      Expires:
+      - Mon, 26 Jul 1997 05:00:00 GMT
+      Cache-Control:
+      - cache, must-revalidate
+      Pragma:
+      - public
+      Set-Cookie:
+      - PHPSESSID=kkghc3opsljd8md8do4obll2t4; path=/; secure; HttpOnly
+      Last-Modified:
+      - Sun, 13 Dec 2026 01:15:21 GMT
+      X-Frame-Options:
+      - SAMEORIGIN
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains
+      X-Content-Type-Options:
+      - nosniff
+      X-Xss-Protection:
+      - 1; mode=block
+      Cf-Cache-Status:
+      - DYNAMIC
+      Cf-Ray:
+      - a6911e0bfa7ad3a9-FRA
+    body:
+      encoding: ASCII-8BIT
+      string: |
+        Exchange Rates
+        Interval,13.11.2026 - 16.11.2026
+        Currency,Hungarian Forint (HUF)
+        Date,Albanian Lek per  Foreign Currency Unit
+        13.11.2026,24.82
+  recorded_at: Sun, 13 Dec 2026 01:15:22 GMT
+- request:
+    method: post
+    uri: https://www.bankofalbania.org/kursiexp.php?ln=2
+    body:
+      encoding: ASCII-8BIT
+      string: exp_type=csv&exp_startDate=13.11.2026&exp_endDate=16.11.2026&exp_pubcat=2%2C5
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Content-Type:
+      - application/x-www-form-urlencoded
+      Host:
+      - www.bankofalbania.org
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Sun, 13 Dec 2026 01:15:23 GMT
+      Content-Type:
+      - application/vnd.ms-excel
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      Server:
+      - cloudflare
+      Content-Security-Policy:
+      - 'default-src ''none''; frame-src ''self'' https://www.google.com https://maps.google.com
+        https://www.youtube.com; img-src ''self'' blob: data:; script-src ''strict-dynamic''
+        ''nonce-FMNcsDO17QKTe9g3vP6elg=='' blob: data:; style-src ''self'' ''nonce-FMNcsDO17QKTe9g3vP6elg=='';
+        font-src ''self''; base-uri ''self''; form-action ''self''; connect-src ''self''
+        https://www.google-analytics.com https://www.googletagmanager.com; frame-ancestors
+        ''self'''
+      - frame-ancestors 'self'
+      Content-Disposition:
+      - attachment; filename=Exchange Rates.csv
+      Expires:
+      - Mon, 26 Jul 1997 05:00:00 GMT
+      Cache-Control:
+      - cache, must-revalidate
+      Pragma:
+      - public
+      Set-Cookie:
+      - PHPSESSID=cd46ja7ntpqq59gdnkon748f5d; path=/; secure; HttpOnly
+      Last-Modified:
+      - Sun, 13 Dec 2026 01:15:22 GMT
+      X-Frame-Options:
+      - SAMEORIGIN
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains
+      X-Content-Type-Options:
+      - nosniff
+      X-Xss-Protection:
+      - 1; mode=block
+      Cf-Cache-Status:
+      - DYNAMIC
+      Cf-Ray:
+      - a6911e0cf99409c6-FRA
+    body:
+      encoding: ASCII-8BIT
+      string: |
+        Exchange Rates
+        Interval,13.11.2026 - 16.11.2026
+        Currency,Russian Ruble (RUB)
+        Date,Albanian Lek per  Foreign Currency Unit
+        13.11.2026,99.82
+  recorded_at: Sun, 13 Dec 2026 01:15:23 GMT
+- request:
+    method: post
+    uri: https://www.bankofalbania.org/kursiexp.php?ln=2
+    body:
+      encoding: ASCII-8BIT
+      string: exp_type=csv&exp_startDate=13.11.2026&exp_endDate=16.11.2026&exp_pubcat=2%2C6
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Content-Type:
+      - application/x-www-form-urlencoded
+      Host:
+      - www.bankofalbania.org
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Sun, 13 Dec 2026 01:15:23 GMT
+      Content-Type:
+      - application/vnd.ms-excel
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      Server:
+      - cloudflare
+      Content-Security-Policy:
+      - 'default-src ''none''; frame-src ''self'' https://www.google.com https://maps.google.com
+        https://www.youtube.com; img-src ''self'' blob: data:; script-src ''strict-dynamic''
+        ''nonce-bBckH/ETSKDZ8zzUlEII9g=='' blob: data:; style-src ''self'' ''nonce-bBckH/ETSKDZ8zzUlEII9g=='';
+        font-src ''self''; base-uri ''self''; form-action ''self''; connect-src ''self''
+        https://www.google-analytics.com https://www.googletagmanager.com; frame-ancestors
+        ''self'''
+      - frame-ancestors 'self'
+      Content-Disposition:
+      - attachment; filename=Exchange Rates.csv
+      Expires:
+      - Mon, 26 Jul 1997 05:00:00 GMT
+      Cache-Control:
+      - cache, must-revalidate
+      Pragma:
+      - public
+      Set-Cookie:
+      - PHPSESSID=4k7vib5fnthji73iegb9jidji8; path=/; secure; HttpOnly
+      Last-Modified:
+      - Sun, 13 Dec 2026 01:15:22 GMT
+      X-Frame-Options:
+      - SAMEORIGIN
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains
+      X-Content-Type-Options:
+      - nosniff
+      X-Xss-Protection:
+      - 1; mode=block
+      Cf-Cache-Status:
+      - DYNAMIC
+      Cf-Ray:
+      - a6911e0ddc342676-FRA
+    body:
+      encoding: ASCII-8BIT
+      string: |
+        Exchange Rates
+        Interval,13.11.2026 - 16.11.2026
+        Currency,Croatian Kuna (HRK)
+        Date,Albanian Lek per  Foreign Currency Unit
+  recorded_at: Sun, 13 Dec 2026 01:15:23 GMT
+- request:
+    method: post
+    uri: https://www.bankofalbania.org/kursiexp.php?ln=2
+    body:
+      encoding: ASCII-8BIT
+      string: exp_type=csv&exp_startDate=13.11.2026&exp_endDate=16.11.2026&exp_pubcat=2%2C7
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Content-Type:
+      - application/x-www-form-urlencoded
+      Host:
+      - www.bankofalbania.org
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Sun, 13 Dec 2026 01:15:23 GMT
+      Content-Type:
+      - application/vnd.ms-excel
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      Server:
+      - cloudflare
+      Content-Security-Policy:
+      - 'default-src ''none''; frame-src ''self'' https://www.google.com https://maps.google.com
+        https://www.youtube.com; img-src ''self'' blob: data:; script-src ''strict-dynamic''
+        ''nonce-PzilxBqqYV5dzNigRr7Ydw=='' blob: data:; style-src ''self'' ''nonce-PzilxBqqYV5dzNigRr7Ydw=='';
+        font-src ''self''; base-uri ''self''; form-action ''self''; connect-src ''self''
+        https://www.google-analytics.com https://www.googletagmanager.com; frame-ancestors
+        ''self'''
+      - frame-ancestors 'self'
+      Content-Disposition:
+      - attachment; filename=Exchange Rates.csv
+      Expires:
+      - Mon, 26 Jul 1997 05:00:00 GMT
+      Cache-Control:
+      - cache, must-revalidate
+      Pragma:
+      - public
+      Set-Cookie:
+      - PHPSESSID=8kto29d1u8c8j07m1160ugk75r; path=/; secure; HttpOnly
+      Last-Modified:
+      - Sun, 13 Dec 2026 01:15:22 GMT
+      X-Frame-Options:
+      - SAMEORIGIN
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains
+      X-Content-Type-Options:
+      - nosniff
+      X-Xss-Protection:
+      - 1; mode=block
+      Cf-Cache-Status:
+      - DYNAMIC
+      Cf-Ray:
+      - a6911e0eec61d29d-FRA
+    body:
+      encoding: ASCII-8BIT
+      string: |
+        Exchange Rates
+        Interval,13.11.2026 - 16.11.2026
+        Currency,Czech Koruna (CZK)
+        Date,Albanian Lek per  Foreign Currency Unit
+        13.11.2026,3.72
+  recorded_at: Sun, 13 Dec 2026 01:15:23 GMT
+- request:
+    method: post
+    uri: https://www.bankofalbania.org/kursiexp.php?ln=2
+    body:
+      encoding: ASCII-8BIT
+      string: exp_type=csv&exp_startDate=13.11.2026&exp_endDate=16.11.2026&exp_pubcat=2%2C8
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Content-Type:
+      - application/x-www-form-urlencoded
+      Host:
+      - www.bankofalbania.org
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Sun, 13 Dec 2026 01:15:23 GMT
+      Content-Type:
+      - application/vnd.ms-excel
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      Server:
+      - cloudflare
+      Content-Security-Policy:
+      - 'default-src ''none''; frame-src ''self'' https://www.google.com https://maps.google.com
+        https://www.youtube.com; img-src ''self'' blob: data:; script-src ''strict-dynamic''
+        ''nonce-5T842Mxz0zi8lJ8UuBPnBw=='' blob: data:; style-src ''self'' ''nonce-5T842Mxz0zi8lJ8UuBPnBw=='';
+        font-src ''self''; base-uri ''self''; form-action ''self''; connect-src ''self''
+        https://www.google-analytics.com https://www.googletagmanager.com; frame-ancestors
+        ''self'''
+      - frame-ancestors 'self'
+      Content-Disposition:
+      - attachment; filename=Exchange Rates.csv
+      Expires:
+      - Mon, 26 Jul 1997 05:00:00 GMT
+      Cache-Control:
+      - cache, must-revalidate
+      Pragma:
+      - public
+      Set-Cookie:
+      - PHPSESSID=j4roef52s6vsa13j7ge5lnr0s0; path=/; secure; HttpOnly
+      Last-Modified:
+      - Sun, 13 Dec 2026 01:15:22 GMT
+      X-Frame-Options:
+      - SAMEORIGIN
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains
+      X-Content-Type-Options:
+      - nosniff
+      X-Xss-Protection:
+      - 1; mode=block
+      Cf-Cache-Status:
+      - DYNAMIC
+      Cf-Ray:
+      - a6911e0fc8c81c6d-FRA
+    body:
+      encoding: ASCII-8BIT
+      string: |
+        Exchange Rates
+        Interval,13.11.2026 - 16.11.2026
+        Currency,Macedonian Denar (MKD)
+        Date,Albanian Lek per  Foreign Currency Unit
+        13.11.2026,1.48
+  recorded_at: Sun, 13 Dec 2026 01:15:23 GMT
+recorded_with: VCR 6.4.0
