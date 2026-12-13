@@ -1,0 +1,587 @@
+---
+http_interactions:
+- request:
+    method: post
+    uri: https://www.bol.gov.la/en/referencerate
+    body:
+      encoding: ASCII-8BIT
+      string: from_date=04-12-2018&to_date=04-12-2018
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Content-Type:
+      - application/x-www-form-urlencoded
+      Host:
+      - www.bol.gov.la
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Server:
+      - nginx
+      Date:
+      - Sun, 13 Dec 2026 01:28:23 GMT
+      Content-Type:
+      - text/html; charset=UTF-8
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      X-Powered-By:
+      - PHP/8.1.25
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Xss-Protection:
+      - 1; mode=block
+      X-Content-Type-Options:
+      - nosniff
+      Referrer-Policy:
+      - no-referrer-when-downgrade
+      Content-Security-Policy:
+      - 'default-src ''self'' http: https: data: blob: ''unsafe-inline'' ''unsafe-eval'''
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains
+    body:
+      encoding: UTF-8
+      string: "   \r\n<!DOCTYPE HTML>\r\n<!-- BEGIN html -->\r\n<html lang = \"en\">\r\n\t<!--
+        BEGIN head -->\r\n\t<head>\r\n\t\t<title>Bank of the Lao P.D.R</title>\r\n\t\t<!--
+        Meta Tags -->\r\n\t\t<meta http-equiv=\"Content-Type\" content=\"text/html;
+        charset=UTF-8\" />\r\n\t\t<meta name=\"description\" content=\"\" />\r\n\t\t<meta
+        name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1\"
+        />\r\n\t\t<link rel=\"shortcut icon\" href=\"img/LOGO_BANK.png\" />\r\n\t\t<!--
+        Favicon -->\r\n\t\t<link rel=\"shortcut icon\" href=\"images/favicon.ico\"
+        type=\"image/x-icon\" />\r\n\t\t<!-- Stylesheets -->\r\n\t\t<link type=\"text/css\"
+        rel=\"stylesheet\" href=\"css/reset.css\" />\r\n\t\t<link type=\"text/css\"
+        rel=\"stylesheet\" href=\"css/main-stylesheet.css\" />\r\n\t\t<link type=\"text/css\"
+        rel=\"stylesheet\" href=\"css/shortcode.css\" />\r\n\t\t<link type=\"text/css\"
+        rel=\"stylesheet\" href=\"css/fonts.css\" />\r\n\t\t<link type=\"text/css\"
+        rel=\"stylesheet\" href=\"css/retina.css\" />\r\n\t\t<link type=\"text/css\"
+        id=\"style-responsive\" rel=\"stylesheet\" media=\"screen\" href=\"css/desktop.css\"
+        />\r\n\t\t<!-- Scripts -->\r\n\t\t\r\n\t\t\r\n\t\t <!-- time picker -->\r\n\t\t
+        <link type=\"text/css\" href=\"css/ui-lightness/jquery-ui-1.7.2.custom.css\"
+        rel=\"stylesheet\" /> \r\n\t\t \r\n\t\t <script type=\"text/javascript\" src=\"js/jquery-1.7.2.min.js\"></script>
+        \r\n\t\t <script type=\"text/javascript\" src=\"js/jquery-ui-1.7.2.custom.min.js\"></script>\r\n\t\t
+        <script type=\"text/javascript\" src=\"js/timepicker.js\"></script>\r\n\t\t
+        <script type=\"text/javascript\" src=\"js/Action.js\"></script>\r\n\t\t\t\t\r\n\t\t<script
+        src=\"js/bs_leftnavi.js\"></script>\r\n\t\t<script type=\"text/javascript\">\r\n\t\t\t//var
+        iPhoneVertical = Array(null,319,\"css/phonevertical.css?\"+Date());\r\n\t\t\tvar
+        iPhoneHorizontal = Array(null,767,\"css/phonehorizontal.css?\"+Date());\r\n\t\t\tvar
+        iPad = Array(768,1024,\"css/ipad.css?\"+Date());\r\n\t\t\tvar dekstop = Array(1025,null,\"css/desktop.css?\"+Date());\r\n\t\t\t\r\n\t\t\t//
+        Legatus Slider Options\r\n\t\t\tvar _legatus_slider_autostart = true;\t//
+        Autostart Slider (false / true)\r\n\t\t\tvar _legatus_slider_interval = 20000;\t//
+        Autoslide Interval (Def = 5000)\r\n\t\t\tvar _legatus_slider_loading = true;\t\t//
+        Autoslide With Loading Bar (false / true)\r\n\t\t</script>\r\n\t\r\n\t\t<script
+        type=\"text/javascript\" >\r\n\t\t\tfunction date_time(id) {\r\n\t\t\t\tdate
+        = new Date;\r\n\t\t\t\tyear = date.getFullYear();\r\n\t\t\t\tmonth = date.getMonth();\r\n\t\t\t\tmonths
+        = new Array('January', 'February', 'March', 'April', 'May', 'June', 'July',
+        'August', 'September', 'October', 'November', 'December');\r\n\t\t\t\td =
+        date.getDate();\r\n\t\t\t\tday = date.getDay();\r\n\t\t\t\tdays = new Array('Sunday',
+        'Monday', 'Tuesday', 'Wednesday', ' Thursday', 'Friday', 'Saturday');\r\n\t\t\t\th
+        = date.getHours();\r\n\t\t\t\tif (h < 10) {\r\n\t\t\t\t\th = \"0\" + h;\r\n\t\t\t\t}\r\n\t\t\t\tm
+        = date.getMinutes();\r\n\t\t\t\tif (m < 10) {\r\n\t\t\t\t\tm = \"0\" + m;\r\n\t\t\t\t}\r\n\t\t\t\ts
+        = date.getSeconds();\r\n\t\t\t\tif (s < 10) {\r\n\t\t\t\t\ts = \"0\" + s;\r\n\t\t\t\t}\r\n\t\t\t\tresult
+        = '' + days[day] + ' , ' + d + ' ' + months[month] + ' ' + year + ' ' + h
+        + ':' + m + ':' + s;\r\n\t\t\t\tdocument.getElementById(id).innerHTML = result;\r\n\t\t\t\tsetTimeout('date_time(\"'
+        + id + '\");', '1000');\r\n\t\t\t\treturn true;\r\n\t\t\t}\r\n\t\t \r\n\t\t</script>\r\n\t</head>\r\n\t<!--
+        BEGIN body -->\r\n\t<body>\r\n\t\t<!-- BEGIN .boxed -->\r\n\t\t<div class=\"boxed\">\r\n\t\t<div
+        class=\"boxed1\">\r\n\t\t\t\r\n\t\t\t<!-- BEGIN .header -->\r\n\t\t\t<div
+        class=\"header\">\r\n\t\t\t\t<!-- BEGIN .header-very-top -->\r\n\t\t\t\t<div
+        class=\"header-very-top\">\r\n\t\t\t\t\t<div class=\"wrapper\">\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t\t<div
+        class=\"left\">\r\n\t\t\t\t\t\t\t<ul class=\"very-top-menu\">\t\t\t\t\r\n\t\t\t\t\t\t\t\t<li><a
+        href=\"index\"><img src=\"img/home1.png\" style=\"margin-right:5px;\" ></a></li>\r\n\t\t\t\t\t\t\t\t<li><a
+        href=\"http://mail.bol.gov.la\">Email</a></li>\r\n\t\t\t\t\t\t\t\t<li><a href=\"/doc/ຄູ່ມືເວັບໄຊ
+        final_in front.pdf\">Help</a></li>\r\n\t\t\t\t\t\t\t\t<li><a href=\"/referencerate\">LA</a></li>\r\n\t\t\t\t\t\t\t</ul>\r\n\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\t<div
+        class=\"right\">\r\n\t\t\t\t\t\t\t<div class=\"weather-report\">\r\n\t\t\t\t\t\t\t\t<span
+        id=\"date_time\" style=\"color: #959595; font-size: x-medium;\"></span>\r\n\t\t\t\t\t\t\t\t<script
+        type=\"text/javascript\"> window.onload = date_time('date_time');</script>\r\n\t\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\t\r\n\r\n\t\t\t\t\t\t<div
+        class=\"clear-float\"></div>\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t</div>\r\n\t\t\t\t\t<div
+        class=\"double-split\"></div>\r\n\t\t\t\t<!-- END .header-very-top -->\r\n\t\t\t\t</div>\r\n\r\n\t\t\t\t<!--
+        BEGIN .header-middle -->\r\n\t\t\t\t<div class=\"header-middle\">\r\n\t\t\t\t\t<div
+        class=\"wrapper\">\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t\t<!-- <div class=\"logo-text\">\r\n\t\t\t\t\t\t\t<h1><a
+        href=\"index\">LEGATUS</a></h1>\r\n\t\t\t\t\t\t</div> -->\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t\t<div
+        class=\"logo-image\">\r\n\t\t\t\t\t\t\t<h1>BOL</h1>\r\n\t\t\t\t\t\t\t<a href=\"index\"><img
+        class=\"logo\" src=\"img/LOGO_BANK_V2.png\" style=\"width:100px;height:95px;\"
+        alt=\"\" /></a>\r\n\t\t\t\t\t\t\t<a href=\"index\"><font style=\"font-family:'Helvetica
+        Neue, Helvetica, Arial, sans-serif';\"><b>BANK OF THE LAO P.D.R</b></font></a>\r\n\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\t<div
+        class=\"clear-float\"></div>\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t</div>\r\n\t\t\t\t<!--
+        END .header-middle -->\r\n\t\t\t\t</div>\r\n\r\n\t\t\t\t<!-- BEGIN .header-menu
+        -->\r\n\t\t\t\t<div class=\"header-menu thisisfixed\">\r\n\t\t\t\t\t<div class=\"wrapper\">\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t\t<ul
+        class=\"main-menu\">\r\n\t\t\t\t\t\t\t<li style=\"background:#264c84;color:#ffffff;\"><a
+        href=\"#\">About US<span>&nbsp;</span></a>\r\n\t\t\t\t\t\t\t\t<ul class=\"sub-menu\">\r\n\t\t\t\t\t\t\t\t\t<li><a
+        href=\"vision\">Message from Governor</a></li>\r\n\t\t\t\t\t\t\t\t\t<li><a
+        href=\"#\">Role and History</a>\r\n\t\t\t\t\t\t\t\t\t\t<ul class=\"sub-menu\">\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a
+        href=\"duty\">Role and Duty</a></li>\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a href=\"history\">History</a></li>\r\n\t\t\t\t\t\t\t\t\t\t</ul>\r\n\t\t\t\t\t\t\t\t\t</li>\r\n\t\t\t\t\t\t\t\t\t<li><a
+        href=\"#\">BOL Organizatinal Structure</a>\r\n\t\t\t\t\t\t\t\t\t\t<ul class=\"sub-menu\">\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a
+        href=\"organization\">Organizatinal Chart</a></li>\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a
+        href=\"board\">Executive Board</a></li>\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a href=\"Governor\">Leader
+        of BOL</a></li>\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a href=\"governored-head\">List
+        of Governors</a></li>\r\n\t\t\t\t\t\t\t\t\t\t</ul>\r\n\t\t\t\t\t\t\t\t\t</li>\r\n\t\t\t\t\t\t\t\t</ul>\r\n\t\t\t\t\t\t\t</li>\r\n\t\t\t\t\t\t\t<li
+        style=\"background:#264c84;color:#ffffff;\"><a href=\"#\">Monetary Policy<span>&nbsp;</span></a>\r\n\t\t\t\t\t\t\t\t<ul
+        class=\"sub-menu\">\r\n\t\t\t\t\t\t\t\t\t<li><a href=\"referenceRate\">Reference
+        Rate</a></li>\r\n\t\t\t\t\t\t\t\t\t<li><a href=\"LAK_Index\">LAK Index</a></li>\r\n\t\t\t\t\t\t\t\t\t<li><a
+        href=\"ExchangRate\">Exchange Rate</a></li>\r\n\t\t\t\t\t\t\t\t\t<li><a href=\"interest_rate_all\">Commercial
+        Banks' Interest Rate</a></li>\r\n\t\t\t\t\t\t\t\t\t<li><a href=\"exchang_rate_all\">Commercial
+        Banks' Exchange Rate</a></li>\r\n\t\t\t\t\t\t\t\t\t<li><a href=\"inflation\">Inflation
+        Rate</a></li>\r\n\t\t\t\t\t\t\t\t\t<li><a href=\"interestRate\">BOL Interest
+        Rate</a></li>\r\n\t\t\t\t\t\t\t\t\t<li><a href=\"reservRate\">Reserve Requirement
+        Rate</a></li>\r\n\t\t\t\t\t\t\t\t\t<li><a href=\"swapRate\">Interest Rate
+        Swap</a></li>\r\n\t\t\t\t\t\t\t\t</ul>\r\n\t\t\t\t\t\t\t</li>\r\n\t\t\t\t\t\t\t<li
+        style=\"background:#264c84;color:#ffffff;\"><a href=\"#\">Banks & Financial
+        Institutions<span>&nbsp;</span></a>\r\n\t\t\t\t\t\t\t\t<ul class=\"sub-menu\">\r\n\t\t\t\t\t\t\t\t\t<li><a
+        href=\"#\">Banks</a>\r\n\t\t\t\t\t\t\t\t\t\t<ul class=\"sub-menu\">\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a
+        href=\"comercial_bank\">Banks in Laos</a></li>\r\n\t\t\t\t\t\t\t\t\t\t</ul>\r\n\t\t\t\t\t\t\t\t\t</li>\r\n\t\t\t\t\t\t\t\t\t<li><a
+        href=\"#\">Financial Institutions</a>\r\n\t\t\t\t\t\t\t\t\t\t<ul class=\"sub-menu\">\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a
+        href=\"co-microfinance-head\">Microfinance</a></li>\r\n\t\t\t\t\t\t\t\t\t\t\t<!--
+        <li><a href=\"microfinance-head\">Micro Finance in Laos</a></li> -->\r\n\t\t\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t</ul>\r\n\t\t\t\t\t\t\t\t\t</li>\r\n\t\t\t\t\t\t\t\t</ul>\r\n\t\t\t\t\t\t\t</li>\r\n\t\t\t\t\t\t\t<li
+        style=\"background:#264c84;color:#ffffff;\"><a href=\"#\">Payment System<span>&nbsp;</span></a>\r\n\t\t\t\t\t\t\t\t<ul
+        class=\"sub-menu\">\r\n\t\t\t\t\t\t\t\t\t<li><a href=\"#\">Lao Payment System
+        at a glance</a>\r\n\t\t\t\t\t\t\t\t\t\t<ul class=\"sub-menu\">\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a
+        href=\"Systemic_Importance\">Systemic Importance Payment Systems</a></li>\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a
+        href=\"Retail_Payment\">Retail Payment Systems</a></li>\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a
+        href=\"Payment_Service_Providers\">Payment Service Providers and Agent</a></li>\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a
+        href=\"Payment_Services_related_Fees\">Payment Services related Fees</a></li>\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a
+        href=\"International_Payment\">International Cooperation on Payment and Settlement
+        Systems</a></li>\r\n\t\t\t\t\t\t\t\t\t\t</ul>\r\n\t\t\t\t\t\t\t\t\t</li>\r\n\t\t\t\t\t\t\t\t\t<li><a
+        href=\"#\">Payment Systems Development</a>\r\n\t\t\t\t\t\t\t\t\t\t<ul class=\"sub-menu\">\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a
+        href=\"Payment_Development\">Domestic Payment Systems Development</a></li>\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a
+        href=\"International_Payment_Development\">Regional and International Payment
+        System Linkage</a></li>\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a href=\"Payment_Standards\">Lao
+        Payment Standards</a></li>\r\n\t\t\t\t\t\t\t\t\t\t</ul>\r\n\t\t\t\t\t\t\t\t\t</li>\r\n\t\t\t\t\t\t\t\t\t<li><a
+        href=\"#\">Payment Systems Oversight and Monitoring</a>\r\n\t\t\t\t\t\t\t\t\t\t<ul
+        class=\"sub-menu\">\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a href=\"Overseer\">Overseer</a></li>\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a
+        href=\"International_Supervisory_Framwork\">International Supervisory Framwork</a></li>\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a
+        href=\"Supervisory_Framwork_H\">Supervisory Framwork</a></li>\r\n\t\t\t\t\t\t\t\t\t\t</ul>\r\n\t\t\t\t\t\t\t\t\t</li>\r\n\t\t\t\t\t\t\t\t</ul>\r\n\t\t\t\t\t\t\t</li>\r\n\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t<!--<li
+        style=\"background:#264c84;color:#ffffff;\"><a href=\"#\">International Cooperation<span>&nbsp;</span></a>\r\n\t\t\t\t\t\t\t\t<ul
+        class=\"sub-menu\">\r\n\t\t\t\t\t\t\t\t\t<li><a href=\"asian_relation\">Asian
+        Cooperation</a></li>\r\n\t\t\t\t\t\t\t\t</ul>\r\n\t\t\t\t\t\t\t</li>-->\r\n\t\t\t\t\t\t\t<li
+        style=\"background:#264c84;color:#ffffff;\"><a href=\"#\">Statistics Report<span>&nbsp;</span></a>\r\n\t\t\t\t\t\t\t\t<ul
+        class=\"sub-menu\">\r\n\t\t\t\t\t\t\t\t\t<li><a href=\"annualreports\">Annual
+        Report</a></li>\r\n\t\t\t\t\t\t\t\t\t<li><a href=\"financial_statistics\">Monetary
+        Statistics Report</a></li>\r\n\t\t\t\t\t\t\t\t\t<li><a href=\"Money_and_Banking\">Money
+        and Banking</a></li>\r\n\t\t\t\t\t\t\t\t\t<li><a href=\"External_Sectors\">External
+        Sector Statistics</a></li>\r\n\t\t\t\t\t\t\t\t\t<li><a href=\"#\">Annual Report
+        and Payment Systems Statistics</a>\r\n\t\t\t\t\t\t\t\t\t\t<ul class=\"sub-menu\">\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a
+        href=\"Annual_Payment\">Annual Report</a></li>\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a
+        href=\"Statistic_Systemic_Importance\">Systemic Importance Payment Systems</a></li>\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a
+        href=\"Statistic_Retail_Payment\">Retail Payment Systems</a></li>\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a
+        href=\"Licensed_payment_Service_H_new\">Payment Statistics</a></li>\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a
+        href=\"Payment_Channels\">Payment Channels</a></li>\r\n\t\t\t\t\t\t\t\t\t\t</ul>\r\n\t\t\t\t\t\t\t\t\t</li>\r\n\t\t\t\t\t\t\t\t</ul>\r\n\t\t\t\t\t\t\t</li>\r\n\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t<!--\t<li
+        style=\"background:#264c84;color:#264c84;\"><a href=\"category.html\">Business</a></li>\r\n\t\t\t\t\t\t\t<li
+        style=\"background:#264c84;color:#264c84;\"><a href=\"category.html\">Gossips</a></li>
+        -->\r\n\t\t\t\t\t\t</ul>\r\n\r\n\r\n\t\t\t\t\t\t<div class=\"right menu-search\">\r\n\t\t\t\t\t\t\t<form
+        action=\"search\" method=\"POST\">\r\n\t\t\t\t\t\t\t\t<input type=\"text\"
+        placeholder=\"Search...\"  value=\"\" name=\"search\" required oninvalid=\"this.setCustomValidity('Put
+        here custom message')\" oninput=\"setCustomValidity('')\" />\r\n\t\t\t\t\t\t\t\t<input
+        type=\"submit\" class=\"search-button\" value=\"&nbsp;\" />\r\n\t\t\t\t\t\t\t</form>\r\n\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t\t<div
+        class=\"clear-float\"></div>\r\n\r\n\t\t\t\t\t</div>\r\n\t\t\t\t<!-- END .header-menu
+        -->\r\n\t\t\t\t</div>\r\n\t\t\r\n\t\t\t\t<!-- BEGIN .header-undermenu -->\r\n\t\t\t\t\r\n\t\t\t\t<div
+        class=\"header-undermenu\">\r\n\t\t\t\t\t<div class=\"wrapper\">\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t\t<div
+        class=\"clear-float\"></div>\r\n\r\n\t\t\t\t\t</div>\r\n\t\t\t\t<!-- END .header-undermenu
+        -->\r\n\t\t\t\t</div>\t\t\t<!-- END .header -->\r\n\t\t\t</div>\r\n\t\t\t\r\n\t\t\t<!--
+        BEGIN .content -->\r\n\t\t\t<div class=\"content\">\r\n\t\t\t\t\r\n\t\t\t\t<!--
+        BEGIN .wrapper -->\r\n\t\t\t\t<div class=\"wrapper\">\r\n\t\t\t\t\t\r\n\t\t\t\t\t<!--
+        BEGIN .breaking-news -->\r\n\t\t\t\t\t<div class=\"breaking-news\">\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t\t<div
+        class=\"breaking-title\">&#10017;&nbsp;<b>  LAOS KIP</b><div class=\"the-corner\"></div></div>\r\n\r\n\t<div
+        class=\"breaking-block\">\r\n\t\t<ul>\r\n\t\t\t\t\t</ul>\r\n\t</div>\r\n\r\n<div
+        class=\"breaking-controls\"><a href=\"#\" class=\"breaking-arrow-left\">&nbsp;</a><a
+        href=\"#\" class=\"breaking-arrow-right\">&nbsp;</a><div class=\"clear-float\"></div><div
+        class=\"the-corner\"></div></div>\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t<!-- END .breaking-news
+        -->\r\n\t\t\t\t\t</div>\r\n\t\t\t\t\r\n\t\t\t\t<!-- BEGIN .main-content-right
+        -->\r\n\t\t\t\t\t<div class=\"main-content-right-news\">\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t\t<!--
+        BEGIN .main-nosplit -->\r\n\t\t\t\t\t\t<div class=\"main-nosplit\">\r\n\t\t\t\t\t\t\t<div>\r\n\t\t\t\t\t\t\t\t\t\t\t\r\n<ul
+        class=\"gw-nav gw-nav-list\" id=\"masteractive\">\r\n\t\r\n\t<li class=\"init-arrow-down\"
+        > <a href=\"javascript:void(0)\"><span class=\"gw-menu-text\">&#9871;&nbsp;
+        \ Legislation</span> <b class=\"gw-arrow\"></b> </a>\r\n\t  <ul class=\"gw-submenu\">\r\n\t\t<li
+        > <a href=\"law\"> &rsaquo; Law</a> </li>\r\n\t\t<li > <a href=\"decrees\">
+        &rsaquo; Decree</a> </li>\r\n\t\t<li > <a href=\"decisions\"> &rsaquo; Decision</a>
+        </li>\r\n\t\t<li > <a href=\"Rule\"> &rsaquo; Regulation</a> </li>\r\n\t\t<li
+        > <a href=\"Instruction\"> &rsaquo; Instruction</a> </li>\r\n\t\t<li > <a
+        href=\"PR_CB\"> &rsaquo; Prudential Regulations for Commercial Banks</a> </li>\r\n\t
+        \ </ul>\r\n\t</li>\r\n\t<li > <a href=\"notice\" > <span class=\"gw-menu-text\">&#9871;&nbsp;
+        \ Announcements</span> <b class=\"gw-arrow icon-arrow-up8\"></b> </a>\r\n\t\r\n\t</li>\r\n\t<li
+        > <a href=\"strategy\" > <span class=\"gw-menu-text\">&#9871;&nbsp;  Strategy</span>
+        <b class=\"gw-arrow icon-arrow-up8\"></b> </a>\r\n\t\r\n\t</li>\r\n\t\r\n\t<li
+        class=\"init-arrow-down\"> <a href=\"javascript:void(0)\"> <span class=\"gw-menu-text\">&#9871;&nbsp;
+        \ Deposit Protection</span> <b></b> </a>\r\n\t  <ul class=\"gw-submenu\">\r\n\t\t<li
+        > <a href=\"DP_Fund_doc\"> &rsaquo; DPO dissemination</a> </li>\r\n\t  </ul>\r\n\t</li>\r\n\t\r\n\t<li
+        \ > <a href=\"http://www.bibol.edu.la/\" target = \"_blank\"><span class=\"gw-menu-text\">&#9871;&nbsp;
+        \ Banking Institute</span> <b class=\"gw-arrow\"></b> </a></li>\r\n\t\r\n\t\r\n\t<li
+        \ > <a href=\"https://lcic.com.la/en/?Lang=en\" target = \"_blank\"><span
+        class=\"gw-menu-text\">&#9871;&nbsp;  Lao Credit Infomation Company</span>
+        <b class=\"gw-arrow\"></b> </a></li>\r\n\r\n\t<li  > <a href=\"goverment_link\"><span
+        class=\"gw-menu-text\">&#9871;&nbsp;  Lao Government Links</span> <b class=\"gw-arrow\"></b>
+        </a></li>\r\n\t<li  > <a href=\"http://10.1.80.81/pmb/opac_css/\" target =
+        \"_blank\"><span class=\"gw-menu-text\">&#9871;&nbsp;  BOL Library</span>
+        <b class=\"gw-arrow\"></b> </a></li>\r\n\t<li class=\"init-arrow-down\"> <a
+        href=\"javascript:void(0)\"> <span class=\"gw-menu-text\">&#9871;&nbsp;  User
+        Guidelines and Forms</span> <b></b> </a>\r\n\t  <ul class=\"gw-submenu\">\r\n\t\t<li
+        > <a href=\"manual-head\"> &rsaquo; User Guidelines</a> </li>\r\n\t\t<li >
+        <a href=\"printing_form-head\"> &rsaquo; Forms</a> </li>\r\n\t  </ul>\r\n\t</li>\r\n</ul>\r\n\r\n</div>\t\t\t\t\t\t<!--
+        END .main-nosplit -->\r\n\t\t\t\t\t\t</div>\r\n\r\n\t\t\t\t\t<!-- END .main-content-right
+        -->\r\n\t\t\t\t\t</div>\r\n\t\t\t\t\t\t\t\t\r\n\t\t\t\t<form method = \"POST\"
+        enctype=\"multipart/form-data\" id=\"frm_sel\" onsubmit = \"\" >\r\n\t\t\t\t\t<!--
+        BEGIN .main-content-left -->\r\n\t\t\t\t\t<div class=\"main-content-left-news\">\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t\t<div
+        class=\"content-article-title\">\r\n\t\t\t\t\t\t\t<h2><font size=\"5\">Reference
+        Rate </font></h2>\r\n\t\t\t\t\t\t\t<div class=\"right-title-side\">\r\n\t\t\t\t\t\t\t\t<a
+        href=\"index\"><img src=\"img/home.png\" style=\"width:14px;height:12px;margin-right:5px;\"
+        >BACK HOME</a>\r\n\t\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\t</div>\r\n\t\t\t\r\n\t\t\t\t\t\t<!--
+        BEGIN .main-nosplit -->\r\n\t\t\t\t\t\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t<!--
+        BEGIN .article-classic -->\r\n\t\t\t\t\t\t\t<div class=\"article-classic\">\r\n\t\t\t\t\t\t\t\t<form
+        action=\"#\" class=\"ws-validate\">\r\n\t\t\t\t\t\t\t\t\t<div class=\"form-row\">From:
+        &nbsp;\r\n\t\t\t\t\t\t\t\t\t   <input type=\"text\"  name=\"from_date\" class=\"date\"
+        value = \"04-12-2018\" />\r\n\t\t\t\t\t\t\t\t\t   To\r\n\t\t\t\t\t\t\t\t\t
+        \  <input type=\"text\"  name=\"to_date\" class=\"date\" value = \"04-12-2018\"
+        placeholder=\"ປີ-ເດືອນ-ວັນ\" />\r\n\t\t\t\t\t\t\t\t\t\t<button type=\"submit\">Search</button>\r\n\t\t\t\t\t\t\t\t\t\t<button
+        type=\"reset\" value=\"reset\" style=\"background: #ff0000;\" onclick=\"window.location.href='referenceRate'\">Reset</button>\r\n\t\t\t\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\t\t\t</form>\r\n\t\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\t\t<div
+        class=\"article-classic\">\r\n\t\t\t\t\t\t\t\t<table>\r\n\t\t\t\t\t\t\t\t\t<thead>\r\n\t\t\t\t\t\t\t\t\t\t<tr>\r\n\t\t\t\t\t\t\t\t\t\t\t<th>No</th>\r\n\t\t\t\t\t\t\t\t\t\t\t<th>Reference
+        Rate</th>\r\n\t\t\t\t\t\t\t\t\t\t\t<th>Currency</th>\r\n\t\t\t\t\t\t\t\t\t\t\t<th>No.</th>\r\n\t\t\t\t\t\t\t\t\t\t\t<th>Date</th>\r\n\t\t\t\t\t\t\t\t\t\t\t<th>Download</th>\r\n\t\t\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t</tr>\r\n\t\t\t\t\t\t\t\t\t</thead>\r\n\t\t\t\t\t\t\t\t\t<tbody>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t<tr>\r\n\t\t\t\t\t\t\t\t\t\t\t<td>1</td>\r\n\t\t\t\t\t\t\t\t\t\t\t<td>8.531</td>\r\n\t\t\t\t\t\t\t\t\t\t\t<td>KIP/USD</td>\r\n\t\t\t\t\t\t\t\t\t\t\t<td>1330/ກນງ</td>\r\n\t\t\t\t\t\t\t\t\t\t\t<td>04-12-2018</td>\r\n\t\t\t\t\t\t\t\t\t\t\t<td><a
+        href=\"pdf_ex?refRDate=04/12/2018&refRNo=1330/ກນງ&refR=8531\" target=\"_blank\"><img
+        src=\"img/icpdf.png\" style=\"width:24px;height:27px;margin-right:5px;\" ></a>&nbsp;</td>\r\n\t\t\t\t\t\t\t\t\t\t</tr>\r\n\t\t\t\t\t\t\t\t\t
+        \ \t\t\t\t\t\t\t\t\t</tbody>\r\n\t\t\t\t\t\t\t\t</table>\r\n\t\t\t\t\t\t\t\t<!--
+        Add by Thaksin 10/09/2026 -->\r\n\t\t\t\t\t\t\t\t<div style=\"text-align:
+        right; margin-top: 15px; margin-bottom: 10px;\">\r\n\t\t\t\t\t\t\t\t\t<button
+        type=\"submit\" name=\"export_excel\" formaction=\"export_reference_rate.php\"
+        formmethod=\"POST\" style=\"background: #1D6F42; color: #ffffff; border: none;
+        padding: 7px 15px; border-radius: 4px; cursor: pointer; font-weight: bold;
+        font-size: 14px;\">\r\n\t\t\t\t\t\t\t\t\t\t<img src=\"img/excel.png\" style=\"width:18px;height:18px;vertical-align:middle;margin-right:6px;\">
+        Export Excel\r\n\t\t\t\t\t\t\t\t\t</button>\r\n\t\t\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\t\t\t<!--
+        End add -->\r\n\t\t\t\t\t\t\t<!-- END .article-classic -->\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t\t<!--
+        END .main-nosplit -->\r\n\t\t\t\t\t<!-- END .main-content-left -->\r\n\t\t\t\t\t</div>\r\n\t\t\t\t\t\r\n\t\t\t\t</form>\r\n\t\t\t\t\t\r\n\t\t\t\t\t\r\n\t\t\t\t\t<div
+        class=\"clear-float\"></div>\r\n\t\t\t\t\t\r\n\t\t\t\t<!-- END .wrapper -->\r\n\t\t\t\t</div>\r\n\t\t\t\t\r\n\t\t\t<!--
+        BEGIN .content -->\r\n\t\t\t</div>\r\n\t\t\t\r\n\t\t\t<!-- BEGIN .footer -->\r\n\t\t\t<div
+        class=\"footer\">\r\n\t\t\t\t<!-- BEGIN .wrapper -->\r\n\t\t\t\t<div class=\"wrapper\">\r\n\t\t\t\t\t\r\n\r\n\t\t\t\t\t<!--
+        BEGIN .breaking-news -->\r\n\t\t\t\t\t<div class=\"breaking-news\">\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t\t<div
+        class=\"breaking-title\">&#10017;&nbsp;<b><font style=\"font-family:'Saysettha
+        OT';\" >Contact:</font></b><div class=\"the-corner\"></div></div>\r\n\r\n\t\t\t\t\t\t<div
+        class=\"breaking-block\">\r\n\t\t\t\t\t\t\t<ul>\r\n\t\t\t\t\t\t\t\t<li><a
+        href=\"index\">&nbsp;&nbsp;&nbsp;    BANK OF THE LAO P.D.R</a><span><font
+        style=\"color:#000000;\" >Yonnet Road, P.O.Box 19 Vientiane, Lao PDR | Tel:
+        021 - 213 109 | (BOL@bol.gov.la | www.bol.gov.la)</span></li>\r\n\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t</ul>\r\n\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t\t<div
+        class=\"breaking-controls\"><a href=\"#\" class=\"breaking-arrow-left\">&nbsp;</a><a
+        href=\"#\" class=\"breaking-arrow-right\">&nbsp;</a><div class=\"clear-float\"></div><div
+        class=\"the-corner\"></div></div>\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t<!-- END .breaking-news
+        -->\r\n\t\t\t\t\t</div>\r\n\r\n<!-- BEGIN .footer-content -->\r\n\t\t\t\t\t<div
+        class=\"footer-content\">\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t\t<div class=\"left\">&copy;
+        <b> Copyright © BANK OF THE LAO P.D.R (BOL) All Rights Reserved.</b></div>\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t<!--<img
+        src=\"images/orange-themes.png\" alt=\"\" />-->\r\n\t\t\t\t\t<!-- END .footer-content
+        -->\r\n\t\t\t\t\t</div>\t\t\t<!-- END .footer -->\r\n\t\t\t</div>\r\n\t\t\t\r\n\t\t<!--
+        END .boxed -->\r\n\t\t</div>\r\n\t<!-- END .boxed1 -->\r\n\t</div>\r\n\t\t<script
+        type=\"text/javascript\" src=\"js/orange-themes-responsive.js\"></script>\r\n\t\t<script
+        type=\"text/javascript\" src=\"js/scripts.js\"></script>\r\n\t\t<!-- For Demo
+        Only -->\r\n\t\t<script type=\"text/javascript\" src=\"js/jquery-ui.min.js\"></script>\r\n\t\t\r\n\t<!--
+        END body -->\r\n\t</body>\r\n<!-- END html -->\r\n</html>"
+  recorded_at: Sun, 13 Dec 2026 01:28:24 GMT
+- request:
+    method: post
+    uri: https://www.bol.gov.la/en/ExchangRate
+    body:
+      encoding: ASCII-8BIT
+      string: date=04-12-2018
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Content-Type:
+      - application/x-www-form-urlencoded
+      Host:
+      - www.bol.gov.la
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Server:
+      - nginx
+      Date:
+      - Sun, 13 Dec 2026 01:28:24 GMT
+      Content-Type:
+      - text/html; charset=UTF-8
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      X-Powered-By:
+      - PHP/8.1.25
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Xss-Protection:
+      - 1; mode=block
+      X-Content-Type-Options:
+      - nosniff
+      Referrer-Policy:
+      - no-referrer-when-downgrade
+      Content-Security-Policy:
+      - 'default-src ''self'' http: https: data: blob: ''unsafe-inline'' ''unsafe-eval'''
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains
+    body:
+      encoding: UTF-8
+      string: "   \r\n<!DOCTYPE HTML>\r\n<!-- BEGIN html -->\r\n<html lang = \"en\">\r\n\t<!--
+        BEGIN head -->\r\n\t<head>\r\n\t\t<title>Bank of the Lao P.D.R</title>\r\n\t\t<!--
+        Meta Tags -->\r\n\t\t<meta http-equiv=\"Content-Type\" content=\"text/html;
+        charset=UTF-8\" />\r\n\t\t<meta name=\"description\" content=\"\" />\r\n\t\t<meta
+        name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1\"
+        />\r\n\t\t<link rel=\"shortcut icon\" href=\"img/LOGO_BANK.png\" />\r\n\t\t<!--
+        Favicon -->\r\n\t\t<link rel=\"shortcut icon\" href=\"images/favicon.ico\"
+        type=\"image/x-icon\" />\r\n\t\t<!-- Stylesheets -->\r\n\t\t<link type=\"text/css\"
+        rel=\"stylesheet\" href=\"css/reset.css\" />\r\n\t\t<link type=\"text/css\"
+        rel=\"stylesheet\" href=\"css/main-stylesheet.css\" />\r\n\t\t<link type=\"text/css\"
+        rel=\"stylesheet\" href=\"css/shortcode.css\" />\r\n\t\t<link type=\"text/css\"
+        rel=\"stylesheet\" href=\"css/fonts.css\" />\r\n\t\t<link type=\"text/css\"
+        rel=\"stylesheet\" href=\"css/retina.css\" />\r\n\t\t<link type=\"text/css\"
+        id=\"style-responsive\" rel=\"stylesheet\" media=\"screen\" href=\"css/desktop.css\"
+        />\r\n\t\t<!-- Scripts -->\r\n\t\t\r\n\t\t\r\n\t\t <!-- time picker -->\r\n\t\t
+        <link type=\"text/css\" href=\"css/ui-lightness/jquery-ui-1.7.2.custom.css\"
+        rel=\"stylesheet\" /> \r\n\t\t \r\n\t\t <script type=\"text/javascript\" src=\"js/jquery-1.7.2.min.js\"></script>
+        \r\n\t\t <script type=\"text/javascript\" src=\"js/jquery-ui-1.7.2.custom.min.js\"></script>\r\n\t\t
+        <script type=\"text/javascript\" src=\"js/timepicker.js\"></script>\r\n\t\t
+        <script type=\"text/javascript\" src=\"js/Action.js\"></script>\r\n\t\t\t\t\r\n\t\t<script
+        src=\"js/bs_leftnavi.js\"></script>\r\n\t\t<script type=\"text/javascript\">\r\n\t\t\t//var
+        iPhoneVertical = Array(null,319,\"css/phonevertical.css?\"+Date());\r\n\t\t\tvar
+        iPhoneHorizontal = Array(null,767,\"css/phonehorizontal.css?\"+Date());\r\n\t\t\tvar
+        iPad = Array(768,1024,\"css/ipad.css?\"+Date());\r\n\t\t\tvar dekstop = Array(1025,null,\"css/desktop.css?\"+Date());\r\n\t\t\t\r\n\t\t\t//
+        Legatus Slider Options\r\n\t\t\tvar _legatus_slider_autostart = true;\t//
+        Autostart Slider (false / true)\r\n\t\t\tvar _legatus_slider_interval = 20000;\t//
+        Autoslide Interval (Def = 5000)\r\n\t\t\tvar _legatus_slider_loading = true;\t\t//
+        Autoslide With Loading Bar (false / true)\r\n\t\t</script>\r\n\t\r\n\t\t<script
+        type=\"text/javascript\" >\r\n\t\t\tfunction date_time(id) {\r\n\t\t\t\tdate
+        = new Date;\r\n\t\t\t\tyear = date.getFullYear();\r\n\t\t\t\tmonth = date.getMonth();\r\n\t\t\t\tmonths
+        = new Array('ມັງກອນ', 'ກຸມພາ', 'ມີນາ', 'ເມສາ', 'ພຶດສະພາ', 'ມີຖຸນາ', 'ກໍລະກົດ',
+        'ສິງຫາ', 'ກັນຍາ', 'ຕຸລາ', 'ພະຈິກ', 'ທັນວາ');\r\n\t\t\t\td = date.getDate();\r\n\t\t\t\tday
+        = date.getDay();\r\n\t\t\t\tdays = new Array('ວັນອາທິດ', 'ວັນຈັນ', 'ວັນອັງຄານ',
+        'ວັນພຸດ', 'ວັນພະຫັດ', 'ວັນສຸກ', 'ວັນເສົາ');\r\n\t\t\t\th = date.getHours();\r\n\t\t\t\tif
+        (h < 10) {\r\n\t\t\t\t\th = \"0\" + h;\r\n\t\t\t\t}\r\n\t\t\t\tm = date.getMinutes();\r\n\t\t\t\tif
+        (m < 10) {\r\n\t\t\t\t\tm = \"0\" + m;\r\n\t\t\t\t}\r\n\t\t\t\ts = date.getSeconds();\r\n\t\t\t\tif
+        (s < 10) {\r\n\t\t\t\t\ts = \"0\" + s;\r\n\t\t\t\t}\r\n\t\t\t\tresult = ''
+        + days[day] + ' , ວັນທີ ' + d + ' ' + months[month] + ' ' + year + ' ' + h
+        + ':' + m + ':' + s;\r\n\t\t\t\tdocument.getElementById(id).innerHTML = result;\r\n\t\t\t\tsetTimeout('date_time(\"'
+        + id + '\");', '1000');\r\n\t\t\t\treturn true;\r\n\t\t\t}\r\n\t\t \r\n\t\t</script>\r\n\t</head>\r\n\t<!--
+        BEGIN body -->\r\n\t<body>\r\n\t\t<!-- BEGIN .boxed -->\r\n\t\t<div class=\"boxed\">\r\n\t\t<div
+        class=\"boxed1\">\r\n\t\t\t\r\n\t\t\t<!-- BEGIN .header -->\r\n\t\t\t<div
+        class=\"header\">\r\n\t\t\t\t<!-- BEGIN .header-very-top -->\r\n\t\t\t\t<div
+        class=\"header-very-top\">\r\n\t\t\t\t\t<div class=\"wrapper\">\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t\t<div
+        class=\"left\">\r\n\t\t\t\t\t\t\t<ul class=\"very-top-menu\">\t\t\t\t\r\n\t\t\t\t\t\t\t\t<li><a
+        href=\"index\"><img src=\"img/home1.png\" style=\"margin-right:5px;\" ></a></li>\r\n\t\t\t\t\t\t\t\t<li><a
+        href=\"http://mail.bol.gov.la\">Email</a></li>\r\n\t\t\t\t\t\t\t\t<li><a href=\"/doc/ຄູ່ມືເວັບໄຊ
+        final_in front.pdf\">Help</a></li>\r\n\t\t\t\t\t\t\t\t<li><a href=\"/ExchangRate\">LA</a></li>\r\n\t\t\t\t\t\t\t</ul>\r\n\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\t<div
+        class=\"right\">\r\n\t\t\t\t\t\t\t<div class=\"weather-report\">\r\n\t\t\t\t\t\t\t\t<span
+        id=\"date_time\" style=\"color: #959595; font-size: x-medium;\"></span>\r\n\t\t\t\t\t\t\t\t<script
+        type=\"text/javascript\"> window.onload = date_time('date_time');</script>\r\n\t\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\t\r\n\r\n\t\t\t\t\t\t<div
+        class=\"clear-float\"></div>\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t</div>\r\n\t\t\t\t\t<div
+        class=\"double-split\"></div>\r\n\t\t\t\t<!-- END .header-very-top -->\r\n\t\t\t\t</div>\r\n\r\n\t\t\t\t<!--
+        BEGIN .header-middle -->\r\n\t\t\t\t<div class=\"header-middle\">\r\n\t\t\t\t\t<div
+        class=\"wrapper\">\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t\t<!-- <div class=\"logo-text\">\r\n\t\t\t\t\t\t\t<h1><a
+        href=\"index\">LEGATUS</a></h1>\r\n\t\t\t\t\t\t</div> -->\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t\t<div
+        class=\"logo-image\">\r\n\t\t\t\t\t\t\t<h1>BOL</h1>\r\n\t\t\t\t\t\t\t<a href=\"index\"><img
+        class=\"logo\" src=\"img/LOGO_BANK_V2.png\" style=\"width:100px;height:95px;\"
+        alt=\"\" /></a>\r\n\t\t\t\t\t\t\t<a href=\"index\"><font style=\"font-family:'Helvetica
+        Neue, Helvetica, Arial, sans-serif';\"><b>BANK OF THE LAO P.D.R</b></font></a>\r\n\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\t<div
+        class=\"clear-float\"></div>\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t</div>\r\n\t\t\t\t<!--
+        END .header-middle -->\r\n\t\t\t\t</div>\r\n\r\n\t\t\t\t<!-- BEGIN .header-menu
+        -->\r\n\t\t\t\t<div class=\"header-menu thisisfixed\">\r\n\t\t\t\t\t<div class=\"wrapper\">\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t\t<ul
+        class=\"main-menu\">\r\n\t\t\t\t\t\t\t<li style=\"background:#264c84;color:#ffffff;\"><a
+        href=\"#\">About US<span>&nbsp;</span></a>\r\n\t\t\t\t\t\t\t\t<ul class=\"sub-menu\">\r\n\t\t\t\t\t\t\t\t\t<li><a
+        href=\"vision\">Message from Governor</a></li>\r\n\t\t\t\t\t\t\t\t\t<li><a
+        href=\"#\">Role and History</a>\r\n\t\t\t\t\t\t\t\t\t\t<ul class=\"sub-menu\">\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a
+        href=\"duty\">Role and Duty</a></li>\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a href=\"history\">History</a></li>\r\n\t\t\t\t\t\t\t\t\t\t</ul>\r\n\t\t\t\t\t\t\t\t\t</li>\r\n\t\t\t\t\t\t\t\t\t<li><a
+        href=\"#\">BOL Organizatinal Structure</a>\r\n\t\t\t\t\t\t\t\t\t\t<ul class=\"sub-menu\">\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a
+        href=\"organization\">Organizatinal Chart</a></li>\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a
+        href=\"board\">Executive Board</a></li>\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a href=\"Governor\">Leader
+        of BOL</a></li>\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a href=\"governored-head\">List
+        of Governors</a></li>\r\n\t\t\t\t\t\t\t\t\t\t</ul>\r\n\t\t\t\t\t\t\t\t\t</li>\r\n\t\t\t\t\t\t\t\t</ul>\r\n\t\t\t\t\t\t\t</li>\r\n\t\t\t\t\t\t\t<li
+        style=\"background:#264c84;color:#ffffff;\"><a href=\"#\">Monetary Policy<span>&nbsp;</span></a>\r\n\t\t\t\t\t\t\t\t<ul
+        class=\"sub-menu\">\r\n\t\t\t\t\t\t\t\t\t<li><a href=\"referenceRate\">Reference
+        Rate</a></li>\r\n\t\t\t\t\t\t\t\t\t<li><a href=\"LAK_Index\">LAK Index</a></li>\r\n\t\t\t\t\t\t\t\t\t<li><a
+        href=\"ExchangRate\">Exchange Rate</a></li>\r\n\t\t\t\t\t\t\t\t\t<li><a href=\"interest_rate_all\">Commercial
+        Banks' Interest Rate</a></li>\r\n\t\t\t\t\t\t\t\t\t<li><a href=\"exchang_rate_all\">Commercial
+        Banks' Exchange Rate</a></li>\r\n\t\t\t\t\t\t\t\t\t<li><a href=\"inflation\">Inflation
+        Rate</a></li>\r\n\t\t\t\t\t\t\t\t\t<li><a href=\"interestRate\">BOL Interest
+        Rate</a></li>\r\n\t\t\t\t\t\t\t\t\t<li><a href=\"reservRate\">Reserve Requirement
+        Rate</a></li>\r\n\t\t\t\t\t\t\t\t\t<li><a href=\"swapRate\">Interest Rate
+        Swap</a></li>\r\n\t\t\t\t\t\t\t\t</ul>\r\n\t\t\t\t\t\t\t</li>\r\n\t\t\t\t\t\t\t<li
+        style=\"background:#264c84;color:#ffffff;\"><a href=\"#\">Banks & Financial
+        Institutions<span>&nbsp;</span></a>\r\n\t\t\t\t\t\t\t\t<ul class=\"sub-menu\">\r\n\t\t\t\t\t\t\t\t\t<li><a
+        href=\"#\">Banks</a>\r\n\t\t\t\t\t\t\t\t\t\t<ul class=\"sub-menu\">\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a
+        href=\"comercial_bank\">Banks in Laos</a></li>\r\n\t\t\t\t\t\t\t\t\t\t</ul>\r\n\t\t\t\t\t\t\t\t\t</li>\r\n\t\t\t\t\t\t\t\t\t<li><a
+        href=\"#\">Financial Institutions</a>\r\n\t\t\t\t\t\t\t\t\t\t<ul class=\"sub-menu\">\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a
+        href=\"co-microfinance-head\">Microfinance</a></li>\r\n\t\t\t\t\t\t\t\t\t\t\t<!--
+        <li><a href=\"microfinance-head\">Micro Finance in Laos</a></li> -->\r\n\t\t\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t</ul>\r\n\t\t\t\t\t\t\t\t\t</li>\r\n\t\t\t\t\t\t\t\t</ul>\r\n\t\t\t\t\t\t\t</li>\r\n\t\t\t\t\t\t\t<li
+        style=\"background:#264c84;color:#ffffff;\"><a href=\"#\">Payment System<span>&nbsp;</span></a>\r\n\t\t\t\t\t\t\t\t<ul
+        class=\"sub-menu\">\r\n\t\t\t\t\t\t\t\t\t<li><a href=\"#\">Lao Payment System
+        at a glance</a>\r\n\t\t\t\t\t\t\t\t\t\t<ul class=\"sub-menu\">\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a
+        href=\"Systemic_Importance\">Systemic Importance Payment Systems</a></li>\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a
+        href=\"Retail_Payment\">Retail Payment Systems</a></li>\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a
+        href=\"Payment_Service_Providers\">Payment Service Providers and Agent</a></li>\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a
+        href=\"Payment_Services_related_Fees\">Payment Services related Fees</a></li>\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a
+        href=\"International_Payment\">International Cooperation on Payment and Settlement
+        Systems</a></li>\r\n\t\t\t\t\t\t\t\t\t\t</ul>\r\n\t\t\t\t\t\t\t\t\t</li>\r\n\t\t\t\t\t\t\t\t\t<li><a
+        href=\"#\">Payment Systems Development</a>\r\n\t\t\t\t\t\t\t\t\t\t<ul class=\"sub-menu\">\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a
+        href=\"Payment_Development\">Domestic Payment Systems Development</a></li>\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a
+        href=\"International_Payment_Development\">Regional and International Payment
+        System Linkage</a></li>\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a href=\"Payment_Standards\">Lao
+        Payment Standards</a></li>\r\n\t\t\t\t\t\t\t\t\t\t</ul>\r\n\t\t\t\t\t\t\t\t\t</li>\r\n\t\t\t\t\t\t\t\t\t<li><a
+        href=\"#\">Payment Systems Oversight and Monitoring</a>\r\n\t\t\t\t\t\t\t\t\t\t<ul
+        class=\"sub-menu\">\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a href=\"Overseer\">Overseer</a></li>\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a
+        href=\"International_Supervisory_Framwork\">International Supervisory Framwork</a></li>\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a
+        href=\"Supervisory_Framwork_H\">Supervisory Framwork</a></li>\r\n\t\t\t\t\t\t\t\t\t\t</ul>\r\n\t\t\t\t\t\t\t\t\t</li>\r\n\t\t\t\t\t\t\t\t</ul>\r\n\t\t\t\t\t\t\t</li>\r\n\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t<!--<li
+        style=\"background:#264c84;color:#ffffff;\"><a href=\"#\">International Cooperation<span>&nbsp;</span></a>\r\n\t\t\t\t\t\t\t\t<ul
+        class=\"sub-menu\">\r\n\t\t\t\t\t\t\t\t\t<li><a href=\"asian_relation\">Asian
+        Cooperation</a></li>\r\n\t\t\t\t\t\t\t\t</ul>\r\n\t\t\t\t\t\t\t</li>-->\r\n\t\t\t\t\t\t\t<li
+        style=\"background:#264c84;color:#ffffff;\"><a href=\"#\">Statistics Report<span>&nbsp;</span></a>\r\n\t\t\t\t\t\t\t\t<ul
+        class=\"sub-menu\">\r\n\t\t\t\t\t\t\t\t\t<li><a href=\"annualreports\">Annual
+        Report</a></li>\r\n\t\t\t\t\t\t\t\t\t<li><a href=\"financial_statistics\">Monetary
+        Statistics Report</a></li>\r\n\t\t\t\t\t\t\t\t\t<li><a href=\"Money_and_Banking\">Money
+        and Banking</a></li>\r\n\t\t\t\t\t\t\t\t\t<li><a href=\"External_Sectors\">External
+        Sector Statistics</a></li>\r\n\t\t\t\t\t\t\t\t\t<li><a href=\"#\">Annual Report
+        and Payment Systems Statistics</a>\r\n\t\t\t\t\t\t\t\t\t\t<ul class=\"sub-menu\">\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a
+        href=\"Annual_Payment\">Annual Report</a></li>\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a
+        href=\"Statistic_Systemic_Importance\">Systemic Importance Payment Systems</a></li>\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a
+        href=\"Statistic_Retail_Payment\">Retail Payment Systems</a></li>\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a
+        href=\"Licensed_payment_Service_H_new\">Payment Statistics</a></li>\r\n\t\t\t\t\t\t\t\t\t\t\t<li><a
+        href=\"Payment_Channels\">Payment Channels</a></li>\r\n\t\t\t\t\t\t\t\t\t\t</ul>\r\n\t\t\t\t\t\t\t\t\t</li>\r\n\t\t\t\t\t\t\t\t</ul>\r\n\t\t\t\t\t\t\t</li>\r\n\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t<!--\t<li
+        style=\"background:#264c84;color:#264c84;\"><a href=\"category.html\">Business</a></li>\r\n\t\t\t\t\t\t\t<li
+        style=\"background:#264c84;color:#264c84;\"><a href=\"category.html\">Gossips</a></li>
+        -->\r\n\t\t\t\t\t\t</ul>\r\n\r\n\r\n\t\t\t\t\t\t<div class=\"right menu-search\">\r\n\t\t\t\t\t\t\t<form
+        action=\"search\" method=\"POST\">\r\n\t\t\t\t\t\t\t\t<input type=\"text\"
+        placeholder=\"Search...\"  value=\"\" name=\"search\" required oninvalid=\"this.setCustomValidity('Put
+        here custom message')\" oninput=\"setCustomValidity('')\" />\r\n\t\t\t\t\t\t\t\t<input
+        type=\"submit\" class=\"search-button\" value=\"&nbsp;\" />\r\n\t\t\t\t\t\t\t</form>\r\n\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t\t<div
+        class=\"clear-float\"></div>\r\n\r\n\t\t\t\t\t</div>\r\n\t\t\t\t<!-- END .header-menu
+        -->\r\n\t\t\t\t</div>\r\n\t\t\r\n\t\t\t\t<!-- BEGIN .header-undermenu -->\r\n\t\t\t\t\r\n\t\t\t\t<div
+        class=\"header-undermenu\">\r\n\t\t\t\t\t<div class=\"wrapper\">\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t\t<div
+        class=\"clear-float\"></div>\r\n\r\n\t\t\t\t\t</div>\r\n\t\t\t\t<!-- END .header-undermenu
+        -->\r\n\t\t\t\t</div>\t\t\t<!-- END .header -->\r\n\t\t\t</div>\r\n\t\t\t\r\n\t\t\t<!--
+        BEGIN .content -->\r\n\t\t\t<div class=\"content\">\r\n\t\t\t\t\r\n\t\t\t\t<!--
+        BEGIN .wrapper -->\r\n\t\t\t\t<div class=\"wrapper\">\r\n\t\t\t\t\t\r\n\t\t\t\t\t<!--
+        BEGIN .breaking-news -->\r\n\t\t\t\t\t<div class=\"breaking-news\">\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t\t<div
+        class=\"breaking-title\">&#10017;&nbsp;<b>  LAOS KIP</b><div class=\"the-corner\"></div></div>\r\n\r\n\t<div
+        class=\"breaking-block\">\r\n\t\t<ul>\r\n\t\t\t\t\t</ul>\r\n\t</div>\r\n\r\n<div
+        class=\"breaking-controls\"><a href=\"#\" class=\"breaking-arrow-left\">&nbsp;</a><a
+        href=\"#\" class=\"breaking-arrow-right\">&nbsp;</a><div class=\"clear-float\"></div><div
+        class=\"the-corner\"></div></div>\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t<!-- END .breaking-news
+        -->\r\n\t\t\t\t\t</div>\r\n\t\t\t\t\r\n\t\t\t\t<!-- BEGIN .main-content-right
+        -->\r\n\t\t\t\t\t<div class=\"main-content-right-news\">\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t\t<!--
+        BEGIN .main-nosplit -->\r\n\t\t\t\t\t\t<div class=\"main-nosplit\">\r\n\t\t\t\t\t\t\t<div>\r\n\t\t\t\t\t\t\t\t\t\t\t\r\n<ul
+        class=\"gw-nav gw-nav-list\" id=\"masteractive\">\r\n\t\r\n\t<li class=\"init-arrow-down\"
+        > <a href=\"javascript:void(0)\"><span class=\"gw-menu-text\">&#9871;&nbsp;
+        \ Legislation</span> <b class=\"gw-arrow\"></b> </a>\r\n\t  <ul class=\"gw-submenu\">\r\n\t\t<li
+        > <a href=\"law\"> &rsaquo; Law</a> </li>\r\n\t\t<li > <a href=\"decrees\">
+        &rsaquo; Decree</a> </li>\r\n\t\t<li > <a href=\"decisions\"> &rsaquo; Decision</a>
+        </li>\r\n\t\t<li > <a href=\"Rule\"> &rsaquo; Regulation</a> </li>\r\n\t\t<li
+        > <a href=\"Instruction\"> &rsaquo; Instruction</a> </li>\r\n\t\t<li > <a
+        href=\"PR_CB\"> &rsaquo; Prudential Regulations for Commercial Banks</a> </li>\r\n\t
+        \ </ul>\r\n\t</li>\r\n\t<li > <a href=\"notice\" > <span class=\"gw-menu-text\">&#9871;&nbsp;
+        \ Announcements</span> <b class=\"gw-arrow icon-arrow-up8\"></b> </a>\r\n\t\r\n\t</li>\r\n\t<li
+        > <a href=\"strategy\" > <span class=\"gw-menu-text\">&#9871;&nbsp;  Strategy</span>
+        <b class=\"gw-arrow icon-arrow-up8\"></b> </a>\r\n\t\r\n\t</li>\r\n\t\r\n\t<li
+        class=\"init-arrow-down\"> <a href=\"javascript:void(0)\"> <span class=\"gw-menu-text\">&#9871;&nbsp;
+        \ Deposit Protection</span> <b></b> </a>\r\n\t  <ul class=\"gw-submenu\">\r\n\t\t<li
+        > <a href=\"DP_Fund_doc\"> &rsaquo; DPO dissemination</a> </li>\r\n\t  </ul>\r\n\t</li>\r\n\t\r\n\t<li
+        \ > <a href=\"http://www.bibol.edu.la/\" target = \"_blank\"><span class=\"gw-menu-text\">&#9871;&nbsp;
+        \ Banking Institute</span> <b class=\"gw-arrow\"></b> </a></li>\r\n\t\r\n\t\r\n\t<li
+        \ > <a href=\"https://lcic.com.la/en/?Lang=en\" target = \"_blank\"><span
+        class=\"gw-menu-text\">&#9871;&nbsp;  Lao Credit Infomation Company</span>
+        <b class=\"gw-arrow\"></b> </a></li>\r\n\r\n\t<li  > <a href=\"goverment_link\"><span
+        class=\"gw-menu-text\">&#9871;&nbsp;  Lao Government Links</span> <b class=\"gw-arrow\"></b>
+        </a></li>\r\n\t<li  > <a href=\"http://10.1.80.81/pmb/opac_css/\" target =
+        \"_blank\"><span class=\"gw-menu-text\">&#9871;&nbsp;  BOL Library</span>
+        <b class=\"gw-arrow\"></b> </a></li>\r\n\t<li class=\"init-arrow-down\"> <a
+        href=\"javascript:void(0)\"> <span class=\"gw-menu-text\">&#9871;&nbsp;  User
+        Guidelines and Forms</span> <b></b> </a>\r\n\t  <ul class=\"gw-submenu\">\r\n\t\t<li
+        > <a href=\"manual-head\"> &rsaquo; User Guidelines</a> </li>\r\n\t\t<li >
+        <a href=\"printing_form-head\"> &rsaquo; Forms</a> </li>\r\n\t  </ul>\r\n\t</li>\r\n</ul>\r\n\r\n</div>\t\t\t\t\t\t<!--
+        END .main-nosplit -->\r\n\t\t\t\t\t\t</div>\r\n\r\n\t\t\t\t\t<!-- END .main-content-right
+        -->\r\n\t\t\t\t\t</div>\r\n\t\t\t\t\t\t\t\t\r\n\t\t\t\t<form method = \"POST\"
+        enctype=\"multipart/form-data\" id=\"frm_sel\" onsubmit = \"\" >\r\n\t\t\t\t\t<!--
+        BEGIN .main-content-left -->\r\n\t\t\t\t\t<div class=\"main-content-left-news\">\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t\t<div
+        class=\"content-article-title\">\r\n\t\t\t\t\t\t\t<h2><font size=\"5\">Exchange
+        Rate</font></h2>\r\n\t\t\t\t\t\t\t<div class=\"right-title-side\">\r\n\t\t\t\t\t\t\t\t<a
+        href=\"index.php\"><img src=\"img/home.png\" style=\"width:14px;height:12px;margin-right:5px;\"
+        >BACK HOME</a>\r\n\t\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\t</div>\r\n\t\t\t\r\n\t\t\t\t\t\t<!--
+        BEGIN .main-nosplit -->\r\n\t\t\t\t\t\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t<!--
+        BEGIN .article-classic -->\r\n\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<div
+        class=\"article-classic\">\t\r\n\t\t\t\t\t\t\t\t\t<form action=\"#\" class=\"ws-validate\">\r\n\t\t\t\t\t\t\t\t\t\t<div
+        class=\"form-row\">\r\n\t\t\t\t\t\t\t\t\t\tDate: 04-12-2018 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\r\n\t\t\t\t\t\t\t\t\t\tDate:
+        &nbsp;<input type=\"text\"  name=\"date\" class=\"date\" value = \"04-12-2018\"
+        />\r\n\t\t\t\t\t\t\t\t\t\t\t<button type=\"submit\">Search</button>\r\n\t\t\t\t\t\t\t\t\t\t\t<button
+        type=\"reset\" value=\"reset\" style=\"background: #ff0000;\" onclick=\"window.location.href='ExchangRate.php'\">Reset</button>\r\n\t\t\t\t\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\t\t\t\t</form>\r\n\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t<div
+        class=\"article-classic\">\r\n\t\t\t\t\t\t\t\t<table>\r\n\t\t\t\t\t\t\t\t\t<thead>\r\n\t\t\t\t\t\t\t\t\t\t<tr>\r\n\t\t\t\t\t\t\t\t\t\t\t<th>No.</th>\r\n\t\t\t\t\t\t\t\t\t\t\t<th>Countries</th>\r\n\t\t\t\t\t\t\t\t\t\t\t<th>Foreign
+        Currencies</th>\r\n\t\t\t\t\t\t\t\t\t\t\t<th>Currency Code</th>\r\n\t\t\t\t\t\t\t\t\t\t\t<th>Buy
+        Rates</th>\r\n\t\t\t\t\t\t\t\t\t\t\t<th>Sell Rates</th>\r\n\t\t\t\t\t\t\t\t\t\t</tr>\r\n\t\t\t\t\t\t\t\t\t</thead>\r\n\t\t\t\t\t\t\t\t\t<tbody>\r\n\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<tr>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>1</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td><img
+        src=\"img/flag/australia.jpg\" style=\"width:50px;height:30px;margin-right:5px;\"
+        ></td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>Australia Dollar</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>AUD</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<td>6.168</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<td>6.291</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</tr>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<tr>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>2</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td><img
+        src=\"img/flag/brunei.jpg\" style=\"width:50px;height:30px;margin-right:5px;\"
+        ></td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>Brunei Dollar</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>BND</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<td>5.896</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<td>6.014</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</tr>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<tr>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>3</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td><img
+        src=\"img/flag/canada.jpg\" style=\"width:50px;height:30px;margin-right:5px;\"
+        ></td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>Canadian Dollar</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>CAD</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<td>6.171</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<td>6.294</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</tr>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<tr>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>4</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td><img
+        src=\"img/flag/switzerland.jpg\" style=\"width:50px;height:30px;margin-right:5px;\"
+        ></td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>France Swiss</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>CHF</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<td>8.161</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<td>8.325</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</tr>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<tr>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>5</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td><img
+        src=\"img/flag/china.jpg\" style=\"width:50px;height:30px;margin-right:5px;\"
+        ></td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>Chinese Yuan</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>CNY</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<td>1.181</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<td>1.193</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</tr>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<tr>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>6</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td><img
+        src=\"img/flag/denmark.jpg\" style=\"width:50px;height:30px;margin-right:5px;\"
+        ></td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>Denmark Kron</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>DKK</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<td>1.227</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<td>1.251</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</tr>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<tr>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>7</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td><img
+        src=\"img/flag/Euro.jpg\" style=\"width:50px;height:30px;margin-right:5px;\"
+        ></td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>Euro</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>EUR</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<td>9.666</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<td>9.714</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</tr>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<tr>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>8</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td><img
+        src=\"img/flag/england.jpg\" style=\"width:50px;height:30px;margin-right:5px;\"
+        ></td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>Pound Stering</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>GBP</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<td>10.673</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<td>10.887</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</tr>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<tr>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>9</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td><img
+        src=\"img/flag/hongkong.jpg\" style=\"width:50px;height:30px;margin-right:5px;\"
+        ></td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>HongKong Dollar</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>HKD</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<td>1.031</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<td>1.052</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</tr>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<tr>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>10</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td><img
+        src=\"img/flag/Japan.jpg\" style=\"width:50px;height:30px;margin-right:5px;\"
+        ></td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>Japanese Yen</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>JPY</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<td>73,94</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<td>75,42</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</tr>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<tr>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>11</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td><img
+        src=\"img/flag/korea.jpg\" style=\"width:50px;height:30px;margin-right:5px;\"
+        ></td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>Korean Won</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>KRW</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<td>6,59</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<td>6,72</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</tr>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<tr>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>12</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td><img
+        src=\"img/flag/malaysia.jpg\" style=\"width:50px;height:30px;margin-right:5px;\"
+        ></td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>Malaysian Ringgit</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>MYR</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<td>1.935</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<td>1.974</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</tr>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<tr>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>13</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td><img
+        src=\"img/flag/norway.jpg\" style=\"width:50px;height:30px;margin-right:5px;\"
+        ></td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>Norway Kron</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>NOK</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<td>946</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<td>965</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</tr>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<tr>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>14</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td><img
+        src=\"img/flag/newzeala.jpg\" style=\"width:50px;height:30px;margin-right:5px;\"
+        ></td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>Newzealand Dollar</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>NZD</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<td>5.815</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<td>5.931</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</tr>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<tr>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>15</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td><img
+        src=\"img/flag/peso.jpg\" style=\"width:50px;height:30px;margin-right:5px;\"
+        ></td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>Peso</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>PHP</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<td>153,33</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<td>156,39</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</tr>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<tr>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>16</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td><img
+        src=\"img/flag/canvas.jpg\" style=\"width:50px;height:30px;margin-right:5px;\"
+        ></td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>SDR</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>SDR</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<td>11.702</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<td>11.936</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</tr>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<tr>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>17</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td><img
+        src=\"img/flag/sweden.jpg\" style=\"width:50px;height:30px;margin-right:5px;\"
+        ></td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>Sweden Kron</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>SEK</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<td>894</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<td>912</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</tr>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<tr>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>18</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td><img
+        src=\"img/flag/singrapore.jpg\" style=\"width:50px;height:30px;margin-right:5px;\"
+        ></td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>Singapore Dollar</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>SGD</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<td>5.896</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<td>6.014</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</tr>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<tr>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>19</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td><img
+        src=\"img/flag/thai1.jpg\" style=\"width:50px;height:30px;margin-right:5px;\"
+        ></td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>Thai Baht</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>THB</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<td>260,03</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<td>261,98</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</tr>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<tr>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>20</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td><img
+        src=\"img/flag/taiwan.jpg\" style=\"width:50px;height:30px;margin-right:5px;\"
+        ></td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>Taiwan Dollar</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>TWD</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<td>262,27</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<td>267,52</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</tr>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<tr>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>21</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td><img
+        src=\"img/flag/usd.jpg\" style=\"width:50px;height:30px;margin-right:5px;\"
+        ></td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>US DOLAR</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t<td>USD</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<td>8.547</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<td>8.522</td>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t</tr>\r\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\t</tbody>\r\n\t\t\t\t\t\t\t\t</table>\r\n\t\t\t\t\t\t\t<!--
+        END .article-classic -->\t\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t\t<!--
+        END .main-nosplit -->\r\n\t\t\t\t\t<!-- END .main-content-left -->\r\n\t\t\t\t\t</div>\r\n\t\t\t\t\t\r\n\t\t\t\t</form>\r\n\t\t\t\t\t\r\n\t\t\t\t\t\r\n\t\t\t\t\t<div
+        class=\"clear-float\"></div>\r\n\t\t\t\t\t\r\n\t\t\t\t<!-- END .wrapper -->\r\n\t\t\t\t</div>\r\n\t\t\t\t\r\n\t\t\t<!--
+        BEGIN .content -->\r\n\t\t\t</div>\r\n\t\t\t\r\n\t\t\t<!-- BEGIN .footer -->\r\n\t\t\t<div
+        class=\"footer\">\r\n\t\t\t\t<!-- BEGIN .wrapper -->\r\n\t\t\t\t<div class=\"wrapper\">\r\n\t\t\t\t\t\r\n\r\n\t\t\t\t\t<!--
+        BEGIN .breaking-news -->\r\n\t\t\t\t\t<div class=\"breaking-news\">\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t\t<div
+        class=\"breaking-title\">&#10017;&nbsp;<b><font style=\"font-family:'Saysettha
+        OT';\" >Contact:</font></b><div class=\"the-corner\"></div></div>\r\n\r\n\t\t\t\t\t\t<div
+        class=\"breaking-block\">\r\n\t\t\t\t\t\t\t<ul>\r\n\t\t\t\t\t\t\t\t<li><a
+        href=\"index\">&nbsp;&nbsp;&nbsp;    BANK OF THE LAO P.D.R</a><span><font
+        style=\"color:#000000;\" >Yonnet Road, P.O.Box 19 Vientiane, Lao PDR | Tel:
+        021 - 213 109 | (BOL@bol.gov.la | www.bol.gov.la)</span></li>\r\n\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t\r\n\t\t\t\t\t\t\t\t</ul>\r\n\t\t\t\t\t\t</div>\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t\t<div
+        class=\"breaking-controls\"><a href=\"#\" class=\"breaking-arrow-left\">&nbsp;</a><a
+        href=\"#\" class=\"breaking-arrow-right\">&nbsp;</a><div class=\"clear-float\"></div><div
+        class=\"the-corner\"></div></div>\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t<!-- END .breaking-news
+        -->\r\n\t\t\t\t\t</div>\r\n\r\n<!-- BEGIN .footer-content -->\r\n\t\t\t\t\t<div
+        class=\"footer-content\">\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t\t<div class=\"left\">&copy;
+        <b> Copyright © BANK OF THE LAO P.D.R (BOL) All Rights Reserved.</b></div>\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t\t\r\n\t\t\t\t\t<!--<img
+        src=\"images/orange-themes.png\" alt=\"\" />-->\r\n\t\t\t\t\t<!-- END .footer-content
+        -->\r\n\t\t\t\t\t</div>\t\t\t<!-- END .footer -->\r\n\t\t\t</div>\r\n\t\t\t\r\n\t\t<!--
+        END .boxed -->\r\n\t\t</div>\r\n\t<!-- END .boxed1 -->\r\n\t</div>\r\n\t\t<script
+        type=\"text/javascript\" src=\"js/orange-themes-responsive.js\"></script>\r\n\t\t<script
+        type=\"text/javascript\" src=\"js/scripts.js\"></script>\r\n\t\t<!-- For Demo
+        Only -->\r\n\t\t<script type=\"text/javascript\" src=\"js/jquery-ui.min.js\"></script>\r\n\t\t\r\n\t<!--
+        END body -->\r\n\t</body>\r\n<!-- END html -->\r\n</html>"
+  recorded_at: Sun, 13 Dec 2026 01:28:25 GMT
+recorded_with: VCR 6.4.0
