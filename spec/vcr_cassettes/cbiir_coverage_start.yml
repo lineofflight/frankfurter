@@ -1,0 +1,1729 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: https://www.cbi.ir/ExRates/rates_en.aspx?date=1992/3/24
+    body:
+      encoding: ASCII-8BIT
+      string: ''
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Host:
+      - www.cbi.ir
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Cache-Control:
+      - private,no-store
+      Content-Type:
+      - text/html; charset=utf-8
+      Content-Security-Policy:
+      - 'style-src-elem ''self'' ;  data: ; media-src ''self'' https://multimedia.cbi.ir
+        ; style-src-attr ''self'' ''unsafe-inline'' ;'
+      X-Frame-Options:
+      - DENY
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains; preload
+      X-Xss-Protection:
+      - 1;mode=block
+      X-Content-Type-Options:
+      - nosniff
+      Referrer-Policy:
+      - strict-origin-when-cross-origin
+      Date:
+      - Sun, 13 Dec 2026 02:32:51 GMT
+      Connection:
+      - close
+      Content-Length:
+      - '59933'
+      Set-Cookie:
+      - 'CBI_ServerPool=717691308.47873.0000; path=/; Httponly; Secure; SameSite=Lax; '
+      - SessionId=yzksvtyqb32tymq15ssqjuuj; path=/; secure; HttpOnly; SameSite=Strict
+      - 'bciaaaaaaaaaaaaaaaa_session_NGX=FLFHPAOFLNOPEPCJIFGLADHCAMDMHBLOCCMAIFNONANJJCALBCKGCALIDJKDCHIDHHCDNIJBNDOBHOINENPAPJKKIAFJHAKCJIAGKOEAEPKOELINFEMLPKEEHJDPBEBI;
+        HttpOnly; secure;2; SameSite=Lax; '
+      - cbi17625394=17e8df2bddcda07ff57f321f04133eeb5ead5bd0eca9b005061ed77a96ede138d7cf77ea850d627c25ae5bd7246e80c065dfd2e69b455049e7585e50902d1a098263886fb542c973f42baae0310833d20b210504c7e6aed51585e7dc79ec0c717fa760bf619bbad530e8f690e129560f6cbbd95e69;
+        Path=/; Domain=.www.cbi.ir
+      - 'f5_cspm=1234;2; SameSite=Lax; HttpOnly; Secure; '
+    body:
+      encoding: UTF-8
+      string: "\r\n<!DOCTYPE html>\r\n<html>\r\n<head>\r\n    <title>\r\n        Foreign
+        Exchange Rates</title>\r\n    <link rel=\"shortcut icon\" href=\"/favicon.ico\"
+        />\r\n    <LINK href=\"/Skins/Skin-1395/css/bootstrap.min.css\" type=\"text/css\"
+        rel=\"stylesheet\">\n<LINK href=\"/Skins/Skin-1395/css/bootstrap-theme.min.css\"
+        type=\"text/css\" rel=\"stylesheet\">\n<LINK href=\"/Skins/Skin-1395/css/icon.css\"
+        type=\"text/css\" rel=\"stylesheet\">\n<LINK href=\"/Skins/Skin-1395/css/animate.css\"
+        type=\"text/css\" rel=\"stylesheet\">\n<LINK href=\"/Skins/Skin-1395/css/jquery.bxslider.css\"
+        type=\"text/css\" rel=\"stylesheet\">\n<LINK href=\"/Skins/Skin-1395/css/main.css\"
+        type=\"text/css\" rel=\"stylesheet\">\n<LINK href=\"/Skins/Skin-1395/en/en.css\"
+        type=\"text/css\" rel=\"stylesheet\">\r\n    <link href=\"/Skins/Skin-1395/css/EN-bootstrap-custom.css\"
+        rel=\"stylesheet\">\r\n      <link href=\"/Skins/Skin-1395/css/font-awesome.min.css\"
+        rel=\"stylesheet\">\r\n    <link href=\"/Skins/Skin-1395/css/font-awesome.css\"
+        rel=\"stylesheet\">\r\n    <link href=\"/Skins/Skin-1395/css/accessibility.css\"
+        rel=\"stylesheet\">\r\n   \r\n    <link href=\"/Skins/Skin-1395/css/network-widget-en.css\"
+        rel=\"stylesheet\">\r\n\r\n    <meta charset=\"utf-8\" />\r\n    <meta name=\"referrer\"
+        content=\"origin\" />\r\n    <meta http-equiv=\"Content-Security-Policy\"
+        content=\"object-src 'none';script-src 'self' 'unsafe-inline' 'unsafe-eval';\"
+        />\r\n    <meta http-equiv=\"Pragma\" content=\"no-cache\">\r\n    <meta http-equiv=\"X-UA-Compatible\"
+        content=\"IE=edge\">\r\n    <meta name=\"viewport\" content=\"width=device-width,
+        initial-scale=1\">\r\n    <meta name=\"fontiran.com:license\" content=\"DZP72\">\r\n
+        \   <meta name=\"Description\" content=\"Search or browse exchange rates since
+        January 1992.\">\r\n\r\n    <!-- HTML5 shim and Respond.js for IE8 support
+        of HTML5 elements and media queries -->\r\n    <!--[if lt IE 9]><script src=\"../../assets/js/ie8-responsive-file-warning.js\"></script><![endif]-->\r\n
+        \   <!--[if lt IE 9]>\r\n          <script src=\"https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js\"></script>\r\n
+        \         <script src=\"https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js\"></script>\r\n
+        \       <![endif]-->\r\n\r\n    <script type=\"text/javascript\" src=\"/Skins/Skin-1395/en/print.js\"></script>\n<script
+        type=\"text/javascript\" src=\"/Skins/Skin-1395/js/jquery-3.7.1.min.js\"></script>\n<script
+        type=\"text/javascript\" src=\"/Skins/Skin-1395/js/jquery-ui.min.js\"></script>\n<script
+        type=\"text/javascript\" src=\"/Skins/Skin-1395/js/Popper.js\"></script>\n<script
+        type=\"text/javascript\" src=\"/Skins/Skin-1395/js/bootstrap.min.js\"></script>\n<script
+        type=\"text/javascript\" src=\"/Skins/Skin-1395/js/CBI.min.js\"></script>\n<script
+        type=\"text/javascript\" src=\"/Skins/Skin-1395/js/jquery.bxslider.min.js\"></script>\n<script
+        type=\"text/javascript\" src=\"/Skins/Skin-1395/js/CBI-NewsSlider.js\"></script>\n<script
+        type=\"text/javascript\" src=\"/Skins/Skin-1395/js/jquery.jsticky.min.js\"></script>\r\n
+        \   <script type=\"text/javascript\" src=\"/Utils.js\"></script>\r\n\r\n    <!--\r\n\t\t<script
+        src=\"http://www.google-analytics.com/urchin.js\" type=\"text/javascript\">\r\n\t\t</script>\r\n\t\t<script
+        type=\"text/javascript\">\r\n\t\t_uacct = \"UA-120472-1\";\r\n\t\turchinTracker();\r\n\t\t</script>\r\n-->\r\n</head>\r\n<body
+        onload=\"preloadImages();\">\r\n    \r\n    <form name=\"aspnetForm\" method=\"post\"
+        action=\"./rates_en.aspx?date=1992%2f3%2f24\" id=\"aspnetForm\">\r\n<div>\r\n<input
+        type=\"hidden\" name=\"__EVENTTARGET\" id=\"__EVENTTARGET\" value=\"\" />\r\n<input
+        type=\"hidden\" name=\"__EVENTARGUMENT\" id=\"__EVENTARGUMENT\" value=\"\"
+        />\r\n<input type=\"hidden\" name=\"__VIEWSTATE\" id=\"__VIEWSTATE\" value=\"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\"
+        />\r\n</div>\r\n\r\n<script type=\"text/javascript\">\r\n//<![CDATA[\r\nvar
+        theForm = document.forms['aspnetForm'];\r\nif (!theForm) {\r\n    theForm
+        = document.aspnetForm;\r\n}\r\nfunction __doPostBack(eventTarget, eventArgument)
+        {\r\n    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {\r\n        theForm.__EVENTTARGET.value
+        = eventTarget;\r\n        theForm.__EVENTARGUMENT.value = eventArgument;\r\n
+        \       theForm.submit();\r\n    }\r\n}\r\n//]]>\r\n</script>\r\n\r\n\r\n<div>\r\n\r\n\t<input
+        type=\"hidden\" name=\"__VIEWSTATEGENERATOR\" id=\"__VIEWSTATEGENERATOR\"
+        value=\"9CAB19E8\" />\r\n\t<input type=\"hidden\" name=\"__VIEWSTATEENCRYPTED\"
+        id=\"__VIEWSTATEENCRYPTED\" value=\"\" />\r\n</div>\r\n        \r\n\r\n<script
+        type=\"text/javascript\" src=\"/Skins/Skin-1395/js/FormsScripts/Header.js\"></script>\r\n\r\n<!--
+        START OF MAIN HEADER -->\r\n<div id=\"top\" class=\"top-bar-cbi-ir\">\r\n
+        \   <div class=\"container\">\r\n        <div class=\"col-lg-6 col-md-6 col-xs-12\"></div>\r\n
+        \       <div class=\"col-lg-6 col-md-6 col-xs-12\">\r\n            <div class=\"col-lg-6
+        col-md-6 col-xs-6\">\r\n                <div class=\"input-group\">\r\n                    <span
+        class=\"input-group-btn\">\r\n                        <input name=\"ctl00$ucHeader$txtQuickSearch\"
+        type=\"text\" maxlength=\"100\" id=\"ctl00_ucHeader_txtQuickSearch\" class=\"form-control
+        search-input-cbi-ir txtHomeQuickSearch\" placeholder=\"Search...\" />\r\n
+        \                       <button onclick=\"__doPostBack('ctl00$ucHeader$btnQuickSearch','')\"
+        id=\"ctl00_ucHeader_btnQuickSearch\" type=\"button\" class=\"btn btn-default
+        search-btn-cbi-ir\"><i class=\"icon-search\"></i></button>\r\n                    </span>\r\n
+        \               </div>\r\n            </div>\r\n            <div class=\"col-lg-4
+        col-md-4 col-xs-4 text-center\">\r\n                <a id=\"ctl00_ucHeader_lnkAdvancedSearch\"
+        class=\"btn advance-search-cbi-ir\" href=\"javascript:__doPostBack(&#39;ctl00$ucHeader$lnkAdvancedSearch&#39;,&#39;&#39;)\">Advanced
+        Search</a>\r\n            </div>\r\n            <div class=\"col-lg-2 col-md-2
+        col-xs-2\">\r\n                <a href=\"/default.aspx\" class=\"btn chanage-lng-cbi-ir\">فارسی</a>\r\n
+        \           </div>\r\n        </div>\r\n    </div>\r\n</div>\r\n<header class=\"top-header-cbi-ir
+        header-bg-cbi-ir\">\r\n    <div class=\"container header-content-cbi-ir\">\r\n
+        \       <a href=\"/default_en.aspx\">\r\n            <svg width=\"194\" height=\"100\">\r\n
+        \               <image xlink:href=\"/images/EN-logo.png\" class=\"cbi-logo\"
+        src=\"/images/EN-logo.png\" width=\"200\" height=\"120\" />\r\n            </svg>\r\n
+        \       </a>\r\n        <img src=\"/images/iran-flag-en.jpg\" class=\"iran-flag-cbi-ir
+        pull-right\" />\r\n    </div>\r\n</header>\r\n\r\n        \r\n<!-- START OF
+        MAIN MENU -->\r\n<div class=\"main-navbar-cbi-ir\">\r\n    <div class=\"container\">\r\n\r\n
+        \       <div class=\"navbar navbar-inverse navbar-static-top\">\r\n            <div
+        class=\"container\">\r\n                <div class=\"navbar-header\">\r\n
+        \                   <button type=\"button\" class=\"navbar-toggle\" data-bs-toggle=\"collapse\"
+        data-bs-target=\".navbar-collapse\">\r\n                        <span class=\"icon-bar\"></span>\r\n
+        \                       <span class=\"icon-bar\"></span>\r\n                        <span
+        class=\"icon-bar\"></span>\r\n                    </button>\r\n                    <a
+        class=\"mob-cbi-title\" href=\"#\">CENTRAL BANK OF THE ISLAMIC REPUBLIC OF
+        IRAN</a>\r\n                </div>\r\n                <div class=\"navbar-collapse
+        collapse\">\r\n                    <ul class=\"nav navbar-nav\">\r\n                        \r\n
+        \                               <li class=\"dropdown menu-large\">\r\n                                    <a
+        onclick=\"location.href='/section/AboutTheBank.aspx'\" href=\"#\" class=\"dropdown-toggle
+        active\" data-bs-toggle=\"dropdown\">About the Bank<b class=\"caret\"></b></a>\r\n
+        \                                   <ul class=\"dropdown-menu megamenu row\">\r\n
+        \                                       <li class=\"col-sm-3 menu-top-item-col
+        hidden-xs animated slideInDown\">\r\n\r\n                                            <div><a
+        href='/section/AboutTheBank.aspx'><h5>About the Bank</h5></a></div>\r\n                                            <a
+        style=\"padding: 0;\" href='/section/AboutTheBank.aspx'>\r\n                                                <img
+        src='/Upload/MenuImages/1369.jpg' class=\"menu-about-img img-responsive\"
+        /></a>\r\n\r\n                                            <p class=\"menu-about-text\">\r\n
+        \                                               The Central Bank of Iran (CBI)
+        was established in 1960 (1339 solar year). As stated in the Monetary and Banking
+        Act of Iran (MBAI), CBI is responsible for the design and implementation of
+        the monetary and credit policies...&nbsp;<a href='/section/AboutTheBank.aspx'>more</a>\r\n
+        \                                           </p>\r\n                                        </li>\r\n
+        \                                       <li class=\"col-sm-3 animated slideInDown\">\r\n
+        \                                           <ul class=\"menu-item-ul\">\r\n
+        \                                               \r\n                                                        <li><a
+        href='/page/GeneralInformation.aspx'><i class=\"icon-right-open-big\"></i>General
+        Information</a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/organization/16147.aspx'><i
+        class=\"icon-right-open-big\"></i>Organization</a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/page/1389.aspx'><i
+        class=\"icon-right-open-big\"></i>Executive Board</a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/simplelist/7674.aspx'><i
+        class=\"icon-right-open-big\"></i>Organizational Chart </a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/page/1475.aspx'><i
+        class=\"icon-right-open-big\"></i>The Treasury of National Jewels </a></li>\r\n
+        \                                                   \r\n                                                        <li><a
+        href='/page/1450.aspx'><i class=\"icon-right-open-big\"></i>Library</a></li>\r\n
+        \                                                   \r\n                                                        <li><a
+        href='/page/Contact_en.aspx'><i class=\"icon-right-open-big\"></i>Contact</a></li>\r\n
+        \                                                   \r\n                                            </ul>\r\n
+        \                                       </li>\r\n                                        <li
+        class=\"col-sm-3 menu-top-item-col divid hidden-xs animated fadeIn\">\r\n
+        \                                           <a style=\"padding: 0;\" href='/organization/16147.aspx'>\r\n
+        \                                               <img src='/Upload/MenuImages/16147.jpg'
+        class=\"img-responsive img-highlight\" />\r\n                                            </a>\r\n
+        \                                           <a style=\"padding: 0;\" href='/organization/16147.aspx'>\r\n
+        \                                               <h5>Organization</h5>\r\n
+        \                                           </a>\r\n                                            <p>\r\n
+        \                                               The Central Bank of the Islamic
+        Republic of Iran is composed of the following organs:<br>1- The General Assembly<br>2-
+        The Monetary and Credit Council<br>3- The Executive Board<br>4- The Note Reserve
+        Control Board<br>5- The Supervisory Board\r\n                                            </p>\r\n
+        \                                       </li>\r\n                                        <li
+        class=\"col-sm-3 menu-top-item-col hidden-xs animated fadeIn\">\r\n                                            <a
+        style=\"padding: 0;\" href='/page/1475.aspx'>\r\n                                                <img
+        src='/Upload/MenuImages/1475.jpg' class=\"img-responsive img-highlight\" />\r\n
+        \                                           </a>\r\n                                            <a
+        style=\"padding: 0;\" href='/page/1475.aspx'>\r\n                                                <h5>The
+        Treasury of National Jewels </h5>\r\n                                            </a>\r\n
+        \                                           <p>\r\n                                                The
+        National Jewelry Treasury is housed within the Central Bank of the Islamic
+        Republic of Iran, at the heart of the City of Tehran. Here is the most dazzling
+        collection of gemstones and jewelry known in the world.\r\n                                            </p>\r\n
+        \                                       </li>\r\n                                    </ul>\r\n
+        \                               </li>\r\n                            \r\n
+        \                               <li class=\"dropdown menu-large\">\r\n                                    <a
+        onclick=\"location.href='/section/1370.aspx'\" href=\"#\" class=\"dropdown-toggle
+        active\" data-bs-toggle=\"dropdown\">Monetary Policy<b class=\"caret\"></b></a>\r\n
+        \                                   <ul class=\"dropdown-menu megamenu row\">\r\n
+        \                                       <li class=\"col-sm-3 menu-top-item-col
+        hidden-xs animated slideInDown\">\r\n\r\n                                            <div><a
+        href='/section/1370.aspx'><h5>Monetary Policy</h5></a></div>\r\n                                            <a
+        style=\"padding: 0;\" href='/section/1370.aspx'>\r\n                                                <img
+        src='/Upload/MenuImages/1370.jpg' class=\"menu-about-img img-responsive\"
+        /></a>\r\n\r\n                                            <p class=\"menu-about-text\">\r\n
+        \                                               The main objectives of macroeconomic
+        policies, in general, and monetary policies, in particular, are price stability,
+        economic growth and a favorable employment level....&nbsp;<a href='/section/1370.aspx'>more</a>\r\n
+        \                                           </p>\r\n                                        </li>\r\n
+        \                                       <li class=\"col-sm-3 animated slideInDown\">\r\n
+        \                                           <ul class=\"menu-item-ul\">\r\n
+        \                                               \r\n                                                        <li><a
+        href='/page/1465.aspx'><i class=\"icon-right-open-big\"></i>Monetary Policy
+        Instruments in Iran</a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/page/1466.aspx'><i
+        class=\"icon-right-open-big\"></i>Banking System and the FYDP</a></li>\r\n
+        \                                                   \r\n                                                        <li><a
+        href='/simplelist/1467.aspx'><i class=\"icon-right-open-big\"></i>Monetary
+        Policies in Recent Years</a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/simplelist/1493.aspx'><i
+        class=\"icon-right-open-big\"></i>Banking Profit Rates</a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/page/1627.aspx'><i
+        class=\"icon-right-open-big\"></i>Sectoral Credit Allocation</a></li>\r\n
+        \                                                   \r\n                                            </ul>\r\n
+        \                                       </li>\r\n                                        <li
+        class=\"col-sm-3 menu-top-item-col divid hidden-xs animated fadeIn\">\r\n
+        \                                           <a style=\"padding: 0;\" href='/page/1465.aspx'>\r\n
+        \                                               <img src='/Upload/MenuImages/1465.jpg'
+        class=\"img-responsive img-highlight\" />\r\n                                            </a>\r\n
+        \                                           <a style=\"padding: 0;\" href='/page/1465.aspx'>\r\n
+        \                                               <h5>Monetary Policy Instruments
+        in Iran</h5>\r\n                                            </a>\r\n                                            <p>\r\n
+        \                                               Two different monetary policy
+        instruments are being utilized: direct instruments (with no reliance on market
+        conditions) and indirect instruments (market-oriented).\r\n                                            </p>\r\n
+        \                                       </li>\r\n                                        <li
+        class=\"col-sm-3 menu-top-item-col hidden-xs animated fadeIn\">\r\n                                            <a
+        style=\"padding: 0;\" href='/simplelist/1467.aspx'>\r\n                                                <img
+        src='/Upload/MenuImages/1467.jpg' class=\"img-responsive img-highlight\" />\r\n
+        \                                           </a>\r\n                                            <a
+        style=\"padding: 0;\" href='/simplelist/1467.aspx'>\r\n                                                <h5>Monetary
+        Policies in Recent Years</h5>\r\n                                            </a>\r\n
+        \                                           <p>\r\n                                                \r\n
+        \                                           </p>\r\n                                        </li>\r\n
+        \                                   </ul>\r\n                                </li>\r\n
+        \                           \r\n                                <li class=\"dropdown
+        menu-large\">\r\n                                    <a onclick=\"location.href='/section/1373.aspx'\"
+        href=\"#\" class=\"dropdown-toggle active\" data-bs-toggle=\"dropdown\">Publications<b
+        class=\"caret\"></b></a>\r\n                                    <ul class=\"dropdown-menu
+        megamenu row\">\r\n                                        <li class=\"col-sm-3
+        menu-top-item-col hidden-xs animated slideInDown\">\r\n\r\n                                            <div><a
+        href='/section/1373.aspx'><h5>Publications</h5></a></div>\r\n                                            <a
+        style=\"padding: 0;\" href='/section/1373.aspx'>\r\n                                                <img
+        src='/Upload/MenuImages/1373.jpg' class=\"menu-about-img img-responsive\"
+        /></a>\r\n\r\n                                            <p class=\"menu-about-text\">\r\n
+        \                                               Here you can find all of the
+        Central Bank’s publications, including Economic Trends, Annual Review and
+        \ Economic Report & Balance Sheet....&nbsp;<a href='/section/1373.aspx'>more</a>\r\n
+        \                                           </p>\r\n                                        </li>\r\n
+        \                                       <li class=\"col-sm-3 animated slideInDown\">\r\n
+        \                                           <ul class=\"menu-item-ul\">\r\n
+        \                                               \r\n                                                        <li><a
+        href='/category/EconomicTrends_en.aspx'><i class=\"icon-right-open-big\"></i>Economic
+        Trends</a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/simplelist/AnnualReview_en.aspx'><i
+        class=\"icon-right-open-big\"></i>Annual Review</a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/category/EconomicReport_en.aspx'><i
+        class=\"icon-right-open-big\"></i>Economic Report and Balance Sheet</a></li>\r\n
+        \                                                   \r\n                                                        <li><a
+        href='/simplelist/1430.aspx'><i class=\"icon-right-open-big\"></i>Occasional
+        Papers and Reports</a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/simplelist/2767.aspx'><i
+        class=\"icon-right-open-big\"></i>Other Publications</a></li>\r\n                                                    \r\n
+        \                                           </ul>\r\n                                        </li>\r\n
+        \                                       <li class=\"col-sm-3 menu-top-item-col
+        divid hidden-xs animated fadeIn\">\r\n                                            <a
+        style=\"padding: 0;\" href='/category/EconomicTrends_en.aspx'>\r\n                                                <img
+        src='/Upload/MenuImages/1471.jpg' class=\"img-responsive img-highlight\" />\r\n
+        \                                           </a>\r\n                                            <a
+        style=\"padding: 0;\" href='/category/EconomicTrends_en.aspx'>\r\n                                                <h5>Economic
+        Trends</h5>\r\n                                            </a>\r\n                                            <p>\r\n
+        \                                               \r\n                                            </p>\r\n
+        \                                       </li>\r\n                                        <li
+        class=\"col-sm-3 menu-top-item-col hidden-xs animated fadeIn\">\r\n                                            <a
+        style=\"padding: 0;\" href='/category/EconomicReport_en.aspx'>\r\n                                                <img
+        src='/Upload/MenuImages/1563.jpg' class=\"img-responsive img-highlight\" />\r\n
+        \                                           </a>\r\n                                            <a
+        style=\"padding: 0;\" href='/category/EconomicReport_en.aspx'>\r\n                                                <h5>Economic
+        Report and Balance Sheet</h5>\r\n                                            </a>\r\n
+        \                                           <p>\r\n                                                \r\n
+        \                                           </p>\r\n                                        </li>\r\n
+        \                                   </ul>\r\n                                </li>\r\n
+        \                           \r\n                                <li class=\"dropdown
+        menu-large\">\r\n                                    <a onclick=\"location.href='/section/1454.aspx'\"
+        href=\"#\" class=\"dropdown-toggle active\" data-bs-toggle=\"dropdown\">Laws
+        & Regulations<b class=\"caret\"></b></a>\r\n                                    <ul
+        class=\"dropdown-menu megamenu row\">\r\n                                        <li
+        class=\"col-sm-3 menu-top-item-col hidden-xs animated slideInDown\">\r\n\r\n
+        \                                           <div><a href='/section/1454.aspx'><h5>Laws
+        & Regulations</h5></a></div>\r\n                                            <a
+        style=\"padding: 0;\" href='/section/1454.aspx'>\r\n                                                <img
+        src='/Upload/MenuImages/1454.jpg' class=\"menu-about-img img-responsive\"
+        /></a>\r\n\r\n                                            <p class=\"menu-about-text\">\r\n
+        \                                               ...&nbsp;<a href='/section/1454.aspx'>more</a>\r\n
+        \                                           </p>\r\n                                        </li>\r\n
+        \                                       <li class=\"col-sm-3 animated slideInDown\">\r\n
+        \                                           <ul class=\"menu-item-ul\">\r\n
+        \                                               \r\n                                                        <li><a
+        href='/simplelist/1457.aspx'><i class=\"icon-right-open-big\"></i>Laws</a></li>\r\n
+        \                                                   \r\n                                                        <li><a
+        href='/simplelist/1458.aspx'><i class=\"icon-right-open-big\"></i>Regulations</a></li>\r\n
+        \                                                   \r\n                                                        <li><a
+        href='/simplelist/1459.aspx'><i class=\"icon-right-open-big\"></i>Circulars</a></li>\r\n
+        \                                                   \r\n                                            </ul>\r\n
+        \                                       </li>\r\n                                        <li
+        class=\"col-sm-3 menu-top-item-col divid hidden-xs animated fadeIn\">\r\n
+        \                                           <a style=\"padding: 0;\" href='/simplelist/1457.aspx'>\r\n
+        \                                               <img src='/Upload/MenuImages/1457.jpg'
+        class=\"img-responsive img-highlight\" />\r\n                                            </a>\r\n
+        \                                           <a style=\"padding: 0;\" href='/simplelist/1457.aspx'>\r\n
+        \                                               <h5>Laws</h5>\r\n                                            </a>\r\n
+        \                                           <p>\r\n                                                \r\n
+        \                                           </p>\r\n                                        </li>\r\n
+        \                                       <li class=\"col-sm-3 menu-top-item-col
+        hidden-xs animated fadeIn\">\r\n                                            <a
+        style=\"padding: 0;\" href='/simplelist/1459.aspx'>\r\n                                                <img
+        src='/Upload/MenuImages/1459.jpg' class=\"img-responsive img-highlight\" />\r\n
+        \                                           </a>\r\n                                            <a
+        style=\"padding: 0;\" href='/simplelist/1459.aspx'>\r\n                                                <h5>Circulars</h5>\r\n
+        \                                           </a>\r\n                                            <p>\r\n
+        \                                               \r\n                                            </p>\r\n
+        \                                       </li>\r\n                                    </ul>\r\n
+        \                               </li>\r\n                            \r\n
+        \                               <li class=\"dropdown menu-large\">\r\n                                    <a
+        onclick=\"location.href='/section/1372.aspx'\" href=\"#\" class=\"dropdown-toggle
+        active\" data-bs-toggle=\"dropdown\">Statistics<b class=\"caret\"></b></a>\r\n
+        \                                   <ul class=\"dropdown-menu megamenu row\">\r\n
+        \                                       <li class=\"col-sm-3 menu-top-item-col
+        hidden-xs animated slideInDown\">\r\n\r\n                                            <div><a
+        href='/section/1372.aspx'><h5>Statistics</h5></a></div>\r\n                                            <a
+        style=\"padding: 0;\" href='/section/1372.aspx'>\r\n                                                <img
+        src='/Upload/MenuImages/1372.jpg' class=\"menu-about-img img-responsive\"
+        /></a>\r\n\r\n                                            <p class=\"menu-about-text\">\r\n
+        \                                               The Bank compiles and publishes
+        a range of monetary, financial and economic statistics....&nbsp;<a href='/section/1372.aspx'>more</a>\r\n
+        \                                           </p>\r\n                                        </li>\r\n
+        \                                       <li class=\"col-sm-3 animated slideInDown\">\r\n
+        \                                           <ul class=\"menu-item-ul\">\r\n
+        \                                               \r\n                                                        <li><a
+        href='/simplelist/1418.aspx'><i class=\"icon-right-open-big\"></i>Economic
+        Statistics</a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/page/2072.aspx'><i
+        class=\"icon-right-open-big\"></i>National Accounts of Iran</a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/exrates/rates_en.aspx'><i
+        class=\"icon-right-open-big\"></i>Foreign Exchange Rates</a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/simplelist/SelectedEconomicIndicators_en.aspx'><i
+        class=\"icon-right-open-big\"></i>Selected Economic Indicators</a></li>\r\n
+        \                                                   \r\n                                                        <li><a
+        href='/page/8020.aspx'><i class=\"icon-right-open-big\"></i>Economic Time
+        Series Database</a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/Inflation/Inflation_en.aspx'><i
+        class=\"icon-right-open-big\"></i>Inflation Rate</a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/PolicyRates/policyrates_en.aspx'><i
+        class=\"icon-right-open-big\"></i>Policy Rates</a></li>\r\n                                                    \r\n
+        \                                           </ul>\r\n                                        </li>\r\n
+        \                                       <li class=\"col-sm-3 menu-top-item-col
+        divid hidden-xs animated fadeIn\">\r\n                                            <a
+        style=\"padding: 0;\" href='/simplelist/1418.aspx'>\r\n                                                <img
+        src='/Upload/MenuImages/1418.jpg' class=\"img-responsive img-highlight\" />\r\n
+        \                                           </a>\r\n                                            <a
+        style=\"padding: 0;\" href='/simplelist/1418.aspx'>\r\n                                                <h5>Economic
+        Statistics</h5>\r\n                                            </a>\r\n                                            <p>\r\n
+        \                                               The general directorate of
+        economic statistics is responsible for preparing and publishing a wide range
+        of statistics and economic indices.\r\n                                            </p>\r\n
+        \                                       </li>\r\n                                        <li
+        class=\"col-sm-3 menu-top-item-col hidden-xs animated fadeIn\">\r\n                                            <a
+        style=\"padding: 0;\" href='/page/2072.aspx'>\r\n                                                <img
+        src='/Upload/MenuImages/2072.jpg' class=\"img-responsive img-highlight\" />\r\n
+        \                                           </a>\r\n                                            <a
+        style=\"padding: 0;\" href='/page/2072.aspx'>\r\n                                                <h5>National
+        Accounts of Iran</h5>\r\n                                            </a>\r\n
+        \                                           <p>\r\n                                                \"National
+        Accounts of Iran\" include statistics about gross domestic product (GDP),
+        value added, national investment, consumption, export, import, income and
+        saving, \r\n                                            </p>\r\n                                        </li>\r\n
+        \                                   </ul>\r\n                                </li>\r\n
+        \                           \r\n                                <li class=\"dropdown
+        menu-large\">\r\n                                    <a onclick=\"location.href='/section/1460.aspx'\"
+        href=\"#\" class=\"dropdown-toggle active\" data-bs-toggle=\"dropdown\">Bank
+        Supervision<b class=\"caret\"></b></a>\r\n                                    <ul
+        class=\"dropdown-menu megamenu row\">\r\n                                        <li
+        class=\"col-sm-3 menu-top-item-col hidden-xs animated slideInDown\">\r\n\r\n
+        \                                           <div><a href='/section/1460.aspx'><h5>Bank
+        Supervision</h5></a></div>\r\n                                            <a
+        style=\"padding: 0;\" href='/section/1460.aspx'>\r\n                                                <img
+        src='/Upload/MenuImages/1460.jpg' class=\"menu-about-img img-responsive\"
+        /></a>\r\n\r\n                                            <p class=\"menu-about-text\">\r\n
+        \                                               ...&nbsp;<a href='/section/1460.aspx'>more</a>\r\n
+        \                                           </p>\r\n                                        </li>\r\n
+        \                                       <li class=\"col-sm-3 animated slideInDown\">\r\n
+        \                                           <ul class=\"menu-item-ul\">\r\n
+        \                                               \r\n                                                        <li><a
+        href='/simplelist/1461.aspx'><i class=\"icon-right-open-big\"></i>Structure</a></li>\r\n
+        \                                                   \r\n                                                        <li><a
+        href='/simplelist/1462.aspx'><i class=\"icon-right-open-big\"></i>Banks and
+        Credit Institutions</a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/simplelist/1463.aspx'><i
+        class=\"icon-right-open-big\"></i>Prudential Regulations</a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/page/8088.aspx'><i
+        class=\"icon-right-open-big\"></i>Anti-Money Laundering</a></li>\r\n                                                    \r\n
+        \                                           </ul>\r\n                                        </li>\r\n
+        \                                       <li class=\"col-sm-3 menu-top-item-col
+        divid hidden-xs animated fadeIn\">\r\n                                            <a
+        style=\"padding: 0;\" href='/simplelist/1462.aspx'>\r\n                                                <img
+        src='/Upload/MenuImages/1462.jpg' class=\"img-responsive img-highlight\" />\r\n
+        \                                           </a>\r\n                                            <a
+        style=\"padding: 0;\" href='/simplelist/1462.aspx'>\r\n                                                <h5>Banks
+        and Credit Institutions</h5>\r\n                                            </a>\r\n
+        \                                           <p>\r\n                                                Government
+        owned and private banks management and contact information.\r\n                                            </p>\r\n
+        \                                       </li>\r\n                                        <li
+        class=\"col-sm-3 menu-top-item-col hidden-xs animated fadeIn\">\r\n                                            <a
+        style=\"padding: 0;\" href='/simplelist/1463.aspx'>\r\n                                                <img
+        src='/Upload/MenuImages/1463.jpg' class=\"img-responsive img-highlight\" />\r\n
+        \                                           </a>\r\n                                            <a
+        style=\"padding: 0;\" href='/simplelist/1463.aspx'>\r\n                                                <h5>Prudential
+        Regulations</h5>\r\n                                            </a>\r\n                                            <p>\r\n
+        \                                               \r\n                                            </p>\r\n
+        \                                       </li>\r\n                                    </ul>\r\n
+        \                               </li>\r\n                            \r\n
+        \                               <li class=\"dropdown menu-large\">\r\n                                    <a
+        onclick=\"location.href='/section/1481.aspx'\" href=\"#\" class=\"dropdown-toggle
+        active\" data-bs-toggle=\"dropdown\">Payments & Infrastructure<b class=\"caret\"></b></a>\r\n
+        \                                   <ul class=\"dropdown-menu megamenu row\">\r\n
+        \                                       <li class=\"col-sm-3 menu-top-item-col
+        hidden-xs animated slideInDown\">\r\n\r\n                                            <div><a
+        href='/section/1481.aspx'><h5>Payments & Infrastructure</h5></a></div>\r\n
+        \                                           <a style=\"padding: 0;\" href='/section/1481.aspx'>\r\n
+        \                                               <img src='/Upload/MenuImages/1481.jpg'
+        class=\"menu-about-img img-responsive\" /></a>\r\n\r\n                                            <p
+        class=\"menu-about-text\">\r\n                                                ...&nbsp;<a
+        href='/section/1481.aspx'>more</a>\r\n                                            </p>\r\n
+        \                                       </li>\r\n                                        <li
+        class=\"col-sm-3 animated slideInDown\">\r\n                                            <ul
+        class=\"menu-item-ul\">\r\n                                                \r\n
+        \                                                       <li><a href='/page/15746.aspx'><i
+        class=\"icon-right-open-big\"></i>Payment & Clearance Systems</a></li>\r\n
+        \                                                   \r\n                                                        <li><a
+        href='/page/15747.aspx'><i class=\"icon-right-open-big\"></i>Infrustructures</a></li>\r\n
+        \                                                   \r\n                                                        <li><a
+        href='/simplelist/16088.aspx'><i class=\"icon-right-open-big\"></i>Operational
+        Statistics</a></li>\r\n                                                    \r\n
+        \                                           </ul>\r\n                                        </li>\r\n
+        \                                       <li class=\"col-sm-3 menu-top-item-col
+        divid hidden-xs animated fadeIn\">\r\n                                            <a
+        style=\"padding: 0;\" href='/page/15746.aspx'>\r\n                                                <img
+        src='/Upload/MenuImages/15746.jpg' class=\"img-responsive img-highlight\"
+        />\r\n                                            </a>\r\n                                            <a
+        style=\"padding: 0;\" href='/page/15746.aspx'>\r\n                                                <h5>Payment
+        & Clearance Systems</h5>\r\n                                            </a>\r\n
+        \                                           <p>\r\n                                                Large-value
+        and retail payments and settlement systems play a critical role in electronic
+        banking industry. Any type of electronic payment could be feasible to get
+        processed through these systems\r\n                                            </p>\r\n
+        \                                       </li>\r\n                                        <li
+        class=\"col-sm-3 menu-top-item-col hidden-xs animated fadeIn\">\r\n                                            <a
+        style=\"padding: 0;\" href='/page/15747.aspx'>\r\n                                                <img
+        src='/Upload/MenuImages/15747.jpg' class=\"img-responsive img-highlight\"
+        />\r\n                                            </a>\r\n                                            <a
+        style=\"padding: 0;\" href='/page/15747.aspx'>\r\n                                                <h5>Infrustructures</h5>\r\n
+        \                                           </a>\r\n                                            <p>\r\n
+        \                                               Technology infrastructures
+        include systems and communication networks, which all provide a safe and secure
+        basement of messaging, data transfer and internal communications. \r\n\r\n\r\n
+        \                                           </p>\r\n                                        </li>\r\n
+        \                                   </ul>\r\n                                </li>\r\n
+        \                           \r\n                                <li class=\"dropdown
+        menu-large\">\r\n                                    <a onclick=\"location.href='/section/1374.aspx'\"
+        href=\"#\" class=\"dropdown-toggle active\" data-bs-toggle=\"dropdown\">Banknotes
+        & Coins<b class=\"caret\"></b></a>\r\n                                    <ul
+        class=\"dropdown-menu megamenu row\">\r\n                                        <li
+        class=\"col-sm-3 menu-top-item-col hidden-xs animated slideInDown\">\r\n\r\n
+        \                                           <div><a href='/section/1374.aspx'><h5>Banknotes
+        & Coins</h5></a></div>\r\n                                            <a style=\"padding:
+        0;\" href='/section/1374.aspx'>\r\n                                                <img
+        src='/Upload/MenuImages/1374.jpg' class=\"menu-about-img img-responsive\"
+        /></a>\r\n\r\n                                            <p class=\"menu-about-text\">\r\n
+        \                                               The unit of Iranian currency
+        is The Rial. The currencies of Iran are issued in the form of banknotes and
+        coins. \r\nAccording to The Monetary and Banking Act of Iran(MBAI),The government
+        is the sole authority having the right of issuing notes and coins and this
+        right is hereby vested exclusively in Bank Markazi Iran(Central Bank of The
+        Islamic Republic of Iran) subject to the provisions of this Act....&nbsp;<a
+        href='/section/1374.aspx'>more</a>\r\n                                            </p>\r\n
+        \                                       </li>\r\n                                        <li
+        class=\"col-sm-3 animated slideInDown\">\r\n                                            <ul
+        class=\"menu-item-ul\">\r\n                                                \r\n
+        \                                                       <li><a href='/page/1440.aspx'><i
+        class=\"icon-right-open-big\"></i>Current Banknotes</a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/simplelist/15833.aspx'><i
+        class=\"icon-right-open-big\"></i>withdrawn banknotes</a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/page/14286.aspx'><i
+        class=\"icon-right-open-big\"></i>Iran Cheque</a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/page/1441.aspx'><i
+        class=\"icon-right-open-big\"></i>Coins</a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/simplelist/2653.aspx'><i
+        class=\"icon-right-open-big\"></i>Security Features</a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/page/15713.aspx'><i
+        class=\"icon-right-open-big\"></i>Security Paper Mill (TAKAB)</a></li>\r\n
+        \                                                   \r\n                                                        <li><a
+        href='/page/15734.aspx'><i class=\"icon-right-open-big\"></i>Security printing
+        and Minting Organization</a></li>\r\n                                                    \r\n
+        \                                           </ul>\r\n                                        </li>\r\n
+        \                                       <li class=\"col-sm-3 menu-top-item-col
+        divid hidden-xs animated fadeIn\">\r\n                                            <a
+        style=\"padding: 0;\" href='/page/15713.aspx'>\r\n                                                <img
+        src='/Upload/MenuImages/15713.jpg' class=\"img-responsive img-highlight\"
+        />\r\n                                            </a>\r\n                                            <a
+        style=\"padding: 0;\" href='/page/15713.aspx'>\r\n                                                <h5>Security
+        Paper Mill (TAKAB)</h5>\r\n                                            </a>\r\n
+        \                                           <p>\r\n                                                Today,
+        paper banknotes, cheques, passport pages are produced by security paper Mill.\r\n
+        \                                           </p>\r\n                                        </li>\r\n
+        \                                       <li class=\"col-sm-3 menu-top-item-col
+        hidden-xs animated fadeIn\">\r\n                                            <a
+        style=\"padding: 0;\" href='/page/15734.aspx'>\r\n                                                <img
+        src='/Upload/MenuImages/15734.jpg' class=\"img-responsive img-highlight\"
+        />\r\n                                            </a>\r\n                                            <a
+        style=\"padding: 0;\" href='/page/15734.aspx'>\r\n                                                <h5>Security
+        printing and Minting Organization</h5>\r\n                                            </a>\r\n
+        \                                           <p>\r\n                                                All
+        phases of designing and printing of banknotes, cheques, Iran cheques , participation
+        papers in Rial and exchange, paper of current account cheques, and other security
+        papers requested by other organization are (being) executed by SPMO.\r\n                                            </p>\r\n
+        \                                       </li>\r\n                                    </ul>\r\n
+        \                               </li>\r\n                            \r\n
+        \                   </ul>\r\n                </div>\r\n            </div>\r\n
+        \       </div>\r\n\r\n    </div>\r\n</div>\r\n\r\n\r\n\r\n<!-- END OF MAIN
+        MENU -->\r\n\r\n        \r\n<!-- Start of BreadCrumb Bar -->\r\n<div class=\"int-bar2\">\r\n
+        \   <div class=\"container cont-brd\">\r\n        <div class=\"breadcrumb\">\r\n
+        \           <i class=\"icon-home\"></i>\r\n            \r\n                    <a
+        href='/default_en.aspx'>\r\n                        Home\r\n                    </a>\r\n
+        \               <span class=\"divid\">»</span>\r\n                    <a href='/section/1372.aspx'>\r\n
+        \                       Statistics\r\n                    </a>\r\n                <span
+        class=\"divid\">»</span>\r\n            <span id=\"ctl00_ucPageNavigator_lblCurrent\">Foreign
+        Exchange Rates</span>\r\n        </div>\r\n        \r\n<div class=\"cbi-tool-bar\">\r\n
+        \   <span><i class=\"icon-tools\"></i></span>\r\n    <span><a href=\"tg://msg_url?url=http://www.cbi.ir/exrates/rates_en.aspx\"
+        id=\"ctl00_ucPageNavigator_ucPageOptions_sendToTelegram\" title=\"Share this
+        page via telegram\"><i class=\"icon-telegram-solid-sm\"></i></a></span>\r\n
+        \   <span onclick=\"\"><a href=\"/Recommend/Recommend_en.aspx?tl=Foreign%20Exchange%20Rates\"
+        id=\"ctl00_ucPageNavigator_ucPageOptions_ancSend\" title=\"Send this page
+        to a friend\"><i class=\"icon-mail-1\"></i></a></span>\r\n    <span onclick=\"\"><a
+        href=\"javascript:printPage();\" title=\"Opens in new window to print\"><i
+        class=\"icon-print\"></i></a></span>\r\n</div>\r\n\r\n\r\n\r\n    </div>\r\n</div>\r\n<!--
+        End of BreadCrumb Bar -->\r\n\r\n        <div id=\"mainbody\">\r\n            \r\n\r\n<!--
+        START OF MAIN CONTENT TABLE -->\r\n<div id=\"ctl00_ucBody_divBody\" class=\"container
+        main-section\">\r\n    <div class=\"col-lg-3 col-md-3 menu-col\">\r\n        \r\n\r\n<ul
+        class=\"list-group cb-right-nav\">\r\n    <li class=\"list-group-item top-parent\"><a
+        id=\"ctl00_ucBody_ctl00_ucSectionMenu_hypBackLink\" href=\"/section/1372.aspx\"><i
+        class=\"icon-right-open-1\"></i><span id=\"ctl00_ucBody_ctl00_ucSectionMenu_lblBackLinkTitle\">Statistics</span></a></li>\r\n
+        \   <li class=\"list-group-item active\"><a id=\"ctl00_ucBody_ctl00_ucSectionMenu_hypCurrent\"
+        href=\"/exrates/rates_en.aspx\"><i class=\"icon-minus\"></i><span id=\"ctl00_ucBody_ctl00_ucSectionMenu_lblCurrentTitle\">Foreign
+        Exchange Rates</span></a></li>\r\n    \r\n\t\t    <li class=\"list-group-item\"><a
+        href='/exratesadv/exratesadv_en.aspx' >Advanced Search</a></li>\r\n\t    \r\n\t\t
+        \   <li class=\"list-group-item\"><a href='/simplelist/30481.aspx' class=\"plus\">Weighted
+        \ Exchange  Rates  Data</a></li>\r\n\t    \r\n</ul>\r\n\r\n<script type=\"text/javascript\"
+        src=\"/Skins/Skin-1395/js/FormsScripts/SectionMenu.js\"></script>\r\n\t\t\r\n\r\n
+        \   </div>\r\n    <div class=\"col-lg-9 col-md-9 main-content2\">\r\n        \r\n\r\n<div
+        id=\"PrintArea\">\r\n    \r\n    \r\n<div class=\"Content\">\r\n\r\n\r\n<div
+        class=\"main-content2\" style=\"padding: 0;\">\r\n    <h3 class=\"pagetitle\">\r\n
+        \       Reference Exchange Rates\r\n    </h3>\r\n\r\n    <div id=\"ctl00_ucBody_ucContent_ctl00_pnlRatesList\">\r\n\t\r\n
+        \       <div class=\"form-inline\" style=\"padding-bottom: 20px;\">\r\n            Date:
+        \ \r\n            <select name=\"ctl00$ucBody$ucContent$ctl00$ddlDay\" id=\"ctl00_ucBody_ucContent_ctl00_ddlDay\"
+        class=\"form-control\">\r\n\t\t<option value=\"1\">1</option>\r\n\t\t<option
+        value=\"2\">2</option>\r\n\t\t<option value=\"3\">3</option>\r\n\t\t<option
+        value=\"4\">4</option>\r\n\t\t<option value=\"5\">5</option>\r\n\t\t<option
+        value=\"6\">6</option>\r\n\t\t<option value=\"7\">7</option>\r\n\t\t<option
+        value=\"8\">8</option>\r\n\t\t<option value=\"9\">9</option>\r\n\t\t<option
+        value=\"10\">10</option>\r\n\t\t<option value=\"11\">11</option>\r\n\t\t<option
+        value=\"12\">12</option>\r\n\t\t<option value=\"13\">13</option>\r\n\t\t<option
+        value=\"14\">14</option>\r\n\t\t<option value=\"15\">15</option>\r\n\t\t<option
+        value=\"16\">16</option>\r\n\t\t<option value=\"17\">17</option>\r\n\t\t<option
+        value=\"18\">18</option>\r\n\t\t<option value=\"19\">19</option>\r\n\t\t<option
+        value=\"20\">20</option>\r\n\t\t<option value=\"21\">21</option>\r\n\t\t<option
+        value=\"22\">22</option>\r\n\t\t<option value=\"23\">23</option>\r\n\t\t<option
+        selected=\"selected\" value=\"24\">24</option>\r\n\t\t<option value=\"25\">25</option>\r\n\t\t<option
+        value=\"26\">26</option>\r\n\t\t<option value=\"27\">27</option>\r\n\t\t<option
+        value=\"28\">28</option>\r\n\t\t<option value=\"29\">29</option>\r\n\t\t<option
+        value=\"30\">30</option>\r\n\t\t<option value=\"31\">31</option>\r\n\r\n\t</select>\r\n
+        \           <select name=\"ctl00$ucBody$ucContent$ctl00$ddlMonth\" id=\"ctl00_ucBody_ucContent_ctl00_ddlMonth\"
+        class=\"form-control\">\r\n\t\t<option value=\"1\">Jan</option>\r\n\t\t<option
+        value=\"2\">Feb</option>\r\n\t\t<option selected=\"selected\" value=\"3\">Mar</option>\r\n\t\t<option
+        value=\"4\">Apr</option>\r\n\t\t<option value=\"5\">May</option>\r\n\t\t<option
+        value=\"6\">Jun</option>\r\n\t\t<option value=\"7\">Jul</option>\r\n\t\t<option
+        value=\"8\">Aug</option>\r\n\t\t<option value=\"9\">Sep</option>\r\n\t\t<option
+        value=\"10\">Oct</option>\r\n\t\t<option value=\"11\">Nov</option>\r\n\t\t<option
+        value=\"12\">Dec</option>\r\n\r\n\t</select>\r\n            <select name=\"ctl00$ucBody$ucContent$ctl00$ddlYear\"
+        id=\"ctl00_ucBody_ucContent_ctl00_ddlYear\" class=\"form-control\">\r\n\t\t<option
+        selected=\"selected\" value=\"1992\">1992</option>\r\n\t\t<option value=\"1993\">1993</option>\r\n\t\t<option
+        value=\"1994\">1994</option>\r\n\t\t<option value=\"1995\">1995</option>\r\n\t\t<option
+        value=\"1996\">1996</option>\r\n\t\t<option value=\"1997\">1997</option>\r\n\t\t<option
+        value=\"1998\">1998</option>\r\n\t\t<option value=\"1999\">1999</option>\r\n\t\t<option
+        value=\"2000\">2000</option>\r\n\t\t<option value=\"2001\">2001</option>\r\n\t\t<option
+        value=\"2002\">2002</option>\r\n\t\t<option value=\"2003\">2003</option>\r\n\t\t<option
+        value=\"2004\">2004</option>\r\n\t\t<option value=\"2005\">2005</option>\r\n\t\t<option
+        value=\"2006\">2006</option>\r\n\t\t<option value=\"2007\">2007</option>\r\n\t\t<option
+        value=\"2008\">2008</option>\r\n\t\t<option value=\"2009\">2009</option>\r\n\t\t<option
+        value=\"2010\">2010</option>\r\n\t\t<option value=\"2011\">2011</option>\r\n\t\t<option
+        value=\"2012\">2012</option>\r\n\t\t<option value=\"2013\">2013</option>\r\n\t\t<option
+        value=\"2014\">2014</option>\r\n\t\t<option value=\"2015\">2015</option>\r\n\t\t<option
+        value=\"2016\">2016</option>\r\n\t\t<option value=\"2017\">2017</option>\r\n\t\t<option
+        value=\"2018\">2018</option>\r\n\t\t<option value=\"2019\">2019</option>\r\n\t\t<option
+        value=\"2020\">2020</option>\r\n\t\t<option value=\"2021\">2021</option>\r\n\t\t<option
+        value=\"2022\">2022</option>\r\n\t\t<option value=\"2023\">2023</option>\r\n\t\t<option
+        value=\"2024\">2024</option>\r\n\t\t<option value=\"2025\">2025</option>\r\n\t\t<option
+        value=\"2026\">2026</option>\r\n\r\n\t</select>\r\n            <input type=\"submit\"
+        name=\"ctl00$ucBody$ucContent$ctl00$btnShowRates\" value=\"Show Rates\" id=\"ctl00_ucBody_ucContent_ctl00_btnShowRates\"
+        class=\"btn btn-default\" />\r\n        </div>\r\n        <p>\r\n            \r\n
+        \       </p>\r\n        <p>\r\n            <span id=\"ctl00_ucBody_ucContent_ctl00_lblRatesNotFound\">
+        No rates for selected date.</span>\r\n        </p>\r\n        \r\n    \r\n</div>\r\n
+        \   \r\n</div>\r\n\r\n</div>\r\n\r\n</div>\r\n\r\n        <div id=\"ctl00_ucBody_divNumberOfVisit\"
+        class=\"NumberOfVisitRow\">\r\n            <span>Visits:</span>&nbsp;&nbsp;\r\n
+        \           <span id=\"ctl00_ucBody_lblNumberOfVisit\" class=\"badge\">10,270,446</span>\r\n
+        \       </div>\r\n        \r\n\r\n    </div>\r\n</div>\r\n\r\n<div class=\"container-fluid\">\r\n
+        \   <div class=\"container\">\r\n    </div>\r\n</div>\r\n\r\n        </div>\r\n
+        \       <div id=\"footer\">\r\n            \r\n<!-- START OF FOOTER-->\r\n<footer>\r\n
+        \   <div class=\"container-fluid\">\r\n        <div class=\"container\">\r\n\r\n
+        \       </div>\r\n    </div>\r\n    <div class=\"footer-cbi-ir\">\r\n        <div
+        class=\"container\">\r\n            <div class=\"col-lg-3 col-md-6\">\r\n
+        \               <ul class=\"links\">\r\n                    <li><a href=\"/category/pressreleases_en.aspx\">News
+        Archive</a></li>\r\n                    \r\n                    <li><a href=\"/datedlist/Events_en.aspx\">Events</a></li>\r\n
+        \                   <li><a href=\"/SimpleList/1419.aspx\">Price Indices</a></li>\r\n
+        \                   <li><a href=\"/SimpleList/2072.aspx\">National Accounts
+        of Iran</a></li>\r\n                </ul>\r\n            </div>\r\n            <div
+        class=\"col-lg-3 col-md-6\">\r\n                <ul class=\"links\">\r\n                    <li><a
+        href=\"/Category/1462.aspx\">Banks and Credit Institutions</a></li>\r\n                    <li><a
+        href=\"/SimpleList/2653.aspx\">Banknotes Security Features</a></li>\r\n                    <li><a
+        href=\"/sitemap/sitemap_en.aspx\">Site Map</a></li>\r\n                    <li><a
+        href=\"/page/links_en.aspx\">Links</a></li>\r\n                </ul>\r\n            </div>\r\n
+        \           <div class=\"col-lg-3 col-md-6\">\r\n                <ul class=\"links\">\r\n
+        \                   <li><a href=\"/page/Contact_en.aspx\">Contact</a></li>\r\n
+        \                   <li><a href=\"/page/legal_en.aspx\">Legal</a></li>\r\n
+        \                   <li><a href=\"/page/webmaster_en.aspx\">Webmaster</a></li>\r\n
+        \               </ul>\r\n            </div>\r\n            <div class=\"col-lg-3
+        col-md-6\">\r\n                <div class=\"contact-us-box\">\r\n                    <div
+        class=\"wp-title-bar\">\r\n                        <div class=\"icon pull-left\"><i
+        class=\"icon-mail-1\"></i></div>\r\n                        <h1 class=\"title
+        pull-left\">Contact us</h1>\r\n                    </div>\r\n                    <div
+        class=\"contact-cbi-ir\">\r\n                        <h4>CENTRAL BANK OF THE</h4>\r\n
+        \                       <h6>ISLAMIC REPUBLIC OF IRAN</h6>\r\n                        <a
+        style=\"display:none\" class=\"go-top\" href=\"#top\"><i class=\"icon-up-open-big\"></i></a>\r\n
+        \                       <p><i class=\"icon-address\"></i>NO.198,Mirdamad Blvd.
+        Tehran, Iran</p>\r\n                        <p><i class=\"icon-mail\"></i>G.SecDept
+        [@] cbi.ir</p>\r\n                        <p><i class=\"icon-mail-1\"></i>
+        15875/7177</p>\r\n                        <p><i class=\"icon-phone\"></i>+98
+        21 299 5000 0</p>\r\n                    </div>\r\n                </div>\r\n
+        \           </div>\r\n        </div>\r\n    </div>\r\n    <div class=\"footer-copy-right-cbi-ir\">\r\n
+        \       Copyright © 2026 Central Bank of the Islamic Republic of Iran\r\n
+        \   </div>\r\n</footer>\r\n<!-- END OF FOOTER-->\r\n\r\n        </div>\r\n
+        \   </form>\r\n    \r\n\r\n\r\n<button id =\"wheelchair-btn\" onclick=\"toggleToolbar()\"
+        style=\"position:fixed; left:20px; bottom:20px;\">\r\n    <i class =\"fa fa-wheelchair\"></i>\r\n</button>\r\n
+        \       \r\n\r\n\r\n    \r\n\r\n\r\n\r\n\r\n<!-- Accessibility Toolbar -->\r\n<div
+        id=\"accessibility-toolbar\" dir=\"ltr\" \r\n     style=\"position:fixed;
+        left:20px; bottom:90px; background:#f9f9f9; padding:15px;\r\n            border-radius:12px;
+        box-shadow:0 0 10px rgba(0,0,0,0.3); display:none; width:180px; z-index:9999;\">\r\n
+        \ <button onclick=\"increaseFont()\">Increase Font</button>\r\n  <button onclick=\"decreaseFont()\">Decrease
+        Font</button>\r\n  <button onclick=\"toggleContrast()\">Toggle Contrast</button>\r\n
+        \ <button type=\"button\" onclick=\"changeFont()\"> Change Font</button>\r\n
+        \ <button type=\"button\" onclick=\"changeFontColor()\"> Change Font Color</button>\r\n
+        \ <button type=\"button\" onclick=\"toggleReaderMode()\"> Reader Mode</button>\r\n
+        \ <button onclick=\"resetAccessibility()\">Reset Accessibility</button>\r\n\r\n</div>\r\n\r\n
+        <script src=\"/Skins/Skin-1395/js/accessibility.js\" type=\"text/javascript\"></script>\r\n\r\n\r\n<script
+        src=\"/Skins/Skin-1395/js/network- widget-en.js\" type=\"text/javascript\"></script>\r\n```\r\n\r\n\r\n</body>\r\n</html>\r\n<script
+        id=\"f5_cspm\">(function(){var f5_cspm={f5_p:'PAOLCPFHHFOHMBFJFKEBAHEOKNAPLBDOOKMAKOMOMANJJCALBCKGEILIDJKDCHIDHHCBNIJBAAAKDLGGENPAPJKKAAEPHALELDLMIONBEPKOELNCOLNDJLEEHJDPBELA',setCharAt:function(str,index,chr){if(index>str.length-1)return
+        str;return str.substr(0,index)+chr+str.substr(index+1);},get_byte:function(str,i){var
+        s=(i/16)|0;i=(i&15);s=s*32;return((str.charCodeAt(i+16+s)-65)<<4)|(str.charCodeAt(i+s)-65);},set_byte:function(str,i,b){var
+        s=(i/16)|0;i=(i&15);s=s*32;str=f5_cspm.setCharAt(str,(i+16+s),String.fromCharCode((b>>4)+65));str=f5_cspm.setCharAt(str,(i+s),String.fromCharCode((b&15)+65));return
+        str;},set_latency:function(str,latency){latency=latency&0xffff;str=f5_cspm.set_byte(str,40,(latency>>8));str=f5_cspm.set_byte(str,41,(latency&0xff));str=f5_cspm.set_byte(str,35,2);return
+        str;},wait_perf_data:function(){try{var wp=window.performance.timing;if(wp.loadEventEnd>0){var
+        res=wp.loadEventEnd-wp.navigationStart;if(res<60001){var cookie_val=f5_cspm.set_latency(f5_cspm.f5_p,res);window.document.cookie='bci2060998049aaaaaaaaaaaaaaaa_cspm_NGX='+encodeURIComponent(cookie_val)+';path=/;'+'2';}\nreturn;}}\ncatch(err){return;}\nsetTimeout(f5_cspm.wait_perf_data,100);return;},go:function(){var
+        chunk=window.document.cookie.split(/\\s*;\\s*/);for(var i=0;i<chunk.length;++i){var
+        pair=chunk[i].split(/\\s*=\\s*/);if(pair[0]=='f5_cspm'&&pair[1]=='1234')\n{var
+        d=new Date();d.setTime(d.getTime()-1000);window.document.cookie='f5_cspm=;expires='+d.toUTCString()+';path=/;'+'2;';setTimeout(f5_cspm.wait_perf_data,100);}}}}\nf5_cspm.go();}());</script>"
+  recorded_at: Sun, 13 Dec 2026 02:33:01 GMT
+- request:
+    method: get
+    uri: https://www.cbi.ir/ExRates/rates_en.aspx?date=1992/3/25
+    body:
+      encoding: ASCII-8BIT
+      string: ''
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Host:
+      - www.cbi.ir
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Cache-Control:
+      - private,no-store
+      Content-Type:
+      - text/html; charset=utf-8
+      X-Frame-Options:
+      - DENY
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains; preload
+      X-Xss-Protection:
+      - 1;mode=block
+      X-Content-Type-Options:
+      - nosniff
+      Referrer-Policy:
+      - strict-origin-when-cross-origin
+      Content-Security-Policy:
+      - 'style-src-elem ''self'' ;  data: ; media-src ''self'' https://multimedia.cbi.ir
+        ; style-src-attr ''self'' ''unsafe-inline'' ;'
+      Date:
+      - Sun, 13 Dec 2026 02:32:54 GMT
+      Connection:
+      - close
+      Content-Length:
+      - '96621'
+      Set-Cookie:
+      - 'CBI_ServerPool=717690028.47873.0000; path=/; Httponly; Secure; SameSite=Lax; '
+      - SessionId=1hsdxbd05s4ada43lc4cmzv4; path=/; secure; HttpOnly; SameSite=Strict
+      - 'bciaaaaaaaaaaaaaaaa_session_NGX=HKCLLFBIBHIHNELABPKJMLHGPOCDDKKEIAGMPEGGKIDBHEFFPPONKPFPHOJLBBJMNKMDKEKBBDGAHLBFFFPAAGDFJADNFMNLMBAMAMNMFJBDOODDJOKHCINCICIPKONK;
+        HttpOnly; secure;2; SameSite=Lax; '
+      - cbi17625394=17e8df2bdd950e407f035a5be6daad3a01fdf020348b60f5f31ef119bcea2ea0d8f24a1fec982e9a5b1b5466d4c8f8879c801069a0e70fbc535b275010ff9cd781fd106702c7900e7728abfc690d137b172fd4ff98641b5fcec6bc8f1593e570e7de465a526ce54cd61ee9773def4285c5ac895af7;
+        Path=/; Domain=.www.cbi.ir
+      - 'f5_cspm=1234;2; SameSite=Lax; HttpOnly; Secure; '
+    body:
+      encoding: UTF-8
+      string: "\r\n<!DOCTYPE html>\r\n<html>\r\n<head>\r\n    <title>\r\n        Foreign
+        Exchange Rates</title>\r\n    <link rel=\"shortcut icon\" href=\"/favicon.ico\"
+        />\r\n    <LINK href=\"/Skins/Skin-1395/css/bootstrap.min.css\" type=\"text/css\"
+        rel=\"stylesheet\">\n<LINK href=\"/Skins/Skin-1395/css/bootstrap-theme.min.css\"
+        type=\"text/css\" rel=\"stylesheet\">\n<LINK href=\"/Skins/Skin-1395/css/icon.css\"
+        type=\"text/css\" rel=\"stylesheet\">\n<LINK href=\"/Skins/Skin-1395/css/animate.css\"
+        type=\"text/css\" rel=\"stylesheet\">\n<LINK href=\"/Skins/Skin-1395/css/jquery.bxslider.css\"
+        type=\"text/css\" rel=\"stylesheet\">\n<LINK href=\"/Skins/Skin-1395/css/main.css\"
+        type=\"text/css\" rel=\"stylesheet\">\n<LINK href=\"/Skins/Skin-1395/en/en.css\"
+        type=\"text/css\" rel=\"stylesheet\">\r\n    <link href=\"/Skins/Skin-1395/css/EN-bootstrap-custom.css\"
+        rel=\"stylesheet\">\r\n      <link href=\"/Skins/Skin-1395/css/font-awesome.min.css\"
+        rel=\"stylesheet\">\r\n    <link href=\"/Skins/Skin-1395/css/font-awesome.css\"
+        rel=\"stylesheet\">\r\n    <link href=\"/Skins/Skin-1395/css/accessibility.css\"
+        rel=\"stylesheet\">\r\n   \r\n    <link href=\"/Skins/Skin-1395/css/network-widget-en.css\"
+        rel=\"stylesheet\">\r\n\r\n    <meta charset=\"utf-8\" />\r\n    <meta name=\"referrer\"
+        content=\"origin\" />\r\n    <meta http-equiv=\"Content-Security-Policy\"
+        content=\"object-src 'none';script-src 'self' 'unsafe-inline' 'unsafe-eval';\"
+        />\r\n    <meta http-equiv=\"Pragma\" content=\"no-cache\">\r\n    <meta http-equiv=\"X-UA-Compatible\"
+        content=\"IE=edge\">\r\n    <meta name=\"viewport\" content=\"width=device-width,
+        initial-scale=1\">\r\n    <meta name=\"fontiran.com:license\" content=\"DZP72\">\r\n
+        \   <meta name=\"Description\" content=\"Search or browse exchange rates since
+        January 1992.\">\r\n\r\n    <!-- HTML5 shim and Respond.js for IE8 support
+        of HTML5 elements and media queries -->\r\n    <!--[if lt IE 9]><script src=\"../../assets/js/ie8-responsive-file-warning.js\"></script><![endif]-->\r\n
+        \   <!--[if lt IE 9]>\r\n          <script src=\"https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js\"></script>\r\n
+        \         <script src=\"https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js\"></script>\r\n
+        \       <![endif]-->\r\n\r\n    <script type=\"text/javascript\" src=\"/Skins/Skin-1395/en/print.js\"></script>\n<script
+        type=\"text/javascript\" src=\"/Skins/Skin-1395/js/jquery-3.7.1.min.js\"></script>\n<script
+        type=\"text/javascript\" src=\"/Skins/Skin-1395/js/jquery-ui.min.js\"></script>\n<script
+        type=\"text/javascript\" src=\"/Skins/Skin-1395/js/Popper.js\"></script>\n<script
+        type=\"text/javascript\" src=\"/Skins/Skin-1395/js/bootstrap.min.js\"></script>\n<script
+        type=\"text/javascript\" src=\"/Skins/Skin-1395/js/CBI.min.js\"></script>\n<script
+        type=\"text/javascript\" src=\"/Skins/Skin-1395/js/jquery.bxslider.min.js\"></script>\n<script
+        type=\"text/javascript\" src=\"/Skins/Skin-1395/js/CBI-NewsSlider.js\"></script>\n<script
+        type=\"text/javascript\" src=\"/Skins/Skin-1395/js/jquery.jsticky.min.js\"></script>\r\n
+        \   <script type=\"text/javascript\" src=\"/Utils.js\"></script>\r\n\r\n    <!--\r\n\t\t<script
+        src=\"http://www.google-analytics.com/urchin.js\" type=\"text/javascript\">\r\n\t\t</script>\r\n\t\t<script
+        type=\"text/javascript\">\r\n\t\t_uacct = \"UA-120472-1\";\r\n\t\turchinTracker();\r\n\t\t</script>\r\n-->\r\n</head>\r\n<body
+        onload=\"preloadImages();\">\r\n    \r\n    <form name=\"aspnetForm\" method=\"post\"
+        action=\"./rates_en.aspx?date=1992%2f3%2f25\" id=\"aspnetForm\">\r\n<div>\r\n<input
+        type=\"hidden\" name=\"__EVENTTARGET\" id=\"__EVENTTARGET\" value=\"\" />\r\n<input
+        type=\"hidden\" name=\"__EVENTARGUMENT\" id=\"__EVENTARGUMENT\" value=\"\"
+        />\r\n<input type=\"hidden\" name=\"__VIEWSTATE\" id=\"__VIEWSTATE\" value=\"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\"
+        />\r\n</div>\r\n\r\n<script type=\"text/javascript\">\r\n//<![CDATA[\r\nvar
+        theForm = document.forms['aspnetForm'];\r\nif (!theForm) {\r\n    theForm
+        = document.aspnetForm;\r\n}\r\nfunction __doPostBack(eventTarget, eventArgument)
+        {\r\n    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {\r\n        theForm.__EVENTTARGET.value
+        = eventTarget;\r\n        theForm.__EVENTARGUMENT.value = eventArgument;\r\n
+        \       theForm.submit();\r\n    }\r\n}\r\n//]]>\r\n</script>\r\n\r\n\r\n<div>\r\n\r\n\t<input
+        type=\"hidden\" name=\"__VIEWSTATEGENERATOR\" id=\"__VIEWSTATEGENERATOR\"
+        value=\"9CAB19E8\" />\r\n\t<input type=\"hidden\" name=\"__VIEWSTATEENCRYPTED\"
+        id=\"__VIEWSTATEENCRYPTED\" value=\"\" />\r\n</div>\r\n        \r\n\r\n<script
+        type=\"text/javascript\" src=\"/Skins/Skin-1395/js/FormsScripts/Header.js\"></script>\r\n\r\n<!--
+        START OF MAIN HEADER -->\r\n<div id=\"top\" class=\"top-bar-cbi-ir\">\r\n
+        \   <div class=\"container\">\r\n        <div class=\"col-lg-6 col-md-6 col-xs-12\"></div>\r\n
+        \       <div class=\"col-lg-6 col-md-6 col-xs-12\">\r\n            <div class=\"col-lg-6
+        col-md-6 col-xs-6\">\r\n                <div class=\"input-group\">\r\n                    <span
+        class=\"input-group-btn\">\r\n                        <input name=\"ctl00$ucHeader$txtQuickSearch\"
+        type=\"text\" maxlength=\"100\" id=\"ctl00_ucHeader_txtQuickSearch\" class=\"form-control
+        search-input-cbi-ir txtHomeQuickSearch\" placeholder=\"Search...\" />\r\n
+        \                       <button onclick=\"__doPostBack('ctl00$ucHeader$btnQuickSearch','')\"
+        id=\"ctl00_ucHeader_btnQuickSearch\" type=\"button\" class=\"btn btn-default
+        search-btn-cbi-ir\"><i class=\"icon-search\"></i></button>\r\n                    </span>\r\n
+        \               </div>\r\n            </div>\r\n            <div class=\"col-lg-4
+        col-md-4 col-xs-4 text-center\">\r\n                <a id=\"ctl00_ucHeader_lnkAdvancedSearch\"
+        class=\"btn advance-search-cbi-ir\" href=\"javascript:__doPostBack(&#39;ctl00$ucHeader$lnkAdvancedSearch&#39;,&#39;&#39;)\">Advanced
+        Search</a>\r\n            </div>\r\n            <div class=\"col-lg-2 col-md-2
+        col-xs-2\">\r\n                <a href=\"/default.aspx\" class=\"btn chanage-lng-cbi-ir\">فارسی</a>\r\n
+        \           </div>\r\n        </div>\r\n    </div>\r\n</div>\r\n<header class=\"top-header-cbi-ir
+        header-bg-cbi-ir\">\r\n    <div class=\"container header-content-cbi-ir\">\r\n
+        \       <a href=\"/default_en.aspx\">\r\n            <svg width=\"194\" height=\"100\">\r\n
+        \               <image xlink:href=\"/images/EN-logo.png\" class=\"cbi-logo\"
+        src=\"/images/EN-logo.png\" width=\"200\" height=\"120\" />\r\n            </svg>\r\n
+        \       </a>\r\n        <img src=\"/images/iran-flag-en.jpg\" class=\"iran-flag-cbi-ir
+        pull-right\" />\r\n    </div>\r\n</header>\r\n\r\n        \r\n<!-- START OF
+        MAIN MENU -->\r\n<div class=\"main-navbar-cbi-ir\">\r\n    <div class=\"container\">\r\n\r\n
+        \       <div class=\"navbar navbar-inverse navbar-static-top\">\r\n            <div
+        class=\"container\">\r\n                <div class=\"navbar-header\">\r\n
+        \                   <button type=\"button\" class=\"navbar-toggle\" data-bs-toggle=\"collapse\"
+        data-bs-target=\".navbar-collapse\">\r\n                        <span class=\"icon-bar\"></span>\r\n
+        \                       <span class=\"icon-bar\"></span>\r\n                        <span
+        class=\"icon-bar\"></span>\r\n                    </button>\r\n                    <a
+        class=\"mob-cbi-title\" href=\"#\">CENTRAL BANK OF THE ISLAMIC REPUBLIC OF
+        IRAN</a>\r\n                </div>\r\n                <div class=\"navbar-collapse
+        collapse\">\r\n                    <ul class=\"nav navbar-nav\">\r\n                        \r\n
+        \                               <li class=\"dropdown menu-large\">\r\n                                    <a
+        onclick=\"location.href='/section/AboutTheBank.aspx'\" href=\"#\" class=\"dropdown-toggle
+        active\" data-bs-toggle=\"dropdown\">About the Bank<b class=\"caret\"></b></a>\r\n
+        \                                   <ul class=\"dropdown-menu megamenu row\">\r\n
+        \                                       <li class=\"col-sm-3 menu-top-item-col
+        hidden-xs animated slideInDown\">\r\n\r\n                                            <div><a
+        href='/section/AboutTheBank.aspx'><h5>About the Bank</h5></a></div>\r\n                                            <a
+        style=\"padding: 0;\" href='/section/AboutTheBank.aspx'>\r\n                                                <img
+        src='/Upload/MenuImages/1369.jpg' class=\"menu-about-img img-responsive\"
+        /></a>\r\n\r\n                                            <p class=\"menu-about-text\">\r\n
+        \                                               The Central Bank of Iran (CBI)
+        was established in 1960 (1339 solar year). As stated in the Monetary and Banking
+        Act of Iran (MBAI), CBI is responsible for the design and implementation of
+        the monetary and credit policies...&nbsp;<a href='/section/AboutTheBank.aspx'>more</a>\r\n
+        \                                           </p>\r\n                                        </li>\r\n
+        \                                       <li class=\"col-sm-3 animated slideInDown\">\r\n
+        \                                           <ul class=\"menu-item-ul\">\r\n
+        \                                               \r\n                                                        <li><a
+        href='/page/GeneralInformation.aspx'><i class=\"icon-right-open-big\"></i>General
+        Information</a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/organization/16147.aspx'><i
+        class=\"icon-right-open-big\"></i>Organization</a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/page/1389.aspx'><i
+        class=\"icon-right-open-big\"></i>Executive Board</a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/simplelist/7674.aspx'><i
+        class=\"icon-right-open-big\"></i>Organizational Chart </a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/page/1475.aspx'><i
+        class=\"icon-right-open-big\"></i>The Treasury of National Jewels </a></li>\r\n
+        \                                                   \r\n                                                        <li><a
+        href='/page/1450.aspx'><i class=\"icon-right-open-big\"></i>Library</a></li>\r\n
+        \                                                   \r\n                                                        <li><a
+        href='/page/Contact_en.aspx'><i class=\"icon-right-open-big\"></i>Contact</a></li>\r\n
+        \                                                   \r\n                                            </ul>\r\n
+        \                                       </li>\r\n                                        <li
+        class=\"col-sm-3 menu-top-item-col divid hidden-xs animated fadeIn\">\r\n
+        \                                           <a style=\"padding: 0;\" href='/organization/16147.aspx'>\r\n
+        \                                               <img src='/Upload/MenuImages/16147.jpg'
+        class=\"img-responsive img-highlight\" />\r\n                                            </a>\r\n
+        \                                           <a style=\"padding: 0;\" href='/organization/16147.aspx'>\r\n
+        \                                               <h5>Organization</h5>\r\n
+        \                                           </a>\r\n                                            <p>\r\n
+        \                                               The Central Bank of the Islamic
+        Republic of Iran is composed of the following organs:<br>1- The General Assembly<br>2-
+        The Monetary and Credit Council<br>3- The Executive Board<br>4- The Note Reserve
+        Control Board<br>5- The Supervisory Board\r\n                                            </p>\r\n
+        \                                       </li>\r\n                                        <li
+        class=\"col-sm-3 menu-top-item-col hidden-xs animated fadeIn\">\r\n                                            <a
+        style=\"padding: 0;\" href='/page/1475.aspx'>\r\n                                                <img
+        src='/Upload/MenuImages/1475.jpg' class=\"img-responsive img-highlight\" />\r\n
+        \                                           </a>\r\n                                            <a
+        style=\"padding: 0;\" href='/page/1475.aspx'>\r\n                                                <h5>The
+        Treasury of National Jewels </h5>\r\n                                            </a>\r\n
+        \                                           <p>\r\n                                                The
+        National Jewelry Treasury is housed within the Central Bank of the Islamic
+        Republic of Iran, at the heart of the City of Tehran. Here is the most dazzling
+        collection of gemstones and jewelry known in the world.\r\n                                            </p>\r\n
+        \                                       </li>\r\n                                    </ul>\r\n
+        \                               </li>\r\n                            \r\n
+        \                               <li class=\"dropdown menu-large\">\r\n                                    <a
+        onclick=\"location.href='/section/1370.aspx'\" href=\"#\" class=\"dropdown-toggle
+        active\" data-bs-toggle=\"dropdown\">Monetary Policy<b class=\"caret\"></b></a>\r\n
+        \                                   <ul class=\"dropdown-menu megamenu row\">\r\n
+        \                                       <li class=\"col-sm-3 menu-top-item-col
+        hidden-xs animated slideInDown\">\r\n\r\n                                            <div><a
+        href='/section/1370.aspx'><h5>Monetary Policy</h5></a></div>\r\n                                            <a
+        style=\"padding: 0;\" href='/section/1370.aspx'>\r\n                                                <img
+        src='/Upload/MenuImages/1370.jpg' class=\"menu-about-img img-responsive\"
+        /></a>\r\n\r\n                                            <p class=\"menu-about-text\">\r\n
+        \                                               The main objectives of macroeconomic
+        policies, in general, and monetary policies, in particular, are price stability,
+        economic growth and a favorable employment level....&nbsp;<a href='/section/1370.aspx'>more</a>\r\n
+        \                                           </p>\r\n                                        </li>\r\n
+        \                                       <li class=\"col-sm-3 animated slideInDown\">\r\n
+        \                                           <ul class=\"menu-item-ul\">\r\n
+        \                                               \r\n                                                        <li><a
+        href='/page/1465.aspx'><i class=\"icon-right-open-big\"></i>Monetary Policy
+        Instruments in Iran</a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/page/1466.aspx'><i
+        class=\"icon-right-open-big\"></i>Banking System and the FYDP</a></li>\r\n
+        \                                                   \r\n                                                        <li><a
+        href='/simplelist/1467.aspx'><i class=\"icon-right-open-big\"></i>Monetary
+        Policies in Recent Years</a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/simplelist/1493.aspx'><i
+        class=\"icon-right-open-big\"></i>Banking Profit Rates</a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/page/1627.aspx'><i
+        class=\"icon-right-open-big\"></i>Sectoral Credit Allocation</a></li>\r\n
+        \                                                   \r\n                                            </ul>\r\n
+        \                                       </li>\r\n                                        <li
+        class=\"col-sm-3 menu-top-item-col divid hidden-xs animated fadeIn\">\r\n
+        \                                           <a style=\"padding: 0;\" href='/page/1465.aspx'>\r\n
+        \                                               <img src='/Upload/MenuImages/1465.jpg'
+        class=\"img-responsive img-highlight\" />\r\n                                            </a>\r\n
+        \                                           <a style=\"padding: 0;\" href='/page/1465.aspx'>\r\n
+        \                                               <h5>Monetary Policy Instruments
+        in Iran</h5>\r\n                                            </a>\r\n                                            <p>\r\n
+        \                                               Two different monetary policy
+        instruments are being utilized: direct instruments (with no reliance on market
+        conditions) and indirect instruments (market-oriented).\r\n                                            </p>\r\n
+        \                                       </li>\r\n                                        <li
+        class=\"col-sm-3 menu-top-item-col hidden-xs animated fadeIn\">\r\n                                            <a
+        style=\"padding: 0;\" href='/simplelist/1467.aspx'>\r\n                                                <img
+        src='/Upload/MenuImages/1467.jpg' class=\"img-responsive img-highlight\" />\r\n
+        \                                           </a>\r\n                                            <a
+        style=\"padding: 0;\" href='/simplelist/1467.aspx'>\r\n                                                <h5>Monetary
+        Policies in Recent Years</h5>\r\n                                            </a>\r\n
+        \                                           <p>\r\n                                                \r\n
+        \                                           </p>\r\n                                        </li>\r\n
+        \                                   </ul>\r\n                                </li>\r\n
+        \                           \r\n                                <li class=\"dropdown
+        menu-large\">\r\n                                    <a onclick=\"location.href='/section/1373.aspx'\"
+        href=\"#\" class=\"dropdown-toggle active\" data-bs-toggle=\"dropdown\">Publications<b
+        class=\"caret\"></b></a>\r\n                                    <ul class=\"dropdown-menu
+        megamenu row\">\r\n                                        <li class=\"col-sm-3
+        menu-top-item-col hidden-xs animated slideInDown\">\r\n\r\n                                            <div><a
+        href='/section/1373.aspx'><h5>Publications</h5></a></div>\r\n                                            <a
+        style=\"padding: 0;\" href='/section/1373.aspx'>\r\n                                                <img
+        src='/Upload/MenuImages/1373.jpg' class=\"menu-about-img img-responsive\"
+        /></a>\r\n\r\n                                            <p class=\"menu-about-text\">\r\n
+        \                                               Here you can find all of the
+        Central Bank’s publications, including Economic Trends, Annual Review and
+        \ Economic Report & Balance Sheet....&nbsp;<a href='/section/1373.aspx'>more</a>\r\n
+        \                                           </p>\r\n                                        </li>\r\n
+        \                                       <li class=\"col-sm-3 animated slideInDown\">\r\n
+        \                                           <ul class=\"menu-item-ul\">\r\n
+        \                                               \r\n                                                        <li><a
+        href='/category/EconomicTrends_en.aspx'><i class=\"icon-right-open-big\"></i>Economic
+        Trends</a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/simplelist/AnnualReview_en.aspx'><i
+        class=\"icon-right-open-big\"></i>Annual Review</a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/category/EconomicReport_en.aspx'><i
+        class=\"icon-right-open-big\"></i>Economic Report and Balance Sheet</a></li>\r\n
+        \                                                   \r\n                                                        <li><a
+        href='/simplelist/1430.aspx'><i class=\"icon-right-open-big\"></i>Occasional
+        Papers and Reports</a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/simplelist/2767.aspx'><i
+        class=\"icon-right-open-big\"></i>Other Publications</a></li>\r\n                                                    \r\n
+        \                                           </ul>\r\n                                        </li>\r\n
+        \                                       <li class=\"col-sm-3 menu-top-item-col
+        divid hidden-xs animated fadeIn\">\r\n                                            <a
+        style=\"padding: 0;\" href='/category/EconomicTrends_en.aspx'>\r\n                                                <img
+        src='/Upload/MenuImages/1471.jpg' class=\"img-responsive img-highlight\" />\r\n
+        \                                           </a>\r\n                                            <a
+        style=\"padding: 0;\" href='/category/EconomicTrends_en.aspx'>\r\n                                                <h5>Economic
+        Trends</h5>\r\n                                            </a>\r\n                                            <p>\r\n
+        \                                               \r\n                                            </p>\r\n
+        \                                       </li>\r\n                                        <li
+        class=\"col-sm-3 menu-top-item-col hidden-xs animated fadeIn\">\r\n                                            <a
+        style=\"padding: 0;\" href='/category/EconomicReport_en.aspx'>\r\n                                                <img
+        src='/Upload/MenuImages/1563.jpg' class=\"img-responsive img-highlight\" />\r\n
+        \                                           </a>\r\n                                            <a
+        style=\"padding: 0;\" href='/category/EconomicReport_en.aspx'>\r\n                                                <h5>Economic
+        Report and Balance Sheet</h5>\r\n                                            </a>\r\n
+        \                                           <p>\r\n                                                \r\n
+        \                                           </p>\r\n                                        </li>\r\n
+        \                                   </ul>\r\n                                </li>\r\n
+        \                           \r\n                                <li class=\"dropdown
+        menu-large\">\r\n                                    <a onclick=\"location.href='/section/1454.aspx'\"
+        href=\"#\" class=\"dropdown-toggle active\" data-bs-toggle=\"dropdown\">Laws
+        & Regulations<b class=\"caret\"></b></a>\r\n                                    <ul
+        class=\"dropdown-menu megamenu row\">\r\n                                        <li
+        class=\"col-sm-3 menu-top-item-col hidden-xs animated slideInDown\">\r\n\r\n
+        \                                           <div><a href='/section/1454.aspx'><h5>Laws
+        & Regulations</h5></a></div>\r\n                                            <a
+        style=\"padding: 0;\" href='/section/1454.aspx'>\r\n                                                <img
+        src='/Upload/MenuImages/1454.jpg' class=\"menu-about-img img-responsive\"
+        /></a>\r\n\r\n                                            <p class=\"menu-about-text\">\r\n
+        \                                               ...&nbsp;<a href='/section/1454.aspx'>more</a>\r\n
+        \                                           </p>\r\n                                        </li>\r\n
+        \                                       <li class=\"col-sm-3 animated slideInDown\">\r\n
+        \                                           <ul class=\"menu-item-ul\">\r\n
+        \                                               \r\n                                                        <li><a
+        href='/simplelist/1457.aspx'><i class=\"icon-right-open-big\"></i>Laws</a></li>\r\n
+        \                                                   \r\n                                                        <li><a
+        href='/simplelist/1458.aspx'><i class=\"icon-right-open-big\"></i>Regulations</a></li>\r\n
+        \                                                   \r\n                                                        <li><a
+        href='/simplelist/1459.aspx'><i class=\"icon-right-open-big\"></i>Circulars</a></li>\r\n
+        \                                                   \r\n                                            </ul>\r\n
+        \                                       </li>\r\n                                        <li
+        class=\"col-sm-3 menu-top-item-col divid hidden-xs animated fadeIn\">\r\n
+        \                                           <a style=\"padding: 0;\" href='/simplelist/1457.aspx'>\r\n
+        \                                               <img src='/Upload/MenuImages/1457.jpg'
+        class=\"img-responsive img-highlight\" />\r\n                                            </a>\r\n
+        \                                           <a style=\"padding: 0;\" href='/simplelist/1457.aspx'>\r\n
+        \                                               <h5>Laws</h5>\r\n                                            </a>\r\n
+        \                                           <p>\r\n                                                \r\n
+        \                                           </p>\r\n                                        </li>\r\n
+        \                                       <li class=\"col-sm-3 menu-top-item-col
+        hidden-xs animated fadeIn\">\r\n                                            <a
+        style=\"padding: 0;\" href='/simplelist/1459.aspx'>\r\n                                                <img
+        src='/Upload/MenuImages/1459.jpg' class=\"img-responsive img-highlight\" />\r\n
+        \                                           </a>\r\n                                            <a
+        style=\"padding: 0;\" href='/simplelist/1459.aspx'>\r\n                                                <h5>Circulars</h5>\r\n
+        \                                           </a>\r\n                                            <p>\r\n
+        \                                               \r\n                                            </p>\r\n
+        \                                       </li>\r\n                                    </ul>\r\n
+        \                               </li>\r\n                            \r\n
+        \                               <li class=\"dropdown menu-large\">\r\n                                    <a
+        onclick=\"location.href='/section/1372.aspx'\" href=\"#\" class=\"dropdown-toggle
+        active\" data-bs-toggle=\"dropdown\">Statistics<b class=\"caret\"></b></a>\r\n
+        \                                   <ul class=\"dropdown-menu megamenu row\">\r\n
+        \                                       <li class=\"col-sm-3 menu-top-item-col
+        hidden-xs animated slideInDown\">\r\n\r\n                                            <div><a
+        href='/section/1372.aspx'><h5>Statistics</h5></a></div>\r\n                                            <a
+        style=\"padding: 0;\" href='/section/1372.aspx'>\r\n                                                <img
+        src='/Upload/MenuImages/1372.jpg' class=\"menu-about-img img-responsive\"
+        /></a>\r\n\r\n                                            <p class=\"menu-about-text\">\r\n
+        \                                               The Bank compiles and publishes
+        a range of monetary, financial and economic statistics....&nbsp;<a href='/section/1372.aspx'>more</a>\r\n
+        \                                           </p>\r\n                                        </li>\r\n
+        \                                       <li class=\"col-sm-3 animated slideInDown\">\r\n
+        \                                           <ul class=\"menu-item-ul\">\r\n
+        \                                               \r\n                                                        <li><a
+        href='/simplelist/1418.aspx'><i class=\"icon-right-open-big\"></i>Economic
+        Statistics</a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/page/2072.aspx'><i
+        class=\"icon-right-open-big\"></i>National Accounts of Iran</a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/exrates/rates_en.aspx'><i
+        class=\"icon-right-open-big\"></i>Foreign Exchange Rates</a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/simplelist/SelectedEconomicIndicators_en.aspx'><i
+        class=\"icon-right-open-big\"></i>Selected Economic Indicators</a></li>\r\n
+        \                                                   \r\n                                                        <li><a
+        href='/page/8020.aspx'><i class=\"icon-right-open-big\"></i>Economic Time
+        Series Database</a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/Inflation/Inflation_en.aspx'><i
+        class=\"icon-right-open-big\"></i>Inflation Rate</a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/PolicyRates/policyrates_en.aspx'><i
+        class=\"icon-right-open-big\"></i>Policy Rates</a></li>\r\n                                                    \r\n
+        \                                           </ul>\r\n                                        </li>\r\n
+        \                                       <li class=\"col-sm-3 menu-top-item-col
+        divid hidden-xs animated fadeIn\">\r\n                                            <a
+        style=\"padding: 0;\" href='/simplelist/1418.aspx'>\r\n                                                <img
+        src='/Upload/MenuImages/1418.jpg' class=\"img-responsive img-highlight\" />\r\n
+        \                                           </a>\r\n                                            <a
+        style=\"padding: 0;\" href='/simplelist/1418.aspx'>\r\n                                                <h5>Economic
+        Statistics</h5>\r\n                                            </a>\r\n                                            <p>\r\n
+        \                                               The general directorate of
+        economic statistics is responsible for preparing and publishing a wide range
+        of statistics and economic indices.\r\n                                            </p>\r\n
+        \                                       </li>\r\n                                        <li
+        class=\"col-sm-3 menu-top-item-col hidden-xs animated fadeIn\">\r\n                                            <a
+        style=\"padding: 0;\" href='/page/2072.aspx'>\r\n                                                <img
+        src='/Upload/MenuImages/2072.jpg' class=\"img-responsive img-highlight\" />\r\n
+        \                                           </a>\r\n                                            <a
+        style=\"padding: 0;\" href='/page/2072.aspx'>\r\n                                                <h5>National
+        Accounts of Iran</h5>\r\n                                            </a>\r\n
+        \                                           <p>\r\n                                                \"National
+        Accounts of Iran\" include statistics about gross domestic product (GDP),
+        value added, national investment, consumption, export, import, income and
+        saving, \r\n                                            </p>\r\n                                        </li>\r\n
+        \                                   </ul>\r\n                                </li>\r\n
+        \                           \r\n                                <li class=\"dropdown
+        menu-large\">\r\n                                    <a onclick=\"location.href='/section/1460.aspx'\"
+        href=\"#\" class=\"dropdown-toggle active\" data-bs-toggle=\"dropdown\">Bank
+        Supervision<b class=\"caret\"></b></a>\r\n                                    <ul
+        class=\"dropdown-menu megamenu row\">\r\n                                        <li
+        class=\"col-sm-3 menu-top-item-col hidden-xs animated slideInDown\">\r\n\r\n
+        \                                           <div><a href='/section/1460.aspx'><h5>Bank
+        Supervision</h5></a></div>\r\n                                            <a
+        style=\"padding: 0;\" href='/section/1460.aspx'>\r\n                                                <img
+        src='/Upload/MenuImages/1460.jpg' class=\"menu-about-img img-responsive\"
+        /></a>\r\n\r\n                                            <p class=\"menu-about-text\">\r\n
+        \                                               ...&nbsp;<a href='/section/1460.aspx'>more</a>\r\n
+        \                                           </p>\r\n                                        </li>\r\n
+        \                                       <li class=\"col-sm-3 animated slideInDown\">\r\n
+        \                                           <ul class=\"menu-item-ul\">\r\n
+        \                                               \r\n                                                        <li><a
+        href='/simplelist/1461.aspx'><i class=\"icon-right-open-big\"></i>Structure</a></li>\r\n
+        \                                                   \r\n                                                        <li><a
+        href='/simplelist/1462.aspx'><i class=\"icon-right-open-big\"></i>Banks and
+        Credit Institutions</a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/simplelist/1463.aspx'><i
+        class=\"icon-right-open-big\"></i>Prudential Regulations</a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/page/8088.aspx'><i
+        class=\"icon-right-open-big\"></i>Anti-Money Laundering</a></li>\r\n                                                    \r\n
+        \                                           </ul>\r\n                                        </li>\r\n
+        \                                       <li class=\"col-sm-3 menu-top-item-col
+        divid hidden-xs animated fadeIn\">\r\n                                            <a
+        style=\"padding: 0;\" href='/simplelist/1462.aspx'>\r\n                                                <img
+        src='/Upload/MenuImages/1462.jpg' class=\"img-responsive img-highlight\" />\r\n
+        \                                           </a>\r\n                                            <a
+        style=\"padding: 0;\" href='/simplelist/1462.aspx'>\r\n                                                <h5>Banks
+        and Credit Institutions</h5>\r\n                                            </a>\r\n
+        \                                           <p>\r\n                                                Government
+        owned and private banks management and contact information.\r\n                                            </p>\r\n
+        \                                       </li>\r\n                                        <li
+        class=\"col-sm-3 menu-top-item-col hidden-xs animated fadeIn\">\r\n                                            <a
+        style=\"padding: 0;\" href='/simplelist/1463.aspx'>\r\n                                                <img
+        src='/Upload/MenuImages/1463.jpg' class=\"img-responsive img-highlight\" />\r\n
+        \                                           </a>\r\n                                            <a
+        style=\"padding: 0;\" href='/simplelist/1463.aspx'>\r\n                                                <h5>Prudential
+        Regulations</h5>\r\n                                            </a>\r\n                                            <p>\r\n
+        \                                               \r\n                                            </p>\r\n
+        \                                       </li>\r\n                                    </ul>\r\n
+        \                               </li>\r\n                            \r\n
+        \                               <li class=\"dropdown menu-large\">\r\n                                    <a
+        onclick=\"location.href='/section/1481.aspx'\" href=\"#\" class=\"dropdown-toggle
+        active\" data-bs-toggle=\"dropdown\">Payments & Infrastructure<b class=\"caret\"></b></a>\r\n
+        \                                   <ul class=\"dropdown-menu megamenu row\">\r\n
+        \                                       <li class=\"col-sm-3 menu-top-item-col
+        hidden-xs animated slideInDown\">\r\n\r\n                                            <div><a
+        href='/section/1481.aspx'><h5>Payments & Infrastructure</h5></a></div>\r\n
+        \                                           <a style=\"padding: 0;\" href='/section/1481.aspx'>\r\n
+        \                                               <img src='/Upload/MenuImages/1481.jpg'
+        class=\"menu-about-img img-responsive\" /></a>\r\n\r\n                                            <p
+        class=\"menu-about-text\">\r\n                                                ...&nbsp;<a
+        href='/section/1481.aspx'>more</a>\r\n                                            </p>\r\n
+        \                                       </li>\r\n                                        <li
+        class=\"col-sm-3 animated slideInDown\">\r\n                                            <ul
+        class=\"menu-item-ul\">\r\n                                                \r\n
+        \                                                       <li><a href='/page/15746.aspx'><i
+        class=\"icon-right-open-big\"></i>Payment & Clearance Systems</a></li>\r\n
+        \                                                   \r\n                                                        <li><a
+        href='/page/15747.aspx'><i class=\"icon-right-open-big\"></i>Infrustructures</a></li>\r\n
+        \                                                   \r\n                                                        <li><a
+        href='/simplelist/16088.aspx'><i class=\"icon-right-open-big\"></i>Operational
+        Statistics</a></li>\r\n                                                    \r\n
+        \                                           </ul>\r\n                                        </li>\r\n
+        \                                       <li class=\"col-sm-3 menu-top-item-col
+        divid hidden-xs animated fadeIn\">\r\n                                            <a
+        style=\"padding: 0;\" href='/page/15746.aspx'>\r\n                                                <img
+        src='/Upload/MenuImages/15746.jpg' class=\"img-responsive img-highlight\"
+        />\r\n                                            </a>\r\n                                            <a
+        style=\"padding: 0;\" href='/page/15746.aspx'>\r\n                                                <h5>Payment
+        & Clearance Systems</h5>\r\n                                            </a>\r\n
+        \                                           <p>\r\n                                                Large-value
+        and retail payments and settlement systems play a critical role in electronic
+        banking industry. Any type of electronic payment could be feasible to get
+        processed through these systems\r\n                                            </p>\r\n
+        \                                       </li>\r\n                                        <li
+        class=\"col-sm-3 menu-top-item-col hidden-xs animated fadeIn\">\r\n                                            <a
+        style=\"padding: 0;\" href='/page/15747.aspx'>\r\n                                                <img
+        src='/Upload/MenuImages/15747.jpg' class=\"img-responsive img-highlight\"
+        />\r\n                                            </a>\r\n                                            <a
+        style=\"padding: 0;\" href='/page/15747.aspx'>\r\n                                                <h5>Infrustructures</h5>\r\n
+        \                                           </a>\r\n                                            <p>\r\n
+        \                                               Technology infrastructures
+        include systems and communication networks, which all provide a safe and secure
+        basement of messaging, data transfer and internal communications. \r\n\r\n\r\n
+        \                                           </p>\r\n                                        </li>\r\n
+        \                                   </ul>\r\n                                </li>\r\n
+        \                           \r\n                                <li class=\"dropdown
+        menu-large\">\r\n                                    <a onclick=\"location.href='/section/1374.aspx'\"
+        href=\"#\" class=\"dropdown-toggle active\" data-bs-toggle=\"dropdown\">Banknotes
+        & Coins<b class=\"caret\"></b></a>\r\n                                    <ul
+        class=\"dropdown-menu megamenu row\">\r\n                                        <li
+        class=\"col-sm-3 menu-top-item-col hidden-xs animated slideInDown\">\r\n\r\n
+        \                                           <div><a href='/section/1374.aspx'><h5>Banknotes
+        & Coins</h5></a></div>\r\n                                            <a style=\"padding:
+        0;\" href='/section/1374.aspx'>\r\n                                                <img
+        src='/Upload/MenuImages/1374.jpg' class=\"menu-about-img img-responsive\"
+        /></a>\r\n\r\n                                            <p class=\"menu-about-text\">\r\n
+        \                                               The unit of Iranian currency
+        is The Rial. The currencies of Iran are issued in the form of banknotes and
+        coins. \r\nAccording to The Monetary and Banking Act of Iran(MBAI),The government
+        is the sole authority having the right of issuing notes and coins and this
+        right is hereby vested exclusively in Bank Markazi Iran(Central Bank of The
+        Islamic Republic of Iran) subject to the provisions of this Act....&nbsp;<a
+        href='/section/1374.aspx'>more</a>\r\n                                            </p>\r\n
+        \                                       </li>\r\n                                        <li
+        class=\"col-sm-3 animated slideInDown\">\r\n                                            <ul
+        class=\"menu-item-ul\">\r\n                                                \r\n
+        \                                                       <li><a href='/page/1440.aspx'><i
+        class=\"icon-right-open-big\"></i>Current Banknotes</a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/simplelist/15833.aspx'><i
+        class=\"icon-right-open-big\"></i>withdrawn banknotes</a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/page/14286.aspx'><i
+        class=\"icon-right-open-big\"></i>Iran Cheque</a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/page/1441.aspx'><i
+        class=\"icon-right-open-big\"></i>Coins</a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/simplelist/2653.aspx'><i
+        class=\"icon-right-open-big\"></i>Security Features</a></li>\r\n                                                    \r\n
+        \                                                       <li><a href='/page/15713.aspx'><i
+        class=\"icon-right-open-big\"></i>Security Paper Mill (TAKAB)</a></li>\r\n
+        \                                                   \r\n                                                        <li><a
+        href='/page/15734.aspx'><i class=\"icon-right-open-big\"></i>Security printing
+        and Minting Organization</a></li>\r\n                                                    \r\n
+        \                                           </ul>\r\n                                        </li>\r\n
+        \                                       <li class=\"col-sm-3 menu-top-item-col
+        divid hidden-xs animated fadeIn\">\r\n                                            <a
+        style=\"padding: 0;\" href='/page/15713.aspx'>\r\n                                                <img
+        src='/Upload/MenuImages/15713.jpg' class=\"img-responsive img-highlight\"
+        />\r\n                                            </a>\r\n                                            <a
+        style=\"padding: 0;\" href='/page/15713.aspx'>\r\n                                                <h5>Security
+        Paper Mill (TAKAB)</h5>\r\n                                            </a>\r\n
+        \                                           <p>\r\n                                                Today,
+        paper banknotes, cheques, passport pages are produced by security paper Mill.\r\n
+        \                                           </p>\r\n                                        </li>\r\n
+        \                                       <li class=\"col-sm-3 menu-top-item-col
+        hidden-xs animated fadeIn\">\r\n                                            <a
+        style=\"padding: 0;\" href='/page/15734.aspx'>\r\n                                                <img
+        src='/Upload/MenuImages/15734.jpg' class=\"img-responsive img-highlight\"
+        />\r\n                                            </a>\r\n                                            <a
+        style=\"padding: 0;\" href='/page/15734.aspx'>\r\n                                                <h5>Security
+        printing and Minting Organization</h5>\r\n                                            </a>\r\n
+        \                                           <p>\r\n                                                All
+        phases of designing and printing of banknotes, cheques, Iran cheques , participation
+        papers in Rial and exchange, paper of current account cheques, and other security
+        papers requested by other organization are (being) executed by SPMO.\r\n                                            </p>\r\n
+        \                                       </li>\r\n                                    </ul>\r\n
+        \                               </li>\r\n                            \r\n
+        \                   </ul>\r\n                </div>\r\n            </div>\r\n
+        \       </div>\r\n\r\n    </div>\r\n</div>\r\n\r\n\r\n\r\n<!-- END OF MAIN
+        MENU -->\r\n\r\n        \r\n<!-- Start of BreadCrumb Bar -->\r\n<div class=\"int-bar2\">\r\n
+        \   <div class=\"container cont-brd\">\r\n        <div class=\"breadcrumb\">\r\n
+        \           <i class=\"icon-home\"></i>\r\n            \r\n                    <a
+        href='/default_en.aspx'>\r\n                        Home\r\n                    </a>\r\n
+        \               <span class=\"divid\">»</span>\r\n                    <a href='/section/1372.aspx'>\r\n
+        \                       Statistics\r\n                    </a>\r\n                <span
+        class=\"divid\">»</span>\r\n            <span id=\"ctl00_ucPageNavigator_lblCurrent\">Foreign
+        Exchange Rates</span>\r\n        </div>\r\n        \r\n<div class=\"cbi-tool-bar\">\r\n
+        \   <span><i class=\"icon-tools\"></i></span>\r\n    <span><a href=\"tg://msg_url?url=http://www.cbi.ir/exrates/rates_en.aspx\"
+        id=\"ctl00_ucPageNavigator_ucPageOptions_sendToTelegram\" title=\"Share this
+        page via telegram\"><i class=\"icon-telegram-solid-sm\"></i></a></span>\r\n
+        \   <span onclick=\"\"><a href=\"/Recommend/Recommend_en.aspx?tl=Foreign%20Exchange%20Rates\"
+        id=\"ctl00_ucPageNavigator_ucPageOptions_ancSend\" title=\"Send this page
+        to a friend\"><i class=\"icon-mail-1\"></i></a></span>\r\n    <span onclick=\"\"><a
+        href=\"javascript:printPage();\" title=\"Opens in new window to print\"><i
+        class=\"icon-print\"></i></a></span>\r\n</div>\r\n\r\n\r\n\r\n    </div>\r\n</div>\r\n<!--
+        End of BreadCrumb Bar -->\r\n\r\n        <div id=\"mainbody\">\r\n            \r\n\r\n<!--
+        START OF MAIN CONTENT TABLE -->\r\n<div id=\"ctl00_ucBody_divBody\" class=\"container
+        main-section\">\r\n    <div class=\"col-lg-3 col-md-3 menu-col\">\r\n        \r\n\r\n<ul
+        class=\"list-group cb-right-nav\">\r\n    <li class=\"list-group-item top-parent\"><a
+        id=\"ctl00_ucBody_ctl00_ucSectionMenu_hypBackLink\" href=\"/section/1372.aspx\"><i
+        class=\"icon-right-open-1\"></i><span id=\"ctl00_ucBody_ctl00_ucSectionMenu_lblBackLinkTitle\">Statistics</span></a></li>\r\n
+        \   <li class=\"list-group-item active\"><a id=\"ctl00_ucBody_ctl00_ucSectionMenu_hypCurrent\"
+        href=\"/exrates/rates_en.aspx\"><i class=\"icon-minus\"></i><span id=\"ctl00_ucBody_ctl00_ucSectionMenu_lblCurrentTitle\">Foreign
+        Exchange Rates</span></a></li>\r\n    \r\n\t\t    <li class=\"list-group-item\"><a
+        href='/exratesadv/exratesadv_en.aspx' >Advanced Search</a></li>\r\n\t    \r\n\t\t
+        \   <li class=\"list-group-item\"><a href='/simplelist/30481.aspx' class=\"plus\">Weighted
+        \ Exchange  Rates  Data</a></li>\r\n\t    \r\n</ul>\r\n\r\n<script type=\"text/javascript\"
+        src=\"/Skins/Skin-1395/js/FormsScripts/SectionMenu.js\"></script>\r\n\t\t\r\n\r\n
+        \   </div>\r\n    <div class=\"col-lg-9 col-md-9 main-content2\">\r\n        \r\n\r\n<div
+        id=\"PrintArea\">\r\n    \r\n    \r\n<div class=\"Content\">\r\n\r\n\r\n<div
+        class=\"main-content2\" style=\"padding: 0;\">\r\n    <h3 class=\"pagetitle\">\r\n
+        \       Reference Exchange Rates\r\n    </h3>\r\n\r\n    <div id=\"ctl00_ucBody_ucContent_ctl00_pnlRatesList\">\r\n\t\r\n
+        \       <div class=\"form-inline\" style=\"padding-bottom: 20px;\">\r\n            Date:
+        \ \r\n            <select name=\"ctl00$ucBody$ucContent$ctl00$ddlDay\" id=\"ctl00_ucBody_ucContent_ctl00_ddlDay\"
+        class=\"form-control\">\r\n\t\t<option value=\"1\">1</option>\r\n\t\t<option
+        value=\"2\">2</option>\r\n\t\t<option value=\"3\">3</option>\r\n\t\t<option
+        value=\"4\">4</option>\r\n\t\t<option value=\"5\">5</option>\r\n\t\t<option
+        value=\"6\">6</option>\r\n\t\t<option value=\"7\">7</option>\r\n\t\t<option
+        value=\"8\">8</option>\r\n\t\t<option value=\"9\">9</option>\r\n\t\t<option
+        value=\"10\">10</option>\r\n\t\t<option value=\"11\">11</option>\r\n\t\t<option
+        value=\"12\">12</option>\r\n\t\t<option value=\"13\">13</option>\r\n\t\t<option
+        value=\"14\">14</option>\r\n\t\t<option value=\"15\">15</option>\r\n\t\t<option
+        value=\"16\">16</option>\r\n\t\t<option value=\"17\">17</option>\r\n\t\t<option
+        value=\"18\">18</option>\r\n\t\t<option value=\"19\">19</option>\r\n\t\t<option
+        value=\"20\">20</option>\r\n\t\t<option value=\"21\">21</option>\r\n\t\t<option
+        value=\"22\">22</option>\r\n\t\t<option value=\"23\">23</option>\r\n\t\t<option
+        value=\"24\">24</option>\r\n\t\t<option selected=\"selected\" value=\"25\">25</option>\r\n\t\t<option
+        value=\"26\">26</option>\r\n\t\t<option value=\"27\">27</option>\r\n\t\t<option
+        value=\"28\">28</option>\r\n\t\t<option value=\"29\">29</option>\r\n\t\t<option
+        value=\"30\">30</option>\r\n\t\t<option value=\"31\">31</option>\r\n\r\n\t</select>\r\n
+        \           <select name=\"ctl00$ucBody$ucContent$ctl00$ddlMonth\" id=\"ctl00_ucBody_ucContent_ctl00_ddlMonth\"
+        class=\"form-control\">\r\n\t\t<option value=\"1\">Jan</option>\r\n\t\t<option
+        value=\"2\">Feb</option>\r\n\t\t<option selected=\"selected\" value=\"3\">Mar</option>\r\n\t\t<option
+        value=\"4\">Apr</option>\r\n\t\t<option value=\"5\">May</option>\r\n\t\t<option
+        value=\"6\">Jun</option>\r\n\t\t<option value=\"7\">Jul</option>\r\n\t\t<option
+        value=\"8\">Aug</option>\r\n\t\t<option value=\"9\">Sep</option>\r\n\t\t<option
+        value=\"10\">Oct</option>\r\n\t\t<option value=\"11\">Nov</option>\r\n\t\t<option
+        value=\"12\">Dec</option>\r\n\r\n\t</select>\r\n            <select name=\"ctl00$ucBody$ucContent$ctl00$ddlYear\"
+        id=\"ctl00_ucBody_ucContent_ctl00_ddlYear\" class=\"form-control\">\r\n\t\t<option
+        selected=\"selected\" value=\"1992\">1992</option>\r\n\t\t<option value=\"1993\">1993</option>\r\n\t\t<option
+        value=\"1994\">1994</option>\r\n\t\t<option value=\"1995\">1995</option>\r\n\t\t<option
+        value=\"1996\">1996</option>\r\n\t\t<option value=\"1997\">1997</option>\r\n\t\t<option
+        value=\"1998\">1998</option>\r\n\t\t<option value=\"1999\">1999</option>\r\n\t\t<option
+        value=\"2000\">2000</option>\r\n\t\t<option value=\"2001\">2001</option>\r\n\t\t<option
+        value=\"2002\">2002</option>\r\n\t\t<option value=\"2003\">2003</option>\r\n\t\t<option
+        value=\"2004\">2004</option>\r\n\t\t<option value=\"2005\">2005</option>\r\n\t\t<option
+        value=\"2006\">2006</option>\r\n\t\t<option value=\"2007\">2007</option>\r\n\t\t<option
+        value=\"2008\">2008</option>\r\n\t\t<option value=\"2009\">2009</option>\r\n\t\t<option
+        value=\"2010\">2010</option>\r\n\t\t<option value=\"2011\">2011</option>\r\n\t\t<option
+        value=\"2012\">2012</option>\r\n\t\t<option value=\"2013\">2013</option>\r\n\t\t<option
+        value=\"2014\">2014</option>\r\n\t\t<option value=\"2015\">2015</option>\r\n\t\t<option
+        value=\"2016\">2016</option>\r\n\t\t<option value=\"2017\">2017</option>\r\n\t\t<option
+        value=\"2018\">2018</option>\r\n\t\t<option value=\"2019\">2019</option>\r\n\t\t<option
+        value=\"2020\">2020</option>\r\n\t\t<option value=\"2021\">2021</option>\r\n\t\t<option
+        value=\"2022\">2022</option>\r\n\t\t<option value=\"2023\">2023</option>\r\n\t\t<option
+        value=\"2024\">2024</option>\r\n\t\t<option value=\"2025\">2025</option>\r\n\t\t<option
+        value=\"2026\">2026</option>\r\n\r\n\t</select>\r\n            <input type=\"submit\"
+        name=\"ctl00$ucBody$ucContent$ctl00$btnShowRates\" value=\"Show Rates\" id=\"ctl00_ucBody_ucContent_ctl00_btnShowRates\"
+        class=\"btn btn-default\" />\r\n        </div>\r\n        <p>\r\n            \r\n
+        \       </p>\r\n        <p>\r\n            \r\n        </p>\r\n        \r\n
+        \               <table class=\"table table-hover table-condensed exrate\">\r\n
+        \                   <tr class=\"grayheader\">\r\n                        <th
+        colspan=\"6\">\r\n                            <span id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl00_lblTitle\"
+        style=\"padding-right: 30px;\">Reference Exchange Rates</span>&nbsp;&nbsp;&nbsp;\r\n
+        \                   <span dir=\"ltr\">\r\n                        <span id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl00_lblDate\">25/03/1992</span></span></th>\r\n
+        \                   </tr>\r\n            \r\n                <tr>\r\n                    <td>\r\n
+        \                       USD\r\n                    </td>\r\n                    <td
+        style=\"white-space: nowrap;\">\r\n                        US Dollar\r\n                    </td>\r\n
+        \                   <td>\r\n                        1,439\r\n                    </td>\r\n
+        \                   <td>\r\n                        <img src=\"/Images/down.gif\"
+        width=\"9\" height=\"9\"\r\n                            alt=\"down\" title=\"\"
+        />\r\n                    </td>\r\n                    <td>\r\n                        <input
+        type=\"image\" name=\"ctl00$ucBody$ucContent$ctl00$rptItemList$ctl01$imgChart\"
+        id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl01_imgChart\" src=\"../Images/icon_chart.gif\"
+        alt=\"Chart\" style=\"height:16px;width:21px;border-width:0px;\" />\r\n                    </td>\r\n
+        \                   <td>\r\n                        <a id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl01_hypRSS\"
+        AlternateText=\"RSS\" href=\"../ExRatesRSS.aspx?ln=en&amp;cid=1\"><img src=\"../Skins/Skin-1395/fa/images/ico_rss.gif\"
+        alt=\"\" style=\"border-width:0px;\" /></a>\r\n                    </td>\r\n
+        \               </tr>\r\n            \r\n                <tr>\r\n                    <td>\r\n
+        \                       GBP\r\n                    </td>\r\n                    <td
+        style=\"white-space: nowrap;\">\r\n                        British Pound\r\n
+        \                   </td>\r\n                    <td>\r\n                        2,475\r\n
+        \                   </td>\r\n                    <td>\r\n                        <img
+        src=\"/Images/down.gif\" width=\"9\" height=\"9\"\r\n                            alt=\"down\"
+        title=\"\" />\r\n                    </td>\r\n                    <td>\r\n
+        \                       <input type=\"image\" name=\"ctl00$ucBody$ucContent$ctl00$rptItemList$ctl02$imgChart\"
+        id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl02_imgChart\" src=\"../Images/icon_chart.gif\"
+        alt=\"Chart\" style=\"height:16px;width:21px;border-width:0px;\" />\r\n                    </td>\r\n
+        \                   <td>\r\n                        <a id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl02_hypRSS\"
+        AlternateText=\"RSS\" href=\"../ExRatesRSS.aspx?ln=en&amp;cid=2\"><img src=\"../Skins/Skin-1395/fa/images/ico_rss.gif\"
+        alt=\"\" style=\"border-width:0px;\" /></a>\r\n                    </td>\r\n
+        \               </tr>\r\n            \r\n                <tr>\r\n                    <td>\r\n
+        \                       BEF\r\n                    </td>\r\n                    <td
+        style=\"white-space: nowrap;\">\r\n                        Belgian Franc\r\n
+        \                   </td>\r\n                    <td>\r\n                        4,204\r\n
+        \                   </td>\r\n                    <td>\r\n                        <img
+        src=\"/Images/down.gif\" width=\"9\" height=\"9\"\r\n                            alt=\"down\"
+        title=\"\" />\r\n                    </td>\r\n                    <td>\r\n
+        \                       <input type=\"image\" name=\"ctl00$ucBody$ucContent$ctl00$rptItemList$ctl03$imgChart\"
+        id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl03_imgChart\" src=\"../Images/icon_chart.gif\"
+        alt=\"Chart\" style=\"height:16px;width:21px;border-width:0px;\" />\r\n                    </td>\r\n
+        \                   <td>\r\n                        <a id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl03_hypRSS\"
+        AlternateText=\"RSS\" href=\"../ExRatesRSS.aspx?ln=en&amp;cid=3\"><img src=\"../Skins/Skin-1395/fa/images/ico_rss.gif\"
+        alt=\"\" style=\"border-width:0px;\" /></a>\r\n                    </td>\r\n
+        \               </tr>\r\n            \r\n                <tr>\r\n                    <td>\r\n
+        \                       CHF\r\n                    </td>\r\n                    <td
+        style=\"white-space: nowrap;\">\r\n                        Swiss Franc\r\n
+        \                   </td>\r\n                    <td>\r\n                        951\r\n
+        \                   </td>\r\n                    <td>\r\n                        <img
+        src=\"/Images/down.gif\" width=\"9\" height=\"9\"\r\n                            alt=\"down\"
+        title=\"\" />\r\n                    </td>\r\n                    <td>\r\n
+        \                       <input type=\"image\" name=\"ctl00$ucBody$ucContent$ctl00$rptItemList$ctl04$imgChart\"
+        id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl04_imgChart\" src=\"../Images/icon_chart.gif\"
+        alt=\"Chart\" style=\"height:16px;width:21px;border-width:0px;\" />\r\n                    </td>\r\n
+        \                   <td>\r\n                        <a id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl04_hypRSS\"
+        AlternateText=\"RSS\" href=\"../ExRatesRSS.aspx?ln=en&amp;cid=4\"><img src=\"../Skins/Skin-1395/fa/images/ico_rss.gif\"
+        alt=\"\" style=\"border-width:0px;\" /></a>\r\n                    </td>\r\n
+        \               </tr>\r\n            \r\n                <tr>\r\n                    <td>\r\n
+        \                       FRF\r\n                    </td>\r\n                    <td
+        style=\"white-space: nowrap;\">\r\n                        French Franc\r\n
+        \                   </td>\r\n                    <td>\r\n                        255\r\n
+        \                   </td>\r\n                    <td>\r\n                        <img
+        src=\"/Images/down.gif\" width=\"9\" height=\"9\"\r\n                            alt=\"down\"
+        title=\"\" />\r\n                    </td>\r\n                    <td>\r\n
+        \                       <input type=\"image\" name=\"ctl00$ucBody$ucContent$ctl00$rptItemList$ctl05$imgChart\"
+        id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl05_imgChart\" src=\"../Images/icon_chart.gif\"
+        alt=\"Chart\" style=\"height:16px;width:21px;border-width:0px;\" />\r\n                    </td>\r\n
+        \                   <td>\r\n                        <a id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl05_hypRSS\"
+        AlternateText=\"RSS\" href=\"../ExRatesRSS.aspx?ln=en&amp;cid=5\"><img src=\"../Skins/Skin-1395/fa/images/ico_rss.gif\"
+        alt=\"\" style=\"border-width:0px;\" /></a>\r\n                    </td>\r\n
+        \               </tr>\r\n            \r\n                <tr>\r\n                    <td>\r\n
+        \                       ITL\r\n                    </td>\r\n                    <td
+        style=\"white-space: nowrap;\">\r\n                        Italian Lira\r\n
+        \                   </td>\r\n                    <td>\r\n                        115\r\n
+        \                   </td>\r\n                    <td>\r\n                        <img
+        src=\"/Images/down.gif\" width=\"9\" height=\"9\"\r\n                            alt=\"down\"
+        title=\"\" />\r\n                    </td>\r\n                    <td>\r\n
+        \                       <input type=\"image\" name=\"ctl00$ucBody$ucContent$ctl00$rptItemList$ctl06$imgChart\"
+        id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl06_imgChart\" src=\"../Images/icon_chart.gif\"
+        alt=\"Chart\" style=\"height:16px;width:21px;border-width:0px;\" />\r\n                    </td>\r\n
+        \                   <td>\r\n                        <a id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl06_hypRSS\"
+        AlternateText=\"RSS\" href=\"../ExRatesRSS.aspx?ln=en&amp;cid=6\"><img src=\"../Skins/Skin-1395/fa/images/ico_rss.gif\"
+        alt=\"\" style=\"border-width:0px;\" /></a>\r\n                    </td>\r\n
+        \               </tr>\r\n            \r\n                <tr>\r\n                    <td>\r\n
+        \                       NLG\r\n                    </td>\r\n                    <td
+        style=\"white-space: nowrap;\">\r\n                        Dutch Guilder\r\n
+        \                   </td>\r\n                    <td>\r\n                        768\r\n
+        \                   </td>\r\n                    <td>\r\n                        <img
+        src=\"/Images/down.gif\" width=\"9\" height=\"9\"\r\n                            alt=\"down\"
+        title=\"\" />\r\n                    </td>\r\n                    <td>\r\n
+        \                       <input type=\"image\" name=\"ctl00$ucBody$ucContent$ctl00$rptItemList$ctl07$imgChart\"
+        id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl07_imgChart\" src=\"../Images/icon_chart.gif\"
+        alt=\"Chart\" style=\"height:16px;width:21px;border-width:0px;\" />\r\n                    </td>\r\n
+        \                   <td>\r\n                        <a id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl07_hypRSS\"
+        AlternateText=\"RSS\" href=\"../ExRatesRSS.aspx?ln=en&amp;cid=7\"><img src=\"../Skins/Skin-1395/fa/images/ico_rss.gif\"
+        alt=\"\" style=\"border-width:0px;\" /></a>\r\n                    </td>\r\n
+        \               </tr>\r\n            \r\n                <tr>\r\n                    <td>\r\n
+        \                       DEM\r\n                    </td>\r\n                    <td
+        style=\"white-space: nowrap;\">\r\n                        German Mark\r\n
+        \                   </td>\r\n                    <td>\r\n                        865\r\n
+        \                   </td>\r\n                    <td>\r\n                        <img
+        src=\"/Images/down.gif\" width=\"9\" height=\"9\"\r\n                            alt=\"down\"
+        title=\"\" />\r\n                    </td>\r\n                    <td>\r\n
+        \                       <input type=\"image\" name=\"ctl00$ucBody$ucContent$ctl00$rptItemList$ctl08$imgChart\"
+        id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl08_imgChart\" src=\"../Images/icon_chart.gif\"
+        alt=\"Chart\" style=\"height:16px;width:21px;border-width:0px;\" />\r\n                    </td>\r\n
+        \                   <td>\r\n                        <a id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl08_hypRSS\"
+        AlternateText=\"RSS\" href=\"../ExRatesRSS.aspx?ln=en&amp;cid=8\"><img src=\"../Skins/Skin-1395/fa/images/ico_rss.gif\"
+        alt=\"\" style=\"border-width:0px;\" /></a>\r\n                    </td>\r\n
+        \               </tr>\r\n            \r\n                <tr>\r\n                    <td>\r\n
+        \                       SEK\r\n                    </td>\r\n                    <td
+        style=\"white-space: nowrap;\">\r\n                        Swedish Krona\r\n
+        \                   </td>\r\n                    <td>\r\n                        238\r\n
+        \                   </td>\r\n                    <td>\r\n                        <img
+        src=\"/Images/down.gif\" width=\"9\" height=\"9\"\r\n                            alt=\"down\"
+        title=\"\" />\r\n                    </td>\r\n                    <td>\r\n
+        \                       <input type=\"image\" name=\"ctl00$ucBody$ucContent$ctl00$rptItemList$ctl09$imgChart\"
+        id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl09_imgChart\" src=\"../Images/icon_chart.gif\"
+        alt=\"Chart\" style=\"height:16px;width:21px;border-width:0px;\" />\r\n                    </td>\r\n
+        \                   <td>\r\n                        <a id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl09_hypRSS\"
+        AlternateText=\"RSS\" href=\"../ExRatesRSS.aspx?ln=en&amp;cid=9\"><img src=\"../Skins/Skin-1395/fa/images/ico_rss.gif\"
+        alt=\"\" style=\"border-width:0px;\" /></a>\r\n                    </td>\r\n
+        \               </tr>\r\n            \r\n                <tr>\r\n                    <td>\r\n
+        \                       NOK\r\n                    </td>\r\n                    <td
+        style=\"white-space: nowrap;\">\r\n                        Norwegian Kroner\r\n
+        \                   </td>\r\n                    <td>\r\n                        220\r\n
+        \                   </td>\r\n                    <td>\r\n                        <img
+        src=\"/Images/down.gif\" width=\"9\" height=\"9\"\r\n                            alt=\"down\"
+        title=\"\" />\r\n                    </td>\r\n                    <td>\r\n
+        \                       <input type=\"image\" name=\"ctl00$ucBody$ucContent$ctl00$rptItemList$ctl10$imgChart\"
+        id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl10_imgChart\" src=\"../Images/icon_chart.gif\"
+        alt=\"Chart\" style=\"height:16px;width:21px;border-width:0px;\" />\r\n                    </td>\r\n
+        \                   <td>\r\n                        <a id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl10_hypRSS\"
+        AlternateText=\"RSS\" href=\"../ExRatesRSS.aspx?ln=en&amp;cid=10\"><img src=\"../Skins/Skin-1395/fa/images/ico_rss.gif\"
+        alt=\"\" style=\"border-width:0px;\" /></a>\r\n                    </td>\r\n
+        \               </tr>\r\n            \r\n                <tr>\r\n                    <td>\r\n
+        \                       DKK\r\n                    </td>\r\n                    <td
+        style=\"white-space: nowrap;\">\r\n                        Danish Krone\r\n
+        \                   </td>\r\n                    <td>\r\n                        223\r\n
+        \                   </td>\r\n                    <td>\r\n                        <img
+        src=\"/Images/down.gif\" width=\"9\" height=\"9\"\r\n                            alt=\"down\"
+        title=\"\" />\r\n                    </td>\r\n                    <td>\r\n
+        \                       <input type=\"image\" name=\"ctl00$ucBody$ucContent$ctl00$rptItemList$ctl11$imgChart\"
+        id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl11_imgChart\" src=\"../Images/icon_chart.gif\"
+        alt=\"Chart\" style=\"height:16px;width:21px;border-width:0px;\" />\r\n                    </td>\r\n
+        \                   <td>\r\n                        <a id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl11_hypRSS\"
+        AlternateText=\"RSS\" href=\"../ExRatesRSS.aspx?ln=en&amp;cid=11\"><img src=\"../Skins/Skin-1395/fa/images/ico_rss.gif\"
+        alt=\"\" style=\"border-width:0px;\" /></a>\r\n                    </td>\r\n
+        \               </tr>\r\n            \r\n                <tr>\r\n                    <td>\r\n
+        \                       ATS\r\n                    </td>\r\n                    <td
+        style=\"white-space: nowrap;\">\r\n                        Austrian Schilling\r\n
+        \                   </td>\r\n                    <td>\r\n                        123\r\n
+        \                   </td>\r\n                    <td>\r\n                        <img
+        src=\"/Images/down.gif\" width=\"9\" height=\"9\"\r\n                            alt=\"down\"
+        title=\"\" />\r\n                    </td>\r\n                    <td>\r\n
+        \                       <input type=\"image\" name=\"ctl00$ucBody$ucContent$ctl00$rptItemList$ctl12$imgChart\"
+        id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl12_imgChart\" src=\"../Images/icon_chart.gif\"
+        alt=\"Chart\" style=\"height:16px;width:21px;border-width:0px;\" />\r\n                    </td>\r\n
+        \                   <td>\r\n                        <a id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl12_hypRSS\"
+        AlternateText=\"RSS\" href=\"../ExRatesRSS.aspx?ln=en&amp;cid=12\"><img src=\"../Skins/Skin-1395/fa/images/ico_rss.gif\"
+        alt=\"\" style=\"border-width:0px;\" /></a>\r\n                    </td>\r\n
+        \               </tr>\r\n            \r\n                <tr>\r\n                    <td>\r\n
+        \                       INR\r\n                    </td>\r\n                    <td
+        style=\"white-space: nowrap;\">\r\n                        Indian Rupee\r\n
+        \                   </td>\r\n                    <td>\r\n                        84\r\n
+        \                   </td>\r\n                    <td>\r\n                        <img
+        src=\"/Images/down.gif\" width=\"9\" height=\"9\"\r\n                            alt=\"down\"
+        title=\"\" />\r\n                    </td>\r\n                    <td>\r\n
+        \                       <input type=\"image\" name=\"ctl00$ucBody$ucContent$ctl00$rptItemList$ctl13$imgChart\"
+        id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl13_imgChart\" src=\"../Images/icon_chart.gif\"
+        alt=\"Chart\" style=\"height:16px;width:21px;border-width:0px;\" />\r\n                    </td>\r\n
+        \                   <td>\r\n                        <a id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl13_hypRSS\"
+        AlternateText=\"RSS\" href=\"../ExRatesRSS.aspx?ln=en&amp;cid=13\"><img src=\"../Skins/Skin-1395/fa/images/ico_rss.gif\"
+        alt=\"\" style=\"border-width:0px;\" /></a>\r\n                    </td>\r\n
+        \               </tr>\r\n            \r\n                <tr>\r\n                    <td>\r\n
+        \                       AED\r\n                    </td>\r\n                    <td
+        style=\"white-space: nowrap;\">\r\n                        Utd. Arab Emir.
+        Dirham\r\n                    </td>\r\n                    <td>\r\n                        393\r\n
+        \                   </td>\r\n                    <td>\r\n                        <img
+        src=\"/Images/down.gif\" width=\"9\" height=\"9\"\r\n                            alt=\"down\"
+        title=\"\" />\r\n                    </td>\r\n                    <td>\r\n
+        \                       <input type=\"image\" name=\"ctl00$ucBody$ucContent$ctl00$rptItemList$ctl14$imgChart\"
+        id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl14_imgChart\" src=\"../Images/icon_chart.gif\"
+        alt=\"Chart\" style=\"height:16px;width:21px;border-width:0px;\" />\r\n                    </td>\r\n
+        \                   <td>\r\n                        <a id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl14_hypRSS\"
+        AlternateText=\"RSS\" href=\"../ExRatesRSS.aspx?ln=en&amp;cid=14\"><img src=\"../Skins/Skin-1395/fa/images/ico_rss.gif\"
+        alt=\"\" style=\"border-width:0px;\" /></a>\r\n                    </td>\r\n
+        \               </tr>\r\n            \r\n                <tr>\r\n                    <td>\r\n
+        \                       PKR\r\n                    </td>\r\n                    <td
+        style=\"white-space: nowrap;\">\r\n                        Pakistan  Rupees\r\n
+        \                   </td>\r\n                    <td>\r\n                        26\r\n
+        \                   </td>\r\n                    <td>\r\n                        <img
+        src=\"/Images/down.gif\" width=\"9\" height=\"9\"\r\n                            alt=\"down\"
+        title=\"\" />\r\n                    </td>\r\n                    <td>\r\n
+        \                       <input type=\"image\" name=\"ctl00$ucBody$ucContent$ctl00$rptItemList$ctl15$imgChart\"
+        id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl15_imgChart\" src=\"../Images/icon_chart.gif\"
+        alt=\"Chart\" style=\"height:16px;width:21px;border-width:0px;\" />\r\n                    </td>\r\n
+        \                   <td>\r\n                        <a id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl15_hypRSS\"
+        AlternateText=\"RSS\" href=\"../ExRatesRSS.aspx?ln=en&amp;cid=22\"><img src=\"../Skins/Skin-1395/fa/images/ico_rss.gif\"
+        alt=\"\" style=\"border-width:0px;\" /></a>\r\n                    </td>\r\n
+        \               </tr>\r\n            \r\n                <tr>\r\n                    <td>\r\n
+        \                       JPY100\r\n                    </td>\r\n                    <td
+        style=\"white-space: nowrap;\">\r\n                        Japanese 100 Yens\r\n
+        \                   </td>\r\n                    <td>\r\n                        1,078\r\n
+        \                   </td>\r\n                    <td>\r\n                        <img
+        src=\"/Images/down.gif\" width=\"9\" height=\"9\"\r\n                            alt=\"down\"
+        title=\"\" />\r\n                    </td>\r\n                    <td>\r\n
+        \                       <input type=\"image\" name=\"ctl00$ucBody$ucContent$ctl00$rptItemList$ctl16$imgChart\"
+        id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl16_imgChart\" src=\"../Images/icon_chart.gif\"
+        alt=\"Chart\" style=\"height:16px;width:21px;border-width:0px;\" />\r\n                    </td>\r\n
+        \                   <td>\r\n                        <a id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl16_hypRSS\"
+        AlternateText=\"RSS\" href=\"../ExRatesRSS.aspx?ln=en&amp;cid=23\"><img src=\"../Skins/Skin-1395/fa/images/ico_rss.gif\"
+        alt=\"\" style=\"border-width:0px;\" /></a>\r\n                    </td>\r\n
+        \               </tr>\r\n            \r\n                <tr>\r\n                    <td>\r\n
+        \                       CAD\r\n                    </td>\r\n                    <td
+        style=\"white-space: nowrap;\">\r\n                        Canadian Dollar\r\n
+        \                   </td>\r\n                    <td>\r\n                        1,209\r\n
+        \                   </td>\r\n                    <td>\r\n                        <img
+        src=\"/Images/down.gif\" width=\"9\" height=\"9\"\r\n                            alt=\"down\"
+        title=\"\" />\r\n                    </td>\r\n                    <td>\r\n
+        \                       <input type=\"image\" name=\"ctl00$ucBody$ucContent$ctl00$rptItemList$ctl17$imgChart\"
+        id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl17_imgChart\" src=\"../Images/icon_chart.gif\"
+        alt=\"Chart\" style=\"height:16px;width:21px;border-width:0px;\" />\r\n                    </td>\r\n
+        \                   <td>\r\n                        <a id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl17_hypRSS\"
+        AlternateText=\"RSS\" href=\"../ExRatesRSS.aspx?ln=en&amp;cid=31\"><img src=\"../Skins/Skin-1395/fa/images/ico_rss.gif\"
+        alt=\"\" style=\"border-width:0px;\" /></a>\r\n                    </td>\r\n
+        \               </tr>\r\n            \r\n                <tr>\r\n                    <td>\r\n
+        \                       AUD\r\n                    </td>\r\n                    <td
+        style=\"white-space: nowrap;\">\r\n                        Australian Dollar\r\n
+        \                   </td>\r\n                    <td>\r\n                        1,097\r\n
+        \                   </td>\r\n                    <td>\r\n                        <img
+        src=\"/Images/down.gif\" width=\"9\" height=\"9\"\r\n                            alt=\"down\"
+        title=\"\" />\r\n                    </td>\r\n                    <td>\r\n
+        \                       <input type=\"image\" name=\"ctl00$ucBody$ucContent$ctl00$rptItemList$ctl18$imgChart\"
+        id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl18_imgChart\" src=\"../Images/icon_chart.gif\"
+        alt=\"Chart\" style=\"height:16px;width:21px;border-width:0px;\" />\r\n                    </td>\r\n
+        \                   <td>\r\n                        <a id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl18_hypRSS\"
+        AlternateText=\"RSS\" href=\"../ExRatesRSS.aspx?ln=en&amp;cid=56\"><img src=\"../Skins/Skin-1395/fa/images/ico_rss.gif\"
+        alt=\"\" style=\"border-width:0px;\" /></a>\r\n                    </td>\r\n
+        \               </tr>\r\n            \r\n                <tr>\r\n                    <td>\r\n
+        \                       ESP\r\n                    </td>\r\n                    <td
+        style=\"white-space: nowrap;\">\r\n                        Spanish Peseta\r\n
+        \                   </td>\r\n                    <td>\r\n                        1,370\r\n
+        \                   </td>\r\n                    <td>\r\n                        <img
+        src=\"/Images/down.gif\" width=\"9\" height=\"9\"\r\n                            alt=\"down\"
+        title=\"\" />\r\n                    </td>\r\n                    <td>\r\n
+        \                       <input type=\"image\" name=\"ctl00$ucBody$ucContent$ctl00$rptItemList$ctl19$imgChart\"
+        id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl19_imgChart\" src=\"../Images/icon_chart.gif\"
+        alt=\"Chart\" style=\"height:16px;width:21px;border-width:0px;\" />\r\n                    </td>\r\n
+        \                   <td>\r\n                        <a id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl19_hypRSS\"
+        AlternateText=\"RSS\" href=\"../ExRatesRSS.aspx?ln=en&amp;cid=57\"><img src=\"../Skins/Skin-1395/fa/images/ico_rss.gif\"
+        alt=\"\" style=\"border-width:0px;\" /></a>\r\n                    </td>\r\n
+        \               </tr>\r\n            \r\n                <tr>\r\n                    <td>\r\n
+        \                       SAR\r\n                    </td>\r\n                    <td
+        style=\"white-space: nowrap;\">\r\n                        Saudi Riyal\r\n
+        \                   </td>\r\n                    <td>\r\n                        241\r\n
+        \                   </td>\r\n                    <td>\r\n                        <img
+        src=\"/Images/down.gif\" width=\"9\" height=\"9\"\r\n                            alt=\"down\"
+        title=\"\" />\r\n                    </td>\r\n                    <td>\r\n
+        \                       <input type=\"image\" name=\"ctl00$ucBody$ucContent$ctl00$rptItemList$ctl20$imgChart\"
+        id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl20_imgChart\" src=\"../Images/icon_chart.gif\"
+        alt=\"Chart\" style=\"height:16px;width:21px;border-width:0px;\" />\r\n                    </td>\r\n
+        \                   <td>\r\n                        <a id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl20_hypRSS\"
+        AlternateText=\"RSS\" href=\"../ExRatesRSS.aspx?ln=en&amp;cid=59\"><img src=\"../Skins/Skin-1395/fa/images/ico_rss.gif\"
+        alt=\"\" style=\"border-width:0px;\" /></a>\r\n                    </td>\r\n
+        \               </tr>\r\n            \r\n                <tr>\r\n                    <td>\r\n
+        \                       BDT100\r\n                    </td>\r\n                    <td
+        style=\"white-space: nowrap;\">\r\n                        Bangladeshi 100
+        Taka\r\n                    </td>\r\n                    <td>\r\n                        31\r\n
+        \                   </td>\r\n                    <td>\r\n                        <img
+        src=\"/Images/down.gif\" width=\"9\" height=\"9\"\r\n                            alt=\"down\"
+        title=\"\" />\r\n                    </td>\r\n                    <td>\r\n
+        \                       <input type=\"image\" name=\"ctl00$ucBody$ucContent$ctl00$rptItemList$ctl21$imgChart\"
+        id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl21_imgChart\" src=\"../Images/icon_chart.gif\"
+        alt=\"Chart\" style=\"height:16px;width:21px;border-width:0px;\" />\r\n                    </td>\r\n
+        \                   <td>\r\n                        <a id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl21_hypRSS\"
+        AlternateText=\"RSS\" href=\"../ExRatesRSS.aspx?ln=en&amp;cid=64\"><img src=\"../Skins/Skin-1395/fa/images/ico_rss.gif\"
+        alt=\"\" style=\"border-width:0px;\" /></a>\r\n                    </td>\r\n
+        \               </tr>\r\n            \r\n                <tr>\r\n                    <td>\r\n
+        \                       LKR\r\n                    </td>\r\n                    <td
+        style=\"white-space: nowrap;\">\r\n                        Sri Lanka  Rupees\r\n
+        \                   </td>\r\n                    <td>\r\n                        33\r\n
+        \                   </td>\r\n                    <td>\r\n                        <img
+        src=\"/Images/down.gif\" width=\"9\" height=\"9\"\r\n                            alt=\"down\"
+        title=\"\" />\r\n                    </td>\r\n                    <td>\r\n
+        \                       <input type=\"image\" name=\"ctl00$ucBody$ucContent$ctl00$rptItemList$ctl22$imgChart\"
+        id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl22_imgChart\" src=\"../Images/icon_chart.gif\"
+        alt=\"Chart\" style=\"height:16px;width:21px;border-width:0px;\" />\r\n                    </td>\r\n
+        \                   <td>\r\n                        <a id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl22_hypRSS\"
+        AlternateText=\"RSS\" href=\"../ExRatesRSS.aspx?ln=en&amp;cid=65\"><img src=\"../Skins/Skin-1395/fa/images/ico_rss.gif\"
+        alt=\"\" style=\"border-width:0px;\" /></a>\r\n                    </td>\r\n
+        \               </tr>\r\n            \r\n                <tr>\r\n                    <td>\r\n
+        \                       MMK\r\n                    </td>\r\n                    <td
+        style=\"white-space: nowrap;\">\r\n                        Myanmar Kyat\r\n
+        \                   </td>\r\n                    <td>\r\n                        231\r\n
+        \                   </td>\r\n                    <td>\r\n                        <img
+        src=\"/Images/down.gif\" width=\"9\" height=\"9\"\r\n                            alt=\"down\"
+        title=\"\" />\r\n                    </td>\r\n                    <td>\r\n
+        \                       <input type=\"image\" name=\"ctl00$ucBody$ucContent$ctl00$rptItemList$ctl23$imgChart\"
+        id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl23_imgChart\" src=\"../Images/icon_chart.gif\"
+        alt=\"Chart\" style=\"height:16px;width:21px;border-width:0px;\" />\r\n                    </td>\r\n
+        \                   <td>\r\n                        <a id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl23_hypRSS\"
+        AlternateText=\"RSS\" href=\"../ExRatesRSS.aspx?ln=en&amp;cid=66\"><img src=\"../Skins/Skin-1395/fa/images/ico_rss.gif\"
+        alt=\"\" style=\"border-width:0px;\" /></a>\r\n                    </td>\r\n
+        \               </tr>\r\n            \r\n                <tr>\r\n                    <td>\r\n
+        \                       NPR\r\n                    </td>\r\n                    <td
+        style=\"white-space: nowrap;\">\r\n                        Nepalese  Rupees\r\n
+        \                   </td>\r\n                    <td>\r\n                        34\r\n
+        \                   </td>\r\n                    <td>\r\n                        <img
+        src=\"/Images/down.gif\" width=\"9\" height=\"9\"\r\n                            alt=\"down\"
+        title=\"\" />\r\n                    </td>\r\n                    <td>\r\n
+        \                       <input type=\"image\" name=\"ctl00$ucBody$ucContent$ctl00$rptItemList$ctl24$imgChart\"
+        id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl24_imgChart\" src=\"../Images/icon_chart.gif\"
+        alt=\"Chart\" style=\"height:16px;width:21px;border-width:0px;\" />\r\n                    </td>\r\n
+        \                   <td>\r\n                        <a id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl24_hypRSS\"
+        AlternateText=\"RSS\" href=\"../ExRatesRSS.aspx?ln=en&amp;cid=67\"><img src=\"../Skins/Skin-1395/fa/images/ico_rss.gif\"
+        alt=\"\" style=\"border-width:0px;\" /></a>\r\n                    </td>\r\n
+        \               </tr>\r\n            \r\n                <tr>\r\n                    <td>\r\n
+        \                       TRL\r\n                    </td>\r\n                    <td
+        style=\"white-space: nowrap;\">\r\n                        Turkish Lira\r\n
+        \                   </td>\r\n                    <td>\r\n                        13\r\n
+        \                   </td>\r\n                    <td>\r\n                        <img
+        src=\"/Images/down.gif\" width=\"9\" height=\"9\"\r\n                            alt=\"down\"
+        title=\"\" />\r\n                    </td>\r\n                    <td>\r\n
+        \                       <input type=\"image\" name=\"ctl00$ucBody$ucContent$ctl00$rptItemList$ctl25$imgChart\"
+        id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl25_imgChart\" src=\"../Images/icon_chart.gif\"
+        alt=\"Chart\" style=\"height:16px;width:21px;border-width:0px;\" />\r\n                    </td>\r\n
+        \                   <td>\r\n                        <a id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl25_hypRSS\"
+        AlternateText=\"RSS\" href=\"../ExRatesRSS.aspx?ln=en&amp;cid=72\"><img src=\"../Skins/Skin-1395/fa/images/ico_rss.gif\"
+        alt=\"\" style=\"border-width:0px;\" /></a>\r\n                    </td>\r\n
+        \               </tr>\r\n            \r\n                <tr>\r\n                    <td>\r\n
+        \                       ECU\r\n                    </td>\r\n                    <td
+        style=\"white-space: nowrap;\">\r\n                        ECU\r\n                    </td>\r\n
+        \                   <td>\r\n                        1,536\r\n                    </td>\r\n
+        \                   <td>\r\n                        <img src=\"/Images/down.gif\"
+        width=\"9\" height=\"9\"\r\n                            alt=\"down\" title=\"\"
+        />\r\n                    </td>\r\n                    <td>\r\n                        <input
+        type=\"image\" name=\"ctl00$ucBody$ucContent$ctl00$rptItemList$ctl26$imgChart\"
+        id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl26_imgChart\" src=\"../Images/icon_chart.gif\"
+        alt=\"Chart\" style=\"height:16px;width:21px;border-width:0px;\" />\r\n                    </td>\r\n
+        \                   <td>\r\n                        <a id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl26_hypRSS\"
+        AlternateText=\"RSS\" href=\"../ExRatesRSS.aspx?ln=en&amp;cid=82\"><img src=\"../Skins/Skin-1395/fa/images/ico_rss.gif\"
+        alt=\"\" style=\"border-width:0px;\" /></a>\r\n                    </td>\r\n
+        \               </tr>\r\n            \r\n                </TABLE>\r\n\t\t<p>\r\n
+        \           <a id=\"ctl00_ucBody_ucContent_ctl00_rptItemList_ctl27_hypExRateRss\"
+        title=\"Exchange Rates RSS\" href=\"../ExRatesRss.aspx?ln=en\"><img title=\"Exchange
+        Rates RSS\" src=\"../Skins/Skin-1395/fa/images/rss.gif\" alt=\"RSS\" style=\"border-width:0px;\"
+        /></a>\r\n                </p>\r\n                <p>A multiple-tier exchange
+        rate regime was in place prior to 21 March 2002.</p>\r\n                <p>No
+        rates are quoted on Iranian holidays for which the previous day's rates will
+        apply.</p>\r\n                <p>The Weighted average rate (WT) is calculated
+        based on the volume of foreign exchange transactions carried out in the past
+        month with the rates announced in the ETS in the field of the telegraphic
+        transfer (TT), the Cash and the TT exchange for essential commodities and
+        has no operational aspect. The Weighted Average rates are published for information
+        purposes only. Therefore, the announced rate is only an indicative rate and
+        is not binding on any person or institution</p>\r\n\r\n            \r\n    \r\n</div>\r\n
+        \   \r\n</div>\r\n\r\n</div>\r\n\r\n</div>\r\n\r\n        <div id=\"ctl00_ucBody_divNumberOfVisit\"
+        class=\"NumberOfVisitRow\">\r\n            <span>Visits:</span>&nbsp;&nbsp;\r\n
+        \           <span id=\"ctl00_ucBody_lblNumberOfVisit\" class=\"badge\">10,270,439</span>\r\n
+        \       </div>\r\n        \r\n\r\n    </div>\r\n</div>\r\n\r\n<div class=\"container-fluid\">\r\n
+        \   <div class=\"container\">\r\n    </div>\r\n</div>\r\n\r\n        </div>\r\n
+        \       <div id=\"footer\">\r\n            \r\n<!-- START OF FOOTER-->\r\n<footer>\r\n
+        \   <div class=\"container-fluid\">\r\n        <div class=\"container\">\r\n\r\n
+        \       </div>\r\n    </div>\r\n    <div class=\"footer-cbi-ir\">\r\n        <div
+        class=\"container\">\r\n            <div class=\"col-lg-3 col-md-6\">\r\n
+        \               <ul class=\"links\">\r\n                    <li><a href=\"/category/pressreleases_en.aspx\">News
+        Archive</a></li>\r\n                    \r\n                    <li><a href=\"/datedlist/Events_en.aspx\">Events</a></li>\r\n
+        \                   <li><a href=\"/SimpleList/1419.aspx\">Price Indices</a></li>\r\n
+        \                   <li><a href=\"/SimpleList/2072.aspx\">National Accounts
+        of Iran</a></li>\r\n                </ul>\r\n            </div>\r\n            <div
+        class=\"col-lg-3 col-md-6\">\r\n                <ul class=\"links\">\r\n                    <li><a
+        href=\"/Category/1462.aspx\">Banks and Credit Institutions</a></li>\r\n                    <li><a
+        href=\"/SimpleList/2653.aspx\">Banknotes Security Features</a></li>\r\n                    <li><a
+        href=\"/sitemap/sitemap_en.aspx\">Site Map</a></li>\r\n                    <li><a
+        href=\"/page/links_en.aspx\">Links</a></li>\r\n                </ul>\r\n            </div>\r\n
+        \           <div class=\"col-lg-3 col-md-6\">\r\n                <ul class=\"links\">\r\n
+        \                   <li><a href=\"/page/Contact_en.aspx\">Contact</a></li>\r\n
+        \                   <li><a href=\"/page/legal_en.aspx\">Legal</a></li>\r\n
+        \                   <li><a href=\"/page/webmaster_en.aspx\">Webmaster</a></li>\r\n
+        \               </ul>\r\n            </div>\r\n            <div class=\"col-lg-3
+        col-md-6\">\r\n                <div class=\"contact-us-box\">\r\n                    <div
+        class=\"wp-title-bar\">\r\n                        <div class=\"icon pull-left\"><i
+        class=\"icon-mail-1\"></i></div>\r\n                        <h1 class=\"title
+        pull-left\">Contact us</h1>\r\n                    </div>\r\n                    <div
+        class=\"contact-cbi-ir\">\r\n                        <h4>CENTRAL BANK OF THE</h4>\r\n
+        \                       <h6>ISLAMIC REPUBLIC OF IRAN</h6>\r\n                        <a
+        style=\"display:none\" class=\"go-top\" href=\"#top\"><i class=\"icon-up-open-big\"></i></a>\r\n
+        \                       <p><i class=\"icon-address\"></i>NO.198,Mirdamad Blvd.
+        Tehran, Iran</p>\r\n                        <p><i class=\"icon-mail\"></i>G.SecDept
+        [@] cbi.ir</p>\r\n                        <p><i class=\"icon-mail-1\"></i>
+        15875/7177</p>\r\n                        <p><i class=\"icon-phone\"></i>+98
+        21 299 5000 0</p>\r\n                    </div>\r\n                </div>\r\n
+        \           </div>\r\n        </div>\r\n    </div>\r\n    <div class=\"footer-copy-right-cbi-ir\">\r\n
+        \       Copyright © 2026 Central Bank of the Islamic Republic of Iran\r\n
+        \   </div>\r\n</footer>\r\n<!-- END OF FOOTER-->\r\n\r\n        </div>\r\n
+        \   </form>\r\n    \r\n\r\n\r\n<button id =\"wheelchair-btn\" onclick=\"toggleToolbar()\"
+        style=\"position:fixed; left:20px; bottom:20px;\">\r\n    <i class =\"fa fa-wheelchair\"></i>\r\n</button>\r\n
+        \       \r\n\r\n\r\n    \r\n\r\n\r\n\r\n\r\n<!-- Accessibility Toolbar -->\r\n<div
+        id=\"accessibility-toolbar\" dir=\"ltr\" \r\n     style=\"position:fixed;
+        left:20px; bottom:90px; background:#f9f9f9; padding:15px;\r\n            border-radius:12px;
+        box-shadow:0 0 10px rgba(0,0,0,0.3); display:none; width:180px; z-index:9999;\">\r\n
+        \ <button onclick=\"increaseFont()\">Increase Font</button>\r\n  <button onclick=\"decreaseFont()\">Decrease
+        Font</button>\r\n  <button onclick=\"toggleContrast()\">Toggle Contrast</button>\r\n
+        \ <button type=\"button\" onclick=\"changeFont()\"> Change Font</button>\r\n
+        \ <button type=\"button\" onclick=\"changeFontColor()\"> Change Font Color</button>\r\n
+        \ <button type=\"button\" onclick=\"toggleReaderMode()\"> Reader Mode</button>\r\n
+        \ <button onclick=\"resetAccessibility()\">Reset Accessibility</button>\r\n\r\n</div>\r\n\r\n
+        <script src=\"/Skins/Skin-1395/js/accessibility.js\" type=\"text/javascript\"></script>\r\n\r\n\r\n<script
+        src=\"/Skins/Skin-1395/js/network- widget-en.js\" type=\"text/javascript\"></script>\r\n```\r\n\r\n\r\n</body>\r\n</html>\r\n<script
+        id=\"f5_cspm\">(function(){var f5_cspm={f5_p:'FMKHBLEFCOIPFGNCAAMDNMEGPKHAPFKEFIGMJPHGLIDBHEFFPPONHHFPHOJLBBJMNKMBKEKBAAILPOPOFFPAAGDFAACLFMMNGIPGLMENFJBDOOCPLHFKKJNCICIPKOJK',setCharAt:function(str,index,chr){if(index>str.length-1)return
+        str;return str.substr(0,index)+chr+str.substr(index+1);},get_byte:function(str,i){var
+        s=(i/16)|0;i=(i&15);s=s*32;return((str.charCodeAt(i+16+s)-65)<<4)|(str.charCodeAt(i+s)-65);},set_byte:function(str,i,b){var
+        s=(i/16)|0;i=(i&15);s=s*32;str=f5_cspm.setCharAt(str,(i+16+s),String.fromCharCode((b>>4)+65));str=f5_cspm.setCharAt(str,(i+s),String.fromCharCode((b&15)+65));return
+        str;},set_latency:function(str,latency){latency=latency&0xffff;str=f5_cspm.set_byte(str,40,(latency>>8));str=f5_cspm.set_byte(str,41,(latency&0xff));str=f5_cspm.set_byte(str,35,2);return
+        str;},wait_perf_data:function(){try{var wp=window.performance.timing;if(wp.loadEventEnd>0){var
+        res=wp.loadEventEnd-wp.navigationStart;if(res<60001){var cookie_val=f5_cspm.set_latency(f5_cspm.f5_p,res);window.document.cookie='bci1301127669aaaaaaaaaaaaaaaa_cspm_NGX='+encodeURIComponent(cookie_val)+';path=/;'+'2';}\nreturn;}}\ncatch(err){return;}\nsetTimeout(f5_cspm.wait_perf_data,100);return;},go:function(){var
+        chunk=window.document.cookie.split(/\\s*;\\s*/);for(var i=0;i<chunk.length;++i){var
+        pair=chunk[i].split(/\\s*=\\s*/);if(pair[0]=='f5_cspm'&&pair[1]=='1234')\n{var
+        d=new Date();d.setTime(d.getTime()-1000);window.document.cookie='f5_cspm=;expires='+d.toUTCString()+';path=/;'+'2;';setTimeout(f5_cspm.wait_perf_data,100);}}}}\nf5_cspm.go();}());</script>"
+  recorded_at: Sun, 13 Dec 2026 02:33:05 GMT
+recorded_with: VCR 6.4.0
