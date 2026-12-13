@@ -1,0 +1,1524 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: https://centralbank.ae/umbraco/Surface/Exchange/GetExchangeRateAllCurrencyDate?dateTime=2026-12-04
+    body:
+      encoding: ASCII-8BIT
+      string: ''
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Host:
+      - centralbank.ae
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Sun, 13 Dec 2026 01:41:14 GMT
+      Content-Type:
+      - text/html; charset=utf-8
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      X-Content-Type-Options:
+      - nosniff
+      X-Xss-Protection:
+      - 1; mode=block
+      Referrer-Policy:
+      - strict-origin-when-cross-origin
+      Permissions-Policy:
+      - camera=(), microphone=(), geolocation=(self), payment=()
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains; preload
+      X-Frame-Options:
+      - DENY
+      Set-Cookie:
+      - TS01b7fd47=01e1fefc294b02dbaded5262cfd90da2caed2bfd13a5454959c352c1993e849f4474b841028de5920f7cc0916aaca57c3f8ab454210615792d808762e33daf708587a3ebf8c49c51037686b1858ccf753804018f47;
+        Path=/; Domain=.centralbank.ae
+      - TS01b7fd47=01e1fefc294b02dbaded5262cfd90da2caed2bfd13a5454959c352c1993e849f4474b841028de5920f7cc0916aaca57c3f8ab454210615792d808762e33daf708587a3ebf8c49c51037686b1858ccf753804018f47;
+        Path=/; Domain=.centralbank.ae
+      - __cf_bm=a7cavoIvtVVY.eLjYD09nps00Cu6yW9rLs2whcYvM34-1797126074.6339588-1.0.1.1-y33Sozuxm21Jf2AtrnLXmxCdbqQGdjCyALFhDLyDRweP.4Ur0GDCqVi6T_UTCUeFUvxPG0sfqgxURk1UFK5BQ2HLQjtkA32tD0PgaxHsmFG_V8QWugxTY5VinqUTn1Mt;
+        HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=centralbank.ae;
+        Expires=Sun, 13 Dec 2026 02:11:14 GMT
+      - __cf_bm=a7cavoIvtVVY.eLjYD09nps00Cu6yW9rLs2whcYvM34-1797126074.6339588-1.0.1.1-y33Sozuxm21Jf2AtrnLXmxCdbqQGdjCyALFhDLyDRweP.4Ur0GDCqVi6T_UTCUeFUvxPG0sfqgxURk1UFK5BQ2HLQjtkA32tD0PgaxHsmFG_V8QWugxTY5VinqUTn1Mt;
+        HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=centralbank.ae;
+        Expires=Sun, 13 Dec 2026 02:11:14 GMT
+      - f5_cspm=1234;;
+      - f5_cspm=1234;;
+      - f5avraaaaaaaaaaaaaaaa_session_=BEENNHNNOACKDCDDJOHKJJEECHKGJPCNHNFPPEOKPNPGKFHNNIBMFECLDJGKIHNFBPODBDMDPHAANLODCBMAJGANGPKKLHEKGLBDLNLPACICNDOACIAEJHBMDNDMOEFJ;
+        HttpOnly; secure;
+      - f5avraaaaaaaaaaaaaaaa_session_=BEENNHNNOACKDCDDJOHKJJEECHKGJPCNHNFPPEOKPNPGKFHNNIBMFECLDJGKIHNFBPODBDMDPHAANLODCBMAJGANGPKKLHEKGLBDLNLPACICNDOACIAEJHBMDNDMOEFJ;
+        HttpOnly; secure;
+      Cf-Cache-Status:
+      - DYNAMIC
+      Server:
+      - cloudflare
+      Cf-Ray:
+      - a69143ee7c518754-FRA
+    body:
+      encoding: UTF-8
+      string: |2
+
+        <section class="border-bottom" id="section2">
+            <div class="container" id="section2Div">
+                <div class="row mb-4">
+                    <div class="col-lg-7">
+                        <p class="h1 font-b text-navy-custom">
+                            Exchange rates against UAE Dirham for VAT related obligations
+                        </p>
+                        <div class="input-group col-lg-6 mb-4 bg-input text-navy-custom d-flex light-bg">
+                            <input type="text" id="datepicker" name="datepicker" value="" class="form-control no-bg font-r fs-6 p-0 h-100 rounded-0 px-3 date" data-date-format="yyyy-mm-dd" aria-describedby="basic-addon2" required="">
+                            <span class="input-group-text no-bg border-0" id="basic-addon2"><i class="text-navy-custom far fa-calendar" aria-hidden="true"></i></span>
+                            <label for="news-date-from" class="form-label position-absolute px-3 font-r fs-6">Select a date</label>
+                        </div>
+                        <p id="dateRangeWarning" class="font-r text-navy-custom text-danger mb-4 fs-6" hidden>
+                            Data for this date not available
+                        </p>
+                        <p class="font-r text-navy-custom fs-6">
+                            Last updated:
+
+        Friday 04 December 2026 06:05:15 PM                </p>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-4"></div>
+                    <div class="col-md-4"> <div  style="text-align:center;display:block;margin-top:0px;" class="row">
+            <div style="display:none" class="cst-loader sp d-none align-middle sp-loading me-2"></div>
+        </div></div>
+                    <div class="col-md-4"></div>
+                </div>
+                <div class="row">
+                    <div class="col-12">
+                        <div class="mobile-overflow">
+                            <table class="table table-striped mb-4">
+                                <thead>
+                                    <tr>
+                                        <th scope="col" class="font-m fs-small text-navy-custom"></th>
+                                        <th scope="col" class="font-m fs-small text-navy-custom">
+                                            Currency
+                                        </th>
+                                        <th scope="col" class="font-m fs-small text-navy-custom">
+                                            Rates
+                                        </th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">US Dollar</td>
+                                            <td class="font-r fs-small text-navy-custom value">3.6725</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Argentine Peso</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.002268</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Australian Dollar</td>
+                                            <td class="font-r fs-small text-navy-custom value">2.420099</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Bangladesh Taka</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.029486</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Bahrani Dinar</td>
+                                            <td class="font-r fs-small text-navy-custom value">9.740088</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Brunei Dollar</td>
+                                            <td class="font-r fs-small text-navy-custom value">2.836564</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Brazilian Real</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.644185</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Botswana Pula</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.257382</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Belarus Rouble</td>
+                                            <td class="font-r fs-small text-navy-custom value">1.206868</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Canadian Dollar</td>
+                                            <td class="font-r fs-small text-navy-custom value">2.58645</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Swiss Franc</td>
+                                            <td class="font-r fs-small text-navy-custom value">4.316526</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Chilean Peso</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.003546</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Chinese Yuan - Offshore</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.550988</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Chinese Yuan</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.55055</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Colombian Peso</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.00104</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Czech Koruna</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.163142</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Danish Krone</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.532416</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Algerian Dinar</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.026472</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Egypt Pound</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.06811</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Euro</td>
+                                            <td class="font-r fs-small text-navy-custom value">3.979736</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">GB Pound</td>
+                                            <td class="font-r fs-small text-navy-custom value">4.771308</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Hongkong Dollar</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.468808</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Hungarian Forint</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.010773</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Indonesia Rupiah</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.0002</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Indian Rupee</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.0395</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Iceland Krona</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.029059</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Jordan Dinar</td>
+                                            <td class="font-r fs-small text-navy-custom value">5.179831</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Japanese Yen</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.022883</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Kenya Shilling</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.028217</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Korean Won</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.002789</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Kuwaiti Dinar</td>
+                                            <td class="font-r fs-small text-navy-custom value">11.865913</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Kazakhstan Tenge</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.008014</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Lebanon Pound</td>
+                                            <td class="font-r fs-small text-navy-custom value">4.1E-05</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Sri Lanka Rupee</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.011033</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Moroccan Dirham</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.36099</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Macedonia Denar</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.064657</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Mexican Peso</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.185513</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Malaysia Ringgit</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.87691</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Nigerian Naira</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.002701</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Norwegian Krone</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.370376</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">NewZealand Dollar</td>
+                                            <td class="font-r fs-small text-navy-custom value">1.979251</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Omani Rial</td>
+                                            <td class="font-r fs-small text-navy-custom value">9.538713</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Peru Sol</td>
+                                            <td class="font-r fs-small text-navy-custom value">1.057595</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Philippine Piso</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.057408</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Pakistan Rupee</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.013293</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Polish Zloty</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.894357</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Qatari Riyal</td>
+                                            <td class="font-r fs-small text-navy-custom value">1.007268</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Serbian Dinar</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.033826</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Russia Rouble</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.044234</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Saudi Riyal</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.978394</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Sudanese Pound</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.006119</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Swedish Krona</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.354423</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Singapore Dollar</td>
+                                            <td class="font-r fs-small text-navy-custom value">2.836564</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Thai Baht</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.108078</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Tunisian Dinar</td>
+                                            <td class="font-r fs-small text-navy-custom value">1.194076</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Turkish Lira</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.072014</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Trin Tob Dollar</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.541707</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Taiwan Dollar</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.111274</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Tanzania Shilling</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.00137</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Uganda Shilling</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.000857</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Vietnam Dong</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.000141</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Yemen Rial</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.015525</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">South Africa Rand</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.211081</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Zambian Kwacha</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.173518</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Azerbaijan manat</td>
+                                            <td class="font-r fs-small text-navy-custom value">2.160294</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Bulgarian lev</td>
+                                            <td class="font-r fs-small text-navy-custom value">2.205706</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Ethiopian birr</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.022671</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Iraqi dinar</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.002422</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Israeli new shekel</td>
+                                            <td class="font-r fs-small text-navy-custom value">1.120143</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Libyan dinar</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.567085</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Mauritian rupee</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.078691</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Nepalese rupee </td>
+                                            <td class="font-r fs-small text-navy-custom value">0.024687</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Romanian leu</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.743797</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Syrian pound</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.030098</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Turkmen manat</td>
+                                            <td class="font-r fs-small text-navy-custom value">1.049286</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Uzbekistani som</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.000304</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Iranian rial</td>
+                                            <td class="font-r fs-small text-navy-custom value">2E-06</td>
+                                        </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+        </section>
+        <!-- Datepicker init and changeDate binding are handled in the parent block component script after initAllCurrencyUI() -->
+  recorded_at: Sun, 13 Dec 2026 01:41:14 GMT
+- request:
+    method: get
+    uri: https://centralbank.ae/umbraco/Surface/Exchange/GetExchangeRateAllCurrencyDate?dateTime=2026-12-07
+    body:
+      encoding: ASCII-8BIT
+      string: ''
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Host:
+      - centralbank.ae
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Sun, 13 Dec 2026 01:41:35 GMT
+      Content-Type:
+      - text/html; charset=utf-8
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      X-Content-Type-Options:
+      - nosniff
+      X-Xss-Protection:
+      - 1; mode=block
+      Referrer-Policy:
+      - strict-origin-when-cross-origin
+      Permissions-Policy:
+      - camera=(), microphone=(), geolocation=(self), payment=()
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains; preload
+      X-Frame-Options:
+      - DENY
+      Set-Cookie:
+      - TS01b7fd47=01e1fefc29af2d2b95d2f9e1f85f253e237eea6817a510280a1b6401418077bd09e7845cf7421cf8ed3cd5dce2112c8cee8fe657823b08e68d314f44d0486b906e7023666609da6a51f2f2916f821cbfb856128f61;
+        Path=/; Domain=.centralbank.ae
+      - TS01b7fd47=01e1fefc29af2d2b95d2f9e1f85f253e237eea6817a510280a1b6401418077bd09e7845cf7421cf8ed3cd5dce2112c8cee8fe657823b08e68d314f44d0486b906e7023666609da6a51f2f2916f821cbfb856128f61;
+        Path=/; Domain=.centralbank.ae
+      - __cf_bm=osKgd0t1kDandRnYpLsAPWXdZIr9fyqvXWROPl6NQ9I-1797126095.0446022-1.0.1.1-ZI8SlUFQdeTS_YvS2SMk5YO0l0B3kC6yR9i_P97iZ5FPQZ9tC6WcQKnvjMzSdvUGBI2P7aVMpRTI0F1zy79p58gCt12NmBGzQGt6LQDc98yPYBAs3TPUAQRmYCy_s703;
+        HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=centralbank.ae;
+        Expires=Sun, 13 Dec 2026 02:11:35 GMT
+      - __cf_bm=osKgd0t1kDandRnYpLsAPWXdZIr9fyqvXWROPl6NQ9I-1797126095.0446022-1.0.1.1-ZI8SlUFQdeTS_YvS2SMk5YO0l0B3kC6yR9i_P97iZ5FPQZ9tC6WcQKnvjMzSdvUGBI2P7aVMpRTI0F1zy79p58gCt12NmBGzQGt6LQDc98yPYBAs3TPUAQRmYCy_s703;
+        HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=centralbank.ae;
+        Expires=Sun, 13 Dec 2026 02:11:35 GMT
+      - f5_cspm=1234;;
+      - f5_cspm=1234;;
+      - f5avraaaaaaaaaaaaaaaa_session_=OBKCKOOEIPALONCEHMGKOGOGJCJLLCBEJCCGPIHENJCMBOOMKKBEMEFHMJDMBMMNMIGDFENKEHJLIEFMLIAACOEFIPDFNCCMEPMJKCPEPJFLBBFEPPCHKCJAHBGFNBMF;
+        HttpOnly; secure;
+      - f5avraaaaaaaaaaaaaaaa_session_=OBKCKOOEIPALONCEHMGKOGOGJCJLLCBEJCCGPIHENJCMBOOMKKBEMEFHMJDMBMMNMIGDFENKEHJLIEFMLIAACOEFIPDFNCCMEPMJKCPEPJFLBBFEPPCHKCJAHBGFNBMF;
+        HttpOnly; secure;
+      Cf-Cache-Status:
+      - DYNAMIC
+      Server:
+      - cloudflare
+      Cf-Ray:
+      - a691446e0ab8bb03-FRA
+    body:
+      encoding: UTF-8
+      string: |2
+
+        <section class="border-bottom" id="section2">
+            <div class="container" id="section2Div">
+                <div class="row mb-4">
+                    <div class="col-lg-7">
+                        <p class="h1 font-b text-navy-custom">
+                            Exchange rates against UAE Dirham for VAT related obligations
+                        </p>
+                        <div class="input-group col-lg-6 mb-4 bg-input text-navy-custom d-flex light-bg">
+                            <input type="text" id="datepicker" name="datepicker" value="" class="form-control no-bg font-r fs-6 p-0 h-100 rounded-0 px-3 date" data-date-format="yyyy-mm-dd" aria-describedby="basic-addon2" required="">
+                            <span class="input-group-text no-bg border-0" id="basic-addon2"><i class="text-navy-custom far fa-calendar" aria-hidden="true"></i></span>
+                            <label for="news-date-from" class="form-label position-absolute px-3 font-r fs-6">Select a date</label>
+                        </div>
+                        <p id="dateRangeWarning" class="font-r text-navy-custom text-danger mb-4 fs-6" hidden>
+                            Data for this date not available
+                        </p>
+                        <p class="font-r text-navy-custom fs-6">
+                            Last updated:
+
+        Monday 07 December 2026 06:05:15 PM                </p>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-4"></div>
+                    <div class="col-md-4"> <div  style="text-align:center;display:block;margin-top:0px;" class="row">
+            <div style="display:none" class="cst-loader sp d-none align-middle sp-loading me-2"></div>
+        </div></div>
+                    <div class="col-md-4"></div>
+                </div>
+                <div class="row">
+                    <div class="col-12">
+                        <div class="mobile-overflow">
+                            <table class="table table-striped mb-4">
+                                <thead>
+                                    <tr>
+                                        <th scope="col" class="font-m fs-small text-navy-custom"></th>
+                                        <th scope="col" class="font-m fs-small text-navy-custom">
+                                            Currency
+                                        </th>
+                                        <th scope="col" class="font-m fs-small text-navy-custom">
+                                            Rates
+                                        </th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">US Dollar</td>
+                                            <td class="font-r fs-small text-navy-custom value">3.6725</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Argentine Peso</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.002265</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Australian Dollar</td>
+                                            <td class="font-r fs-small text-navy-custom value">2.41978</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Bangladesh Taka</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.029373</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Bahrani Dinar</td>
+                                            <td class="font-r fs-small text-navy-custom value">9.740088</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Brunei Dollar</td>
+                                            <td class="font-r fs-small text-navy-custom value">2.839635</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Brazilian Real</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.643971</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Botswana Pula</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.25775</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Belarus Rouble</td>
+                                            <td class="font-r fs-small text-navy-custom value">1.206353</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Canadian Dollar</td>
+                                            <td class="font-r fs-small text-navy-custom value">2.583357</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Swiss Franc</td>
+                                            <td class="font-r fs-small text-navy-custom value">4.306907</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Chilean Peso</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.003569</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Chinese Yuan - Offshore</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.550814</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Chinese Yuan</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.550914</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Colombian Peso</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.001054</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Czech Koruna</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.163608</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Danish Krone</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.534104</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Algerian Dinar</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.026528</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Egypt Pound</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.068072</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Euro</td>
+                                            <td class="font-r fs-small text-navy-custom value">3.991414</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">GB Pound</td>
+                                            <td class="font-r fs-small text-navy-custom value">4.771129</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Hongkong Dollar</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.468802</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Hungarian Forint</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.0108</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Indonesia Rupiah</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.0002</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Indian Rupee</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.039604</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Iceland Krona</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.029138</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Jordan Dinar</td>
+                                            <td class="font-r fs-small text-navy-custom value">5.179831</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Japanese Yen</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.022892</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Kenya Shilling</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.028207</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Korean Won</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.002797</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Kuwaiti Dinar</td>
+                                            <td class="font-r fs-small text-navy-custom value">11.865913</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Kazakhstan Tenge</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.007988</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Lebanon Pound</td>
+                                            <td class="font-r fs-small text-navy-custom value">4.1E-05</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Sri Lanka Rupee</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.011029</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Moroccan Dirham</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.361876</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Macedonia Denar</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.064611</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Mexican Peso</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.185</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Malaysia Ringgit</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.882176</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Nigerian Naira</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.002697</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Norwegian Krone</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.371459</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">NewZealand Dollar</td>
+                                            <td class="font-r fs-small text-navy-custom value">1.982349</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Omani Rial</td>
+                                            <td class="font-r fs-small text-navy-custom value">9.538713</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Peru Sol</td>
+                                            <td class="font-r fs-small text-navy-custom value">1.057809</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Philippine Piso</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.057249</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Pakistan Rupee</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.013295</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Polish Zloty</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.900807</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Qatari Riyal</td>
+                                            <td class="font-r fs-small text-navy-custom value">1.007268</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Serbian Dinar</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.03392</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Russia Rouble</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.044194</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Saudi Riyal</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.978212</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Sudanese Pound</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.006119</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Swedish Krona</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.356007</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Singapore Dollar</td>
+                                            <td class="font-r fs-small text-navy-custom value">2.839196</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Thai Baht</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.108365</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Tunisian Dinar</td>
+                                            <td class="font-r fs-small text-navy-custom value">1.187973</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Turkish Lira</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.071981</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Trin Tob Dollar</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.541499</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Taiwan Dollar</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.111389</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Tanzania Shilling</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.00137</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Uganda Shilling</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.000853</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Vietnam Dong</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.000141</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Yemen Rial</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.015525</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">South Africa Rand</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.210862</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Zambian Kwacha</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.173088</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Azerbaijan manat</td>
+                                            <td class="font-r fs-small text-navy-custom value">2.160294</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Bulgarian lev</td>
+                                            <td class="font-r fs-small text-navy-custom value">2.205706</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Ethiopian birr</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.022321</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Iraqi dinar</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.002422</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Israeli new shekel</td>
+                                            <td class="font-r fs-small text-navy-custom value">1.112474</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Libyan dinar</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.564479</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Mauritian rupee</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.078775</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Nepalese rupee </td>
+                                            <td class="font-r fs-small text-navy-custom value">0.024751</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Romanian leu</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.745822</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Syrian pound</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.030098</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Turkmen manat</td>
+                                            <td class="font-r fs-small text-navy-custom value">1.049286</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Uzbekistani som</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.000303</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Iranian rial</td>
+                                            <td class="font-r fs-small text-navy-custom value">2E-06</td>
+                                        </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+        </section>
+        <!-- Datepicker init and changeDate binding are handled in the parent block component script after initAllCurrencyUI() -->
+  recorded_at: Sun, 13 Dec 2026 01:41:35 GMT
+- request:
+    method: get
+    uri: https://centralbank.ae/umbraco/Surface/Exchange/GetExchangeRateAllCurrencyDate?dateTime=2026-12-08
+    body:
+      encoding: ASCII-8BIT
+      string: ''
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Host:
+      - centralbank.ae
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Sun, 13 Dec 2026 01:41:55 GMT
+      Content-Type:
+      - text/html; charset=utf-8
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      X-Content-Type-Options:
+      - nosniff
+      X-Xss-Protection:
+      - 1; mode=block
+      Referrer-Policy:
+      - strict-origin-when-cross-origin
+      Permissions-Policy:
+      - camera=(), microphone=(), geolocation=(self), payment=()
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains; preload
+      X-Frame-Options:
+      - DENY
+      Set-Cookie:
+      - TS01b7fd47=01e1fefc2959289ed68a520b78f839bfccdb39450a6f99f16a543d4c0253b8a4ed369252c7e17bc3b4e2545370721e5ca8491ebfe017e11a247c8a9eef037e21176810f3dfa050775053f164b0e5d34d3d36ef9af5;
+        Path=/; Domain=.centralbank.ae
+      - TS01b7fd47=01e1fefc2959289ed68a520b78f839bfccdb39450a6f99f16a543d4c0253b8a4ed369252c7e17bc3b4e2545370721e5ca8491ebfe017e11a247c8a9eef037e21176810f3dfa050775053f164b0e5d34d3d36ef9af5;
+        Path=/; Domain=.centralbank.ae
+      - __cf_bm=gZguWseA3UDoSEX22qQKgBcG3bB_ZM_Yl0EkFXVaqFw-1797126115.3769639-1.0.1.1-0BBS2uji.oJ4fO3N9.FXrRJd45zcQUOhPmBQP67fkpoQQK_x1yso1248Awe1HmvHJRDMEmzQmibVkvYlztDXwHvT_lCyQ1khrjCvnK4anBFHOfzFG.rq4uLEGDrzYjUb;
+        HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=centralbank.ae;
+        Expires=Sun, 13 Dec 2026 02:11:55 GMT
+      - __cf_bm=gZguWseA3UDoSEX22qQKgBcG3bB_ZM_Yl0EkFXVaqFw-1797126115.3769639-1.0.1.1-0BBS2uji.oJ4fO3N9.FXrRJd45zcQUOhPmBQP67fkpoQQK_x1yso1248Awe1HmvHJRDMEmzQmibVkvYlztDXwHvT_lCyQ1khrjCvnK4anBFHOfzFG.rq4uLEGDrzYjUb;
+        HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=centralbank.ae;
+        Expires=Sun, 13 Dec 2026 02:11:55 GMT
+      - f5_cspm=1234;;
+      - f5_cspm=1234;;
+      - f5avraaaaaaaaaaaaaaaa_session_=NHNIKKCENEEINNMKNIONFPNMCEOEMHIGIBOIEMPGOKPDHKMPLFHADOMGLFCNIHKNGMMDGCBBIHFNOMMFALMAKIEOJPMKDIJDMPJDOGAIOPLLLGDIPEEMIBNBHHHGBEHA;
+        HttpOnly; secure;
+      - f5avraaaaaaaaaaaaaaaa_session_=NHNIKKCENEEINNMKNIONFPNMCEOEMHIGIBOIEMPGOKPDHKMPLFHADOMGLFCNIHKNGMMDGCBBIHFNOMMFALMAKIEOJPMKDIJDMPJDOGAIOPLLLGDIPEEMIBNBHHHGBEHA;
+        HttpOnly; secure;
+      Cf-Cache-Status:
+      - DYNAMIC
+      Server:
+      - cloudflare
+      Cf-Ray:
+      - a69144ed189423d8-FRA
+    body:
+      encoding: UTF-8
+      string: |2
+
+        <section class="border-bottom" id="section2">
+            <div class="container" id="section2Div">
+                <div class="row mb-4">
+                    <div class="col-lg-7">
+                        <p class="h1 font-b text-navy-custom">
+                            Exchange rates against UAE Dirham for VAT related obligations
+                        </p>
+                        <div class="input-group col-lg-6 mb-4 bg-input text-navy-custom d-flex light-bg">
+                            <input type="text" id="datepicker" name="datepicker" value="" class="form-control no-bg font-r fs-6 p-0 h-100 rounded-0 px-3 date" data-date-format="yyyy-mm-dd" aria-describedby="basic-addon2" required="">
+                            <span class="input-group-text no-bg border-0" id="basic-addon2"><i class="text-navy-custom far fa-calendar" aria-hidden="true"></i></span>
+                            <label for="news-date-from" class="form-label position-absolute px-3 font-r fs-6">Select a date</label>
+                        </div>
+                        <p id="dateRangeWarning" class="font-r text-navy-custom text-danger mb-4 fs-6" hidden>
+                            Data for this date not available
+                        </p>
+                        <p class="font-r text-navy-custom fs-6">
+                            Last updated:
+
+        Tuesday 08 December 2026 06:05:15 PM                </p>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-4"></div>
+                    <div class="col-md-4"> <div  style="text-align:center;display:block;margin-top:0px;" class="row">
+            <div style="display:none" class="cst-loader sp d-none align-middle sp-loading me-2"></div>
+        </div></div>
+                    <div class="col-md-4"></div>
+                </div>
+                <div class="row">
+                    <div class="col-12">
+                        <div class="mobile-overflow">
+                            <table class="table table-striped mb-4">
+                                <thead>
+                                    <tr>
+                                        <th scope="col" class="font-m fs-small text-navy-custom"></th>
+                                        <th scope="col" class="font-m fs-small text-navy-custom">
+                                            Currency
+                                        </th>
+                                        <th scope="col" class="font-m fs-small text-navy-custom">
+                                            Rates
+                                        </th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">US Dollar</td>
+                                            <td class="font-r fs-small text-navy-custom value">3.6725</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Argentine Peso</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.002265</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Australian Dollar</td>
+                                            <td class="font-r fs-small text-navy-custom value">2.413102</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Bangladesh Taka</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.029462</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Bahrani Dinar</td>
+                                            <td class="font-r fs-small text-navy-custom value">9.740088</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Brunei Dollar</td>
+                                            <td class="font-r fs-small text-navy-custom value">2.838976</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Brazilian Real</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.635502</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Botswana Pula</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.257012</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Belarus Rouble</td>
+                                            <td class="font-r fs-small text-navy-custom value">1.21844</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Canadian Dollar</td>
+                                            <td class="font-r fs-small text-navy-custom value">2.574844</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Swiss Franc</td>
+                                            <td class="font-r fs-small text-navy-custom value">4.295824</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Chilean Peso</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.003569</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Chinese Yuan - Offshore</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.550047</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Chinese Yuan</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.550319</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Colombian Peso</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.001045</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Czech Koruna</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.162774</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Danish Krone</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.533212</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Algerian Dinar</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.026488</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Egypt Pound</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.068072</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Euro</td>
+                                            <td class="font-r fs-small text-navy-custom value">3.98535</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">GB Pound</td>
+                                            <td class="font-r fs-small text-navy-custom value">4.772226</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Hongkong Dollar</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.46894</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Hungarian Forint</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.010811</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Indonesia Rupiah</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.0002</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Indian Rupee</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.039686</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Iceland Krona</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.029091</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Jordan Dinar</td>
+                                            <td class="font-r fs-small text-navy-custom value">5.179831</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Japanese Yen</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.022865</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Kenya Shilling</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.028228</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Korean Won</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.002783</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Kuwaiti Dinar</td>
+                                            <td class="font-r fs-small text-navy-custom value">11.869748</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Kazakhstan Tenge</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.007896</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Lebanon Pound</td>
+                                            <td class="font-r fs-small text-navy-custom value">4.1E-05</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Sri Lanka Rupee</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.011025</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Moroccan Dirham</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.36136</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Macedonia Denar</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.064611</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Mexican Peso</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.184157</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Malaysia Ringgit</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.886542</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Nigerian Naira</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.002712</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Norwegian Krone</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.371903</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">NewZealand Dollar</td>
+                                            <td class="font-r fs-small text-navy-custom value">1.984599</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Omani Rial</td>
+                                            <td class="font-r fs-small text-navy-custom value">9.538713</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Peru Sol</td>
+                                            <td class="font-r fs-small text-navy-custom value">1.056774</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Philippine Piso</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.05722</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Pakistan Rupee</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.013294</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Polish Zloty</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.895688</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Qatari Riyal</td>
+                                            <td class="font-r fs-small text-navy-custom value">1.007462</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Serbian Dinar</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.033882</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Russia Rouble</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.044354</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Saudi Riyal</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.978186</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Sudanese Pound</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.006119</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Swedish Krona</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.354862</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Singapore Dollar</td>
+                                            <td class="font-r fs-small text-navy-custom value">2.838976</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Thai Baht</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.108525</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Tunisian Dinar</td>
+                                            <td class="font-r fs-small text-navy-custom value">1.195748</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Turkish Lira</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.07195</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Trin Tob Dollar</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.541084</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Taiwan Dollar</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.111474</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Tanzania Shilling</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.001365</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Uganda Shilling</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.000852</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Vietnam Dong</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.000141</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Yemen Rial</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.015532</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">South Africa Rand</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.210422</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Zambian Kwacha</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.173027</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Azerbaijan manat</td>
+                                            <td class="font-r fs-small text-navy-custom value">2.160294</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Bulgarian lev</td>
+                                            <td class="font-r fs-small text-navy-custom value">2.205706</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Ethiopian birr</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.022321</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Iraqi dinar</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.002422</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Israeli new shekel</td>
+                                            <td class="font-r fs-small text-navy-custom value">1.12505</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Libyan dinar</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.565148</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Mauritian rupee</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.079064</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Nepalese rupee </td>
+                                            <td class="font-r fs-small text-navy-custom value">0.024802</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Romanian leu</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.744869</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Syrian pound</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.030102</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Turkmen manat</td>
+                                            <td class="font-r fs-small text-navy-custom value">1.049286</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Uzbekistani som</td>
+                                            <td class="font-r fs-small text-navy-custom value">0.000303</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="font-r fs-small text-navy-custom"></td>
+                                            <td class="font-r fs-small text-navy-custom">Iranian rial</td>
+                                            <td class="font-r fs-small text-navy-custom value">2E-06</td>
+                                        </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+        </section>
+        <!-- Datepicker init and changeDate binding are handled in the parent block component script after initAllCurrencyUI() -->
+  recorded_at: Sun, 13 Dec 2026 01:41:55 GMT
+recorded_with: VCR 6.4.0
