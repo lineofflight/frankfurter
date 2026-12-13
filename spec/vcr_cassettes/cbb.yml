@@ -1,0 +1,1496 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: https://www.centralbank.org.bb/exchange-rates
+    body:
+      encoding: ASCII-8BIT
+      string: ''
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Host:
+      - www.centralbank.org.bb
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Sun, 13 Dec 2026 01:18:10 GMT
+      Content-Type:
+      - text/html; charset=UTF-8
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      Server:
+      - nginx
+      Vary:
+      - Accept-Encoding
+      Cache-Control:
+      - no-cache, private
+      - no-cache,no-store, must-revalidate
+      Set-Cookie:
+      - XSRF-TOKEN=eyJpdiI6IktMLzVCYUhHUGgxK0NCVi9nby9vWnc9PSIsInZhbHVlIjoicFMxMkpaRzhBQkg4eUdCd0k4amZPeE5CSHI3VGpuQkFqaTlTbjJpN2Z0NTV4L0VMdlpmRnZvZmVoaWZsTFVQRUMzUGc2R2ZaZjFFd2RvQnBReFcxK2lKMVRMZlVYK3VwckQ0SzRucFdUU21DSzJLeVRLbHVWdVZxL0JMOWJrUlEiLCJtYWMiOiJiOTYyNTZmYzBkMDQxZDAzZmQ1YzU2NTVlY2M3YjYyODhmNmZkYzA0MzhlMTUyNWJmNjJhMDkzNTM2NDA0OWY1In0%3D;
+        expires=Sun, 13-Dec-2026 02:48:10 GMT; Max-Age=5400; path=/; secure; httponly
+      - central_bank_of_barbados_session=eyJpdiI6InZOYm9OaFpXOC9tV1pVMS81enMzM3c9PSIsInZhbHVlIjoiWDMybVBiUU56S1lzTm5nN3dtdGgreG15dmVhWkk1TkZxN0JUZHRqLytaTTJXUUlUZkxHM0FFVHJlUi9VMXhhdEpYQzdqb1lBcXQyN1lzZWYyS2lRd0RNblZnZFNHSDhtWnIvKytNeE1ITmNLK3BHbHZoTG5WOXhpeVBkdmJYeXQiLCJtYWMiOiJmMzRjMzZiYjdmZGMyMWJhNzViZWRkMjAzYzBiNzQwMjA5ZWExYzE2NDcxZDM0MmUwN2ZjMGUwOGViYTQ0MGFmIn0%3D;
+        path=/; secure; httponly
+      X-Xss-Protection:
+      - 1; mode=block
+      X-Content-Type-Options:
+      - nosniff
+      X-Frame-Options:
+      - SAMEORIGIN
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains
+    body:
+      encoding: UTF-8
+      string: "\n<!DOCTYPE html>\n<html lang=\"en-US\">\n    <head>\n        <meta
+        charset=\"UTF-8\" />\n                                \n                    <!--
+        Google tag (gtag.js) -->\n                    <script async src=\"https://www.googletagmanager.com/gtag/js?id=G-3P674EG260\"></script>\n
+        \                   <script>\n                        window.dataLayer = window.dataLayer
+        || [];\n                        function gtag(){dataLayer.push(arguments);}\n
+        \                       gtag('js', new Date());\n\n                        gtag('config',
+        'G-3P674EG260');\n                    </script>\n            <meta http-equiv=\"Content-Security-Policy\"
+        content=\"\n                  default-src 'self' *.centralbank.org.bb cdn.centralbank.org.bb;\n
+        \                 connect-src 'self' *.google-analytics.com https://analytics.google.com
+        https://cdn.centralbank.org.bb https://stats.g.doubleclick.net;\n                  font-src
+        'self' data: cdn.centralbank.org.bb fonts.google.com fonts.gstatic.com use.fontawesome.com
+        *.typekit.net;\n                  frame-src cdn.centralbank.org.bb *.google.com
+        *.youtube.com *.vimeo.com *.player.vimeo.com *.facebook.net *.facebook.com
+        *.addthis.com https://youtube.com;\n                  img-src 'self' data:
+        cdn.centralbank.org.bb *.maps.googleapis.com *.maps.gstatic.com *.google-analytics.com
+        *.google.co.in *.google.com https://i.ytimg.com;\n                  form-action
+        'self';\n                  script-src 'self' 'unsafe-eval' 'unsafe-inline'
+        'nonce-ProdCBOBY1qQ5uX3iF8yCBOBO5yU0pM7pH1pQ9xZCBOB' cdn.centralbank.org.bb
+        *.googleapis.com *.use.fontawesome.com *.google-analytics.com *.google.com
+        *.googletagmanager.com *.gstatic.com *.fontawesome.com *.facebook.net *.facebook.com
+        *.addthis.com *.moatads.com *.addthisedge.com;\n                  style-src
+        'self' 'unsafe-inline' cdn.centralbank.org.bb *.fonts.googleapis.com *.use.fontawesome.com
+        *.fontawesome.com *.typekit.net https://fonts.googleapis.com/;\n                  base-uri
+        'self' *.centralbank.org.bb cdn.centralbank.org.bb\">\n                      <meta
+        http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\" />\n        <!--<meta name=\"viewport\"
+        content=\"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=1\"
+        />-->\n        <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n
+        \       <meta name=\"theme-color\" content=\"#26a69a\" />\n        <title>Exchange
+        Rates</title>\n        <meta name=\"title\" content=\"Exchange Rates\">\n
+        \       <meta name=\"description\" content=\"Exchange Rates\">\n        <meta
+        name=\"keywords\" content=\"\">\n        <meta name=\"author\" content=\"Central
+        Bank of Barbados\">\n        <meta name=\"csrf-token\" content=\"p4hUap9CaINX5eaHECiIDq6dsb1oXEIELAF5BDRF\">\n
+        \       <!-- Style Sheet S -->\n        <link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n
+        \       <link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n
+        \       <link rel=\"stylesheet\" href=\"https://cdn.centralbank.org.bb/assets/css/main.css?121226091810\"
+        media=\"all\">\n        <link href=\"https://fonts.googleapis.com/css2?family=Average+Sans&display=swap\"
+        rel=\"stylesheet\">\n        \n        <link rel=\"stylesheet\" href=\"https://use.typekit.net/wtb6hwt.css\">\n
+        \               <!-- Style Sheet E -->\n        <!-- OG Meta S -->\n                <meta
+        property=\"og:url\" content=\"https://www.centralbank.org.bb/exchange-rates\"
+        />\n        <meta property=\"og:type\" content=\"website\" />\n        <meta
+        property=\"og:title\" content=\"Exchange Rates\" />\n        <meta property=\"og:description\"
+        content=\"Exchange Rates\" />\n        <meta property=\"og:image\" content=\"https://cdn.centralbank.org.bb/assets/images/logoshare.png\"
+        />\n        <!-- OG Meta E -->\n        <!-- Twitter Meta S -->\n        <meta
+        name=\"twitter:card\" content=\"summary_large_image\" />\n        <meta name=\"twitter:title\"
+        content=\"Exchange Rates\" />\n        <meta name=\"twitter:url\" content=\"https://www.centralbank.org.bb/exchange-rates\"
+        />\n        <meta name=\"twitter:description\" content=\"Exchange Rates\"
+        />\n        <meta name=\"twitter:image\" content=\"https://cdn.centralbank.org.bb/assets/images/logoshare.png\"
+        />\n        <!-- Twitter Meta E -->\n        <!-- Favicon Icon S -->\n        <link
+        rel=\"icon\" href=\"https://cdn.centralbank.org.bb/assets/images/favicon.ico\"
+        type=\"image/x-icon\" />\n        <link rel=\"apple-touch-icon\" sizes=\"144x144\"
+        href=\"https://cdn.centralbank.org.bb/assets/images/apple-touch-icon-144.png\"
+        />\n        <link rel=\"apple-touch-icon\" sizes=\"114x114\" href=\"https://cdn.centralbank.org.bb/assets/images/apple-touch-icon-114.png\"
+        />\n        <link rel=\"apple-touch-icon\" sizes=\"72x72\" href=\"https://cdn.centralbank.org.bb/assets/images/apple-touch-icon-72.png\"
+        />\n        <link rel=\"apple-touch-icon\" sizes=\"57x57\" href=\"https://cdn.centralbank.org.bb/assets/images/apple-touch-icon-57.png\"
+        />\n        <!-- Favicon Icon E -->\n        <!-- Canonical Link S -->\n        <link
+        rel=\"canonical\" href=\"https://www.centralbank.org.bb/exchange-rates\" />\n
+        \       <!-- Canonical Link E -->\n        <!-- Java Script S -->\n        <script
+        src=\"https://cdn.centralbank.org.bb/assets/js/jquery-3.5.1.min.js?121226091810\"></script>\n
+        \       <script src=\"https://cdn.centralbank.org.bb/assets/libraries/cookies/js/js.cookie.min.js?121226091810\"></script>\n
+        \       <!-- Java Script E -->\n        </head>\n    <body>\n        <div
+        id=\"fb-root\"></div>\n        <!-- <div class=\"ac-loader\">\n            <div
+        class=\"ac-loader__container\">\n                <div class=\"text-center
+        loader-img\">\n                    <img src=\"https://cdn.centralbank.org.bb/assets/images/2022-01-12-04-13-17-header-logo.png\"
+        alt=\"Central Bank of Barbados\" title=\"Central Bank of Barbados\" />\n                </div>\n
+        \           </div>\n        </div> -->\n        <!-- <div class=\"page-loader\">\n
+        \   \n            <div class=\"-title\">Online Payment is proceeding</div>\n
+        \   \n            <div class=\"-stitle\">Please Note: Do not close the browser
+        tab or browser.</div>\n    \n        </div> -->\n        <!-- Browser Upgrade
+        S -->\n        <div id=\"ie-note\" class=\"ie-note\">\n            <div class=\"container\">\n
+        \               <div class=\"-ie-item\">\n                    <div class=\"-iep1\">\n
+        \                       <div class=\"d-flex align-items-center\">\n                            <div
+        class=\"-icon\">\n                                <img src=\"https://cdn.centralbank.org.bb/assets/images/edge.png\"
+        alt=\"Edge\">\n                            </div>\n                            <div
+        class=\"-text\">\n                                <div class=\"-t1\">Use the
+        latest browser recommended by Microsoft </div>\n                                <div
+        class=\"-t2\">Get speed, security and privacy with Microsoft Edge</div>\n
+        \                           </div>\n                        </div>\n                    </div>\n
+        \                   <div class=\"-iep2 -btn\">\n                        <a
+        class=\"-close\" id=\"ie-close\" href=\"#\" title=\"Close\">Close</a>\n                        <a
+        class=\"-launch\" href=\"Microsoft-edge:https://go.microsoft.com/fwlink/?linkid=2156983&pc=EE05&form=MY01TE&OCID=MY01TE\"
+        target=\"_blank\" rel=\"noopener noreferrer\" title=\"Launch now\">Launch
+        now</a>\n                    </div>\n                </div>\n            </div>\n
+        \       </div>\n        <!-- Browser Upgrade E -->\n        <!-- Scroll To
+        Top S -->\n        <div id=\"back-top\" title=\"Scroll To Top\" style=\"display:
+        none;\">\n            <i class=\"fa fa-angle-up\"></i>\n        </div>\n        <!--
+        Scroll To Top E -->\n        <div id=\"wrapper\"><header>\n    <div class=\"header-section\">\n
+        \       <div class=\"container-fluid pr-xl-0\">\n            <div class=\"row
+        align-items-center\">\n                <div class=\"col-sm-12 d-flex align-items-center\">\n
+        \                   <div class=\"-left\" data-aos=\"fade-down\">\n                        <div
+        class=\"-logo\" itemscope=\"\" itemtype=\"http://schema.org/Organization\">\n
+        \                           <a href=\"https://www.centralbank.org.bb\" title=\"Central
+        Bank of Barbados\" itemprop=\"url\">\n                                <meta
+        itemprop=\"name\" content=\"Central Bank of Barbados\">\n                                                                <meta
+        itemprop=\"address\" content=\"Tom Adams Financial Centre\r\nSpry Street\r\nBridgetown\r\nBarbados\">\n
+        \                                                                                               <meta
+        itemprop=\"telephone\" content=\"+1 (246) 436-6870\">\n                                                                <meta
+        itemprop=\"url\" content=\"https://www.centralbank.org.bb\">\n                                <meta
+        itemprop=\"image\" content=\"https://cdn.centralbank.org.bb/assets/images/2022-01-12-04-13-17-header-logo.png\">\n
+        \                               <img src=\"https://cdn.centralbank.org.bb/assets/images/2022-01-12-04-13-17-header-logo.png\"
+        alt=\"Central Bank of Barbados\" title=\"Central Bank of Barbados\" />\n                            </a>\n
+        \                       </div>\n                    </div>\n                    <div
+        class=\"-center\">\n                        <nav class=\"menu\" id=\"menu\">\n
+        \                           <div class=\"menu_mobile_visibility\">\n                                <div
+        class=\"menu_image\">\n                                    <a href=\"https://www.centralbank.org.bb\"
+        title=\"Central Bank of Barbados\">\n                                        <img
+        src=\"https://cdn.centralbank.org.bb/assets/images/2022-01-12-04-13-17-header-logo.png\"
+        alt=\"Central Bank of Barbados\" title=\"Central Bank of Barbados\" />\n                                    </a>\n
+        \                               </div>\n                                <a
+        href=\"javascript:;\" id=\"menu__close\" title=\"Menu Close\">\n                                    <i
+        class=\"n-icon\" data-icon=\"s-x\"></i>\n                                </a>\n
+        \                           </div>\n                                                        <div
+        class=\"mobile-wrap\">\n                                <ul class=\"brand-nav
+        brand-navbar\" id=\"headerMenu\"><li class=\"first \"><a href=\"https://www.centralbank.org.bb/about-cbb\"
+        title=\"About CBB\">About CBB</a><ul class=\"sub-menu\"><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/history-of-the-bank\" title=\"History
+        of The Bank\">History of The Bank</a><ul class=\"sub-menu\"><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/vision-and-values\" title=\"Vision
+        and values\">Vision and values</a></li></ul></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/role-of-the-bank\"
+        title=\"Role of the Bank\">Role of the Bank</a><ul class=\"sub-menu\"><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/objectives-and-functions\"
+        title=\"Objectives and functions\">Objectives and functions</a></li></ul></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/leadership\" title=\"Leadership\">Leadership</a><ul
+        class=\"sub-menu\"><li class=\"first \"><a href=\"https://www.centralbank.org.bb/leadership/governor\"
+        title=\"Governor\">Governor</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/leadership/board-of-directors\"
+        title=\"Board of Directors\">Board of Directors</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/leadership/senior-officers\" title=\"Senior
+        Officers\">Senior Officers</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/leadership/past-governors\"
+        title=\"Past Governors\">Past Governors</a></li></ul></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/corporate-social-responsibility\"
+        title=\"Corporate Social Responsibility\">Corporate Social Responsibility</a><ul
+        class=\"sub-menu\"><li class=\"first \"><a href=\"https://www.centralbank.org.bb/corporate-social-responsibility/support-for-the-arts\"
+        title=\"Support for the arts\">Support for the arts</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/corporate-social-responsibility/support-for-education\"
+        title=\"Support for education\">Support for education</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/corporate-social-responsibility/support-for-business\"
+        title=\"Support for business\">Support for business</a><ul class=\"sub-menu\"><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/enhanced-credit-guarantee-fund\"
+        title=\"Enhanced Credit Guarantee Fund\">Enhanced Credit Guarantee Fund</a></li></ul></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/corporate-social-responsibility/support-for-households\"
+        title=\"Support for households\">Support for households</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/corporate-social-responsibility/public-outreach\"
+        title=\"Public Outreach\">Public Outreach</a></li></ul></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/legislation/legislation-1\" title=\"Legislation\">Legislation</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/news/statement-of-condition\"
+        title=\"Statement of Condition\">Statement of Condition</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/careers\" title=\"Careers\">Careers</a><ul
+        class=\"sub-menu\"><li class=\"first \"><a href=\"https://www.centralbank.org.bb/news/cbb-careers\"
+        title=\"Vacancies\">Vacancies</a></li></ul></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/governance\"
+        title=\"Governance\">Governance</a></li></ul></li><li class=\"first \"><a
+        href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation\"
+        title=\"Financial Stability and Financial Regulation\">Financial Stability
+        and Financial Regulation</a><ul class=\"sub-menu\"><li class=\"first \"><a
+        href=\"https://www.centralbank.org.bb/news/financial-stability-report\" title=\"Financial
+        Stability Reports\">Financial Stability Reports</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/licensed-financial-institutions\"
+        title=\"Licensed Financial Institutions\">Licensed Financial Institutions</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/faqs/licensing-requirements-1\"
+        title=\"Licensing Requirements\">Licensing Requirements</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/regulatory-framework\"
+        title=\"Regulatory Framework\">Regulatory Framework</a><ul class=\"sub-menu\"><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/the-role-of-bank-regulation\"
+        title=\"The Role of Bank Regulation\">The Role of Bank Regulation</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/legislation/regulatory-legislation\"
+        title=\"Regulatory Legislation\">Regulatory Legislation</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/regulatory-guidelines\"
+        title=\"Regulatory Guidelines\">Regulatory Guidelines</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/supervisory-practices\"
+        title=\"Supervisory Practices\">Supervisory Practices</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/basel-ii\"
+        title=\"Basel II\">Basel II</a><ul class=\"sub-menu\"><li class=\"first \"><a
+        href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/pillar-i-guideline\"
+        title=\"Pillar I Guideline\">Pillar I Guideline</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/pillar-ii-guideline\"
+        title=\"Pillar II Guideline\">Pillar II Guideline</a></li></ul></li></ul></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/aml-cft\"
+        title=\"AML/CFT\">AML/CFT</a><ul class=\"sub-menu\"><li class=\"first \"><a
+        href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/terrorist-designation-counter-proliferation-and-freezing-orders\"
+        title=\"Terrorist Designation, Counter Proliferation and Freezing Orders\">Terrorist
+        Designation, Counter Proliferation and Freezing Orders</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/legislation-and-guidelines\"
+        title=\"Legislation and Guidelines\">Legislation and Guidelines</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/national-risk-assessment\"
+        title=\"National Risk Assessment\">National Risk Assessment</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/united-nations-security-council-sanctions\"
+        title=\"United Nations Security Council Sanctions\">United Nations Security
+        Council Sanctions</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/suspicious-unusual-transaction-reporting\"
+        title=\"Suspicious or Unusual Transaction Reporting\">Suspicious or Unusual
+        Transaction Reporting</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/other-links\"
+        title=\"Other Links\">Other Links</a></li></ul></li><li class=\"first \"><a
+        href=\"https://www.centralbank.org.bb/news/selected-commercial-bank-fees\"
+        title=\"Selected Commercial Bank Fees\">Selected Commercial Bank Fees</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/faqs/regulatory-faqs\"
+        title=\"Regulatory FAQs\">Regulatory FAQs</a></li></ul></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/banknotes\" title=\"Banknotes\">Banknotes</a><ul
+        class=\"sub-menu\"><li class=\"first \"><a href=\"https://www.centralbank.org.bb/banknotes/banknotes-1\"
+        title=\"Banknotes\">Banknotes</a><ul class=\"sub-menu\"><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/banknotes/2022-series-1\" title=\"2022
+        Series\">2022 Series</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/banknotes/2013-series\"
+        title=\"2013 Series\">2013 Series</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/banknotes/past-banknotes\"
+        title=\"Past Banknotes\">Past Banknotes</a></li></ul></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/banknotes/circulation-coins\"
+        title=\"Coins\">Coins</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/banknotes/souvenir-coins\"
+        title=\"Souvenir Coins\">Souvenir Coins</a><ul class=\"sub-menu\"><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/news/numismatics\" title=\"Coin
+        Descriptions & Images\">Coin Descriptions & Images</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/banknotes/available-coins-price-list\"
+        title=\"Available Coins & Price List\">Available Coins & Price List</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/banknotes/royalty-programme\"
+        title=\"Royalty Programme\">Royalty Programme</a></li></ul></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/faqs/currency-faqs-list\" title=\"Currency
+        FAQs\">Currency FAQs</a><ul class=\"sub-menu\"><li class=\"first \"><a href=\"https://www.centralbank.org.bb/faqs/the-2013-series\"
+        title=\"The 2013 Series\">The 2013 Series</a></li><li class=\"first \"><a
+        href=\"https://www.centralbank.org.bb/faqs/withdrawal-of-the-one-cent-coin\"
+        title=\"Withdrawal of the One Cent Coin (General Public)\">Withdrawal of the
+        One Cent Coin (General Public)</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/faqs/withdrawal-of-the-one-cent-coin-businesses\"
+        title=\"Withdrawal of the One Cent Coin (Businesses)\">Withdrawal of the One
+        Cent Coin (Businesses)</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/faqs/banknote-reproduction-guidelines\"
+        title=\"Banknote Reproduction Guidelines\">Banknote Reproduction Guidelines</a></li></ul></li></ul></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/foreign-exchange\"
+        title=\"Foreign Exchange\">Foreign Exchange</a><ul class=\"sub-menu\"><li
+        class=\"first \"><a href=\"https://forex.centralbank.org.bb/\" title=\"Forex
+        Online\">Forex Online</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/foreign-exchange/exchange-control-guide\"
+        title=\"Exchange Control Guide\">Exchange Control Guide</a><ul class=\"sub-menu\"><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/faqs/exchange-control-faqs\"
+        title=\"Exchange Control FAQs\">Exchange Control FAQs</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/foreign-exchange/authorised-dealers-and-depositories\"
+        title=\"Authorised Dealers and Depositories\">Authorised Dealers and Depositories</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/foreign-exchange/citizen-s-dictionary-of-exchange-control-terms\"
+        title=\"Citizen’s Dictionary of Exchange Control Terms\">Citizen’s Dictionary
+        of Exchange Control Terms</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/foreign-exchange/exchange-control-circulars\"
+        title=\"Exchange Control Circulars\">Exchange Control Circulars</a></li></ul></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/foreign-exchange/foreign-account-tax-compliance-act-fatca\"
+        title=\"Foreign Account Tax Compliance Act (FATCA)\">Foreign Account Tax Compliance
+        Act (FATCA)</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/faqs/foreignexchangefee\"
+        title=\"Foreign Exchange Fee\">Foreign Exchange Fee</a></li><li class=\"first
+        active\"><a href=\"https://www.centralbank.org.bb/exchange-rates\" title=\"Historical
+        Exchange Rates\">Historical Exchange Rates</a></li></ul></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/investments\" title=\"Investments\">Investments</a><ul
+        class=\"sub-menu\"><li class=\"first \"><a href=\"https://cdn.centralbank.org.bb/documents/2022-04-21-04-57-32-Government-of-Barbados-Tradeable-Bonds-FAQ-1.pdf\"
+        title=\"Government of Barbados Tradeable Bonds\">Government of Barbados Tradeable
+        Bonds</a></li><li class=\"first \"><a href=\"https://cdn.centralbank.org.bb/documents/2022-04-21-04-58-39-Central-Bank-of-Barbados-Pensioner-Declaration-Form.pdf\"
+        title=\"Central Bank of Barbados Pensioner Declaration Form\">Central Bank
+        of Barbados Pensioner Declaration Form</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/news/general-press-release-treasury\"
+        title=\"Treasury Notes / Debentures\">Treasury Notes / Debentures</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/faqs/answers-for-former-reslife-customers\"
+        title=\"Answers for former RESLIFE Customers\">Answers for former RESLIFE
+        Customers</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/news/cbob-savings-bonds\"
+        title=\"Savings Bonds\">Savings Bonds</a><ul class=\"sub-menu\"><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/news/general-press-release-savings-bonds\"
+        title=\"Savings Bonds News\">Savings Bonds News</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/news/bondholder-stories\" title=\"Bondholder
+        Stories\">Bondholder Stories</a></li><li class=\"first \"><a href=\"https://cdn.centralbank.org.bb/documents/2022-04-21-08-38-22-Prospectus-GBSB-84-2017.pdf\"
+        title=\"Prospectus for Open Issues\">Prospectus for Open Issues</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/application-forms\"
+        title=\"Application Forms\">Application Forms</a></li><li class=\"first \"><a
+        href=\"https://www.centralbank.org.bb/faqs/frequently-asked-questions-savings-bonds\"
+        title=\"Frequently Asked Questions\">Frequently Asked Questions</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/news/savings-bonds-amendment-regulations-2015\"
+        title=\"Savings Bonds (Amendment) Regulations 2015\">Savings Bonds (Amendment)
+        Regulations 2015</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/news/schedule-of-surrender-values\"
+        title=\"Schedule of Surrender Values\">Schedule of Surrender Values</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/video-gallery\"
+        title=\"Videos\">Videos</a></li></ul></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/news/boss-plus-1\"
+        title=\"BOSS+\">BOSS+</a><ul class=\"sub-menu\"><li class=\"first \"><a href=\"https://www.centralbank.org.bb/news/boss-plus-news\"
+        title=\"BOSS+ News\">BOSS+ News</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/faqs/boss-plus-faqs\"
+        title=\"BOSS+ FAQs\">BOSS+ FAQs</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/news/boss-plus-prospectus\"
+        title=\"BOSS+ Prospectus\">BOSS+ Prospectus</a></li><li class=\"first \"><a
+        href=\"https://www.centralbank.org.bb/news/boss-plus-videos/\" title=\"BOSS+
+        Videos\">BOSS+ Videos</a></li></ul></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/get-to-know-boss\"
+        title=\"BOSS\">BOSS</a><ul class=\"sub-menu\"><li class=\"first \"><a href=\"https://www.centralbank.org.bb/faqs/boss-faqs\"
+        title=\"FAQs\">FAQs</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/list-of-brokers\"
+        title=\"List of Brokers\">List of Brokers</a></li><li class=\"first \"><a
+        href=\"https://www.centralbank.org.bb/forms\" title=\"Forms\">Forms</a></li></ul></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/treasury-bills-schedule\"
+        title=\"Treasury Bills Schedule\">Treasury Bills Schedule</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/news/selected-market-statistics\"
+        title=\"Selected Market Statistics\">Selected Market Statistics</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/lost-securities\"
+        title=\"Lost Securities\">Lost Securities</a></li></ul></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/cbob-regulatory-sandbox\"
+        title=\"Payments & Settlement\">Payments & Settlement</a><ul class=\"sub-menu\"><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/news/payments-settlement-2\"
+        title=\"Payments & Settlement\">Payments & Settlement</a><ul class=\"sub-menu\"><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/news/oversight\"
+        title=\"Oversight\">Oversight</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/news/licensing-authorisation\"
+        title=\"Licensing & Authorisation\">Licensing & Authorisation</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/news/supervision\"
+        title=\"Supervision\">Supervision</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/news/paymentsguidelines\"
+        title=\"Guidelines\">Guidelines</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/news/national-payments-council\"
+        title=\"National Payments Council\">National Payments Council</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/news/statistics-1\"
+        title=\"Statistics\">Statistics</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/news/register-of-payment-service-providers\"
+        title=\"Register of Payment Service Providers\">Register of Payment Service
+        Providers</a></li></ul></li><li class=\"first \"><a href=\"https://bimpay.bb/\"
+        title=\"BiMPay\">BiMPay</a><ul class=\"sub-menu\"><li class=\"first \"><a
+        href=\"https://bimpay.bb/page/about-bimpay\" title=\"About BiMPay\">About
+        BiMPay</a></li><li class=\"first \"><a href=\"https://bimpay.bb/page/bimpay-for-you\"
+        title=\"BiMPay for You\">BiMPay for You</a><ul class=\"sub-menu\"><li class=\"first
+        \"><a href=\"https://bimpay.bb/category/bimpay-blog\" title=\"BiMPay Blog\">BiMPay
+        Blog</a></li><li class=\"first \"><a href=\"https://bimpay.bb/category/bimpay-news\"
+        title=\"BiMPay News\">BiMPay News</a></li><li class=\"first \"><a href=\"https://bimpay.bb/page/bimpay-infographics\"
+        title=\"BiMPay Infographics\">BiMPay Infographics</a></li><li class=\"first
+        \"><a href=\"https://bimpay.bb/page/bimpay-support\" title=\"BiMPay E-Wallet\">BiMPay
+        E-Wallet</a></li><li class=\"first \"><a href=\"https://bimpay.bb/videos\"
+        title=\"BiMPay Videos\">BiMPay Videos</a></li><li class=\"first \"><a href=\"https://bimpay.bb/faqs\"
+        title=\"BiMPay FAQs\">BiMPay FAQs</a></li><li class=\"first \"><a href=\"https://bimpay.bb/page/bimpay-help-desk\"
+        title=\"BiMPay Help Desk\">BiMPay Help Desk</a></li></ul></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/bimpay-for-participants\" title=\"BiMPay
+        for Participants\">BiMPay for Participants</a></li><li class=\"first \"><a
+        href=\"https://bimpay.bb/page/bimpay-for-businesses\" title=\"BiMPay for Businesses\">BiMPay
+        for Businesses</a></li></ul></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/cbob-regulatory-sandbox\"
+        title=\"Regulatory Sandbox\">Regulatory Sandbox</a><ul class=\"sub-menu\"><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/regulatory-sandbox-glossary\"
+        title=\"Regulatory Sandbox Glossary\">Regulatory Sandbox Glossary</a></li><li
+        class=\"first \"><a href=\"https://cdn.centralbank.org.bb/documents/2022-04-21-10-59-08-CBB--FSC-Reg-Sandbox-Framework.pdf\"
+        title=\"Sandbox Framework\">Sandbox Framework</a></li><li class=\"first \"><a
+        href=\"https://cdn.centralbank.org.bb/documents/2022-04-21-11-01-55-SandboxApplicationForm.pdf\"
+        title=\"Sandbox Application Form\">Sandbox Application Form</a><ul class=\"sub-menu\"><li
+        class=\"first \"><a href=\"https://cdn.centralbank.org.bb/documents/2022-04-21-11-03-09-Sandbox-Confidential-Statement-Oct-2018.pdf\"
+        title=\"Sandbox Confidential Statement\">Sandbox Confidential Statement</a></li></ul></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/cbob-sandbox-participants\"
+        title=\"Sandbox Participants\">Sandbox Participants</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/faqs/cbob-sandbox-faqs-general-public\"
+        title=\"Sandbox FAQs\">Sandbox FAQs</a><ul class=\"sub-menu\"><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/faqs/cbob-sandbox-faqs-general-public\"
+        title=\"Sandbox Faqs General Public\">Sandbox Faqs General Public</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/faqs/sandbox-faq-s-businesses\"
+        title=\"Sandbox FAQs Businesses\">Sandbox FAQs Businesses</a></li></ul></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/news/cbob-news-regulatory-sandbox\"
+        title=\"Sandbox News\">Sandbox News</a></li></ul></li></ul></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/news/research\" title=\"Research
+        & Publications\">Research & Publications</a><ul class=\"sub-menu\"><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/news/research\" title=\"Research\">Research</a><ul
+        class=\"sub-menu\"><li class=\"first \"><a href=\"https://www.centralbank.org.bb/news/working-papers\"
+        title=\"Working Papers\">Working Papers</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/news/occasional-papers\"
+        title=\"Occasional Papers\">Occasional Papers</a></li><li class=\"first \"><a
+        href=\"https://www.centralbank.org.bb/news/book-reviews\" title=\"Book Reviews
+        | Book Notes\">Book Reviews | Book Notes</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/news/roland-craigwell-special-collection\"
+        title=\"Roland Craigwell Special Collection\">Roland Craigwell Special Collection</a></li></ul></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/news/statistics\"
+        title=\"Statistics\">Statistics</a><ul class=\"sub-menu submenu-Ccontent\"><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/news/deposit-taking-financial-system\"
+        title=\"Deposit Taking Financial System\">Deposit Taking Financial System</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/news/historical-financial-data\"
+        title=\"Historical Financial Data\">Historical Financial Data</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/news/tourism\" title=\"Tourism\">Tourism</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/news/trade-in-goods-tables\"
+        title=\"Trade In Goods Tables\">Trade In Goods Tables</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/news/interest-rates-and-exchange-rates\"
+        title=\"Interest Rates And Exchange Rates\">Interest Rates And Exchange Rates</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/news/gdp-inflation-labour-and-other-general-statistics\"
+        title=\"GDP, Inflation, Labour and Other General Statistics\">GDP, Inflation,
+        Labour and Other General Statistics</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/news/securities-tables\"
+        title=\"Securities Tables\">Securities Tables</a></li><li class=\"first \"><a
+        href=\"https://www.centralbank.org.bb/news/summary-of-government-operations\"
+        title=\"Summary of Government Operations\">Summary of Government Operations</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/news/balance-of-payments-reports\"
+        title=\"Balance of payments\">Balance of payments</a></li><li class=\"first
+        \"><a href=\"http://chronicle.centralbank.org.bb\" title=\"Online Chronicle
+        of Central Bank Policies\">Online Chronicle of Central Bank Policies</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/charts\" title=\"Charts\">Charts</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/about-cbbwebstats\"
+        title=\"About CBBWEBSTATS\">About CBBWEBSTATS</a></li><li class=\"first \"><a
+        href=\"https://www.centralbank.org.bb/news/statistics-news\" title=\"Statistics
+        News\">Statistics News</a></li></ul></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/news/publications\"
+        title=\"Publications\">Publications</a><ul class=\"sub-menu\"><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/news/annual-reports\" title=\"Annual
+        Reports\">Annual Reports</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/news/financial-stability-report\"
+        title=\"Financial Stability Reports\">Financial Stability Reports</a></li><li
+        class=\"first \"><a href=\"https://millerpublishing.net/publications/2020/HistoryoftheBank/\"
+        title=\"Both Sides of the Coin\">Both Sides of the Coin</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/news/books\" title=\"Books\">Books</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/news/sir-winston-scott-memorial-lectures\"
+        title=\"Sir Winston Scott Memorial Lectures\">Sir Winston Scott Memorial Lectures</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/everydayeconomics\"
+        title=\"Economics in Everyday Life\">Economics in Everyday Life</a></li></ul></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/news/economic-press-release\"
+        title=\"Economic Press Releases\">Economic Press Releases</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/balance-of-payments\"
+        title=\"Balance of Payments\">Balance of Payments</a><ul class=\"sub-menu\"><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/balance-of-payments-survey-2026-1\"
+        title=\"Balance of Payments Survey 2026\">Balance of Payments Survey 2026</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/balance-of-payments-survey-2025\"
+        title=\"Balance of Payments Survey 2025\">Balance of Payments Survey 2025</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/balance-of-payments-survey-2024\"
+        title=\"Balance of Payments Survey 2024\">Balance of Payments Survey 2024</a></li></ul></li></ul></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/media\" title=\"Media\">Media</a><ul
+        class=\"sub-menu\"><li class=\"first \"><a href=\"https://www.centralbank.org.bb/calendar-of-events\"
+        title=\"Calendar of Events\">Calendar of Events</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/news/general-press-release\" title=\"General
+        Press Releases\">General Press Releases</a><ul class=\"sub-menu\"><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/news/economic-press-release\"
+        title=\"Economic Press Releases\">Economic Press Releases</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/news/financial-advisory\" title=\"Advisories\">Advisories</a></li></ul></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/news/speech\" title=\"Speeches\">Speeches</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/news/quarterly-economic-release\"
+        title=\"Press Conferences\">Press Conferences</a><ul class=\"sub-menu\"><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/news/quarterly-economic-release\"
+        title=\"Quarterly Press Conferences\">Quarterly Press Conferences</a></li></ul></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/news/blog/\" title=\"Blog\">Blog</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/what-it-means-why-it-matters-the-explainer-series\"
+        title=\"What It Means; Why It Matters (The Explainer Series)\">What It Means;
+        Why It Matters (The Explainer Series)</a></li></ul></li></ul>\n                                <div
+        id=\"full-menu-clone\" class=\"d-block d-xl-none\"></div>\n                            </div>\n
+        \                                                   </nav>\n                    </div>\n
+        \                   <div class=\"-right\">\n                        <ul class=\"-sort-menu
+        d-flex align-items-center w-100 justify-content-end\">\n                            <li
+        class=\"-ssearch\">\n                                <div class=\"dropdown
+        ac-dropdown ac-noarrow\">\n                                    <a class=\"dropdown-toggle
+        \" href=\"javascript:;\" role=\"button\" id=\"dropdownMenuLink\" data-toggle=\"dropdown\"
+        aria-haspopup=\"true\" aria-expanded=\"false\" title=\"Search\"><i class=\"n-icon\"
+        data-icon=\"s-search\"></i></a>\n                                    <div
+        class=\"dropdown-menu dropdown-menu-right\" aria-labelledby=\"dropdownMenuLink\">\n
+        \                                       <div class=\"dropdown-item\">\n                                            <form
+        method=\"POST\" action=\"https://www.centralbank.org.bb/search\" accept-charset=\"UTF-8\"
+        class=\"globalSearch_form\" id=\"globalSearch_form\"><input name=\"_token\"
+        type=\"hidden\" value=\"p4hUap9CaINX5eaHECiIDq6dsb1oXEIELAF5BDRF\">\n                                            <div
+        class=\"input-group\">\n                                                <input
+        id=\"globalSearch\" class=\"form-control ac-input w-75\" maxlength=\"255\"
+        autocomplete=\"off\" name=\"globalSearch\" type=\"text\" value=\"\">\n                                                <div
+        class=\"input-group-append\">\n                                                    <button
+        type=\"submit\" title=\"Search\"><i class=\"n-icon\" data-icon=\"s-search\"></i></button>\n
+        \                                               </div>\n                                            </div>\n
+        \                                           <ul class=\"srchlist_result mCcontent\"
+        id=\"frontSearchHeaderWebRes\"></ul>\n                                            </form>\n
+        \                                       </div>\n                                    </div>\n
+        \                               </div>\n                            </li>\n
+        \                           <li class=\"-smenu\">\n                                <a
+        href=\"javascript:;\" title=\"Menu\" id=\"menu-toggle\" class=\"text-uppercase
+        n-fs-14 n-fw-600 n-lh-100 d-none d-xl-inline-block\">\n                                    <i
+        class=\"menu-icon\"></i>\n                                </a>\n                                <a
+        href=\"javascript:;\" id=\"menu__open\" title=\"Menu Open\" class=\"d-inline-block
+        d-xl-none\">\n                                    <i class=\"menu-icon\"></i>\n
+        \                               </a>                                \n                            </li>\n
+        \                       </ul>\n                        <div class=\"nav-overlay\"></div>\n
+        \                   </div>\n                </div>\n            </div>\n        </div>\n
+        \   </div>\n\n    <div class=\"full-menu d-none d-xl-inline-block\">\n        <div
+        class=\"-content\">\n            <a href=\"javascript:;\" title=\"Menu Close\"
+        id=\"menu-close\" class=\" text-uppercase n-fs-14 n-fw-600 n-lh-100\">\n                <i
+        class=\"n-icon\" data-icon=\"s-x\"></i>\n            </a>\n            <div
+        class=\"container\">\n                <div class=\"row\">\n                    <div
+        class=\"col-sm-8\">\n                        <h2 class=\"nqtitle-small text-uppercase
+        n-fc-white-500 n-mb-50\">Navigation</h2>\n\n                        <div class=\"menu-nav
+        mCcontent\" id=\"more-menu\">\n                                                        <div
+        class=\"row\"><div class=\"col-6\"><ul class=\"brand-nav brand-navbar\" id=\"navigationMenu\"><li
+        class=\"first 1 \"><a href=\"https://www.centralbank.org.bb/about-cbb\" title=\"About
+        CBB\">About CBB</a><ul class=\"sub-menu\"><li class=\"first \"><a href=\"https://www.centralbank.org.bb/history-of-the-bank\"
+        title=\"History of The Bank\">History of The Bank</a><ul class=\"sub-menu\"><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/vision-and-values\"
+        title=\"Vision and values\">Vision and values</a></li></ul></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/role-of-the-bank\" title=\"Role
+        of the Bank\">Role of the Bank</a><ul class=\"sub-menu\"><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/objectives-and-functions\" title=\"Objectives
+        and functions\">Objectives and functions</a></li></ul></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/leadership\" title=\"Leadership\">Leadership</a><ul
+        class=\"sub-menu\"><li class=\"first \"><a href=\"https://www.centralbank.org.bb/leadership/governor\"
+        title=\"Governor\">Governor</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/leadership/board-of-directors\"
+        title=\"Board of Directors\">Board of Directors</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/leadership/senior-officers\" title=\"Senior
+        Officers\">Senior Officers</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/leadership/past-governors\"
+        title=\"Past Governors\">Past Governors</a></li></ul></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/corporate-social-responsibility\"
+        title=\"Corporate Social Responsibility\">Corporate Social Responsibility</a><ul
+        class=\"sub-menu\"><li class=\"first \"><a href=\"https://www.centralbank.org.bb/corporate-social-responsibility/support-for-the-arts\"
+        title=\"Support for the arts\">Support for the arts</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/corporate-social-responsibility/support-for-education\"
+        title=\"Support for education\">Support for education</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/corporate-social-responsibility/support-for-business\"
+        title=\"Support for business\">Support for business</a><ul class=\"sub-menu\"><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/enhanced-credit-guarantee-fund\"
+        title=\"Enhanced Credit Guarantee Fund\">Enhanced Credit Guarantee Fund</a></li></ul></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/corporate-social-responsibility/support-for-households\"
+        title=\"Support for households\">Support for households</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/corporate-social-responsibility/public-outreach\"
+        title=\"Public Outreach\">Public Outreach</a></li></ul></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/legislation/legislation-1\" title=\"Legislation\">Legislation</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/news/statement-of-condition\"
+        title=\"Statement of Condition\">Statement of Condition</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/careers\" title=\"Careers\">Careers</a><ul
+        class=\"sub-menu\"><li class=\"first \"><a href=\"https://www.centralbank.org.bb/news/cbb-careers\"
+        title=\"Vacancies\">Vacancies</a></li></ul></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/governance\"
+        title=\"Governance\">Governance</a></li></ul></li><li class=\"first 2 \"><a
+        href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation\"
+        title=\"Financial Stability and Financial Regulation\">Financial Stability
+        and Financial Regulation</a><ul class=\"sub-menu\"><li class=\"first \"><a
+        href=\"https://www.centralbank.org.bb/news/financial-stability-report\" title=\"Financial
+        Stability Reports\">Financial Stability Reports</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/licensed-financial-institutions\"
+        title=\"Licensed Financial Institutions\">Licensed Financial Institutions</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/faqs/licensing-requirements-1\"
+        title=\"Licensing Requirements\">Licensing Requirements</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/regulatory-framework\"
+        title=\"Regulatory Framework\">Regulatory Framework</a><ul class=\"sub-menu\"><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/the-role-of-bank-regulation\"
+        title=\"The Role of Bank Regulation\">The Role of Bank Regulation</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/legislation/regulatory-legislation\"
+        title=\"Regulatory Legislation\">Regulatory Legislation</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/regulatory-guidelines\"
+        title=\"Regulatory Guidelines\">Regulatory Guidelines</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/supervisory-practices\"
+        title=\"Supervisory Practices\">Supervisory Practices</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/basel-ii\"
+        title=\"Basel II\">Basel II</a><ul class=\"sub-menu\"><li class=\"first \"><a
+        href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/pillar-i-guideline\"
+        title=\"Pillar I Guideline\">Pillar I Guideline</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/pillar-ii-guideline\"
+        title=\"Pillar II Guideline\">Pillar II Guideline</a></li></ul></li></ul></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/aml-cft\"
+        title=\"AML/CFT\">AML/CFT</a><ul class=\"sub-menu\"><li class=\"first \"><a
+        href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/terrorist-designation-counter-proliferation-and-freezing-orders\"
+        title=\"Terrorist Designation, Counter Proliferation and Freezing Orders\">Terrorist
+        Designation, Counter Proliferation and Freezing Orders</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/legislation-and-guidelines\"
+        title=\"Legislation and Guidelines\">Legislation and Guidelines</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/national-risk-assessment\"
+        title=\"National Risk Assessment\">National Risk Assessment</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/united-nations-security-council-sanctions\"
+        title=\"United Nations Security Council Sanctions\">United Nations Security
+        Council Sanctions</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/suspicious-unusual-transaction-reporting\"
+        title=\"Suspicious or Unusual Transaction Reporting\">Suspicious or Unusual
+        Transaction Reporting</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/other-links\"
+        title=\"Other Links\">Other Links</a></li></ul></li><li class=\"first \"><a
+        href=\"https://www.centralbank.org.bb/news/selected-commercial-bank-fees\"
+        title=\"Selected Commercial Bank Fees\">Selected Commercial Bank Fees</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/faqs/regulatory-faqs\"
+        title=\"Regulatory FAQs\">Regulatory FAQs</a></li></ul></li><li class=\"first
+        3 \"><a href=\"https://www.centralbank.org.bb/banknotes\" title=\"Banknotes\">Banknotes</a><ul
+        class=\"sub-menu\"><li class=\"first \"><a href=\"https://www.centralbank.org.bb/banknotes/banknotes-1\"
+        title=\"Banknotes\">Banknotes</a><ul class=\"sub-menu\"><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/banknotes/2022-series-1\" title=\"2022
+        Series\">2022 Series</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/banknotes/2013-series\"
+        title=\"2013 Series\">2013 Series</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/banknotes/past-banknotes\"
+        title=\"Past Banknotes\">Past Banknotes</a></li></ul></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/banknotes/circulation-coins\"
+        title=\"Coins\">Coins</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/banknotes/souvenir-coins\"
+        title=\"Souvenir Coins\">Souvenir Coins</a><ul class=\"sub-menu\"><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/news/numismatics\" title=\"Coin
+        Descriptions & Images\">Coin Descriptions & Images</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/banknotes/available-coins-price-list\"
+        title=\"Available Coins & Price List\">Available Coins & Price List</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/banknotes/royalty-programme\"
+        title=\"Royalty Programme\">Royalty Programme</a></li></ul></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/faqs/currency-faqs-list\" title=\"Currency
+        FAQs\">Currency FAQs</a><ul class=\"sub-menu\"><li class=\"first \"><a href=\"https://www.centralbank.org.bb/faqs/the-2013-series\"
+        title=\"The 2013 Series\">The 2013 Series</a></li><li class=\"first \"><a
+        href=\"https://www.centralbank.org.bb/faqs/withdrawal-of-the-one-cent-coin\"
+        title=\"Withdrawal of the One Cent Coin (General Public)\">Withdrawal of the
+        One Cent Coin (General Public)</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/faqs/withdrawal-of-the-one-cent-coin-businesses\"
+        title=\"Withdrawal of the One Cent Coin (Businesses)\">Withdrawal of the One
+        Cent Coin (Businesses)</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/faqs/banknote-reproduction-guidelines\"
+        title=\"Banknote Reproduction Guidelines\">Banknote Reproduction Guidelines</a></li></ul></li></ul></li><li
+        class=\"first 4 \"><a href=\"https://www.centralbank.org.bb/foreign-exchange\"
+        title=\"Foreign Exchange\">Foreign Exchange</a><ul class=\"sub-menu\"><li
+        class=\"first \"><a href=\"https://forex.centralbank.org.bb/\" title=\"Forex
+        Online\">Forex Online</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/foreign-exchange/exchange-control-guide\"
+        title=\"Exchange Control Guide\">Exchange Control Guide</a><ul class=\"sub-menu\"><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/faqs/exchange-control-faqs\"
+        title=\"Exchange Control FAQs\">Exchange Control FAQs</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/foreign-exchange/authorised-dealers-and-depositories\"
+        title=\"Authorised Dealers and Depositories\">Authorised Dealers and Depositories</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/foreign-exchange/citizen-s-dictionary-of-exchange-control-terms\"
+        title=\"Citizen’s Dictionary of Exchange Control Terms\">Citizen’s Dictionary
+        of Exchange Control Terms</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/foreign-exchange/exchange-control-circulars\"
+        title=\"Exchange Control Circulars\">Exchange Control Circulars</a></li></ul></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/foreign-exchange/foreign-account-tax-compliance-act-fatca\"
+        title=\"Foreign Account Tax Compliance Act (FATCA)\">Foreign Account Tax Compliance
+        Act (FATCA)</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/faqs/foreignexchangefee\"
+        title=\"Foreign Exchange Fee\">Foreign Exchange Fee</a></li><li class=\"first
+        active\"><a href=\"https://www.centralbank.org.bb/exchange-rates\" title=\"Historical
+        Exchange Rates\">Historical Exchange Rates</a></li></ul></li></ul></div><div
+        class=\"col-6\"><ul class=\"brand-nav brand-navbar\" id=\"navigationMenu\"><li
+        class=\"first 0 \"><a href=\"https://www.centralbank.org.bb/investments\"
+        title=\"Investments\">Investments</a><ul class=\"sub-menu\"><li class=\"first
+        \"><a href=\"https://cdn.centralbank.org.bb/documents/2022-04-21-04-57-32-Government-of-Barbados-Tradeable-Bonds-FAQ-1.pdf\"
+        title=\"Government of Barbados Tradeable Bonds\">Government of Barbados Tradeable
+        Bonds</a></li><li class=\"first \"><a href=\"https://cdn.centralbank.org.bb/documents/2022-04-21-04-58-39-Central-Bank-of-Barbados-Pensioner-Declaration-Form.pdf\"
+        title=\"Central Bank of Barbados Pensioner Declaration Form\">Central Bank
+        of Barbados Pensioner Declaration Form</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/news/general-press-release-treasury\"
+        title=\"Treasury Notes / Debentures\">Treasury Notes / Debentures</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/faqs/answers-for-former-reslife-customers\"
+        title=\"Answers for former RESLIFE Customers\">Answers for former RESLIFE
+        Customers</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/news/cbob-savings-bonds\"
+        title=\"Savings Bonds\">Savings Bonds</a><ul class=\"sub-menu\"><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/news/general-press-release-savings-bonds\"
+        title=\"Savings Bonds News\">Savings Bonds News</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/news/bondholder-stories\" title=\"Bondholder
+        Stories\">Bondholder Stories</a></li><li class=\"first \"><a href=\"https://cdn.centralbank.org.bb/documents/2022-04-21-08-38-22-Prospectus-GBSB-84-2017.pdf\"
+        title=\"Prospectus for Open Issues\">Prospectus for Open Issues</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/application-forms\"
+        title=\"Application Forms\">Application Forms</a></li><li class=\"first \"><a
+        href=\"https://www.centralbank.org.bb/faqs/frequently-asked-questions-savings-bonds\"
+        title=\"Frequently Asked Questions\">Frequently Asked Questions</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/news/savings-bonds-amendment-regulations-2015\"
+        title=\"Savings Bonds (Amendment) Regulations 2015\">Savings Bonds (Amendment)
+        Regulations 2015</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/news/schedule-of-surrender-values\"
+        title=\"Schedule of Surrender Values\">Schedule of Surrender Values</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/video-gallery\"
+        title=\"Videos\">Videos</a></li></ul></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/news/boss-plus-1\"
+        title=\"BOSS+\">BOSS+</a><ul class=\"sub-menu\"><li class=\"first \"><a href=\"https://www.centralbank.org.bb/news/boss-plus-news\"
+        title=\"BOSS+ News\">BOSS+ News</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/faqs/boss-plus-faqs\"
+        title=\"BOSS+ FAQs\">BOSS+ FAQs</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/news/boss-plus-prospectus\"
+        title=\"BOSS+ Prospectus\">BOSS+ Prospectus</a></li><li class=\"first \"><a
+        href=\"https://www.centralbank.org.bb/news/boss-plus-videos/\" title=\"BOSS+
+        Videos\">BOSS+ Videos</a></li></ul></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/get-to-know-boss\"
+        title=\"BOSS\">BOSS</a><ul class=\"sub-menu\"><li class=\"first \"><a href=\"https://www.centralbank.org.bb/faqs/boss-faqs\"
+        title=\"FAQs\">FAQs</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/list-of-brokers\"
+        title=\"List of Brokers\">List of Brokers</a></li><li class=\"first \"><a
+        href=\"https://www.centralbank.org.bb/forms\" title=\"Forms\">Forms</a></li></ul></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/treasury-bills-schedule\"
+        title=\"Treasury Bills Schedule\">Treasury Bills Schedule</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/news/selected-market-statistics\"
+        title=\"Selected Market Statistics\">Selected Market Statistics</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/lost-securities\"
+        title=\"Lost Securities\">Lost Securities</a></li></ul></li><li class=\"first
+        1 \"><a href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/cbob-regulatory-sandbox\"
+        title=\"Payments & Settlement\">Payments & Settlement</a><ul class=\"sub-menu\"><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/news/payments-settlement-2\"
+        title=\"Payments & Settlement\">Payments & Settlement</a><ul class=\"sub-menu\"><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/news/oversight\"
+        title=\"Oversight\">Oversight</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/news/licensing-authorisation\"
+        title=\"Licensing & Authorisation\">Licensing & Authorisation</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/news/supervision\"
+        title=\"Supervision\">Supervision</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/news/paymentsguidelines\"
+        title=\"Guidelines\">Guidelines</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/news/national-payments-council\"
+        title=\"National Payments Council\">National Payments Council</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/news/statistics-1\"
+        title=\"Statistics\">Statistics</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/news/register-of-payment-service-providers\"
+        title=\"Register of Payment Service Providers\">Register of Payment Service
+        Providers</a></li></ul></li><li class=\"first \"><a href=\"https://bimpay.bb/\"
+        title=\"BiMPay\">BiMPay</a><ul class=\"sub-menu\"><li class=\"first \"><a
+        href=\"https://bimpay.bb/page/about-bimpay\" title=\"About BiMPay\">About
+        BiMPay</a></li><li class=\"first \"><a href=\"https://bimpay.bb/page/bimpay-for-you\"
+        title=\"BiMPay for You\">BiMPay for You</a><ul class=\"sub-menu\"><li class=\"first
+        \"><a href=\"https://bimpay.bb/category/bimpay-blog\" title=\"BiMPay Blog\">BiMPay
+        Blog</a></li><li class=\"first \"><a href=\"https://bimpay.bb/category/bimpay-news\"
+        title=\"BiMPay News\">BiMPay News</a></li><li class=\"first \"><a href=\"https://bimpay.bb/page/bimpay-infographics\"
+        title=\"BiMPay Infographics\">BiMPay Infographics</a></li><li class=\"first
+        \"><a href=\"https://bimpay.bb/page/bimpay-support\" title=\"BiMPay E-Wallet\">BiMPay
+        E-Wallet</a></li><li class=\"first \"><a href=\"https://bimpay.bb/videos\"
+        title=\"BiMPay Videos\">BiMPay Videos</a></li><li class=\"first \"><a href=\"https://bimpay.bb/faqs\"
+        title=\"BiMPay FAQs\">BiMPay FAQs</a></li><li class=\"first \"><a href=\"https://bimpay.bb/page/bimpay-help-desk\"
+        title=\"BiMPay Help Desk\">BiMPay Help Desk</a></li></ul></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/bimpay-for-participants\" title=\"BiMPay
+        for Participants\">BiMPay for Participants</a></li><li class=\"first \"><a
+        href=\"https://bimpay.bb/page/bimpay-for-businesses\" title=\"BiMPay for Businesses\">BiMPay
+        for Businesses</a></li></ul></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/cbob-regulatory-sandbox\"
+        title=\"Regulatory Sandbox\">Regulatory Sandbox</a><ul class=\"sub-menu\"><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/regulatory-sandbox-glossary\"
+        title=\"Regulatory Sandbox Glossary\">Regulatory Sandbox Glossary</a></li><li
+        class=\"first \"><a href=\"https://cdn.centralbank.org.bb/documents/2022-04-21-10-59-08-CBB--FSC-Reg-Sandbox-Framework.pdf\"
+        title=\"Sandbox Framework\">Sandbox Framework</a></li><li class=\"first \"><a
+        href=\"https://cdn.centralbank.org.bb/documents/2022-04-21-11-01-55-SandboxApplicationForm.pdf\"
+        title=\"Sandbox Application Form\">Sandbox Application Form</a><ul class=\"sub-menu\"><li
+        class=\"first \"><a href=\"https://cdn.centralbank.org.bb/documents/2022-04-21-11-03-09-Sandbox-Confidential-Statement-Oct-2018.pdf\"
+        title=\"Sandbox Confidential Statement\">Sandbox Confidential Statement</a></li></ul></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/cbob-sandbox-participants\"
+        title=\"Sandbox Participants\">Sandbox Participants</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/faqs/cbob-sandbox-faqs-general-public\"
+        title=\"Sandbox FAQs\">Sandbox FAQs</a><ul class=\"sub-menu\"><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/faqs/cbob-sandbox-faqs-general-public\"
+        title=\"Sandbox Faqs General Public\">Sandbox Faqs General Public</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/faqs/sandbox-faq-s-businesses\"
+        title=\"Sandbox FAQs Businesses\">Sandbox FAQs Businesses</a></li></ul></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/news/cbob-news-regulatory-sandbox\"
+        title=\"Sandbox News\">Sandbox News</a></li></ul></li></ul></li><li class=\"first
+        2 \"><a href=\"https://www.centralbank.org.bb/news/research\" title=\"Research
+        & Publications\">Research & Publications</a><ul class=\"sub-menu\"><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/news/research\" title=\"Research\">Research</a><ul
+        class=\"sub-menu\"><li class=\"first \"><a href=\"https://www.centralbank.org.bb/news/working-papers\"
+        title=\"Working Papers\">Working Papers</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/news/occasional-papers\"
+        title=\"Occasional Papers\">Occasional Papers</a></li><li class=\"first \"><a
+        href=\"https://www.centralbank.org.bb/news/book-reviews\" title=\"Book Reviews
+        | Book Notes\">Book Reviews | Book Notes</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/news/roland-craigwell-special-collection\"
+        title=\"Roland Craigwell Special Collection\">Roland Craigwell Special Collection</a></li></ul></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/news/statistics\"
+        title=\"Statistics\">Statistics</a><ul class=\"sub-menu submenu-Ccontent\"><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/news/deposit-taking-financial-system\"
+        title=\"Deposit Taking Financial System\">Deposit Taking Financial System</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/news/historical-financial-data\"
+        title=\"Historical Financial Data\">Historical Financial Data</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/news/tourism\" title=\"Tourism\">Tourism</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/news/trade-in-goods-tables\"
+        title=\"Trade In Goods Tables\">Trade In Goods Tables</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/news/interest-rates-and-exchange-rates\"
+        title=\"Interest Rates And Exchange Rates\">Interest Rates And Exchange Rates</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/news/gdp-inflation-labour-and-other-general-statistics\"
+        title=\"GDP, Inflation, Labour and Other General Statistics\">GDP, Inflation,
+        Labour and Other General Statistics</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/news/securities-tables\"
+        title=\"Securities Tables\">Securities Tables</a></li><li class=\"first \"><a
+        href=\"https://www.centralbank.org.bb/news/summary-of-government-operations\"
+        title=\"Summary of Government Operations\">Summary of Government Operations</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/news/balance-of-payments-reports\"
+        title=\"Balance of payments\">Balance of payments</a></li><li class=\"first
+        \"><a href=\"http://chronicle.centralbank.org.bb\" title=\"Online Chronicle
+        of Central Bank Policies\">Online Chronicle of Central Bank Policies</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/charts\" title=\"Charts\">Charts</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/about-cbbwebstats\"
+        title=\"About CBBWEBSTATS\">About CBBWEBSTATS</a></li><li class=\"first \"><a
+        href=\"https://www.centralbank.org.bb/news/statistics-news\" title=\"Statistics
+        News\">Statistics News</a></li></ul></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/news/publications\"
+        title=\"Publications\">Publications</a><ul class=\"sub-menu\"><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/news/annual-reports\" title=\"Annual
+        Reports\">Annual Reports</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/news/financial-stability-report\"
+        title=\"Financial Stability Reports\">Financial Stability Reports</a></li><li
+        class=\"first \"><a href=\"https://millerpublishing.net/publications/2020/HistoryoftheBank/\"
+        title=\"Both Sides of the Coin\">Both Sides of the Coin</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/news/books\" title=\"Books\">Books</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/news/sir-winston-scott-memorial-lectures\"
+        title=\"Sir Winston Scott Memorial Lectures\">Sir Winston Scott Memorial Lectures</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/everydayeconomics\"
+        title=\"Economics in Everyday Life\">Economics in Everyday Life</a></li></ul></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/news/economic-press-release\"
+        title=\"Economic Press Releases\">Economic Press Releases</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/balance-of-payments\"
+        title=\"Balance of Payments\">Balance of Payments</a><ul class=\"sub-menu\"><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/balance-of-payments-survey-2026-1\"
+        title=\"Balance of Payments Survey 2026\">Balance of Payments Survey 2026</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/balance-of-payments-survey-2025\"
+        title=\"Balance of Payments Survey 2025\">Balance of Payments Survey 2025</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/financial-stability-and-financial-regulation/balance-of-payments-survey-2024\"
+        title=\"Balance of Payments Survey 2024\">Balance of Payments Survey 2024</a></li></ul></li></ul></li><li
+        class=\"first 3 \"><a href=\"https://www.centralbank.org.bb/media\" title=\"Media\">Media</a><ul
+        class=\"sub-menu\"><li class=\"first \"><a href=\"https://www.centralbank.org.bb/calendar-of-events\"
+        title=\"Calendar of Events\">Calendar of Events</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/news/general-press-release\" title=\"General
+        Press Releases\">General Press Releases</a><ul class=\"sub-menu\"><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/news/economic-press-release\"
+        title=\"Economic Press Releases\">Economic Press Releases</a></li><li class=\"first
+        \"><a href=\"https://www.centralbank.org.bb/news/financial-advisory\" title=\"Advisories\">Advisories</a></li></ul></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/news/speech\" title=\"Speeches\">Speeches</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/news/quarterly-economic-release\"
+        title=\"Press Conferences\">Press Conferences</a><ul class=\"sub-menu\"><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/news/quarterly-economic-release\"
+        title=\"Quarterly Press Conferences\">Quarterly Press Conferences</a></li></ul></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/news/blog/\" title=\"Blog\">Blog</a></li><li
+        class=\"first \"><a href=\"https://www.centralbank.org.bb/what-it-means-why-it-matters-the-explainer-series\"
+        title=\"What It Means; Why It Matters (The Explainer Series)\">What It Means;
+        Why It Matters (The Explainer Series)</a></li></ul></li><li class=\"first
+        4 \"><a href=\"https://www.centralbank.org.bb/financing-schemes\" title=\"Financing
+        Schemes\">Financing Schemes</a></li></ul></div><div class=\"col-6\"><ul class=\"brand-nav
+        brand-navbar\" id=\"navigationMenu\"><li class=\"first 0 \"><a href=\"https://www.centralbank.org.bb/useful-links\"
+        title=\"Useful Links\">Useful Links</a></li><li class=\"first 1 \"><a href=\"https://www.centralbank.org.bb/media\"
+        title=\"Media\">Media</a></li></ul></div></div>\n                                                    </div>\n
+        \                   </div>\n                    <div class=\"col-sm-4\">\n
+        \                       <div class=\"header-contact mCcontent\">\n                            <h2
+        class=\"nqtitle-small text-uppercase n-fc-white-500 n-mb-50\">Contact Us</h2>\n
+        \                                                                                   <div
+        class=\"item\">\n                                <div class=\"n-fs-20 n-fw-600
+        n-fc-white-500\">Email:</div>\n                                                                                                                                <div
+        class=\"n-fs-18 n-fw-500 n-fc-white-500 n-lh-130 n-mt-5\">\n                                    <a
+        href=\"mailto:info@centralbank.org.bb\" title=\"Mail To info@centralbank.org.bb\">\n
+        \                                       info@centralbank.org.bb \n                                    </a>\n
+        \                                                                       -
+        General\n                                                                    </div>\n
+        \                                                                                                                                                                                               <div
+        class=\"n-fs-18 n-fw-500 n-fc-white-500 n-lh-130 n-mt-5\">\n                                    <a
+        href=\"mailto:hrinfo@centralbank.org.bb\" title=\"Mail To hrinfo@centralbank.org.bb\">\n
+        \                                       hrinfo@centralbank.org.bb \n                                    </a>\n
+        \                                                                       -
+        Human Resources Matters\n                                                                    </div>\n
+        \                                                                                                                                                                                               <div
+        class=\"n-fs-18 n-fw-500 n-fc-white-500 n-lh-130 n-mt-5\">\n                                    <a
+        href=\"mailto:hrapplications@centralbank.org.bb\" title=\"Mail To hrapplications@centralbank.org.bb\">\n
+        \                                       hrapplications@centralbank.org.bb
+        \n                                    </a>\n                                                                        -
+        Applications for Employment\n                                                                    </div>\n
+        \                                                                                                                                                                                               <div
+        class=\"n-fs-18 n-fw-500 n-fc-white-500 n-lh-130 n-mt-5\">\n                                    <a
+        href=\"mailto:supervision@centralbank.org.bb\" title=\"Mail To supervision@centralbank.org.bb\">\n
+        \                                       supervision@centralbank.org.bb \n
+        \                                   </a>\n                                                                        -
+        Regulatory Matters\n                                                                    </div>\n
+        \                                                                                                                                                                                                                                                               <a
+        href=\"https://www.centralbank.org.bb/contact-us\" class=\"fl-more n-mt-lg-20
+        n-mt-15\" title=\"More\">More</a>\n                            </div>\n                            \n
+        \                                                       <div class=\"item
+        n-mt-lg-30 n-mt-15\">\n                                <div class=\"n-fs-20
+        n-fw-600 n-fc-white-500\">Phone:</div>\n                                <div
+        class=\"n-fs-18 n-fw-500 n-fc-white-500 n-lh-130 n-mt-5\"><a href=\"tel:+1(246)436-6870\"
+        title=\"Call Us On +1 (246) 436-6870\">+1 (246) 436-6870</a></div>\n                            </div>\n
+        \                           \n                                                                                    <div
+        class=\"item n-mt-lg-30 n-mt-15\">\n                                <div class=\"n-fs-20
+        n-fw-600 n-fc-white-500\">Fax:</div>\n                                                                                                                                <div
+        class=\"n-fs-18 n-fw-500 n-fc-white-500 n-lh-130 n-mt-5\">\n                                    <a
+        href=\"fax:(246)427-4074\" title=\"Fax Us On (246) 427-4074\">(246) 427-4074\n
+        \                                   </a>\n                                                                        -
+        Accounts\n                                                                    </div>\n
+        \                                                                                                                                                                                               <div
+        class=\"n-fs-18 n-fw-500 n-fc-white-500 n-lh-130 n-mt-5\">\n                                    <a
+        href=\"fax:(246)437-3334\" title=\"Fax Us On (246) 437-3334\">(246) 437-3334\n
+        \                                   </a>\n                                                                        -
+        Banking\n                                                                    </div>\n
+        \                                                                                                                                                                                               <div
+        class=\"n-fs-18 n-fw-500 n-fc-white-500 n-lh-130 n-mt-5\">\n                                    <a
+        href=\"fax:(246)436-7836\" title=\"Fax Us On (246) 436-7836\">(246) 436-7836\n
+        \                                   </a>\n                                                                        -
+        Governor’s Office\n                                                                    </div>\n
+        \                                                                                                                               <a
+        href=\"https://www.centralbank.org.bb/contact-us\" class=\"fl-more n-mt-lg-20
+        n-mt-15\" title=\"More\">More</a>\n                            </div>\n                            \n
+        \                                                       <div class=\"item
+        n-mt-lg-30 n-mt-15\">\n                                <div class=\"n-fs-20
+        n-fw-600 n-fc-white-500\">Address:</div>\n                                <div
+        class=\"n-fs-18 n-fw-500 n-fc-white-500 n-lh-130 n-mt-5\">Tom Adams Financial
+        Centre<br />\r\nSpry Street<br />\r\nBridgetown<br />\r\nBarbados</div>\n
+        \                           </div>\n                                                    </div>\n
+        \                   </div>\n                </div>\n            </div>\n        </div>\n
+        \   </div>\n</header>\n\n<div class=\"container print-header d-none\">\n    <div
+        class=\"row\">\n        <div class=\"col-xl-6 -gap\">\n            <img class=\"-logo\"
+        src=\"https://cdn.centralbank.org.bb/assets/images/logo.png\" alt=\"Central
+        Bank of Barbados\" title=\"Central Bank of Barbados\" />\n        </div>\n
+        \       <div class=\"col-xl-6 -gap text-right\">\n                        <div
+        class=\"n-fs-18 n-fw-500 n-fc-black-500 n-lh-130\">Phone: +1 (246) 436-6870</div>\n
+        \           \n                         \n                                                <div
+        class=\"n-fs-18 n-fw-500 n-fc-black-500 n-lh-130\">Email: info@centralbank.org.bb\n
+        \                               - General\n                            </div>\n
+        \                                                                                                                                                                                                                                                                                                                       <div
+        class=\"n-fs-18 n-fw-500 n-fc-black-500 n-lh-130\">Fax: (246) 427-4074\n                                -
+        Accounts\n                            </div>\n                                                                                                                                                        </div>\n
+        \   </div>\n</div> \n<!-- Inner Banner S -->\n\n<section class=\"inner-banner\"
+        data-aos=\"fade-in\">\n\n    <div class=\"ib-caption d-md-block \">\n                        <div
+        class=\"inner-banner-box\">\n                        <img src=\"https://cdn.centralbank.org.bb/assets/images/inner-banner-01.jpg\"
+        />\n            \n        </div>\n        <div class=\"ib-breadcrumb\">\n
+        \           <div class=\"container\">\n                <div class=\"row \">\n
+        \                   <div class=\"col-lg-9 col-md-8 text-left n-mt-30\">\n\n
+        \                       \n                        <ul class=\"ac-breadcrumb\">\n
+        \                           <li><a href=\"https://www.centralbank.org.bb\"
+        title=\"Home\">Home</a></li>\n\n                                                                                                                                            \n
+        \                           \n                                                        \n
+        \                           <li><a href=\"https://www.centralbank.org.bb/foreign-exchange\"
+        title='Foreign Exchange'>Foreign Exchange</a></li>\n                                                                                    \n
+        \                                                       <li class=\"active\"><span>Exchange
+        Rates</span></li>                                                    </ul>\n
+        \                                           </div>\n                    <div
+        class=\"col-lg-3 col-md-4 text-right n-mt-20\">\n                        <div
+        class=\"share-func\">\n                            <a href=\"javascript:;\"
+        title=\"Share On Social Media\" class=\"dropdown-toggle share-icon\" data-toggle=\"dropdown\"
+        aria-haspopup=\"true\" aria-expanded=\"false\">Share <span class=\"icon\"><i
+        class=\"n-icon\" data-icon=\"s-share\"></i></span></a>\n                            <a
+        href=\"javascript:;\" id=\"print_inner\" title=\"Print Media\" class=\"share-icon\">
+        <span class=\"icon\"><i class=\"n-icon\" data-icon=\"s-printer\"></i></span></a>\n
+        \                                                       <div class=\"dropdown-menu
+        dropdown-menu-right\" aria-labelledby=\"dropdownMenuButton\">\n                                <ul
+        class=\"nqsocia a2a_kit\" style=\"line-height: 16px;\">\n\n                                    <li>\n
+        \                                       <div class=\"fb-share-button\" data-href=\"https://www.centralbank.org.bb/exchange-rates\"
+        data-layout=\"button\" data-size=\"\">\n                                            <a
+        target=\"_blank\" href=\"https://www.facebook.com/sharer/sharer.php?u=https://www.centralbank.org.bb/exchange-rates&amp;src=sdkpreparse\"
+        class=\"fb-xfbml-parse-ignore\"><i class=\"n-icon\" data-icon=\"s-facebook\"></i></a>\n
+        \                                       </div> \n                                    </li>\n
+        \                               </ul>\n                            </div>\n\n
+        \                       </div>\n                    </div>\n                </div>\n
+        \           </div>\n        </div>\n        \n    </div>\n</section> \n<script
+        nonce=\"ProdCBOBY1qQ5uX3iF8yCBOBO5yU0pM7pH1pQ9xZCBOB\">\n    $(\"#print_inner\").click(function
+        () {\n        window.print();\n    });\n</script>\n<!-- Inner Banner E -->\n<section
+        class=\"historical-rates n-pv-lg-60 n-pv-25 aos-init aos-animate\" data-aos=\"fade-up\">\n
+        \   <div class=\"container\">\n        <div class=\"row\"> \n            <div
+        class=\"col-xl-12\" > \n                <h1 class=\"nqtitle d-inline-block
+        n-mb-10\">Exchange Rates</h1> \n                <div class=\"exchange-inner\">\n
+        \                   <div class=\"exchange-left\">\n                        <div
+        class=\"list-nav\">\n                            <ul class=\"nav nav-tabs\"
+        id=\"myTab1\" role=\"tablist\">\n                                <li class=\"nav-item
+        \" role=\"presentation\"><a class=\"nav-link active\" id=\"cat_n-tab\" data-toggle=\"tab\"
+        href=\"#cat_n\" role=\"tab\" aria-controls=\"cat_n\" aria-selected=\"true\"
+        title=\"Notes\">Notes</a></li>\n                                <li class=\"nav-item
+        \" role=\"presentation\"><a class=\"nav-link \" id=\"cat_t-tab\" data-toggle=\"tab\"
+        href=\"#cat_t\" role=\"tab\" aria-controls=\"cat_t\" aria-selected=\"true\"
+        title=\"Telegraphic Transfer\">Telegraphic Transfer</a></li>\n                                <li
+        class=\"nav-item \" role=\"presentation\"><a class=\"nav-link \" id=\"cat_s-tab\"
+        data-toggle=\"tab\" href=\"#cat_s\" role=\"tab\" aria-controls=\"cat_s\" aria-selected=\"true\"
+        title=\"Demand / Sight\">Demand / Sight</a></li>\n                            </ul>\n
+        \                           <div class=\"head-date n-tar\" id=\"exSelectBox\">\n\n
+        \                           </div>\n                        </div>\n                        <div
+        class=\"page-loader\" id=\"loadmore_exchangerates\">\n                            <div
+        class=\"bounceball\"></div><div class=\"-title\">Loading...</div>\n                        </div>\n
+        \                       <div class=\"currency-table\" id=\"exDataReplace\">\n
+        \                           <div class=\"row\" align=\"center\">\n                                <div
+        class=\"col-md-12\">\n                                    <h2 class=\"n-pv-80\">No
+        Record Found...</h2>\n                                </div>\n                            </div>\n
+        \                       </div>\n                    </div>\n                </div>\n\n
+        \           </div>\n        </div>\n    </div>\n</section>\n<script nonce=\"ProdCBOBY1qQ5uX3iF8yCBOBO5yU0pM7pH1pQ9xZCBOB\">\n
+        \   var moduleUrl = 'https://www.centralbank.org.bb/exchange-rates';\n    var
+        site_url = 'https://www.centralbank.org.bb';\n    var dateDropDown = 'Y';\n
+        \   var IsHome = 'N';\n</script>\n<script src=\"https://cdn.centralbank.org.bb/assets/js/packages/exchangerates/exchangerates.js\"
+        type=\"text/javascript\"></script>\n<footer class=\"footer-main1\">\n    <div
+        class=\"footer-inner\">\n        <div class=\"container\">\n            <div
+        class=\"footer-logo\">\n                <a href=\"https://www.centralbank.org.bb\"
+        title=\"Central Bank of Barbados\">\n                    <img src=\"https://cdn.centralbank.org.bb/assets/images/2021-09-22-05-25-09-logo.png\"
+        alt=\"Central Bank of Barbados\" title=\"Central Bank of Barbados\" />\n                </a>\n
+        \           </div>\n            <div class=\"footer-top\">\n                <div
+        class=\"row\">\n                    <div class=\"col-md-12\">\n                        <div
+        class=\"footer-info\">\n                            <h2 class=\"title\">Central
+        Bank of Barbados</h2>\n                        </div>\n                    </div>\n
+        \                   <div class=\"col-md-9\">\n                        <div
+        class=\"cmp-info\">\n                            <ul>\n                                                                                                                                <li>\n
+        \                                   <a href=\"mailto:info@centralbank.org.bb\"
+        class=\"f-link\" title=\"Mail To info@centralbank.org.bb\">info@centralbank.org.bb</a>\n
+        \                               </li>\n                                                                                                                                <li>\n
+        \                                   <a href=\"tel:+1(246)436-6870\" class=\"f-link\"
+        title=\"Call Us On +1 (246) 436-6870\">+1 (246) 436-6870</a>\n                                </li>\n
+        \                                                               <li class=\"d-md-none
+        d-inline-block\">\n                                    <a href=\"#\" data-toggle=\"modal\"
+        data-target=\"#feedbackpopup\" class=\"f-link\" title=\"Give Your Feedback\">Give
+        Your Feedback</a>\n                                </li>\n                            </ul>\n
+        \                       </div>\n                                                <div
+        class=\"f-social\">\n                            <ul class=\"ac-share\">\n
+        \                                                               <li data-aos=\"flip-left\"
+        data-aos-delay=\"500\"><a href=\"https://www.facebook.com/centralbankbarbados\"
+        title=\"Follow Us On Facebook\" target=\"_blank\"><i class=\"n-icon\" data-icon=\"s-facebook\"></i></a></li>\n
+        \                                                                                               <li
+        data-aos=\"flip-left\" data-aos-delay=\"500\"><a href=\"https://twitter.com/centralbankbb\"
+        \ title=\"Follow Us On Twitter\" target=\"_blank\"><i class=\"n-icon\" data-icon=\"s-twitter1\"></i></a></li>\n
+        \                                                                                               <li
+        data-aos=\"flip-left\" data-aos-delay=\"500\"><a href=\"https://www.youtube.com/channel/UCN2SBG3zsKw_qQ0yIO9pcgg\"
+        title=\"Follow Us On YouTube\" target=\"_blank\"><i class=\"n-icon\" data-icon=\"s-youtube\"></i></a></li>\n
+        \                                                                                               <li
+        data-aos=\"flip-left\" data-aos-delay=\"500\"><a href=\"https://forms.gle/wD4rMTeQGg1zjNXP8\"
+        title=\"Follow Us On WhatsApp\" target=\"_blank\"><i class=\"n-icon\" data-icon=\"s-whatsapp\"></i></a></li>\n
+        \                                                                                               <li
+        data-aos=\"flip-left\" data-aos-delay=\"500\"><a href=\"https://www.instagram.com/centralbankbdos/\"
+        \ title=\"Follow Us On Instagram\" target=\"_blank\"><i class=\"n-icon\" data-icon=\"s-instagram\"></i></a></li>\n
+        \                                                           </ul>\n                        </div>\n
+        \                                           </div>\n                    <div
+        class=\"col-md-3 d-md-block d-none\">\n                        <div class=\"feedback-link\">\n
+        \                           <a href=\"#\" data-toggle=\"modal\" data-target=\"#feedbackpopup\"
+        class=\"f-link\" title=\"Give Your Feedback\">Give Your Feedback</a>\n                        </div>\n
+        \                   </div>\n                </div>\n            </div>\n            <div
+        class=\"footer-bottom n-mt-45 n-mt-lg-40\">\n                <div class=\"row\">\n
+        \                                       <div class=\"col-lg-3 col-sm-6\" data-aos=\"zoom-in\">\n
+        \                       <h3 class=\"nqtitle-small\">Address</h3>\n                        <div
+        class=\"address-wrap n-mt-lg-20 n-mt-15\">Tom Adams Financial Centre<br />\r\nSpry
+        Street<br />\r\nBridgetown<br />\r\nBarbados</div>\n                                                <div
+        class=\"n-mt-10 n-mt-lg-40\">\n                            <a href=\"https://goo.gl/maps/r7fMkHycW4NQtqGM6\"
+        target=\"_blank\" class=\"link\" title=\"View Map\">View Map</a>\n                        </div>\n
+        \                                           </div>\n                                                            <div
+        class=\"col-lg-2 col-sm-6 n-mt-45 n-mt-sm-0\" data-aos=\"zoom-in\">\n                        <h3
+        class=\"nqtitle-small\">The Bank</h3>\n                        <div class=\"item
+        n-mt-lg-20 n-mt-15\">\n                            <div class=\"n-fs-18 n-fw-500
+        n-fc-black-500 n-lh-130 menu-list\">\n                                 <ul
+        class=\"fl-list\" id=\"footermenu\"><li class=\"first \"><a href=\"https://www.centralbank.org.bb/leadership/governor\"
+        title=\"The Governor\">The Governor</a></li><li class=\"first \"><a href=\"https://www.centralbank.org.bb/leadership/senior-officers\"
+        title=\"Senior Officers\">Senior Officers</a></li><li class=\"first \"><a
+        href=\"https://www.centralbank.org.bb/news/statement-of-condition\" title=\"Statement
+        of Condition\">Statement of Condition</a></li></ul>\n                            </div>\n
+        \                       </div>\n                    </div>\n                                                            <div
+        class=\"col-xl-4 col-lg-4 col-sm-6 n-mt-40 n-mt-lg-0\" data-aos=\"zoom-in\">\n
+        \                       <h3 class=\"nqtitle-small\">Email</h3>\n                        <div
+        class=\"item n-mt-lg-20 n-mt-15 f-list\">\n                            <ul
+        class=\"fl-list\">\n                                                                                                                                                                <li>\n
+        \                                                                       General
+        -\n                                                                        <a
+        href=\"mailto:info@centralbank.org.bb\" title=\"Mail To info@centralbank.org.bb\">info@centralbank.org.bb\n
+        \                                   </a>\n                                </li>\n
+        \                                                                                                                                                                                               <li>\n
+        \                                                                       Human
+        Resources Matters -\n                                                                        <a
+        href=\"mailto:hrinfo@centralbank.org.bb\" title=\"Mail To hrinfo@centralbank.org.bb\">hrinfo@centralbank.org.bb\n
+        \                                   </a>\n                                </li>\n
+        \                                                                                                                                                                                               <li>\n
+        \                                                                       Applications
+        for Employment -\n                                                                        <a
+        href=\"mailto:hrapplications@centralbank.org.bb\" title=\"Mail To hrapplications@centralbank.org.bb\">hrapplications@centralbank.org.bb\n
+        \                                   </a>\n                                </li>\n
+        \                                                                                                                                                                                               <li>\n
+        \                                                                       Regulatory
+        Matters -\n                                                                        <a
+        href=\"mailto:supervision@centralbank.org.bb\" title=\"Mail To supervision@centralbank.org.bb\">supervision@centralbank.org.bb\n
+        \                                   </a>\n                                </li>\n
+        \                                                                                                                                                                                                                                                           </ul>\n
+        \                           <a href=\"https://www.centralbank.org.bb/contact-us\"
+        class=\"fl-more n-mt-lg-20 n-mt-15\" title=\"More\">More</a>\n                        </div>\n
+        \                   </div>\n                                                            <div
+        class=\"col-lg-3 col-sm-6 n-mt-45 n-mt-lg-0\" data-aos=\"zoom-in\">\n                        <h3
+        class=\"nqtitle-small\">Fax</h3>\n                        <div class=\"item
+        n-mt-lg-20 n-mt-15 f-list\">\n                            <ul class=\"fl-list\">\n
+        \                                                                                                                                                               <li>\n
+        \                                                                       Accounts
+        -\n                                                                        <a
+        href=\"fax:(246)427-4074\" title=\"Fax Us On (246) 427-4074\">(246) 427-4074</a></li>\n
+        \                                                                                                                                                                                                           <li>\n
+        \                                                                       Banking
+        -\n                                                                        <a
+        href=\"fax:(246)437-3334\" title=\"Fax Us On (246) 437-3334\">(246) 437-3334</a></li>\n
+        \                                                                                                                                                                                                           <li>\n
+        \                                                                       Governor’s
+        Office -\n                                                                        <a
+        href=\"fax:(246)436-7836\" title=\"Fax Us On (246) 436-7836\">(246) 436-7836</a></li>\n
+        \                                                                                                                                           </ul>\n
+        \                               <a href=\"https://www.centralbank.org.bb/contact-us\"
+        class=\"fl-more n-mt-lg-20 n-mt-15\" title=\"More\">More</a>\n                            </div>\n
+        \                   </div>\n                                    </div>\n            </div>\n
+        \                       <div class=\"row n-mt-45 n-mt-lg-50\" data-aos=\"fade-up\"
+        data-aos-offset=\"0\">\n                <div class=\"col-lg-4 n-tal n-tac-lg
+        d-lg-none d-block\">\n                    <div class=\"n-fs-16 n-fw-500 n-fc-black-500
+        n-lh-130\">\n                        <ul class=\"f-menu\">\n                            <li>\n
+        \                               <a href=\"https://www.centralbank.org.bb/privacy-policy\"
+        class=\"fm-link \" title=\"Privacy Policy\">Privacy Policy</a>\n                            </li>\n
+        \                           <li>\n                                <a href=\"https://www.centralbank.org.bb/site-map\"
+        class=\"fm-link \" title=\"Site Map\">Site Map</a>\n                            </li>\n
+        \                            \n                        </ul>\n                    </div>\n
+        \               </div>\n                <div class=\"col-lg-4 n-tal n-tal-lg
+        n-mt-25 n-mt-lg-0\">\n                    <div class=\"n-fs-16 n-fw-500 n-fc-black-500
+        n-lh-130\">Copyright &#169; 2026 Central Bank of Barbados. All Rights Reserved.</div>\n
+        \               </div>\n                <div class=\"col-lg-4 n-tal n-tac-lg
+        n-mt-25 n-mt-lg-0 d-lg-block d-none\">\n                    <div class=\"n-fs-16
+        n-fw-500 n-fc-black-500 n-lh-130\">\n                        <ul class=\"f-menu\">\n
+        \                           <li>\n                                <a href=\"https://www.centralbank.org.bb/privacy-policy\"
+        class=\"fm-link \" title=\"Privacy Policy\">Privacy Policy</a>\n                            </li>\n
+        \                           <li>\n                                <a href=\"https://www.centralbank.org.bb/site-map\"
+        class=\"fm-link \" title=\"Site Map\">Site Map</a>\n                            </li>\n
+        \                            \n                        </ul>\n                    </div>\n
+        \               </div>\n                <div class=\"col-lg-4 n-tal n-tar-lg
+        n-mt-25 n-mt-lg-0\">\n                    <div class=\"n-fs-16 n-fw-500 n-fc-black-500
+        n-lh-130 -crafted\">Crafted by: <a href=\"https://www.netclues.ky/\" target=\"_blank\"
+        rel=\"nofollow\" title=\"Netclues!\" class=\"n-fc-a-500\"><i class=\"n-icon\"
+        data-icon=\"s-netclues\"></i></a></div>\n                </div>\n            </div>\n
+        \       </div>\n    </div>\n</footer>\n<!-- Cookies S -->\n<!-- Cookies E
+        -->\n<div class=\"modal fade feedback_model\" id=\"feedbackpopup\" tabindex=\"-1\"
+        role=\"dialog\" aria-labelledby=\"exampleModalLabel\" aria-hidden=\"true\">\n
+        \   <div class=\"modal-dialog\" role=\"document\">\n        <div class=\"modal-content\">\n
+        \           <div class=\"modal-header\">\n                <h5 class=\"modal-title\"
+        id=\"exampleModalLabel\">Feedback Form</h5>\n                <button type=\"button\"
+        class=\"close\" data-dismiss=\"modal\" aria-label=\"Close\">\n                <span
+        aria-hidden=\"true\">&times;</span>\n                </button>\n            </div>\n
+        \           <div class=\"modal-body\">\n                <form method=\"POST\"
+        action=\"https://www.centralbank.org.bb/feedback\" accept-charset=\"UTF-8\"
+        class=\"feedback_form\" id=\"feedback_form\"><input name=\"_token\" type=\"hidden\"
+        value=\"p4hUap9CaINX5eaHECiIDq6dsb1oXEIELAF5BDRF\">\n                <div
+        class=\"row\">\n                    <div class=\"col-12\">\n                        <div
+        class=\"head_model text-center\">\n                            <p>We would
+        like your feedback to improve our website.</p>\n                        </div>\n
+        \                       <h4 class=\"overall_title text-center\">Your overall
+        satisfaction</h4>\n                        <div class=\"feedback_list\">\n
+        \                           <ul id=\"Satisfied\">\n                                <li>\n
+        \                                   <input type=\"radio\" name=\"chrFeedBackSatisfied\"
+        value=\"H\">\n                                    <span class=\"icon\">\n
+        \                                       <i>\n                                        <svg
+        aria-hidden=\"true\" data-prefix=\"fal\" data-icon=\"angry\" role=\"img\"
+        xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 496 512\" class=\"svg-inline--fa
+        fa-angry fa-w-16 fa-7x\">\n                                            <path
+        fill=\"currentColor\" d=\"M248 8C111 8 0 119 0 256s111 248 248 248 248-111
+        248-248S385 8 248 8zm0 464c-119.1 0-216-96.9-216-216S128.9 40 248 40s216 96.9
+        216 216-96.9 216-216 216zm0-136c-31.2 0-60.6 13.8-80.6 37.8-5.7 6.8-4.8 16.9
+        2 22.5s16.9 4.8 22.5-2c27.9-33.4 84.2-33.4 112.1 0 5.3 6.4 15.4 8 22.5 2 6.8-5.7
+        7.7-15.8 2-22.5-19.9-24-49.3-37.8-80.5-37.8zm-48-96c0-2.9-.9-5.6-1.7-8.2.6.1
+        1.1.2 1.7.2 6.9 0 13.2-4.5 15.3-11.4 2.6-8.5-2.2-17.4-10.7-19.9l-80-24c-8.4-2.5-17.4
+        2.3-19.9 10.7-2.6 8.5 2.2 17.4 10.7 19.9l31 9.3c-6.3 5.8-10.5 14.1-10.5 23.4
+        0 17.7 14.3 32 32 32s32.1-14.3 32.1-32zm171.4-63.3l-80 24c-8.5 2.5-13.3 11.5-10.7
+        19.9 2.1 6.9 8.4 11.4 15.3 11.4.6 0 1.1-.2 1.7-.2-.7 2.7-1.7 5.3-1.7 8.2 0
+        17.7 14.3 32 32 32s32-14.3 32-32c0-9.3-4.1-17.5-10.5-23.4l31-9.3c8.5-2.5 13.3-11.5
+        10.7-19.9-2.4-8.5-11.4-13.2-19.8-10.7z\" class=\"\"></path>\n                                        </svg>\n
+        \                                       </i>\n                                    </span>\n
+        \                                   <span class=\"title_text\">Horrible</span>\n
+        \                               </li>\n                                <li>\n
+        \                                   <input type=\"radio\" name=\"chrFeedBackSatisfied\"
+        value=\"B\">\n                                    <span class=\"icon\">\n
+        \                                       <i>\n                                        <svg
+        aria-hidden=\"true\" data-prefix=\"fal\" data-icon=\"sad-tear\" role=\"img\"
+        xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 496 512\" class=\"svg-inline--fa
+        fa-sad-tear fa-w-16 fa-7x\">\n                                            <path
+        fill=\"currentColor\" d=\"M168 240c17.7 0 32-14.3 32-32s-14.3-32-32-32-32
+        14.3-32 32 14.3 32 32 32zm160 0c17.7 0 32-14.3 32-32s-14.3-32-32-32-32 14.3-32
+        32 14.3 32 32 32zM248 8C111 8 0 119 0 256s111 248 248 248 248-111 248-248S385
+        8 248 8zm0 464c-119.1 0-216-96.9-216-216S128.9 40 248 40s216 96.9 216 216-96.9
+        216-216 216zm0-152c-11.2 0-22 1.7-32.7 4.1-7.2-12.6-16.1-26.5-28.1-42.4-9-12.1-29.4-12-38.4
+        0-29.7 39.6-44.8 69-44.8 87.3 0 34.7 28.7 63 64 63s64-28.3 64-63c0-4.4-1-9.5-2.7-15.1
+        6.1-1.2 12.3-1.9 18.7-1.9 34.9 0 67.8 15.4 90.2 42.2 5.3 6.4 15.4 8 22.5 2
+        6.8-5.7 7.7-15.8 2-22.5C334.2 339.6 292.4 320 248 320zm-80 80c-17.7 0-32-13.9-32-31
+        0-7.7 10-28.8 32-59.5 22 30.7 32 51.8 32 59.5 0 17.1-14.3 31-32 31z\" class=\"\"></path>\n
+        \                                       </svg>\n                                        </i>\n
+        \                                   </span>\n                                    <span
+        class=\"title_text\">Bad</span>\n                                </li>\n                                <li>\n
+        \                                   <input type=\"radio\" name=\"chrFeedBackSatisfied\"
+        value=\"J\">\n                                    <span class=\"icon\">\n
+        \                                       <i>\n                                        <svg
+        aria-hidden=\"true\" data-prefix=\"fal\" data-icon=\"grin-beam\" role=\"img\"
+        xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 496 512\" class=\"svg-inline--fa
+        fa-grin-beam fa-w-16 fa-7x\">\n                                            <path
+        fill=\"currentColor\" d=\"M117.7 247.7c3.4 1.1 7.4-.5 9.3-3.7l9.5-17c7.7-13.7
+        19.2-21.6 31.5-21.6s23.8 7.9 31.5 21.6l9.5 17c2.1 3.7 6.2 4.7 9.3 3.7 3.6-1.1
+        6-4.5 5.7-8.3-3.3-42.1-32.2-71.4-56-71.4s-52.7 29.3-56 71.4c-.3 3.7 2.1 7.2
+        5.7 8.3zm160 0c3.4 1.1 7.4-.5 9.3-3.7l9.5-17c7.7-13.7 19.2-21.6 31.5-21.6s23.8
+        7.9 31.5 21.6l9.5 17c2.1 3.7 6.2 4.7 9.3 3.7 3.6-1.1 6-4.5 5.7-8.3-3.3-42.1-32.2-71.4-56-71.4s-52.7
+        29.3-56 71.4c-.3 3.7 2.1 7.2 5.7 8.3zm93.4 73.1C340.9 330.5 296 336 248 336s-92.9-5.5-123.1-15.2c-5.3-1.7-11.1-.5-15.3
+        3.1-4.2 3.7-6.2 9.2-5.3 14.8 9.2 55 83.2 93.3 143.8 93.3s134.5-38.3 143.8-93.3c.9-5.5-1.1-11.1-5.3-14.8-4.3-3.7-10.2-4.9-15.5-3.1zM248
+        400c-35 0-77-16.3-98.5-40.3 57.5 10.8 139.6 10.8 197.1 0C325 383.7 283 400
+        248 400zm0-392C111 8 0 119 0 256s111 248 248 248 248-111 248-248S385 8 248
+        8zm0 464c-119.1 0-216-96.9-216-216S128.9 40 248 40s216 96.9 216 216-96.9 216-216
+        216z\" class=\"\"></path>\n                                        </svg>\n
+        \                                       </i>\n                                    </span>\n
+        \                                   <span class=\"title_text\">Just Ok</span>\n
+        \                               </li>\n                                <li>\n
+        \                                   <input type=\"radio\" name=\"chrFeedBackSatisfied\"
+        value=\"G\" checked=\"checked\">\n                                    <span
+        class=\"icon\">\n                                        <i>\n                                        <svg
+        aria-hidden=\"true\" data-prefix=\"fal\" data-icon=\"laugh-beam\" role=\"img\"
+        xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 496 512\" class=\"svg-inline--fa
+        fa-laugh-beam fa-w-16 fa-7x\">\n                                            <path
+        fill=\"currentColor\" d=\"M248 8C111 8 0 119 0 256s111 248 248 248 248-111
+        248-248S385 8 248 8zm152.7 400.7c-19.8 19.8-43 35.4-68.7 46.3-26.6 11.3-54.9
+        17-84.1 17s-57.5-5.7-84.1-17c-25.7-10.9-48.8-26.5-68.7-46.3-19.8-19.8-35.4-43-46.3-68.7-11.3-26.6-17-54.9-17-84.1s5.7-57.5
+        17-84.1c10.9-25.7 26.5-48.8 46.3-68.7 19.8-19.8 43-35.4 68.7-46.3 26.6-11.3
+        54.9-17 84.1-17s57.5 5.7 84.1 17c25.7 10.9 48.8 26.5 68.7 46.3 19.8 19.8 35.4
+        43 46.3 68.7 11.3 26.6 17 54.9 17 84.1s-5.7 57.5-17 84.1c-10.8 25.8-26.4 48.9-46.3
+        68.7zM287 227.9l9.5-17c7.7-13.7 19.2-21.6 31.5-21.6s23.8 7.9 31.5 21.6l9.5
+        17c4.1 7.4 15.6 4 14.9-4.5-3.3-42.1-32.2-71.4-56-71.4s-52.7 29.3-56 71.4c-.6
+        8.6 11 11.9 15.1 4.5zm-160 0l9.5-17c7.7-13.7 19.2-21.6 31.5-21.6s23.8 7.9
+        31.5 21.6l9.5 17c4.1 7.4 15.6 4 14.9-4.5-3.3-42.1-32.2-71.4-56-71.4s-52.7
+        29.3-56 71.4c-.6 8.5 10.9 11.9 15.1 4.5zM383 288H113c-9.6 0-17.1 8.4-15.9
+        18 8.8 71 69.4 126 142.9 126h16c73.4 0 134-55 142.9-126 1.2-9.6-6.3-18-15.9-18zM256
+        400h-16c-50.2 0-93.5-33.3-107.4-80h230.8c-13.9 46.7-57.2 80-107.4 80z\" class=\"\"></path>\n
+        \                                       </svg>\n                                        </i>\n
+        \                                   </span>\n                                    <span
+        class=\"title_text\">Good</span>\n                                </li>\n
+        \                               <li>\n                                    <input
+        type=\"radio\" name=\"chrFeedBackSatisfied\" value=\"S\">\n                                    <span
+        class=\"icon\">\n                                        <i>\n                                        <svg
+        aria-hidden=\"true\" data-prefix=\"fal\" data-icon=\"smile\" role=\"img\"
+        xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 496 512\" class=\"svg-inline--fa
+        fa-smile fa-w-16 fa-7x\">\n                                            <path
+        fill=\"currentColor\" d=\"M248 8C111 8 0 119 0 256s111 248 248 248 248-111
+        248-248S385 8 248 8zm0 464c-119.1 0-216-96.9-216-216S128.9 40 248 40s216 96.9
+        216 216-96.9 216-216 216zm90.2-146.2C315.8 352.6 282.9 368 248 368s-67.8-15.4-90.2-42.2c-5.7-6.8-15.8-7.7-22.5-2-6.8
+        5.7-7.7 15.7-2 22.5C161.7 380.4 203.6 400 248 400s86.3-19.6 114.8-53.8c5.7-6.8
+        4.8-16.9-2-22.5-6.8-5.6-16.9-4.7-22.6 2.1zM168 240c17.7 0 32-14.3 32-32s-14.3-32-32-32-32
+        14.3-32 32 14.3 32 32 32zm160 0c17.7 0 32-14.3 32-32s-14.3-32-32-32-32 14.3-32
+        32 14.3 32 32 32z\" class=\"\"></path>\n                                        </svg>\n
+        \                                       </i>\n                                    </span>\n
+        \                                   <span class=\"title_text\">Super!</span>\n
+        \                               </li>\n                            </ul>\n
+        \                                                   </div>\n                        <div
+        class=\"satisfied clearfix\">\n                            <span class=\"left
+        pull-left\">Not satisfied</span>\n                            <span class=\"right
+        pull-right\">Really satisfied</span>\n                        </div>\n                    </div>\n<!--
+        \                   <div class=\"col-sm-6 col-12\">\n                        <div
+        class=\"form-group\">\n                            <input id=\"varFeedBackName\"
+        class=\"form-control\" maxlength=\"150\" placeholder=\"Name*\" name=\"varFeedBackName\"
+        type=\"text\">\n                                                    </div>\n
+        \                   </div>-->\n<!--                    <div class=\"col-sm-6
+        col-12\">\n                        <div class=\"form-group\">\n                            <input
+        id=\"varFeedBackPhoneNo\" class=\"form-control onlynumberforfeedback\" placeholder=\"Phone*\"
+        maxlength=\"20\" onkeypress=\"javascript: return KeycheckOnlyPhonenumber(event);\"
+        name=\"varFeedBackPhoneNo\" type=\"text\">\n                                                    </div>\n
+        \                   </div>-->\n                    <div class=\"clearfix\"></div>\n<!--
+        \                   <div class=\"col-sm-6 col-12\">\n                        <div
+        class=\"form-group\">\n                            <input id=\"varFeedBackEmail\"
+        class=\"form-control\" placeholder=\"Email*\" name=\"varFeedBackEmail\" type=\"text\">\n
+        \                                                   </div>\n                    </div>-->\n<!--
+        \                   <div class=\"col-sm-6 col-12\">\n                        <div
+        class=\"form-group\">\n                            <input id=\"varFeedBackVisitfor\"
+        maxlength=\"150\" class=\"form-control\" placeholder=\"Reason for visit?*\"
+        name=\"varFeedBackVisitfor\" type=\"text\">\n                        </div>\n
+        \                   </div>-->\n                    <div class=\"clearfix\"></div>\n
+        \                   <div class=\"col-sm-12 col-12\">\n                        <div
+        class=\"form-group\">\n                            <label class=\"label-title\">Please
+        select your feedback category below.*</label>\n                            <ul
+        class=\"feedback_cat\">\n                                <li>\n                                    <input
+        type=\"radio\" name=\"chrFeedBackCategory\" value=\"1\">\n                                    <div
+        class=\"title_text\"><span>Suggestions</span></div>\n                                </li>\n
+        \                               <li>\n                                    <input
+        type=\"radio\" name=\"chrFeedBackCategory\" value=\"2\">\n                                    <div
+        class=\"title_text\"><span>Issues/Bugs</span></div>\n                                </li>\n
+        \                               <li>\n                                    <input
+        type=\"radio\" name=\"chrFeedBackCategory\" value=\"3\">\n                                    <div
+        class=\"title_text\"><span>Others</span></div>\n                                </li>\n
+        \                           </ul>\n                                                    </div>\n
+        \                   </div>\n                    <div class=\"col-sm-12 col-12\">\n
+        \                       <div class=\"form-group\">\n                            <textarea
+        class=\"form-control\" id=\"txtFeedBackUserMessage\" maxlength=\"500\" spellcheck=\"true\"
+        placeholder=\"Please leave your feedback below\" name=\"txtFeedBackUserMessage\"
+        cols=\"50\" rows=\"10\"></textarea>\n                                                    </div>\n
+        \                   </div>\n                    <div class=\"col-sm-12 col-12\">\n
+        \                       <div class=\"cms form-group by_click\">\n                            By
+        clicking \"Submit\" you agree to the <a target=\"_blank\" href=\"https://www.centralbank.org.bb/privacy-policy\">Central
+        Bank of Barbados Policy</a>.\n                        </div>\n                    </div>\n
+        \                   <div class=\"col-sm-12 col-12\">\n                        <div
+        class=\"captcha_contact\">\n                            <div class=\"form-group
+        captcha_div\">\n                                <div id=\"recaptcha4\" class=\"g-recaptcha\"></div>\n
+        \                               <div class=\"capphitcha\" data-sitekey=\"6LelGI8jAAAAADo2IuzdfiucjJg-lplGdIZjbPta\">\n
+        \                                                                   </div>\n
+        \                           </div>\n                            <button class=\"ac-btn
+        ac-btn-primary pull-right\" type=\"submit\" title=\"Submit\"><span>Submit</span></button>\n
+        \                       </div>\n                    </div>\n                </div>\n
+        \               </form>\n            </div>\n        </div>\n    </div>\n</div></div>\n<script
+        nonce=\"ProdCBOBY1qQ5uX3iF8yCBOBO5yU0pM7pH1pQ9xZCBOB\">\n    function scrollpagination()
+        {\n    $('body,html').animate({\n    scrollTop: 0\n    }, 1000);\n    }\n</script>\n<script
+        nonce=\"ProdCBOBY1qQ5uX3iF8yCBOBO5yU0pM7pH1pQ9xZCBOB\">\n    var site_url
+        = \"https://www.centralbank.org.bb\";\n    var deviceType = \"pc\";\n    var
+        segments = \"[&quot;exchange-rates&quot;]\";\n    var CDN_PATH = \"https://cdn.centralbank.org.bb/\";\n
+        \   $.ajaxSetup({\n    headers: {\n    'X-CSRF-TOKEN': $('meta[name=\"csrf-token\"]').attr('content')\n
+        \   }\n    });\n</script>\n<!-- Java Script S -->\n<script src=\"https://cdn.centralbank.org.bb/assets/libraries/svgicon/svgicon.js?121226091810\"
+        defer></script>\n<script src=\"https://cdn.centralbank.org.bb/assets/libraries/aos-master/js/aos.js?121226091810\"
+        defer></script>\n<script src=\"https://cdn.centralbank.org.bb/assets/js/packages/feedback/feedback.js?121226091810\"
+        defer></script>\n<script src=\"https://cdn.centralbank.org.bb/assets/libraries/menu/js/menu_01.js?121226091810\"></script>\n<script
+        src=\"https://cdn.centralbank.org.bb/assets/libraries/OwlCarousel2/2.3.4/js/owl.carousel.min.js?121226091810\"
+        defer></script>\n<script src=\"https://cdn.centralbank.org.bb/assets/libraries/popper/popper.min.js?121226091810\"
+        defer></script>\n<script src=\"https://cdn.centralbank.org.bb/assets/libraries/bootstrap/4.5.3/js/bootstrap.min.js?121226091810\"
+        defer></script>\n<script src=\"https://cdn.centralbank.org.bb/assets/libraries/jquery-validation/js/jquery.validate.min.js?121226091810\"></script>\n<script
+        src=\"https://cdn.centralbank.org.bb/assets/libraries/jquery-validation/js/additional-methods.min.js?121226091810\"></script>\n<script
+        src=\"https://cdn.centralbank.org.bb/assets/libraries/mc-scrollbar/js/jquery.mCustomScrollbar.concat.min.js?121226091810\"></script>\n<script
+        src=\"https://cdn.centralbank.org.bb/assets/libraries/fancybox-master/3.5.7/js/jquery.fancybox.min.js?121226091810\"
+        defer></script>\n<script src=\"https://cdn.centralbank.org.bb/assets/libraries/bootstrap-select-master/1.13.14/js/bootstrap-select.min.js?121226091810\"
+        defer></script>\n<script src=\"https://cdn.centralbank.org.bb/assets/libraries/lazy/jquery.lazy.min.js?121226091810\"
+        defer></script>\n<script src=\"https://cdn.centralbank.org.bb/assets/js/custom.js?121226091810\"></script>\n<script
+        src=\"https://cdn.centralbank.org.bb/assets/js/packages/phone/jquery.mobilePhoneNumber.js?121226091810\"></script>\n<script
+        src=\"https://cdn.centralbank.org.bb/assets/js/packages/phone/jquery.caret.js?121226091810\"></script>\n<script
+        src=\"https://www.google.com/recaptcha/api.js?onload=myCallBack&render=explicit\"></script>\n<script
+        src=\"https://cdn.centralbank.org.bb/assets/js/globalSearch.js?121226091810\"></script>\n<script
+        src=\"https://cdn.centralbank.org.bb/assets/js/packages/badwordcheck/badwordcheck.js?121226091810\"></script>\n<script
+        src=\"https://cdn.centralbank.org.bb/assets/js/documenthitcounter.js?121226091810\"></script>\n\n\n<script
+        nonce=\"ProdCBOBY1qQ5uX3iF8yCBOBO5yU0pM7pH1pQ9xZCBOB\">\n    var recaptcha4;\n
+        \   var recaptcha5;\n    var myCallBack = function () {\n    if ($('#recaptcha4').length
+        > 0)\n    {\n    recaptcha4 = grecaptcha.render('recaptcha4', {\n    'sitekey':
+        '6LelGI8jAAAAADo2IuzdfiucjJg-lplGdIZjbPta',\n            'theme': 'light'\n
+        \   });\n    }\n    if ($('#recaptcha5').length > 0)\n    {\n    recaptcha5
+        = grecaptcha.render('recaptcha5', {\n    'sitekey': '6LelGI8jAAAAADo2IuzdfiucjJg-lplGdIZjbPta',\n
+        \           'theme': 'light'\n    });\n    }\n    };\n    function hidd()
+        {\n    $(\"span.error\").hide();\n    }\n</script>\n\n<script nonce=\"ProdCBOBY1qQ5uX3iF8yCBOBO5yU0pM7pH1pQ9xZCBOB\">\n
+        \  \n  $(\"#menu__open\").click(function () {\n        openNav();\n    });\n
+        \ $(\"#menu__close\").click(function () {\n        closeNav();\n    });\n
+        \ $(\".nav-overlay\").click(function () {\n        closeNav();\n    });\n
+        \  \n</script>\n\n<!-- Java Script E -->\n<link href=\"https://cdn.centralbank.org.bb/assets/css/print.css?121226091810\">\n</body>\n<!--
+        Body E -->\n</html>"
+  recorded_at: Sun, 13 Dec 2026 01:18:11 GMT
+- request:
+    method: post
+    uri: https://www.centralbank.org.bb/get_exchange_rates
+    body:
+      encoding: ASCII-8BIT
+      string: start_date=2025-12-24&dateDropDown=N&IsHome=N
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      X-Csrf-Token:
+      - p4hUap9CaINX5eaHECiIDq6dsb1oXEIELAF5BDRF
+      Cookie:
+      - XSRF-TOKEN=eyJpdiI6IktMLzVCYUhHUGgxK0NCVi9nby9vWnc9PSIsInZhbHVlIjoicFMxMkpaRzhBQkg4eUdCd0k4amZPeE5CSHI3VGpuQkFqaTlTbjJpN2Z0NTV4L0VMdlpmRnZvZmVoaWZsTFVQRUMzUGc2R2ZaZjFFd2RvQnBReFcxK2lKMVRMZlVYK3VwckQ0SzRucFdUU21DSzJLeVRLbHVWdVZxL0JMOWJrUlEiLCJtYWMiOiJiOTYyNTZmYzBkMDQxZDAzZmQ1YzU2NTVlY2M3YjYyODhmNmZkYzA0MzhlMTUyNWJmNjJhMDkzNTM2NDA0OWY1In0%3D;
+        central_bank_of_barbados_session=eyJpdiI6InZOYm9OaFpXOC9tV1pVMS81enMzM3c9PSIsInZhbHVlIjoiWDMybVBiUU56S1lzTm5nN3dtdGgreG15dmVhWkk1TkZxN0JUZHRqLytaTTJXUUlUZkxHM0FFVHJlUi9VMXhhdEpYQzdqb1lBcXQyN1lzZWYyS2lRd0RNblZnZFNHSDhtWnIvKytNeE1ITmNLK3BHbHZoTG5WOXhpeVBkdmJYeXQiLCJtYWMiOiJmMzRjMzZiYjdmZGMyMWJhNzViZWRkMjAzYzBiNzQwMjA5ZWExYzE2NDcxZDM0MmUwN2ZjMGUwOGViYTQ0MGFmIn0%3D
+      Referer:
+      - https://www.centralbank.org.bb/exchange-rates
+      Connection:
+      - close
+      Content-Type:
+      - application/x-www-form-urlencoded
+      Host:
+      - www.centralbank.org.bb
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Sun, 13 Dec 2026 01:18:12 GMT
+      Content-Type:
+      - text/html; charset=UTF-8
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      Server:
+      - nginx
+      Vary:
+      - Accept-Encoding
+      X-Xss-Protection:
+      - 1; mode=block
+      X-Content-Type-Options:
+      - nosniff
+      X-Frame-Options:
+      - SAMEORIGIN
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains
+    body:
+      encoding: UTF-8
+      string: |2-
+
+        {"html":"<div class=\"tab-content\" id=\"myTabContentsub\"><div class=\"tab-pane fade show active\" id=\"cat_n\" role=\"tabpanel\" aria-labelledby=\"cat_n-tab\"><table><thead><tr><th>Currency<\/th><th>Buying<\/th><th>Selling<\/th><\/tr><\/thead><tbody><tr><td>Belizean Dollar<\/td><td>1.000000<\/td><td>1.000000<\/td><\/tr><tr><td>East Caribbean Dollar<\/td><td>0.737040<\/td><td>0.744450<\/td><\/tr><tr><td>United States Dollar<\/td><td>1.980000<\/td><td>2.028570<\/td><\/tr><tr><td>Canadian Dollar<\/td><td>1.440230<\/td><td>1.482830<\/td><\/tr><tr><td>Pound Sterling<\/td><td>2.640700<\/td><td>2.751900<\/td><\/tr><tr><td>Euro<\/td><td>2.306540<\/td><td>2.403660<\/td><\/tr><\/tbody><\/table><div class=\"row\"><div class=\"col-md-7\"><div class=\"note n-tar-lg n-tal\">* Please note that rates are subject to change without prior notice.<\/div><\/div><\/div><\/div><div class=\"tab-pane fade \" id=\"cat_s\" role=\"tabpanel\" aria-labelledby=\"cat_s-tab\"><table><thead><tr><th>Currency<\/th><th>Buying<\/th><th>Selling<\/th><\/tr><\/thead><tbody><tr><td>Belizean Dollar<\/td><td>0.996880<\/td><td>1.003130<\/td><\/tr><tr><td>East Caribbean Dollar<\/td><td>0.738430<\/td><td>0.743060<\/td><\/tr><tr><td>Guyana Dollar<\/td><td>0.009590<\/td><td>0.009650<\/td><\/tr><tr><td>United States Dollar<\/td><td>1.990000<\/td><td>2.027680<\/td><\/tr><tr><td>Canadian Dollar<\/td><td>1.448430<\/td><td>1.481530<\/td><\/tr><tr><td>Pound Sterling<\/td><td>2.679450<\/td><td>2.734820<\/td><\/tr><tr><td>Euro<\/td><td>2.340380<\/td><td>2.388740<\/td><\/tr><\/tbody><\/table><div class=\"row\"><div class=\"col-md-7\"><div class=\"note n-tar-lg n-tal\">* Please note that rates are subject to change without prior notice.<\/div><\/div><\/div><\/div><div class=\"tab-pane fade \" id=\"cat_t\" role=\"tabpanel\" aria-labelledby=\"cat_t-tab\"><table><thead><tr><th>Currency<\/th><th>Buying<\/th><th>Selling<\/th><\/tr><\/thead><tbody><tr><td>Belizean Dollar<\/td><td>0.996880<\/td><td>1.003130<\/td><\/tr><tr><td>East Caribbean Dollar<\/td><td>0.738430<\/td><td>0.743060<\/td><\/tr><tr><td>Guyana Dollar<\/td><td>0.009590<\/td><td>0.009650<\/td><\/tr><tr><td>United States Dollar<\/td><td>1.993750<\/td><td>2.027680<\/td><\/tr><tr><td>Canadian Dollar<\/td><td>1.451180<\/td><td>1.481530<\/td><\/tr><tr><td>Pound Sterling<\/td><td>2.684490<\/td><td>2.734820<\/td><\/tr><tr><td>Euro<\/td><td>2.344780<\/td><td>2.388740<\/td><\/tr><\/tbody><\/table><div class=\"row\"><div class=\"col-md-7\"><div class=\"note n-tar-lg n-tal\">* Please note that rates are subject to change without prior notice.<\/div><\/div><\/div><\/div><\/div>","selecthtml":"","datehtml":"<span>24-Dec-2025<\/span>"}
+  recorded_at: Sun, 13 Dec 2026 01:18:13 GMT
+- request:
+    method: post
+    uri: https://www.centralbank.org.bb/get_exchange_rates
+    body:
+      encoding: ASCII-8BIT
+      string: start_date=2025-12-25&dateDropDown=N&IsHome=N
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      X-Csrf-Token:
+      - p4hUap9CaINX5eaHECiIDq6dsb1oXEIELAF5BDRF
+      Cookie:
+      - XSRF-TOKEN=eyJpdiI6IktMLzVCYUhHUGgxK0NCVi9nby9vWnc9PSIsInZhbHVlIjoicFMxMkpaRzhBQkg4eUdCd0k4amZPeE5CSHI3VGpuQkFqaTlTbjJpN2Z0NTV4L0VMdlpmRnZvZmVoaWZsTFVQRUMzUGc2R2ZaZjFFd2RvQnBReFcxK2lKMVRMZlVYK3VwckQ0SzRucFdUU21DSzJLeVRLbHVWdVZxL0JMOWJrUlEiLCJtYWMiOiJiOTYyNTZmYzBkMDQxZDAzZmQ1YzU2NTVlY2M3YjYyODhmNmZkYzA0MzhlMTUyNWJmNjJhMDkzNTM2NDA0OWY1In0%3D;
+        central_bank_of_barbados_session=eyJpdiI6InZOYm9OaFpXOC9tV1pVMS81enMzM3c9PSIsInZhbHVlIjoiWDMybVBiUU56S1lzTm5nN3dtdGgreG15dmVhWkk1TkZxN0JUZHRqLytaTTJXUUlUZkxHM0FFVHJlUi9VMXhhdEpYQzdqb1lBcXQyN1lzZWYyS2lRd0RNblZnZFNHSDhtWnIvKytNeE1ITmNLK3BHbHZoTG5WOXhpeVBkdmJYeXQiLCJtYWMiOiJmMzRjMzZiYjdmZGMyMWJhNzViZWRkMjAzYzBiNzQwMjA5ZWExYzE2NDcxZDM0MmUwN2ZjMGUwOGViYTQ0MGFmIn0%3D
+      Referer:
+      - https://www.centralbank.org.bb/exchange-rates
+      Connection:
+      - close
+      Content-Type:
+      - application/x-www-form-urlencoded
+      Host:
+      - www.centralbank.org.bb
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Sun, 13 Dec 2026 01:18:14 GMT
+      Content-Type:
+      - text/html; charset=UTF-8
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      Server:
+      - nginx
+      Vary:
+      - Accept-Encoding
+      X-Xss-Protection:
+      - 1; mode=block
+      X-Content-Type-Options:
+      - nosniff
+      X-Frame-Options:
+      - SAMEORIGIN
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains
+    body:
+      encoding: UTF-8
+      string: |2-
+
+        {"html":"<div class=\"tab-content\" id=\"myTabContentsub\"><div class=\"tab-pane fade show active\" id=\"cat_n\" role=\"tabpanel\" aria-labelledby=\"cat_n-tab\"><table><thead><tr><th>Currency<\/th><th>Buying<\/th><th>Selling<\/th><\/tr><\/thead><tbody><tr><td>Belizean Dollar<\/td><td>1.000000<\/td><td>1.000000<\/td><\/tr><tr><td>East Caribbean Dollar<\/td><td>0.737040<\/td><td>0.744450<\/td><\/tr><tr><td>United States Dollar<\/td><td>1.980000<\/td><td>2.028570<\/td><\/tr><tr><td>Canadian Dollar<\/td><td>1.440230<\/td><td>1.482830<\/td><\/tr><tr><td>Pound Sterling<\/td><td>2.640700<\/td><td>2.751900<\/td><\/tr><tr><td>Euro<\/td><td>2.306540<\/td><td>2.403660<\/td><\/tr><\/tbody><\/table><div class=\"row\"><div class=\"col-md-7\"><div class=\"note n-tar-lg n-tal\">* Please note that rates are subject to change without prior notice.<\/div><\/div><\/div><\/div><div class=\"tab-pane fade \" id=\"cat_s\" role=\"tabpanel\" aria-labelledby=\"cat_s-tab\"><table><thead><tr><th>Currency<\/th><th>Buying<\/th><th>Selling<\/th><\/tr><\/thead><tbody><tr><td>Belizean Dollar<\/td><td>0.996880<\/td><td>1.003130<\/td><\/tr><tr><td>East Caribbean Dollar<\/td><td>0.738430<\/td><td>0.743060<\/td><\/tr><tr><td>Guyana Dollar<\/td><td>0.009590<\/td><td>0.009650<\/td><\/tr><tr><td>United States Dollar<\/td><td>1.990000<\/td><td>2.027680<\/td><\/tr><tr><td>Canadian Dollar<\/td><td>1.448430<\/td><td>1.481530<\/td><\/tr><tr><td>Pound Sterling<\/td><td>2.679450<\/td><td>2.734820<\/td><\/tr><tr><td>Euro<\/td><td>2.340380<\/td><td>2.388740<\/td><\/tr><\/tbody><\/table><div class=\"row\"><div class=\"col-md-7\"><div class=\"note n-tar-lg n-tal\">* Please note that rates are subject to change without prior notice.<\/div><\/div><\/div><\/div><div class=\"tab-pane fade \" id=\"cat_t\" role=\"tabpanel\" aria-labelledby=\"cat_t-tab\"><table><thead><tr><th>Currency<\/th><th>Buying<\/th><th>Selling<\/th><\/tr><\/thead><tbody><tr><td>Belizean Dollar<\/td><td>0.996880<\/td><td>1.003130<\/td><\/tr><tr><td>East Caribbean Dollar<\/td><td>0.738430<\/td><td>0.743060<\/td><\/tr><tr><td>Guyana Dollar<\/td><td>0.009590<\/td><td>0.009650<\/td><\/tr><tr><td>United States Dollar<\/td><td>1.993750<\/td><td>2.027680<\/td><\/tr><tr><td>Canadian Dollar<\/td><td>1.451180<\/td><td>1.481530<\/td><\/tr><tr><td>Pound Sterling<\/td><td>2.684490<\/td><td>2.734820<\/td><\/tr><tr><td>Euro<\/td><td>2.344780<\/td><td>2.388740<\/td><\/tr><\/tbody><\/table><div class=\"row\"><div class=\"col-md-7\"><div class=\"note n-tar-lg n-tal\">* Please note that rates are subject to change without prior notice.<\/div><\/div><\/div><\/div><\/div>","selecthtml":"","datehtml":"<span>24-Dec-2025<\/span>"}
+  recorded_at: Sun, 13 Dec 2026 01:18:14 GMT
+- request:
+    method: post
+    uri: https://www.centralbank.org.bb/get_exchange_rates
+    body:
+      encoding: ASCII-8BIT
+      string: start_date=2025-12-26&dateDropDown=N&IsHome=N
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      X-Csrf-Token:
+      - p4hUap9CaINX5eaHECiIDq6dsb1oXEIELAF5BDRF
+      Cookie:
+      - XSRF-TOKEN=eyJpdiI6IktMLzVCYUhHUGgxK0NCVi9nby9vWnc9PSIsInZhbHVlIjoicFMxMkpaRzhBQkg4eUdCd0k4amZPeE5CSHI3VGpuQkFqaTlTbjJpN2Z0NTV4L0VMdlpmRnZvZmVoaWZsTFVQRUMzUGc2R2ZaZjFFd2RvQnBReFcxK2lKMVRMZlVYK3VwckQ0SzRucFdUU21DSzJLeVRLbHVWdVZxL0JMOWJrUlEiLCJtYWMiOiJiOTYyNTZmYzBkMDQxZDAzZmQ1YzU2NTVlY2M3YjYyODhmNmZkYzA0MzhlMTUyNWJmNjJhMDkzNTM2NDA0OWY1In0%3D;
+        central_bank_of_barbados_session=eyJpdiI6InZOYm9OaFpXOC9tV1pVMS81enMzM3c9PSIsInZhbHVlIjoiWDMybVBiUU56S1lzTm5nN3dtdGgreG15dmVhWkk1TkZxN0JUZHRqLytaTTJXUUlUZkxHM0FFVHJlUi9VMXhhdEpYQzdqb1lBcXQyN1lzZWYyS2lRd0RNblZnZFNHSDhtWnIvKytNeE1ITmNLK3BHbHZoTG5WOXhpeVBkdmJYeXQiLCJtYWMiOiJmMzRjMzZiYjdmZGMyMWJhNzViZWRkMjAzYzBiNzQwMjA5ZWExYzE2NDcxZDM0MmUwN2ZjMGUwOGViYTQ0MGFmIn0%3D
+      Referer:
+      - https://www.centralbank.org.bb/exchange-rates
+      Connection:
+      - close
+      Content-Type:
+      - application/x-www-form-urlencoded
+      Host:
+      - www.centralbank.org.bb
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Sun, 13 Dec 2026 01:18:16 GMT
+      Content-Type:
+      - text/html; charset=UTF-8
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      Server:
+      - nginx
+      Vary:
+      - Accept-Encoding
+      X-Xss-Protection:
+      - 1; mode=block
+      X-Content-Type-Options:
+      - nosniff
+      X-Frame-Options:
+      - SAMEORIGIN
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains
+    body:
+      encoding: UTF-8
+      string: |2-
+
+        {"html":"<div class=\"tab-content\" id=\"myTabContentsub\"><div class=\"tab-pane fade show active\" id=\"cat_n\" role=\"tabpanel\" aria-labelledby=\"cat_n-tab\"><table><thead><tr><th>Currency<\/th><th>Buying<\/th><th>Selling<\/th><\/tr><\/thead><tbody><tr><td>Belizean Dollar<\/td><td>1.000000<\/td><td>1.000000<\/td><\/tr><tr><td>East Caribbean Dollar<\/td><td>0.737040<\/td><td>0.744450<\/td><\/tr><tr><td>United States Dollar<\/td><td>1.980000<\/td><td>2.028570<\/td><\/tr><tr><td>Canadian Dollar<\/td><td>1.440230<\/td><td>1.482830<\/td><\/tr><tr><td>Pound Sterling<\/td><td>2.640700<\/td><td>2.751900<\/td><\/tr><tr><td>Euro<\/td><td>2.306540<\/td><td>2.403660<\/td><\/tr><\/tbody><\/table><div class=\"row\"><div class=\"col-md-7\"><div class=\"note n-tar-lg n-tal\">* Please note that rates are subject to change without prior notice.<\/div><\/div><\/div><\/div><div class=\"tab-pane fade \" id=\"cat_s\" role=\"tabpanel\" aria-labelledby=\"cat_s-tab\"><table><thead><tr><th>Currency<\/th><th>Buying<\/th><th>Selling<\/th><\/tr><\/thead><tbody><tr><td>Belizean Dollar<\/td><td>0.996880<\/td><td>1.003130<\/td><\/tr><tr><td>East Caribbean Dollar<\/td><td>0.738430<\/td><td>0.743060<\/td><\/tr><tr><td>Guyana Dollar<\/td><td>0.009590<\/td><td>0.009650<\/td><\/tr><tr><td>United States Dollar<\/td><td>1.990000<\/td><td>2.027680<\/td><\/tr><tr><td>Canadian Dollar<\/td><td>1.448430<\/td><td>1.481530<\/td><\/tr><tr><td>Pound Sterling<\/td><td>2.679450<\/td><td>2.734820<\/td><\/tr><tr><td>Euro<\/td><td>2.340380<\/td><td>2.388740<\/td><\/tr><\/tbody><\/table><div class=\"row\"><div class=\"col-md-7\"><div class=\"note n-tar-lg n-tal\">* Please note that rates are subject to change without prior notice.<\/div><\/div><\/div><\/div><div class=\"tab-pane fade \" id=\"cat_t\" role=\"tabpanel\" aria-labelledby=\"cat_t-tab\"><table><thead><tr><th>Currency<\/th><th>Buying<\/th><th>Selling<\/th><\/tr><\/thead><tbody><tr><td>Belizean Dollar<\/td><td>0.996880<\/td><td>1.003130<\/td><\/tr><tr><td>East Caribbean Dollar<\/td><td>0.738430<\/td><td>0.743060<\/td><\/tr><tr><td>Guyana Dollar<\/td><td>0.009590<\/td><td>0.009650<\/td><\/tr><tr><td>United States Dollar<\/td><td>1.993750<\/td><td>2.027680<\/td><\/tr><tr><td>Canadian Dollar<\/td><td>1.451180<\/td><td>1.481530<\/td><\/tr><tr><td>Pound Sterling<\/td><td>2.684490<\/td><td>2.734820<\/td><\/tr><tr><td>Euro<\/td><td>2.344780<\/td><td>2.388740<\/td><\/tr><\/tbody><\/table><div class=\"row\"><div class=\"col-md-7\"><div class=\"note n-tar-lg n-tal\">* Please note that rates are subject to change without prior notice.<\/div><\/div><\/div><\/div><\/div>","selecthtml":"","datehtml":"<span>24-Dec-2025<\/span>"}
+  recorded_at: Sun, 13 Dec 2026 01:18:16 GMT
+- request:
+    method: post
+    uri: https://www.centralbank.org.bb/get_exchange_rates
+    body:
+      encoding: ASCII-8BIT
+      string: start_date=2025-12-29&dateDropDown=N&IsHome=N
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      X-Csrf-Token:
+      - p4hUap9CaINX5eaHECiIDq6dsb1oXEIELAF5BDRF
+      Cookie:
+      - XSRF-TOKEN=eyJpdiI6IktMLzVCYUhHUGgxK0NCVi9nby9vWnc9PSIsInZhbHVlIjoicFMxMkpaRzhBQkg4eUdCd0k4amZPeE5CSHI3VGpuQkFqaTlTbjJpN2Z0NTV4L0VMdlpmRnZvZmVoaWZsTFVQRUMzUGc2R2ZaZjFFd2RvQnBReFcxK2lKMVRMZlVYK3VwckQ0SzRucFdUU21DSzJLeVRLbHVWdVZxL0JMOWJrUlEiLCJtYWMiOiJiOTYyNTZmYzBkMDQxZDAzZmQ1YzU2NTVlY2M3YjYyODhmNmZkYzA0MzhlMTUyNWJmNjJhMDkzNTM2NDA0OWY1In0%3D;
+        central_bank_of_barbados_session=eyJpdiI6InZOYm9OaFpXOC9tV1pVMS81enMzM3c9PSIsInZhbHVlIjoiWDMybVBiUU56S1lzTm5nN3dtdGgreG15dmVhWkk1TkZxN0JUZHRqLytaTTJXUUlUZkxHM0FFVHJlUi9VMXhhdEpYQzdqb1lBcXQyN1lzZWYyS2lRd0RNblZnZFNHSDhtWnIvKytNeE1ITmNLK3BHbHZoTG5WOXhpeVBkdmJYeXQiLCJtYWMiOiJmMzRjMzZiYjdmZGMyMWJhNzViZWRkMjAzYzBiNzQwMjA5ZWExYzE2NDcxZDM0MmUwN2ZjMGUwOGViYTQ0MGFmIn0%3D
+      Referer:
+      - https://www.centralbank.org.bb/exchange-rates
+      Connection:
+      - close
+      Content-Type:
+      - application/x-www-form-urlencoded
+      Host:
+      - www.centralbank.org.bb
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Sun, 13 Dec 2026 01:18:18 GMT
+      Content-Type:
+      - text/html; charset=UTF-8
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      Server:
+      - nginx
+      Vary:
+      - Accept-Encoding
+      X-Xss-Protection:
+      - 1; mode=block
+      X-Content-Type-Options:
+      - nosniff
+      X-Frame-Options:
+      - SAMEORIGIN
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains
+    body:
+      encoding: UTF-8
+      string: |2-
+
+        {"html":"<div class=\"tab-content\" id=\"myTabContentsub\"><div class=\"tab-pane fade show active\" id=\"cat_n\" role=\"tabpanel\" aria-labelledby=\"cat_n-tab\"><table><thead><tr><th>Currency<\/th><th>Buying<\/th><th>Selling<\/th><\/tr><\/thead><tbody><tr><td>Belizean Dollar<\/td><td>1.000000<\/td><td>1.000000<\/td><\/tr><tr><td>East Caribbean Dollar<\/td><td>0.737040<\/td><td>0.744450<\/td><\/tr><tr><td>United States Dollar<\/td><td>1.980000<\/td><td>2.028570<\/td><\/tr><tr><td>Canadian Dollar<\/td><td>1.441500<\/td><td>1.484130<\/td><\/tr><tr><td>Pound Sterling<\/td><td>2.642660<\/td><td>2.753940<\/td><\/tr><tr><td>Euro<\/td><td>2.303310<\/td><td>2.400290<\/td><\/tr><\/tbody><\/table><div class=\"row\"><div class=\"col-md-7\"><div class=\"note n-tar-lg n-tal\">* Please note that rates are subject to change without prior notice.<\/div><\/div><\/div><\/div><div class=\"tab-pane fade \" id=\"cat_s\" role=\"tabpanel\" aria-labelledby=\"cat_s-tab\"><table><thead><tr><th>Currency<\/th><th>Buying<\/th><th>Selling<\/th><\/tr><\/thead><tbody><tr><td>Belizean Dollar<\/td><td>0.996880<\/td><td>1.003130<\/td><\/tr><tr><td>East Caribbean Dollar<\/td><td>0.738430<\/td><td>0.743060<\/td><\/tr><tr><td>Guyana Dollar<\/td><td>0.009590<\/td><td>0.009650<\/td><\/tr><tr><td>United States Dollar<\/td><td>1.990000<\/td><td>2.027680<\/td><\/tr><tr><td>Canadian Dollar<\/td><td>1.449710<\/td><td>1.482830<\/td><\/tr><tr><td>Pound Sterling<\/td><td>2.681440<\/td><td>2.736850<\/td><\/tr><tr><td>Euro<\/td><td>2.337100<\/td><td>2.385400<\/td><\/tr><\/tbody><\/table><div class=\"row\"><div class=\"col-md-7\"><div class=\"note n-tar-lg n-tal\">* Please note that rates are subject to change without prior notice.<\/div><\/div><\/div><\/div><div class=\"tab-pane fade \" id=\"cat_t\" role=\"tabpanel\" aria-labelledby=\"cat_t-tab\"><table><thead><tr><th>Currency<\/th><th>Buying<\/th><th>Selling<\/th><\/tr><\/thead><tbody><tr><td>Belizean Dollar<\/td><td>0.996880<\/td><td>1.003130<\/td><\/tr><tr><td>East Caribbean Dollar<\/td><td>0.738430<\/td><td>0.743060<\/td><\/tr><tr><td>Guyana Dollar<\/td><td>0.009590<\/td><td>0.009650<\/td><\/tr><tr><td>United States Dollar<\/td><td>1.993750<\/td><td>2.027680<\/td><\/tr><tr><td>Canadian Dollar<\/td><td>1.452450<\/td><td>1.482830<\/td><\/tr><tr><td>Pound Sterling<\/td><td>2.686480<\/td><td>2.736850<\/td><\/tr><tr><td>Euro<\/td><td>2.341500<\/td><td>2.385400<\/td><\/tr><\/tbody><\/table><div class=\"row\"><div class=\"col-md-7\"><div class=\"note n-tar-lg n-tal\">* Please note that rates are subject to change without prior notice.<\/div><\/div><\/div><\/div><\/div>","selecthtml":"","datehtml":"<span>29-Dec-2025<\/span>"}
+  recorded_at: Sun, 13 Dec 2026 01:18:18 GMT
+recorded_with: VCR 6.4.0
