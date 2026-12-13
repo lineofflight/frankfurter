@@ -413,7 +413,11 @@ module Versions
 
       def validate_params!
         unknown = @params.keys.map(&:to_s) - ALLOWED_PARAMS
-        raise ValidationError, "unknown parameter: #{unknown.join(", ")}" if unknown.any?
+        return if unknown.empty?
+
+        message = "unknown parameter: #{unknown.join(", ")}"
+        message += ". For CSV, add .csv to the path (/v2/rates.csv)" if unknown.include?("format")
+        raise ValidationError, message
       end
 
       def validate_dates!

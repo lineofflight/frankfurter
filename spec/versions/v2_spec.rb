@@ -413,6 +413,13 @@ describe Versions::V2 do
     _(json["message"]).must_include("unknown parameter")
   end
 
+  it "points format=csv at the .csv suffix" do
+    get "/rates?format=csv"
+
+    _(last_response.status).must_equal(422)
+    _(json["message"]).must_include("add .csv to the path")
+  end
+
   it "returns 422 for expand=providers daily ranges longer than 5 years" do
     get "/rates?from=2000-01-01&expand=providers"
 
