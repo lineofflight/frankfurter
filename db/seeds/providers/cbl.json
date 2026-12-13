@@ -1,0 +1,12 @@
+{
+  "key": "CBL",
+  "name": "Central Bank of Libya",
+  "country_code": "LY",
+  "rate_type": "official rate",
+  "pivot_currency": "LYD",
+  "data_url": "https://cbl.gov.ly/en/currency-exchange-rates/",
+  "terms_url": null,
+  "publish_schedule": "*/30 8-12 * * 0-4",
+  "publish_cadence": "daily",
+  "coverage_start": "2013-01-02"
+}

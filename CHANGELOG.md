@@ -11,6 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Banque Centrale de la République de Guinée (BCRG) as a data provider. (#413)
 - Bulgarian National Bank (BNB) as a data provider. (#833)
+- Central Bank of Libya (CBL) as a data provider. (#394)
 - Banco Central de Honduras (BCH) as a data provider. (#302)
 - Central Bank of Barbados (CBB) as a data provider. (#443)
 - New Zealand Customs Service (NZCS) as a data provider. (#834)
