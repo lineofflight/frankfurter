@@ -32,6 +32,18 @@ class Provider < Sequel::Model(:providers)
         _(dataset.map { |r| r[:rate] }).must_equal([3568.83])
       end
 
+      it "rounds the mid to the two decimals the workbook shows" do
+        dataset = adapter.fetch(after: Date.new(2015, 3, 12), upto: Date.new(2015, 3, 12))
+
+        _(dataset.map { |r| r[:rate] }).must_equal([3026.99])
+      end
+
+      it "rounds as Excel displays a cell, not as Float#round does" do
+        dataset = adapter.fetch(after: Date.new(2005, 9, 5), upto: Date.new(2005, 9, 5))
+
+        _(dataset.map { |r| r[:rate] }).must_equal([1835.08])
+      end
+
       it "starts on the first day of the series" do
         dataset = adapter.fetch(upto: Date.new(2005, 9, 2))
 

@@ -1,5 +1,6 @@
 # frozen_string_literal: true
 
+require "bigdecimal"
 require "ox"
 require "uri"
 require "zip"
@@ -64,7 +65,7 @@ class Provider
             mid = number(cell(row, "D"))
             next unless serial && mid
 
-            records << { date: EXCEL_EPOCH + serial.to_i, base: "USD", quote: "UGX", rate: mid }
+            records << { date: EXCEL_EPOCH + serial.to_i, base: "USD", quote: "UGX", rate: displayed(mid) }
           end
         end
 
@@ -108,6 +109,13 @@ class Provider
 
       def number(cell)
         Float(value(cell), exception: false) if cell && [nil, "n"].include?(cell["t"])
+      end
+
+      # The mid cells hold the bank's unrounded averages (3026.9948761340556) but show two decimals (3,026.99), and the
+      # shown figure is the one people cite. Excel reads a cell at 15 significant digits before applying its format, so
+      # 1835.0749999999998 shows as 1835.08, not the 1835.07 a plain Float#round gives. Round the same way.
+      def displayed(value)
+        BigDecimal(format("%.15g", value)).round(2).to_f
       end
     end
   end
