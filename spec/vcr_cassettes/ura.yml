@@ -1,0 +1,1729 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: https://ura.go.ug/wp-admin/admin-ajax.php?action=render_exchange_rate_init&chosen_currency=all&endDate=2005-01-01&exchange_type=Imports&searchDate=2005-01-01&search_criteria=range&startDate=2005-01-01
+    body:
+      encoding: ASCII-8BIT
+      string: ''
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Host:
+      - ura.go.ug
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Strict-Transport-Security:
+      - max-age=15768000; includeSubDomains
+      Server:
+      - nginx
+      Date:
+      - Sun, 13 Dec 2026 10:03:22 GMT
+      Content-Type:
+      - text/html; charset=UTF-8
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      Vary:
+      - Accept-Encoding
+      Set-Cookie:
+      - __wpdm_client=17d0161cc12eb234ca2bd1ee2aaca2c5; path=/; domain=ura.go.ug;
+        secure; HttpOnly
+      - wordpress_test_cookie=WP%20Cookie%20check; path=/; domain=ura.go.ug
+      X-Robots-Tag:
+      - noindex
+      X-Content-Type-Options:
+      - nosniff
+      Referrer-Policy:
+      - strict-origin-when-cross-origin
+      X-Frame-Options:
+      - SAMEORIGIN
+      - SAMEORIGIN
+      Content-Security-Policy:
+      - frame-ancestors 'self';
+      Expires:
+      - Wed, 11 Jan 1984 05:00:00 GMT
+      Cache-Control:
+      - no-cache, must-revalidate, max-age=0, no-store, private
+    body:
+      encoding: UTF-8
+      string: '{"result":"success","message":"Results found, please proceed","req_body":{"CurrencyCode":"all","Date":"2005-01-01"},"notice":null,"data":[{"exchange_type":"Imports","currency":"ARAB
+        EMIRATES DIRHAM","code":"AED","date":"2005-01","rate":476.062},{"exchange_type":"Imports","currency":"AUSTRALIAN
+        DOLLAR","code":"AUD","date":"2005-01","rate":1343.5029},{"exchange_type":"Imports","currency":"BAHRAINI
+        DINAR","code":"BHD","date":"2005-01","rate":4637.8161},{"exchange_type":"Imports","currency":"BOTSWANA
+        PULA","code":"BWP","date":"2005-01","rate":null},{"exchange_type":"Imports","currency":"BRAZIL
+        REAL","code":"BRL","date":"2005-01","rate":null},{"exchange_type":"Imports","currency":"BRUNEI
+        DOLLAR","code":"BND","date":"2005-01","rate":1054.9395},{"exchange_type":"Imports","currency":"BURUNDESE
+        FRANCS","code":"BIF","date":"2005-01","rate":1.6224},{"exchange_type":"Imports","currency":"CAMEROON
+        FRANC","code":"XAF","date":"2005-01","rate":null},{"exchange_type":"Imports","currency":"CANADIAN
+        DOLLAR","code":"CAD","date":"2005-01","rate":1440.9024},{"exchange_type":"Imports","currency":"CHILEAN
+        PESO","code":"CLP","date":"2005-01","rate":null},{"exchange_type":"Imports","currency":"CHINESE
+        YUAN","code":"CNY","date":"2005-01","rate":211.2556},{"exchange_type":"Imports","currency":"COLOMBIAN
+        PESO","code":"COP","date":"2005-01","rate":null},{"exchange_type":"Imports","currency":"COMOROS
+        FRANCS","code":"KMF","date":"2005-01","rate":4.7012},{"exchange_type":"Imports","currency":"COSTA
+        RICAN COL\u00d3N","code":"CRC","date":"2005-01","rate":null},{"exchange_type":"Imports","currency":"CZECH
+        KORUNA","code":"CZK","date":"2005-01","rate":null},{"exchange_type":"Imports","currency":"DANISH
+        KRONE","code":"DKK","date":"2005-01","rate":313.511},{"exchange_type":"Imports","currency":"DEMOCRATIC
+        REPUBLIC OF CONGO FRANCS","code":"CDF","date":"2005-01","rate":null},{"exchange_type":"Imports","currency":"DJIBOUTI
+        FRANCS","code":"DJF","date":"2005-01","rate":9.9382},{"exchange_type":"Imports","currency":"DOMINICAN
+        PESO","code":"DOP","date":"2005-01","rate":null},{"exchange_type":"Imports","currency":"EGYPTIAN
+        POUND","code":"EGP","date":"2005-01","rate":281.0436},{"exchange_type":"Imports","currency":"ETHIOPIAN
+        BIRR","code":"ETB","date":"2005-01","rate":201.2367},{"exchange_type":"Imports","currency":"EURO","code":"EUR","date":"2005-01","rate":2329.8238},{"exchange_type":"Imports","currency":"FRENCH
+        FRANCS","code":"FRF","date":"2005-01","rate":null},{"exchange_type":"Imports","currency":"GHANAIAN
+        NEW CEDI","code":"GHS","date":"2005-01","rate":null},{"exchange_type":"Imports","currency":"HONG
+        KONG DOLLAR","code":"HKD","date":"2005-01","rate":224.96},{"exchange_type":"Imports","currency":"HUNGARIAN
+        FORINT","code":"HUF","date":"2005-01","rate":null},{"exchange_type":"Imports","currency":"INDIAN
+        RUPEE","code":"INR","date":"2005-01","rate":38.8201},{"exchange_type":"Imports","currency":"INDONESIAN
+        RUPIAH","code":"IDR","date":"2005-01","rate":0.1947},{"exchange_type":"Imports","currency":"IRAN
+        RIAL","code":"IRR","date":"2005-01","rate":0.1988},{"exchange_type":"Imports","currency":"ISRAEL
+        SHEKEL","code":"ILS","date":"2005-01","rate":399.7843},{"exchange_type":"Imports","currency":"JAPANESE
+        YEN","code":"JPY","date":"2005-01","rate":16.8533},{"exchange_type":"Imports","currency":"JORDANIAN
+        DINAR","code":"JOD","date":"2005-01","rate":2464.3505},{"exchange_type":"Imports","currency":"KENYA
+        SHILLING","code":"KES","date":"2005-01","rate":21.6714},{"exchange_type":"Imports","currency":"KOREAN
+        WON","code":"KRW","date":"2005-01","rate":1.6468},{"exchange_type":"Imports","currency":"KUWAITI
+        DINNARIES","code":"KWD","date":"2005-01","rate":null},{"exchange_type":"Imports","currency":"LEBANESE
+        POUND","code":"LBP","date":"2005-01","rate":1.1545},{"exchange_type":"Imports","currency":"LESOTHO
+        MALOTI","code":"LSL","date":"2005-01","rate":292.1533},{"exchange_type":"Imports","currency":"LIBYAN
+        DINAR","code":"LYD","date":"2005-01","rate":null},{"exchange_type":"Imports","currency":"MALAWIAN
+        KWACHA","code":"MWK","date":"2005-01","rate":16.1771},{"exchange_type":"Imports","currency":"MALAYSIAN
+        RINGGIT","code":"MYR","date":"2005-01","rate":460.7264},{"exchange_type":"Imports","currency":"MAURITIAN
+        RUPEES","code":"MUR","date":"2005-01","rate":61.7967},{"exchange_type":"Imports","currency":"MEXICAN
+        PESO","code":"MXN","date":"2005-01","rate":null},{"exchange_type":"Imports","currency":"MOROCCAN
+        DIRHAM","code":"MAD","date":"2005-01","rate":null},{"exchange_type":"Imports","currency":"NAMIBIAN
+        DOLLAR","code":"NAD","date":"2005-01","rate":294.6754},{"exchange_type":"Imports","currency":"NEW
+        ZEALAND DOLLAR","code":"NZD","date":"2005-01","rate":1247.891},{"exchange_type":"Imports","currency":"NIGERIAN
+        NAIRA","code":"NGN","date":"2005-01","rate":13.1463},{"exchange_type":"Imports","currency":"NORWEGIAN
+        KRONER","code":"NOK","date":"2005-01","rate":284.3562},{"exchange_type":"Imports","currency":"OMANI
+        RIAL","code":"OMR","date":"2005-01","rate":4541.5639},{"exchange_type":"Imports","currency":"PAKISTAN
+        RUPEE","code":"PKR","date":"2005-01","rate":29.2189},{"exchange_type":"Imports","currency":"PERUVIAN
+        SOL","code":"PEN","date":"2005-01","rate":null},{"exchange_type":"Imports","currency":"PHILIPPINE
+        PESO","code":"PHP","date":"2005-01","rate":null},{"exchange_type":"Imports","currency":"POLISH
+        ZLOTY","code":"PLZ","date":"2005-01","rate":547.6677},{"exchange_type":"Imports","currency":"POUND
+        STERLING","code":"GBP","date":"2005-01","rate":3362.21},{"exchange_type":"Imports","currency":"QATARI
+        RIYAL","code":"QAR","date":"2005-01","rate":null},{"exchange_type":"Imports","currency":"RUSSIAN
+        ROUBLE","code":"RUB","date":"2005-01","rate":null},{"exchange_type":"Imports","currency":"RWANDA
+        FRANCS","code":"RWF","date":"2005-01","rate":3.1569},{"exchange_type":"Imports","currency":"SAUDI
+        ARABIAN RIYAL","code":"SAR","date":"2005-01","rate":466.2302},{"exchange_type":"Imports","currency":"SINGAPORE
+        DOLLAR","code":"SGD","date":"2005-01","rate":1065.385},{"exchange_type":"Imports","currency":"SOUTH
+        AFRICA RAND","code":"ZAR","date":"2005-01","rate":302.919},{"exchange_type":"Imports","currency":"SRI
+        LANKA RUPEES","code":"LKR","date":"2005-01","rate":null},{"exchange_type":"Imports","currency":"SUDANESE
+        DINARS","code":"SDD","date":"2005-01","rate":null},{"exchange_type":"Imports","currency":"SUDANESE
+        POUND","code":"SDG","date":"2005-01","rate":null},{"exchange_type":"Imports","currency":"SWAZILAND
+        LILANGEN","code":"SZL","date":"2005-01","rate":304.7652},{"exchange_type":"Imports","currency":"SWEDISH
+        KRONER","code":"SEK","date":"2005-01","rate":260.001},{"exchange_type":"Imports","currency":"SWISS
+        FRANC","code":"CHF","date":"2005-01","rate":1522.891},{"exchange_type":"Imports","currency":"SYRIAN
+        POUND","code":"SYP","date":"2005-01","rate":33.5757},{"exchange_type":"Imports","currency":"TAIWAN
+        DOLLAR","code":"TWD","date":"2005-01","rate":null},{"exchange_type":"Imports","currency":"TANZANIAN
+        SHILLINGS","code":"TZS","date":"2005-01","rate":1.6589},{"exchange_type":"Imports","currency":"THAI
+        BAHT","code":"THB","date":"2005-01","rate":44.075},{"exchange_type":"Imports","currency":"TURKISH
+        LIRA","code":"TRY","date":"2005-01","rate":null},{"exchange_type":"Imports","currency":"UAPTA","code":"SDR","date":"2005-01","rate":2685.0843},{"exchange_type":"Imports","currency":"UGANDA
+        SHILLINGS","code":"UGX","date":"2005-01","rate":null},{"exchange_type":"Imports","currency":"URUGUAYAN
+        PESO","code":"UYU","date":"2005-01","rate":null},{"exchange_type":"Imports","currency":"US
+        DOLLAR","code":"USD","date":"2005-01","rate":1748.4567},{"exchange_type":"Imports","currency":"VIETNAMESE
+        DONG","code":"VND","date":"2005-01","rate":null},{"exchange_type":"Imports","currency":"ZAMBIAN
+        KWACHA","code":"ZMK","date":"2005-01","rate":0.3787},{"exchange_type":"Imports","currency":"ZIMBABWE
+        DOLLAR","code":"ZWD","date":"2005-01","rate":0.3071}]}'
+  recorded_at: Sun, 13 Dec 2026 10:03:22 GMT
+- request:
+    method: get
+    uri: https://ura.go.ug/wp-admin/admin-ajax.php?action=render_exchange_rate_init&chosen_currency=all&endDate=2005-01-01&exchange_type=Exports&searchDate=2005-01-01&search_criteria=range&startDate=2005-01-01
+    body:
+      encoding: ASCII-8BIT
+      string: ''
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Host:
+      - ura.go.ug
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Strict-Transport-Security:
+      - max-age=15768000; includeSubDomains
+      Server:
+      - nginx
+      Date:
+      - Sun, 13 Dec 2026 10:03:24 GMT
+      Content-Type:
+      - text/html; charset=UTF-8
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      Vary:
+      - Accept-Encoding
+      Set-Cookie:
+      - __wpdm_client=79bf3b6f6651d6d39cc633fc71873033; path=/; domain=ura.go.ug;
+        secure; HttpOnly
+      - wordpress_test_cookie=WP%20Cookie%20check; path=/; domain=ura.go.ug
+      X-Robots-Tag:
+      - noindex
+      X-Content-Type-Options:
+      - nosniff
+      Referrer-Policy:
+      - strict-origin-when-cross-origin
+      X-Frame-Options:
+      - SAMEORIGIN
+      - SAMEORIGIN
+      Content-Security-Policy:
+      - frame-ancestors 'self';
+      Expires:
+      - Wed, 11 Jan 1984 05:00:00 GMT
+      Cache-Control:
+      - no-cache, must-revalidate, max-age=0, no-store, private
+    body:
+      encoding: UTF-8
+      string: '{"result":"success","message":"Results found, please proceed","req_body":{"CurrencyCode":"all","Date":"2005-01-01"},"notice":null,"data":[{"exchange_type":"Exports","currency":"ARAB
+        EMIRATES DIRHAM","code":"AED","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"AUSTRALIAN
+        DOLLAR","code":"AUD","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"BAHRAINI
+        DINAR","code":"BHD","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"BOTSWANA
+        PULA","code":"BWP","date":"2005-01","rate":null},{"exchange_type":"Exports","currency":"BRAZIL
+        REAL","code":"BRL","date":"2005-01","rate":null},{"exchange_type":"Exports","currency":"BRUNEI
+        DOLLAR","code":"BND","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"BURUNDESE
+        FRANCS","code":"BIF","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"CAMEROON
+        FRANC","code":"XAF","date":"2005-01","rate":null},{"exchange_type":"Exports","currency":"CANADIAN
+        DOLLAR","code":"CAD","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"CHILEAN
+        PESO","code":"CLP","date":"2005-01","rate":null},{"exchange_type":"Exports","currency":"CHINESE
+        YUAN","code":"CNY","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"COLOMBIAN
+        PESO","code":"COP","date":"2005-01","rate":null},{"exchange_type":"Exports","currency":"COMOROS
+        FRANCS","code":"KMF","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"COSTA
+        RICAN COL\u00d3N","code":"CRC","date":"2005-01","rate":null},{"exchange_type":"Exports","currency":"CZECH
+        KORUNA","code":"CZK","date":"2005-01","rate":null},{"exchange_type":"Exports","currency":"DANISH
+        KRONE","code":"DKK","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"DEMOCRATIC
+        REPUBLIC OF CONGO FRANCS","code":"CDF","date":"2005-01","rate":null},{"exchange_type":"Exports","currency":"DJIBOUTI
+        FRANCS","code":"DJF","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"DOMINICAN
+        PESO","code":"DOP","date":"2005-01","rate":null},{"exchange_type":"Exports","currency":"EGYPTIAN
+        POUND","code":"EGP","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"ETHIOPIAN
+        BIRR","code":"ETB","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"EURO","code":"EUR","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"FRENCH
+        FRANCS","code":"FRF","date":"2005-01","rate":null},{"exchange_type":"Exports","currency":"GHANAIAN
+        NEW CEDI","code":"GHS","date":"2005-01","rate":null},{"exchange_type":"Exports","currency":"HONG
+        KONG DOLLAR","code":"HKD","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"HUNGARIAN
+        FORINT","code":"HUF","date":"2005-01","rate":null},{"exchange_type":"Exports","currency":"INDIAN
+        RUPEE","code":"INR","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"INDONESIAN
+        RUPIAH","code":"IDR","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"IRAN
+        RIAL","code":"IRR","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"ISRAEL
+        SHEKEL","code":"ILS","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"JAPANESE
+        YEN","code":"JPY","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"JORDANIAN
+        DINAR","code":"JOD","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"KENYA
+        SHILLING","code":"KES","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"KOREAN
+        WON","code":"KRW","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"KUWAITI
+        DINNARIES","code":"KWD","date":"2005-01","rate":null},{"exchange_type":"Exports","currency":"LEBANESE
+        POUND","code":"LBP","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"LESOTHO
+        MALOTI","code":"LSL","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"LIBYAN
+        DINAR","code":"LYD","date":"2005-01","rate":null},{"exchange_type":"Exports","currency":"MALAWIAN
+        KWACHA","code":"MWK","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"MALAYSIAN
+        RINGGIT","code":"MYR","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"MAURITIAN
+        RUPEES","code":"MUR","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"MEXICAN
+        PESO","code":"MXN","date":"2005-01","rate":null},{"exchange_type":"Exports","currency":"MOROCCAN
+        DIRHAM","code":"MAD","date":"2005-01","rate":null},{"exchange_type":"Exports","currency":"NAMIBIAN
+        DOLLAR","code":"NAD","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"NEW
+        ZEALAND DOLLAR","code":"NZD","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"NIGERIAN
+        NAIRA","code":"NGN","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"NORWEGIAN
+        KRONER","code":"NOK","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"OMANI
+        RIAL","code":"OMR","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"PAKISTAN
+        RUPEE","code":"PKR","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"PERUVIAN
+        SOL","code":"PEN","date":"2005-01","rate":null},{"exchange_type":"Exports","currency":"PHILIPPINE
+        PESO","code":"PHP","date":"2005-01","rate":null},{"exchange_type":"Exports","currency":"POLISH
+        ZLOTY","code":"PLZ","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"POUND
+        STERLING","code":"GBP","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"QATARI
+        RIYAL","code":"QAR","date":"2005-01","rate":null},{"exchange_type":"Exports","currency":"RUSSIAN
+        ROUBLE","code":"RUB","date":"2005-01","rate":null},{"exchange_type":"Exports","currency":"RWANDA
+        FRANCS","code":"RWF","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"SAUDI
+        ARABIAN RIYAL","code":"SAR","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"SINGAPORE
+        DOLLAR","code":"SGD","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"SOUTH
+        AFRICA RAND","code":"ZAR","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"SRI
+        LANKA RUPEES","code":"LKR","date":"2005-01","rate":null},{"exchange_type":"Exports","currency":"SUDANESE
+        DINARS","code":"SDD","date":"2005-01","rate":null},{"exchange_type":"Exports","currency":"SUDANESE
+        POUND","code":"SDG","date":"2005-01","rate":null},{"exchange_type":"Exports","currency":"SWAZILAND
+        LILANGEN","code":"SZL","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"SWEDISH
+        KRONER","code":"SEK","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"SWISS
+        FRANC","code":"CHF","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"SYRIAN
+        POUND","code":"SYP","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"TAIWAN
+        DOLLAR","code":"TWD","date":"2005-01","rate":null},{"exchange_type":"Exports","currency":"TANZANIAN
+        SHILLINGS","code":"TZS","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"THAI
+        BAHT","code":"THB","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"TURKISH
+        LIRA","code":"TRY","date":"2005-01","rate":null},{"exchange_type":"Exports","currency":"UAPTA","code":"SDR","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"UGANDA
+        SHILLINGS","code":"UGX","date":"2005-01","rate":null},{"exchange_type":"Exports","currency":"URUGUAYAN
+        PESO","code":"UYU","date":"2005-01","rate":null},{"exchange_type":"Exports","currency":"US
+        DOLLAR","code":"USD","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"VIETNAMESE
+        DONG","code":"VND","date":"2005-01","rate":null},{"exchange_type":"Exports","currency":"ZAMBIAN
+        KWACHA","code":"ZMK","date":"2005-01","rate":0},{"exchange_type":"Exports","currency":"ZIMBABWE
+        DOLLAR","code":"ZWD","date":"2005-01","rate":0}]}'
+  recorded_at: Sun, 13 Dec 2026 10:03:24 GMT
+- request:
+    method: get
+    uri: https://ura.go.ug/wp-admin/admin-ajax.php?action=render_exchange_rate_init&chosen_currency=all&endDate=2009-05-01&exchange_type=Income%20Tax&searchDate=2009-05-01&search_criteria=range&startDate=2009-05-01
+    body:
+      encoding: ASCII-8BIT
+      string: ''
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Host:
+      - ura.go.ug
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Strict-Transport-Security:
+      - max-age=15768000; includeSubDomains
+      Server:
+      - nginx
+      Date:
+      - Sun, 13 Dec 2026 10:03:26 GMT
+      Content-Type:
+      - text/html; charset=UTF-8
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      Vary:
+      - Accept-Encoding
+      Set-Cookie:
+      - __wpdm_client=5a17e0c5ea99470c4b11e52aa03c94be; path=/; domain=ura.go.ug;
+        secure; HttpOnly
+      - wordpress_test_cookie=WP%20Cookie%20check; path=/; domain=ura.go.ug
+      X-Robots-Tag:
+      - noindex
+      X-Content-Type-Options:
+      - nosniff
+      Referrer-Policy:
+      - strict-origin-when-cross-origin
+      X-Frame-Options:
+      - SAMEORIGIN
+      - SAMEORIGIN
+      Content-Security-Policy:
+      - frame-ancestors 'self';
+      Expires:
+      - Wed, 11 Jan 1984 05:00:00 GMT
+      Cache-Control:
+      - no-cache, must-revalidate, max-age=0, no-store, private
+    body:
+      encoding: UTF-8
+      string: '{"result":"success","message":"Results found, please proceed","req_body":{"CurrencyCode":"all","Date":"2009-05-01"},"notice":null,"data":[{"exchange_type":"Income
+        Tax","currency":"ARAB EMIRATES DIRHAM","code":"AED","date":"2009-05-01","rate":586.9203},{"exchange_type":"Income
+        Tax","currency":"AUSTRALIAN DOLLAR","code":"AUD","date":"2009-05-01","rate":1526.9943},{"exchange_type":"Income
+        Tax","currency":"BAHRAINI DINAR","code":"BHD","date":"2009-05-01","rate":5617.9756},{"exchange_type":"Income
+        Tax","currency":"BOTSWANA PULA","code":"BWP","date":"2009-05-01","rate":285.6349},{"exchange_type":"Income
+        Tax","currency":"BRAZIL REAL","code":"BRL","date":"2009-05-01","rate":963.2393},{"exchange_type":"Income
+        Tax","currency":"BRUNEI DOLLAR","code":"BND","date":"2009-05-01","rate":1431.9701},{"exchange_type":"Income
+        Tax","currency":"BURUNDESE FRANCS","code":"BIF","date":"2009-05-01","rate":1.7757},{"exchange_type":"Income
+        Tax","currency":"CAMEROON FRANC","code":"XAF","date":"2009-05-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"CANADIAN DOLLAR","code":"CAD","date":"2009-05-01","rate":1747.6795},{"exchange_type":"Income
+        Tax","currency":"CHILEAN PESO","code":"CLP","date":"2009-05-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"CHINESE YUAN","code":"CNY","date":"2009-05-01","rate":315.4067},{"exchange_type":"Income
+        Tax","currency":"COLOMBIAN PESO","code":"COP","date":"2009-05-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"COMOROS FRANCS","code":"KMF","date":"2009-05-01","rate":5.802},{"exchange_type":"Income
+        Tax","currency":"COSTA RICAN COL\u00d3N","code":"CRC","date":"2009-05-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"CZECH KORUNA","code":"CZK","date":"2009-05-01","rate":106.244},{"exchange_type":"Income
+        Tax","currency":"DANISH KRONE","code":"DKK","date":"2009-05-01","rate":383.0688},{"exchange_type":"Income
+        Tax","currency":"DEMOCRATIC REPUBLIC OF CONGO FRANCS","code":"CDF","date":"2009-05-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"DJIBOUTI FRANCS","code":"DJF","date":"2009-05-01","rate":12.0979},{"exchange_type":"Income
+        Tax","currency":"DOMINICAN PESO","code":"DOP","date":"2009-05-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"EGYPTIAN POUND","code":"EGP","date":"2009-05-01","rate":375.3512},{"exchange_type":"Income
+        Tax","currency":"ETHIOPIAN BIRR","code":"ETB","date":"2009-05-01","rate":192.5548},{"exchange_type":"Income
+        Tax","currency":"EURO","code":"EUR","date":"2009-05-01","rate":2853.4138},{"exchange_type":"Income
+        Tax","currency":"FRENCH FRANCS","code":"FRF","date":"2009-05-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"GHANAIAN NEW CEDI","code":"GHS","date":"2009-05-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"HONG KONG DOLLAR","code":"HKD","date":"2009-05-01","rate":278.1889},{"exchange_type":"Income
+        Tax","currency":"HUNGARIAN FORINT","code":"HUF","date":"2009-05-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"INDIAN RUPEE","code":"INR","date":"2009-05-01","rate":42.6673},{"exchange_type":"Income
+        Tax","currency":"INDONESIAN RUPIAH","code":"IDR","date":"2009-05-01","rate":0.2005},{"exchange_type":"Income
+        Tax","currency":"IRAN RIAL","code":"IRR","date":"2009-05-01","rate":0.2105},{"exchange_type":"Income
+        Tax","currency":"ISRAEL SHEKEL","code":"ILS","date":"2009-05-01","rate":508.4239},{"exchange_type":"Income
+        Tax","currency":"JAPANESE YEN","code":"JPY","date":"2009-05-01","rate":21.794},{"exchange_type":"Income
+        Tax","currency":"JORDANIAN DINAR","code":"JOD","date":"2009-05-01","rate":3023.1372},{"exchange_type":"Income
+        Tax","currency":"KENYA SHILLING","code":"KES","date":"2009-05-01","rate":26.997},{"exchange_type":"Income
+        Tax","currency":"KOREAN WON","code":"KRW","date":"2009-05-01","rate":1.5923},{"exchange_type":"Income
+        Tax","currency":"KUWAITI DINNARIES","code":"KWD","date":"2009-05-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"LEBANESE POUND","code":"LBP","date":"2009-05-01","rate":1.4014},{"exchange_type":"Income
+        Tax","currency":"LESOTHO MALOTI","code":"LSL","date":"2009-05-01","rate":234.66},{"exchange_type":"Income
+        Tax","currency":"LIBYAN DINAR","code":"LYD","date":"2009-05-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"MALAWIAN KWACHA","code":"MWK","date":"2009-05-01","rate":15.2753},{"exchange_type":"Income
+        Tax","currency":"MALAYSIAN RINGGIT","code":"MYR","date":"2009-05-01","rate":600.0628},{"exchange_type":"Income
+        Tax","currency":"MAURITIAN RUPEES","code":"MUR","date":"2009-05-01","rate":64.3088},{"exchange_type":"Income
+        Tax","currency":"MEXICAN PESO","code":"MXN","date":"2009-05-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"MOROCCAN DIRHAM","code":"MAD","date":"2009-05-01","rate":253.1703},{"exchange_type":"Income
+        Tax","currency":"NAMIBIAN DOLLAR","code":"NAD","date":"2009-05-01","rate":239.5552},{"exchange_type":"Income
+        Tax","currency":"NEW ZEALAND DOLLAR","code":"NZD","date":"2009-05-01","rate":1232.9608},{"exchange_type":"Income
+        Tax","currency":"NIGERIAN NAIRA","code":"NGN","date":"2009-05-01","rate":14.2234},{"exchange_type":"Income
+        Tax","currency":"NORWEGIAN KRONER","code":"NOK","date":"2009-05-01","rate":323.213},{"exchange_type":"Income
+        Tax","currency":"OMANI RIAL","code":"OMR","date":"2009-05-01","rate":5569.6561},{"exchange_type":"Income
+        Tax","currency":"PAKISTAN RUPEE","code":"PKR","date":"2009-05-01","rate":26.7047},{"exchange_type":"Income
+        Tax","currency":"PERUVIAN SOL","code":"PEN","date":"2009-05-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"PHILIPPINE PESO","code":"PHP","date":"2009-05-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"POLISH ZLOTY","code":"PLZ","date":"2009-05-01","rate":632.6975},{"exchange_type":"Income
+        Tax","currency":"POUND STERLING","code":"GBP","date":"2009-05-01","rate":3154.7973},{"exchange_type":"Income
+        Tax","currency":"QATARI RIYAL","code":"QAR","date":"2009-05-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"RUSSIAN ROUBLE","code":"RUB","date":"2009-05-01","rate":63.6708},{"exchange_type":"Income
+        Tax","currency":"RWANDA FRANCS","code":"RWF","date":"2009-05-01","rate":3.7898},{"exchange_type":"Income
+        Tax","currency":"SAUDI ARABIAN RIYAL","code":"SAR","date":"2009-05-01","rate":573.4354},{"exchange_type":"Income
+        Tax","currency":"SINGAPORE DOLLAR","code":"SGD","date":"2009-05-01","rate":1446.0862},{"exchange_type":"Income
+        Tax","currency":"SOUTH AFRICA RAND","code":"ZAR","date":"2009-05-01","rate":234.7643},{"exchange_type":"Income
+        Tax","currency":"SRI LANKA RUPEES","code":"LKR","date":"2009-05-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"SUDANESE DINARS","code":"SDD","date":"2009-05-01","rate":10.7541},{"exchange_type":"Income
+        Tax","currency":"SUDANESE POUND","code":"SDG","date":"2009-05-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"SWAZILAND LILANGEN","code":"SZL","date":"2009-05-01","rate":234.8036},{"exchange_type":"Income
+        Tax","currency":"SWEDISH KRONER","code":"SEK","date":"2009-05-01","rate":261.2738},{"exchange_type":"Income
+        Tax","currency":"SWISS FRANC","code":"CHF","date":"2009-05-01","rate":1880.0855},{"exchange_type":"Income
+        Tax","currency":"SYRIAN POUND","code":"SYP","date":"2009-05-01","rate":44.7359},{"exchange_type":"Income
+        Tax","currency":"TAIWAN DOLLAR","code":"TWD","date":"2009-05-01","rate":63.8925},{"exchange_type":"Income
+        Tax","currency":"TANZANIAN SHILLINGS","code":"TZS","date":"2009-05-01","rate":1.6371},{"exchange_type":"Income
+        Tax","currency":"THAI BAHT","code":"THB","date":"2009-05-01","rate":60.0953},{"exchange_type":"Income
+        Tax","currency":"TURKISH LIRA","code":"TRY","date":"2009-05-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"UAPTA","code":"SDR","date":"2009-05-01","rate":3220.4985},{"exchange_type":"Income
+        Tax","currency":"UGANDA SHILLINGS","code":"UGX","date":"2009-05-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"URUGUAYAN PESO","code":"UYU","date":"2009-05-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"US DOLLAR","code":"USD","date":"2009-05-01","rate":2156.4038},{"exchange_type":"Income
+        Tax","currency":"VIETNAMESE DONG","code":"VND","date":"2009-05-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"ZAMBIAN KWACHA","code":"ZMK","date":"2009-05-01","rate":0.3819},{"exchange_type":"Income
+        Tax","currency":"ZIMBABWE DOLLAR","code":"ZWD","date":"2009-05-01","rate":9.0869}]}'
+  recorded_at: Sun, 13 Dec 2026 10:03:26 GMT
+- request:
+    method: get
+    uri: https://ura.go.ug/wp-admin/admin-ajax.php?action=render_exchange_rate_init&chosen_currency=all&endDate=2009-05-01&exchange_type=Imports&searchDate=2009-05-01&search_criteria=range&startDate=2009-05-01
+    body:
+      encoding: ASCII-8BIT
+      string: ''
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Host:
+      - ura.go.ug
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Strict-Transport-Security:
+      - max-age=15768000; includeSubDomains
+      Server:
+      - nginx
+      Date:
+      - Sun, 13 Dec 2026 10:03:28 GMT
+      Content-Type:
+      - text/html; charset=UTF-8
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      Vary:
+      - Accept-Encoding
+      Set-Cookie:
+      - __wpdm_client=3134a1e1d5426f7b7eca46e804042fbc; path=/; domain=ura.go.ug;
+        secure; HttpOnly
+      - wordpress_test_cookie=WP%20Cookie%20check; path=/; domain=ura.go.ug
+      X-Robots-Tag:
+      - noindex
+      X-Content-Type-Options:
+      - nosniff
+      Referrer-Policy:
+      - strict-origin-when-cross-origin
+      X-Frame-Options:
+      - SAMEORIGIN
+      - SAMEORIGIN
+      Content-Security-Policy:
+      - frame-ancestors 'self';
+      Expires:
+      - Wed, 11 Jan 1984 05:00:00 GMT
+      Cache-Control:
+      - no-cache, must-revalidate, max-age=0, no-store, private
+    body:
+      encoding: UTF-8
+      string: '{"result":"success","message":"Results found, please proceed","req_body":{"CurrencyCode":"all","Date":"2009-05-01"},"notice":null,"data":[{"exchange_type":"Imports","currency":"ARAB
+        EMIRATES DIRHAM","code":"AED","date":"2009-05","rate":590.608},{"exchange_type":"Imports","currency":"AUSTRALIAN
+        DOLLAR","code":"AUD","date":"2009-05","rate":1536.571},{"exchange_type":"Imports","currency":"BAHRAINI
+        DINAR","code":"BHD","date":"2009-05","rate":5653.2748},{"exchange_type":"Imports","currency":"BOTSWANA
+        PULA","code":"BWP","date":"2009-05","rate":287.4296},{"exchange_type":"Imports","currency":"BRAZIL
+        REAL","code":"BRL","date":"2009-05","rate":969.2916},{"exchange_type":"Imports","currency":"BRUNEI
+        DOLLAR","code":"BND","date":"2009-05","rate":1440.9675},{"exchange_type":"Imports","currency":"BURUNDESE
+        FRANCS","code":"BIF","date":"2009-05","rate":1.7869},{"exchange_type":"Imports","currency":"CAMEROON
+        FRANC","code":"XAF","date":"2009-05","rate":null},{"exchange_type":"Imports","currency":"CANADIAN
+        DOLLAR","code":"CAD","date":"2009-05","rate":1758.6395},{"exchange_type":"Imports","currency":"CHILEAN
+        PESO","code":"CLP","date":"2009-05","rate":null},{"exchange_type":"Imports","currency":"CHINESE
+        YUAN","code":"CNY","date":"2009-05","rate":317.3884},{"exchange_type":"Imports","currency":"COLOMBIAN
+        PESO","code":"COP","date":"2009-05","rate":null},{"exchange_type":"Imports","currency":"COMOROS
+        FRANCS","code":"KMF","date":"2009-05","rate":5.8385},{"exchange_type":"Imports","currency":"COSTA
+        RICAN COL\u00d3N","code":"CRC","date":"2009-05","rate":null},{"exchange_type":"Imports","currency":"CZECH
+        KORUNA","code":"CZK","date":"2009-05","rate":106.9115},{"exchange_type":"Imports","currency":"DANISH
+        KRONE","code":"DKK","date":"2009-05","rate":385.5045},{"exchange_type":"Imports","currency":"DEMOCRATIC
+        REPUBLIC OF CONGO FRANCS","code":"CDF","date":"2009-05","rate":null},{"exchange_type":"Imports","currency":"DJIBOUTI
+        FRANCS","code":"DJF","date":"2009-05","rate":12.1738},{"exchange_type":"Imports","currency":"DOMINICAN
+        PESO","code":"DOP","date":"2009-05","rate":null},{"exchange_type":"Imports","currency":"EGYPTIAN
+        POUND","code":"EGP","date":"2009-05","rate":377.7096},{"exchange_type":"Imports","currency":"ETHIOPIAN
+        BIRR","code":"ETB","date":"2009-05","rate":193.765},{"exchange_type":"Imports","currency":"EURO","code":"EUR","date":"2009-05","rate":2871.3865},{"exchange_type":"Imports","currency":"FRENCH
+        FRANCS","code":"FRF","date":"2009-05","rate":null},{"exchange_type":"Imports","currency":"GHANAIAN
+        NEW CEDI","code":"GHS","date":"2009-05","rate":null},{"exchange_type":"Imports","currency":"HONG
+        KONG DOLLAR","code":"HKD","date":"2009-05","rate":279.9369},{"exchange_type":"Imports","currency":"HUNGARIAN
+        FORINT","code":"HUF","date":"2009-05","rate":null},{"exchange_type":"Imports","currency":"INDIAN
+        RUPEE","code":"INR","date":"2009-05","rate":42.9354},{"exchange_type":"Imports","currency":"INDONESIAN
+        RUPIAH","code":"IDR","date":"2009-05","rate":0.2018},{"exchange_type":"Imports","currency":"IRAN
+        RIAL","code":"IRR","date":"2009-05","rate":0.2119},{"exchange_type":"Imports","currency":"ISRAEL
+        SHEKEL","code":"ILS","date":"2009-05","rate":511.6185},{"exchange_type":"Imports","currency":"JAPANESE
+        YEN","code":"JPY","date":"2009-05","rate":21.9305},{"exchange_type":"Imports","currency":"JORDANIAN
+        DINAR","code":"JOD","date":"2009-05","rate":3042.1323},{"exchange_type":"Imports","currency":"KENYA
+        SHILLING","code":"KES","date":"2009-05","rate":27.166},{"exchange_type":"Imports","currency":"KOREAN
+        WON","code":"KRW","date":"2009-05","rate":1.6023},{"exchange_type":"Imports","currency":"KUWAITI
+        DINNARIES","code":"KWD","date":"2009-05","rate":null},{"exchange_type":"Imports","currency":"LEBANESE
+        POUND","code":"LBP","date":"2009-05","rate":1.4103},{"exchange_type":"Imports","currency":"LESOTHO
+        MALOTI","code":"LSL","date":"2009-05","rate":236.128},{"exchange_type":"Imports","currency":"LIBYAN
+        DINAR","code":"LYD","date":"2009-05","rate":null},{"exchange_type":"Imports","currency":"MALAWIAN
+        KWACHA","code":"MWK","date":"2009-05","rate":15.371},{"exchange_type":"Imports","currency":"MALAYSIAN
+        RINGGIT","code":"MYR","date":"2009-05","rate":603.8332},{"exchange_type":"Imports","currency":"MAURITIAN
+        RUPEES","code":"MUR","date":"2009-05","rate":64.7125},{"exchange_type":"Imports","currency":"MEXICAN
+        PESO","code":"MXN","date":"2009-05","rate":null},{"exchange_type":"Imports","currency":"MOROCCAN
+        DIRHAM","code":"MAD","date":"2009-05","rate":254.7611},{"exchange_type":"Imports","currency":"NAMIBIAN
+        DOLLAR","code":"NAD","date":"2009-05","rate":241.0604},{"exchange_type":"Imports","currency":"NEW
+        ZEALAND DOLLAR","code":"NZD","date":"2009-05","rate":1240.719},{"exchange_type":"Imports","currency":"NIGERIAN
+        NAIRA","code":"NGN","date":"2009-05","rate":14.3127},{"exchange_type":"Imports","currency":"NORWEGIAN
+        KRONER","code":"NOK","date":"2009-05","rate":325.246},{"exchange_type":"Imports","currency":"OMANI
+        RIAL","code":"OMR","date":"2009-05","rate":5604.6517},{"exchange_type":"Imports","currency":"PAKISTAN
+        RUPEE","code":"PKR","date":"2009-05","rate":26.8725},{"exchange_type":"Imports","currency":"PERUVIAN
+        SOL","code":"PEN","date":"2009-05","rate":null},{"exchange_type":"Imports","currency":"PHILIPPINE
+        PESO","code":"PHP","date":"2009-05","rate":null},{"exchange_type":"Imports","currency":"POLISH
+        ZLOTY","code":"PLZ","date":"2009-05","rate":636.6729},{"exchange_type":"Imports","currency":"POUND
+        STERLING","code":"GBP","date":"2009-05","rate":3174.594},{"exchange_type":"Imports","currency":"QATARI
+        RIYAL","code":"QAR","date":"2009-05","rate":null},{"exchange_type":"Imports","currency":"RUSSIAN
+        ROUBLE","code":"RUB","date":"2009-05","rate":64.0709},{"exchange_type":"Imports","currency":"RWANDA
+        FRANCS","code":"RWF","date":"2009-05","rate":3.8137},{"exchange_type":"Imports","currency":"SAUDI
+        ARABIAN RIYAL","code":"SAR","date":"2009-05","rate":577.0384},{"exchange_type":"Imports","currency":"SINGAPORE
+        DOLLAR","code":"SGD","date":"2009-05","rate":1455.1723},{"exchange_type":"Imports","currency":"SOUTH
+        AFRICA RAND","code":"ZAR","date":"2009-05","rate":236.2335},{"exchange_type":"Imports","currency":"SRI
+        LANKA RUPEES","code":"LKR","date":"2009-05","rate":null},{"exchange_type":"Imports","currency":"SUDANESE
+        DINARS","code":"SDD","date":"2009-05","rate":10.8217},{"exchange_type":"Imports","currency":"SUDANESE
+        POUND","code":"SDG","date":"2009-05","rate":null},{"exchange_type":"Imports","currency":"SWAZILAND
+        LILANGEN","code":"SZL","date":"2009-05","rate":236.273},{"exchange_type":"Imports","currency":"SWEDISH
+        KRONER","code":"SEK","date":"2009-05","rate":262.921},{"exchange_type":"Imports","currency":"SWISS
+        FRANC","code":"CHF","date":"2009-05","rate":1892.1705},{"exchange_type":"Imports","currency":"SYRIAN
+        POUND","code":"SYP","date":"2009-05","rate":45.017},{"exchange_type":"Imports","currency":"TAIWAN
+        DOLLAR","code":"TWD","date":"2009-05","rate":64.294},{"exchange_type":"Imports","currency":"TANZANIAN
+        SHILLINGS","code":"TZS","date":"2009-05","rate":1.6474},{"exchange_type":"Imports","currency":"THAI
+        BAHT","code":"THB","date":"2009-05","rate":60.4729},{"exchange_type":"Imports","currency":"TURKISH
+        LIRA","code":"TRY","date":"2009-05","rate":null},{"exchange_type":"Imports","currency":"UAPTA","code":"SDR","date":"2009-05","rate":3240.7395},{"exchange_type":"Imports","currency":"UGANDA
+        SHILLINGS","code":"UGX","date":"2009-05","rate":null},{"exchange_type":"Imports","currency":"URUGUAYAN
+        PESO","code":"UYU","date":"2009-05","rate":null},{"exchange_type":"Imports","currency":"US
+        DOLLAR","code":"USD","date":"2009-05","rate":3174.594},{"exchange_type":"Imports","currency":"VIETNAMESE
+        DONG","code":"VND","date":"2009-05","rate":null},{"exchange_type":"Imports","currency":"ZAMBIAN
+        KWACHA","code":"ZMK","date":"2009-05","rate":0.3843},{"exchange_type":"Imports","currency":"ZIMBABWE
+        DOLLAR","code":"ZWD","date":"2009-05","rate":9.1453}]}'
+  recorded_at: Sun, 13 Dec 2026 10:03:28 GMT
+- request:
+    method: get
+    uri: https://ura.go.ug/wp-admin/admin-ajax.php?action=render_exchange_rate_init&chosen_currency=all&endDate=2009-05-01&exchange_type=Exports&searchDate=2009-05-01&search_criteria=range&startDate=2009-05-01
+    body:
+      encoding: ASCII-8BIT
+      string: ''
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Host:
+      - ura.go.ug
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Strict-Transport-Security:
+      - max-age=15768000; includeSubDomains
+      Server:
+      - nginx
+      Date:
+      - Sun, 13 Dec 2026 10:03:29 GMT
+      Content-Type:
+      - text/html; charset=UTF-8
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      Vary:
+      - Accept-Encoding
+      Set-Cookie:
+      - __wpdm_client=21543e39faecc5b601cbc1bf55deae0a; path=/; domain=ura.go.ug;
+        secure; HttpOnly
+      - wordpress_test_cookie=WP%20Cookie%20check; path=/; domain=ura.go.ug
+      X-Robots-Tag:
+      - noindex
+      X-Content-Type-Options:
+      - nosniff
+      Referrer-Policy:
+      - strict-origin-when-cross-origin
+      X-Frame-Options:
+      - SAMEORIGIN
+      - SAMEORIGIN
+      Content-Security-Policy:
+      - frame-ancestors 'self';
+      Expires:
+      - Wed, 11 Jan 1984 05:00:00 GMT
+      Cache-Control:
+      - no-cache, must-revalidate, max-age=0, no-store, private
+    body:
+      encoding: UTF-8
+      string: '{"result":"success","message":"Results found, please proceed","req_body":{"CurrencyCode":"all","Date":"2009-05-01"},"notice":null,"data":[{"exchange_type":"Exports","currency":"ARAB
+        EMIRATES DIRHAM","code":"AED","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"AUSTRALIAN
+        DOLLAR","code":"AUD","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"BAHRAINI
+        DINAR","code":"BHD","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"BOTSWANA
+        PULA","code":"BWP","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"BRAZIL
+        REAL","code":"BRL","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"BRUNEI
+        DOLLAR","code":"BND","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"BURUNDESE
+        FRANCS","code":"BIF","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"CAMEROON
+        FRANC","code":"XAF","date":"2009-05","rate":null},{"exchange_type":"Exports","currency":"CANADIAN
+        DOLLAR","code":"CAD","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"CHILEAN
+        PESO","code":"CLP","date":"2009-05","rate":null},{"exchange_type":"Exports","currency":"CHINESE
+        YUAN","code":"CNY","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"COLOMBIAN
+        PESO","code":"COP","date":"2009-05","rate":null},{"exchange_type":"Exports","currency":"COMOROS
+        FRANCS","code":"KMF","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"COSTA
+        RICAN COL\u00d3N","code":"CRC","date":"2009-05","rate":null},{"exchange_type":"Exports","currency":"CZECH
+        KORUNA","code":"CZK","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"DANISH
+        KRONE","code":"DKK","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"DEMOCRATIC
+        REPUBLIC OF CONGO FRANCS","code":"CDF","date":"2009-05","rate":null},{"exchange_type":"Exports","currency":"DJIBOUTI
+        FRANCS","code":"DJF","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"DOMINICAN
+        PESO","code":"DOP","date":"2009-05","rate":null},{"exchange_type":"Exports","currency":"EGYPTIAN
+        POUND","code":"EGP","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"ETHIOPIAN
+        BIRR","code":"ETB","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"EURO","code":"EUR","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"FRENCH
+        FRANCS","code":"FRF","date":"2009-05","rate":null},{"exchange_type":"Exports","currency":"GHANAIAN
+        NEW CEDI","code":"GHS","date":"2009-05","rate":null},{"exchange_type":"Exports","currency":"HONG
+        KONG DOLLAR","code":"HKD","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"HUNGARIAN
+        FORINT","code":"HUF","date":"2009-05","rate":null},{"exchange_type":"Exports","currency":"INDIAN
+        RUPEE","code":"INR","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"INDONESIAN
+        RUPIAH","code":"IDR","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"IRAN
+        RIAL","code":"IRR","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"ISRAEL
+        SHEKEL","code":"ILS","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"JAPANESE
+        YEN","code":"JPY","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"JORDANIAN
+        DINAR","code":"JOD","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"KENYA
+        SHILLING","code":"KES","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"KOREAN
+        WON","code":"KRW","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"KUWAITI
+        DINNARIES","code":"KWD","date":"2009-05","rate":null},{"exchange_type":"Exports","currency":"LEBANESE
+        POUND","code":"LBP","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"LESOTHO
+        MALOTI","code":"LSL","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"LIBYAN
+        DINAR","code":"LYD","date":"2009-05","rate":null},{"exchange_type":"Exports","currency":"MALAWIAN
+        KWACHA","code":"MWK","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"MALAYSIAN
+        RINGGIT","code":"MYR","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"MAURITIAN
+        RUPEES","code":"MUR","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"MEXICAN
+        PESO","code":"MXN","date":"2009-05","rate":null},{"exchange_type":"Exports","currency":"MOROCCAN
+        DIRHAM","code":"MAD","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"NAMIBIAN
+        DOLLAR","code":"NAD","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"NEW
+        ZEALAND DOLLAR","code":"NZD","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"NIGERIAN
+        NAIRA","code":"NGN","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"NORWEGIAN
+        KRONER","code":"NOK","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"OMANI
+        RIAL","code":"OMR","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"PAKISTAN
+        RUPEE","code":"PKR","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"PERUVIAN
+        SOL","code":"PEN","date":"2009-05","rate":null},{"exchange_type":"Exports","currency":"PHILIPPINE
+        PESO","code":"PHP","date":"2009-05","rate":null},{"exchange_type":"Exports","currency":"POLISH
+        ZLOTY","code":"PLZ","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"POUND
+        STERLING","code":"GBP","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"QATARI
+        RIYAL","code":"QAR","date":"2009-05","rate":null},{"exchange_type":"Exports","currency":"RUSSIAN
+        ROUBLE","code":"RUB","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"RWANDA
+        FRANCS","code":"RWF","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"SAUDI
+        ARABIAN RIYAL","code":"SAR","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"SINGAPORE
+        DOLLAR","code":"SGD","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"SOUTH
+        AFRICA RAND","code":"ZAR","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"SRI
+        LANKA RUPEES","code":"LKR","date":"2009-05","rate":null},{"exchange_type":"Exports","currency":"SUDANESE
+        DINARS","code":"SDD","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"SUDANESE
+        POUND","code":"SDG","date":"2009-05","rate":null},{"exchange_type":"Exports","currency":"SWAZILAND
+        LILANGEN","code":"SZL","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"SWEDISH
+        KRONER","code":"SEK","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"SWISS
+        FRANC","code":"CHF","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"SYRIAN
+        POUND","code":"SYP","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"TAIWAN
+        DOLLAR","code":"TWD","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"TANZANIAN
+        SHILLINGS","code":"TZS","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"THAI
+        BAHT","code":"THB","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"TURKISH
+        LIRA","code":"TRY","date":"2009-05","rate":null},{"exchange_type":"Exports","currency":"UAPTA","code":"SDR","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"UGANDA
+        SHILLINGS","code":"UGX","date":"2009-05","rate":null},{"exchange_type":"Exports","currency":"URUGUAYAN
+        PESO","code":"UYU","date":"2009-05","rate":null},{"exchange_type":"Exports","currency":"US
+        DOLLAR","code":"USD","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"VIETNAMESE
+        DONG","code":"VND","date":"2009-05","rate":null},{"exchange_type":"Exports","currency":"ZAMBIAN
+        KWACHA","code":"ZMK","date":"2009-05","rate":0},{"exchange_type":"Exports","currency":"ZIMBABWE
+        DOLLAR","code":"ZWD","date":"2009-05","rate":0}]}'
+  recorded_at: Sun, 13 Dec 2026 10:03:30 GMT
+- request:
+    method: get
+    uri: https://ura.go.ug/wp-admin/admin-ajax.php?action=render_exchange_rate_init&chosen_currency=all&endDate=2009-09-01&exchange_type=Income%20Tax&searchDate=2009-09-01&search_criteria=range&startDate=2009-09-01
+    body:
+      encoding: ASCII-8BIT
+      string: ''
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Host:
+      - ura.go.ug
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Strict-Transport-Security:
+      - max-age=15768000; includeSubDomains
+      Server:
+      - nginx
+      Date:
+      - Sun, 13 Dec 2026 10:03:34 GMT
+      Content-Type:
+      - text/html; charset=UTF-8
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      Vary:
+      - Accept-Encoding
+      Set-Cookie:
+      - __wpdm_client=e3949a4d2146a75329c4c09e6ec0399c; path=/; domain=ura.go.ug;
+        secure; HttpOnly
+      - wordpress_test_cookie=WP%20Cookie%20check; path=/; domain=ura.go.ug
+      X-Robots-Tag:
+      - noindex
+      X-Content-Type-Options:
+      - nosniff
+      Referrer-Policy:
+      - strict-origin-when-cross-origin
+      X-Frame-Options:
+      - SAMEORIGIN
+      - SAMEORIGIN
+      Content-Security-Policy:
+      - frame-ancestors 'self';
+      Expires:
+      - Wed, 11 Jan 1984 05:00:00 GMT
+      Cache-Control:
+      - no-cache, must-revalidate, max-age=0, no-store, private
+    body:
+      encoding: UTF-8
+      string: '{"result":"success","message":"Results found, please proceed","req_body":{"CurrencyCode":"all","Date":"2009-09-01"},"notice":null,"data":[{"exchange_type":"Income
+        Tax","currency":"ARAB EMIRATES DIRHAM","code":"AED","date":"2009-09-01","rate":566.7077},{"exchange_type":"Income
+        Tax","currency":"AUSTRALIAN DOLLAR","code":"AUD","date":"2009-09-01","rate":1732.3009},{"exchange_type":"Income
+        Tax","currency":"BAHRAINI DINAR","code":"BHD","date":"2009-09-01","rate":5520.0896},{"exchange_type":"Income
+        Tax","currency":"BOTSWANA PULA","code":"BWP","date":"2009-09-01","rate":310.2128},{"exchange_type":"Income
+        Tax","currency":"BRAZIL REAL","code":"BRL","date":"2009-09-01","rate":1134.5023},{"exchange_type":"Income
+        Tax","currency":"BRUNEI DOLLAR","code":"BND","date":"2009-09-01","rate":1428.6711},{"exchange_type":"Income
+        Tax","currency":"BURUNDESE FRANCS","code":"BIF","date":"2009-09-01","rate":1.6988},{"exchange_type":"Income
+        Tax","currency":"CAMEROON FRANC","code":"XAF","date":"2009-09-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"CANADIAN DOLLAR","code":"CAD","date":"2009-09-01","rate":1917.9098},{"exchange_type":"Income
+        Tax","currency":"CHILEAN PESO","code":"CLP","date":"2009-09-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"CHINESE YUAN","code":"CNY","date":"2009-09-01","rate":304.3667},{"exchange_type":"Income
+        Tax","currency":"COLOMBIAN PESO","code":"COP","date":"2009-09-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"COMOROS FRANCS","code":"KMF","date":"2009-09-01","rate":8.7378},{"exchange_type":"Income
+        Tax","currency":"COSTA RICAN COL\u00d3N","code":"CRC","date":"2009-09-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"CZECH KORUNA","code":"CZK","date":"2009-09-01","rate":117.0573},{"exchange_type":"Income
+        Tax","currency":"DANISH KRONE","code":"DKK","date":"2009-09-01","rate":397.9718},{"exchange_type":"Income
+        Tax","currency":"DEMOCRATIC REPUBLIC OF CONGO FRANCS","code":"CDF","date":"2009-09-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"DJIBOUTI FRANCS","code":"DJF","date":"2009-09-01","rate":11.8585},{"exchange_type":"Income
+        Tax","currency":"DOMINICAN PESO","code":"DOP","date":"2009-09-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"EGYPTIAN POUND","code":"EGP","date":"2009-09-01","rate":373.695},{"exchange_type":"Income
+        Tax","currency":"ETHIOPIAN BIRR","code":"ETB","date":"2009-09-01","rate":175.7889},{"exchange_type":"Income
+        Tax","currency":"EURO","code":"EUR","date":"2009-09-01","rate":2962.7807},{"exchange_type":"Income
+        Tax","currency":"FRENCH FRANCS","code":"FRF","date":"2009-09-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"GHANAIAN NEW CEDI","code":"GHS","date":"2009-09-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"HONG KONG DOLLAR","code":"HKD","date":"2009-09-01","rate":268.6491},{"exchange_type":"Income
+        Tax","currency":"HUNGARIAN FORINT","code":"HUF","date":"2009-09-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"INDIAN RUPEE","code":"INR","date":"2009-09-01","rate":42.7213},{"exchange_type":"Income
+        Tax","currency":"INDONESIAN RUPIAH","code":"IDR","date":"2009-09-01","rate":0.2078},{"exchange_type":"Income
+        Tax","currency":"IRAN RIAL","code":"IRR","date":"2009-09-01","rate":0.2065},{"exchange_type":"Income
+        Tax","currency":"ISRAEL SHEKEL","code":"ILS","date":"2009-09-01","rate":546.8151},{"exchange_type":"Income
+        Tax","currency":"JAPANESE YEN","code":"JPY","date":"2009-09-01","rate":21.867},{"exchange_type":"Income
+        Tax","currency":"JORDANIAN DINAR","code":"JOD","date":"2009-09-01","rate":2920.6241},{"exchange_type":"Income
+        Tax","currency":"KENYA SHILLING","code":"KES","date":"2009-09-01","rate":27.2409},{"exchange_type":"Income
+        Tax","currency":"KOREAN WON","code":"KRW","date":"2009-09-01","rate":1.6712},{"exchange_type":"Income
+        Tax","currency":"KUWAITI DINNARIES","code":"KWD","date":"2009-09-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"LEBANESE POUND","code":"LBP","date":"2009-09-01","rate":1.3753},{"exchange_type":"Income
+        Tax","currency":"LESOTHO MALOTI","code":"LSL","date":"2009-09-01","rate":262.2925},{"exchange_type":"Income
+        Tax","currency":"LIBYAN DINAR","code":"LYD","date":"2009-09-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"MALAWIAN KWACHA","code":"MWK","date":"2009-09-01","rate":14.793},{"exchange_type":"Income
+        Tax","currency":"MALAYSIAN RINGGIT","code":"MYR","date":"2009-09-01","rate":591.334},{"exchange_type":"Income
+        Tax","currency":"MAURITIAN RUPEES","code":"MUR","date":"2009-09-01","rate":65.4886},{"exchange_type":"Income
+        Tax","currency":"MEXICAN PESO","code":"MXN","date":"2009-09-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"MOROCCAN DIRHAM","code":"MAD","date":"2009-09-01","rate":261.9494},{"exchange_type":"Income
+        Tax","currency":"NAMIBIAN DOLLAR","code":"NAD","date":"2009-09-01","rate":263.3151},{"exchange_type":"Income
+        Tax","currency":"NEW ZEALAND DOLLAR","code":"NZD","date":"2009-09-01","rate":1394.0559},{"exchange_type":"Income
+        Tax","currency":"NIGERIAN NAIRA","code":"NGN","date":"2009-09-01","rate":13.2857},{"exchange_type":"Income
+        Tax","currency":"NORWEGIAN KRONER","code":"NOK","date":"2009-09-01","rate":340.2934},{"exchange_type":"Income
+        Tax","currency":"OMANI RIAL","code":"OMR","date":"2009-09-01","rate":5392.5731},{"exchange_type":"Income
+        Tax","currency":"PAKISTAN RUPEE","code":"PKR","date":"2009-09-01","rate":25.1336},{"exchange_type":"Income
+        Tax","currency":"PERUVIAN SOL","code":"PEN","date":"2009-09-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"PHILIPPINE PESO","code":"PHP","date":"2009-09-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"POLISH ZLOTY","code":"PLZ","date":"2009-09-01","rate":724.685},{"exchange_type":"Income
+        Tax","currency":"POUND STERLING","code":"GBP","date":"2009-09-01","rate":3452.0436},{"exchange_type":"Income
+        Tax","currency":"QATARI RIYAL","code":"QAR","date":"2009-09-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"RUSSIAN ROUBLE","code":"RUB","date":"2009-09-01","rate":66.0432},{"exchange_type":"Income
+        Tax","currency":"RWANDA FRANCS","code":"RWF","date":"2009-09-01","rate":3.6608},{"exchange_type":"Income
+        Tax","currency":"SAUDI ARABIAN RIYAL","code":"SAR","date":"2009-09-01","rate":554.5581},{"exchange_type":"Income
+        Tax","currency":"SINGAPORE DOLLAR","code":"SGD","date":"2009-09-01","rate":1445.4011},{"exchange_type":"Income
+        Tax","currency":"SOUTH AFRICA RAND","code":"ZAR","date":"2009-09-01","rate":262.2891},{"exchange_type":"Income
+        Tax","currency":"SRI LANKA RUPEES","code":"LKR","date":"2009-09-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"SUDANESE DINARS","code":"SDD","date":"2009-09-01","rate":10.3835},{"exchange_type":"Income
+        Tax","currency":"SUDANESE POUND","code":"SDG","date":"2009-09-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"SWAZILAND LILANGEN","code":"SZL","date":"2009-09-01","rate":262.3045},{"exchange_type":"Income
+        Tax","currency":"SWEDISH KRONER","code":"SEK","date":"2009-09-01","rate":287.5607},{"exchange_type":"Income
+        Tax","currency":"SWISS FRANC","code":"CHF","date":"2009-09-01","rate":1942.0077},{"exchange_type":"Income
+        Tax","currency":"SYRIAN POUND","code":"SYP","date":"2009-09-01","rate":44.2773},{"exchange_type":"Income
+        Tax","currency":"TAIWAN DOLLAR","code":"TWD","date":"2009-09-01","rate":63.3036},{"exchange_type":"Income
+        Tax","currency":"TANZANIAN SHILLINGS","code":"TZS","date":"2009-09-01","rate":1.5893},{"exchange_type":"Income
+        Tax","currency":"THAI BAHT","code":"THB","date":"2009-09-01","rate":60.9555},{"exchange_type":"Income
+        Tax","currency":"TURKISH LIRA","code":"TRY","date":"2009-09-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"UAPTA","code":"SDR","date":"2009-09-01","rate":3245.5314},{"exchange_type":"Income
+        Tax","currency":"UGANDA SHILLINGS","code":"UGX","date":"2009-09-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"URUGUAYAN PESO","code":"UYU","date":"2009-09-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"US DOLLAR","code":"USD","date":"2009-09-01","rate":2082.2882},{"exchange_type":"Income
+        Tax","currency":"VIETNAMESE DONG","code":"VND","date":"2009-09-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"ZAMBIAN KWACHA","code":"ZMK","date":"2009-09-01","rate":0.4238},{"exchange_type":"Income
+        Tax","currency":"ZIMBABWE DOLLAR","code":"ZWD","date":"2009-09-01","rate":5.7474}]}'
+  recorded_at: Sun, 13 Dec 2026 10:03:34 GMT
+- request:
+    method: get
+    uri: https://ura.go.ug/wp-admin/admin-ajax.php?action=render_exchange_rate_init&chosen_currency=all&endDate=2009-09-01&exchange_type=Imports&searchDate=2009-09-01&search_criteria=range&startDate=2009-09-01
+    body:
+      encoding: ASCII-8BIT
+      string: ''
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Host:
+      - ura.go.ug
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Strict-Transport-Security:
+      - max-age=15768000; includeSubDomains
+      Server:
+      - nginx
+      Date:
+      - Sun, 13 Dec 2026 10:03:36 GMT
+      Content-Type:
+      - text/html; charset=UTF-8
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      Vary:
+      - Accept-Encoding
+      Set-Cookie:
+      - __wpdm_client=782bd2d01ae977dae68549b3ed4564ce; path=/; domain=ura.go.ug;
+        secure; HttpOnly
+      - wordpress_test_cookie=WP%20Cookie%20check; path=/; domain=ura.go.ug
+      X-Robots-Tag:
+      - noindex
+      X-Content-Type-Options:
+      - nosniff
+      Referrer-Policy:
+      - strict-origin-when-cross-origin
+      X-Frame-Options:
+      - SAMEORIGIN
+      - SAMEORIGIN
+      Content-Security-Policy:
+      - frame-ancestors 'self';
+      Expires:
+      - Wed, 11 Jan 1984 05:00:00 GMT
+      Cache-Control:
+      - no-cache, must-revalidate, max-age=0, no-store, private
+    body:
+      encoding: UTF-8
+      string: '{"result":"success","message":"Results found, please proceed","req_body":{"CurrencyCode":"all","Date":"2009-09-01"},"notice":null,"data":[{"exchange_type":"Imports","currency":"ARAB
+        EMIRATES DIRHAM","code":"AED","date":"2009-09","rate":569.3402},{"exchange_type":"Imports","currency":"AUSTRALIAN
+        DOLLAR","code":"AUD","date":"2009-09","rate":1740.9041},{"exchange_type":"Imports","currency":"BAHRAINI
+        DINAR","code":"BHD","date":"2009-09","rate":5545.7317},{"exchange_type":"Imports","currency":"BOTSWANA
+        PULA","code":"BWP","date":"2009-09","rate":311.6539},{"exchange_type":"Imports","currency":"BRAZIL
+        REAL","code":"BRL","date":"2009-09","rate":1139.7723},{"exchange_type":"Imports","currency":"BRUNEI
+        DOLLAR","code":"BND","date":"2009-09","rate":1435.3077},{"exchange_type":"Imports","currency":"BURUNDESE
+        FRANCS","code":"BIF","date":"2009-09","rate":1.7072},{"exchange_type":"Imports","currency":"CAMEROON
+        FRANC","code":"XAF","date":"2009-09","rate":null},{"exchange_type":"Imports","currency":"CANADIAN
+        DOLLAR","code":"CAD","date":"2009-09","rate":1927.4368},{"exchange_type":"Imports","currency":"CHILEAN
+        PESO","code":"CLP","date":"2009-09","rate":null},{"exchange_type":"Imports","currency":"CHINESE
+        YUAN","code":"CNY","date":"2009-09","rate":305.7805},{"exchange_type":"Imports","currency":"COLOMBIAN
+        PESO","code":"COP","date":"2009-09","rate":null},{"exchange_type":"Imports","currency":"COMOROS
+        FRANCS","code":"KMF","date":"2009-09","rate":8.7785},{"exchange_type":"Imports","currency":"COSTA
+        RICAN COL\u00d3N","code":"CRC","date":"2009-09","rate":null},{"exchange_type":"Imports","currency":"CZECH
+        KORUNA","code":"CZK","date":"2009-09","rate":117.6011},{"exchange_type":"Imports","currency":"DANISH
+        KRONE","code":"DKK","date":"2009-09","rate":399.935},{"exchange_type":"Imports","currency":"DEMOCRATIC
+        REPUBLIC OF CONGO FRANCS","code":"CDF","date":"2009-09","rate":null},{"exchange_type":"Imports","currency":"DJIBOUTI
+        FRANCS","code":"DJF","date":"2009-09","rate":11.9176},{"exchange_type":"Imports","currency":"DOMINICAN
+        PESO","code":"DOP","date":"2009-09","rate":null},{"exchange_type":"Imports","currency":"EGYPTIAN
+        POUND","code":"EGP","date":"2009-09","rate":375.4309},{"exchange_type":"Imports","currency":"ETHIOPIAN
+        BIRR","code":"ETB","date":"2009-09","rate":176.6655},{"exchange_type":"Imports","currency":"EURO","code":"EUR","date":"2009-09","rate":2977.4964},{"exchange_type":"Imports","currency":"FRENCH
+        FRANCS","code":"FRF","date":"2009-09","rate":null},{"exchange_type":"Imports","currency":"GHANAIAN
+        NEW CEDI","code":"GHS","date":"2009-09","rate":null},{"exchange_type":"Imports","currency":"HONG
+        KONG DOLLAR","code":"HKD","date":"2009-09","rate":269.897},{"exchange_type":"Imports","currency":"HUNGARIAN
+        FORINT","code":"HUF","date":"2009-09","rate":null},{"exchange_type":"Imports","currency":"INDIAN
+        RUPEE","code":"INR","date":"2009-09","rate":42.9197},{"exchange_type":"Imports","currency":"INDONESIAN
+        RUPIAH","code":"IDR","date":"2009-09","rate":0.2088},{"exchange_type":"Imports","currency":"IRAN
+        RIAL","code":"IRR","date":"2009-09","rate":0.2074},{"exchange_type":"Imports","currency":"ISRAEL
+        SHEKEL","code":"ILS","date":"2009-09","rate":549.3552},{"exchange_type":"Imports","currency":"JAPANESE
+        YEN","code":"JPY","date":"2009-09","rate":21.9759},{"exchange_type":"Imports","currency":"JORDANIAN
+        DINAR","code":"JOD","date":"2009-09","rate":2934.1911},{"exchange_type":"Imports","currency":"KENYA
+        SHILLING","code":"KES","date":"2009-09","rate":27.3764},{"exchange_type":"Imports","currency":"KOREAN
+        WON","code":"KRW","date":"2009-09","rate":1.679},{"exchange_type":"Imports","currency":"KUWAITI
+        DINNARIES","code":"KWD","date":"2009-09","rate":null},{"exchange_type":"Imports","currency":"LEBANESE
+        POUND","code":"LBP","date":"2009-09","rate":1.3816},{"exchange_type":"Imports","currency":"LESOTHO
+        MALOTI","code":"LSL","date":"2009-09","rate":263.5991},{"exchange_type":"Imports","currency":"LIBYAN
+        DINAR","code":"LYD","date":"2009-09","rate":null},{"exchange_type":"Imports","currency":"MALAWIAN
+        KWACHA","code":"MWK","date":"2009-09","rate":14.8659},{"exchange_type":"Imports","currency":"MALAYSIAN
+        RINGGIT","code":"MYR","date":"2009-09","rate":594.0809},{"exchange_type":"Imports","currency":"MAURITIAN
+        RUPEES","code":"MUR","date":"2009-09","rate":65.8145},{"exchange_type":"Imports","currency":"MEXICAN
+        PESO","code":"MXN","date":"2009-09","rate":null},{"exchange_type":"Imports","currency":"MOROCCAN
+        DIRHAM","code":"MAD","date":"2009-09","rate":263.1662},{"exchange_type":"Imports","currency":"NAMIBIAN
+        DOLLAR","code":"NAD","date":"2009-09","rate":264.5383},{"exchange_type":"Imports","currency":"NEW
+        ZEALAND DOLLAR","code":"NZD","date":"2009-09","rate":1401.0445},{"exchange_type":"Imports","currency":"NIGERIAN
+        NAIRA","code":"NGN","date":"2009-09","rate":13.3474},{"exchange_type":"Imports","currency":"NORWEGIAN
+        KRONER","code":"NOK","date":"2009-09","rate":341.9827},{"exchange_type":"Imports","currency":"OMANI
+        RIAL","code":"OMR","date":"2009-09","rate":5417.6229},{"exchange_type":"Imports","currency":"PAKISTAN
+        RUPEE","code":"PKR","date":"2009-09","rate":25.2504},{"exchange_type":"Imports","currency":"PERUVIAN
+        SOL","code":"PEN","date":"2009-09","rate":null},{"exchange_type":"Imports","currency":"PHILIPPINE
+        PESO","code":"PHP","date":"2009-09","rate":null},{"exchange_type":"Imports","currency":"POLISH
+        ZLOTY","code":"PLZ","date":"2009-09","rate":728.0514},{"exchange_type":"Imports","currency":"POUND
+        STERLING","code":"GBP","date":"2009-09","rate":3469.4823},{"exchange_type":"Imports","currency":"QATARI
+        RIYAL","code":"QAR","date":"2009-09","rate":null},{"exchange_type":"Imports","currency":"RUSSIAN
+        ROUBLE","code":"RUB","date":"2009-09","rate":66.35},{"exchange_type":"Imports","currency":"RWANDA
+        FRANCS","code":"RWF","date":"2009-09","rate":3.679},{"exchange_type":"Imports","currency":"SAUDI
+        ARABIAN RIYAL","code":"SAR","date":"2009-09","rate":557.1342},{"exchange_type":"Imports","currency":"SINGAPORE
+        DOLLAR","code":"SGD","date":"2009-09","rate":1452.1153},{"exchange_type":"Imports","currency":"SOUTH
+        AFRICA RAND","code":"ZAR","date":"2009-09","rate":263.5945},{"exchange_type":"Imports","currency":"SRI
+        LANKA RUPEES","code":"LKR","date":"2009-09","rate":null},{"exchange_type":"Imports","currency":"SUDANESE
+        DINARS","code":"SDD","date":"2009-09","rate":10.4352},{"exchange_type":"Imports","currency":"SUDANESE
+        POUND","code":"SDG","date":"2009-09","rate":null},{"exchange_type":"Imports","currency":"SWAZILAND
+        LILANGEN","code":"SZL","date":"2009-09","rate":263.6109},{"exchange_type":"Imports","currency":"SWEDISH
+        KRONER","code":"SEK","date":"2009-09","rate":288.9882},{"exchange_type":"Imports","currency":"SWISS
+        FRANC","code":"CHF","date":"2009-09","rate":1951.6527},{"exchange_type":"Imports","currency":"SYRIAN
+        POUND","code":"SYP","date":"2009-09","rate":44.483},{"exchange_type":"Imports","currency":"TAIWAN
+        DOLLAR","code":"TWD","date":"2009-09","rate":63.5977},{"exchange_type":"Imports","currency":"TANZANIAN
+        SHILLINGS","code":"TZS","date":"2009-09","rate":1.5971},{"exchange_type":"Imports","currency":"THAI
+        BAHT","code":"THB","date":"2009-09","rate":61.2386},{"exchange_type":"Imports","currency":"TURKISH
+        LIRA","code":"TRY","date":"2009-09","rate":null},{"exchange_type":"Imports","currency":"UAPTA","code":"SDR","date":"2009-09","rate":3261.6545},{"exchange_type":"Imports","currency":"UGANDA
+        SHILLINGS","code":"UGX","date":"2009-09","rate":null},{"exchange_type":"Imports","currency":"URUGUAYAN
+        PESO","code":"UYU","date":"2009-09","rate":null},{"exchange_type":"Imports","currency":"US
+        DOLLAR","code":"USD","date":"2009-09","rate":2092.6318},{"exchange_type":"Imports","currency":"VIETNAMESE
+        DONG","code":"VND","date":"2009-09","rate":null},{"exchange_type":"Imports","currency":"ZAMBIAN
+        KWACHA","code":"ZMK","date":"2009-09","rate":0.4259},{"exchange_type":"Imports","currency":"ZIMBABWE
+        DOLLAR","code":"ZWD","date":"2009-09","rate":5.776}]}'
+  recorded_at: Sun, 13 Dec 2026 10:03:36 GMT
+- request:
+    method: get
+    uri: https://ura.go.ug/wp-admin/admin-ajax.php?action=render_exchange_rate_init&chosen_currency=all&endDate=2009-09-01&exchange_type=Exports&searchDate=2009-09-01&search_criteria=range&startDate=2009-09-01
+    body:
+      encoding: ASCII-8BIT
+      string: ''
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Host:
+      - ura.go.ug
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Strict-Transport-Security:
+      - max-age=15768000; includeSubDomains
+      Server:
+      - nginx
+      Date:
+      - Sun, 13 Dec 2026 10:03:37 GMT
+      Content-Type:
+      - text/html; charset=UTF-8
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      Vary:
+      - Accept-Encoding
+      Set-Cookie:
+      - __wpdm_client=289f7edde784118528ef3bcf7a18dd0a; path=/; domain=ura.go.ug;
+        secure; HttpOnly
+      - wordpress_test_cookie=WP%20Cookie%20check; path=/; domain=ura.go.ug
+      X-Robots-Tag:
+      - noindex
+      X-Content-Type-Options:
+      - nosniff
+      Referrer-Policy:
+      - strict-origin-when-cross-origin
+      X-Frame-Options:
+      - SAMEORIGIN
+      - SAMEORIGIN
+      Content-Security-Policy:
+      - frame-ancestors 'self';
+      Expires:
+      - Wed, 11 Jan 1984 05:00:00 GMT
+      Cache-Control:
+      - no-cache, must-revalidate, max-age=0, no-store, private
+    body:
+      encoding: UTF-8
+      string: '{"result":"success","message":"Results found, please proceed","req_body":{"CurrencyCode":"all","Date":"2009-09-01"},"notice":null,"data":[{"exchange_type":"Exports","currency":"ARAB
+        EMIRATES DIRHAM","code":"AED","date":"2009-09","rate":563.8926},{"exchange_type":"Exports","currency":"AUSTRALIAN
+        DOLLAR","code":"AUD","date":"2009-09","rate":1723.6977},{"exchange_type":"Exports","currency":"BAHRAINI
+        DINAR","code":"BHD","date":"2009-09","rate":5492.6689},{"exchange_type":"Exports","currency":"BOTSWANA
+        PULA","code":"BWP","date":"2009-09","rate":308.6719},{"exchange_type":"Exports","currency":"BRAZIL
+        REAL","code":"BRL","date":"2009-09","rate":1128.8667},{"exchange_type":"Exports","currency":"BRUNEI
+        DOLLAR","code":"BND","date":"2009-09","rate":1421.5743},{"exchange_type":"Exports","currency":"BURUNDESE
+        FRANCS","code":"BIF","date":"2009-09","rate":1.6903},{"exchange_type":"Exports","currency":"CAMEROON
+        FRANC","code":"XAF","date":"2009-09","rate":null},{"exchange_type":"Exports","currency":"CANADIAN
+        DOLLAR","code":"CAD","date":"2009-09","rate":1908.3827},{"exchange_type":"Exports","currency":"CHILEAN
+        PESO","code":"CLP","date":"2009-09","rate":null},{"exchange_type":"Exports","currency":"CHINESE
+        YUAN","code":"CNY","date":"2009-09","rate":302.8548},{"exchange_type":"Exports","currency":"COLOMBIAN
+        PESO","code":"COP","date":"2009-09","rate":null},{"exchange_type":"Exports","currency":"COMOROS
+        FRANCS","code":"KMF","date":"2009-09","rate":8.6971},{"exchange_type":"Exports","currency":"COSTA
+        RICAN COL\u00d3N","code":"CRC","date":"2009-09","rate":null},{"exchange_type":"Exports","currency":"CZECH
+        KORUNA","code":"CZK","date":"2009-09","rate":116.4758},{"exchange_type":"Exports","currency":"DANISH
+        KRONE","code":"DKK","date":"2009-09","rate":396.0086},{"exchange_type":"Exports","currency":"DEMOCRATIC
+        REPUBLIC OF CONGO FRANCS","code":"CDF","date":"2009-09","rate":null},{"exchange_type":"Exports","currency":"DJIBOUTI
+        FRANCS","code":"DJF","date":"2009-09","rate":11.7995},{"exchange_type":"Exports","currency":"DOMINICAN
+        PESO","code":"DOP","date":"2009-09","rate":null},{"exchange_type":"Exports","currency":"EGYPTIAN
+        POUND","code":"EGP","date":"2009-09","rate":371.8387},{"exchange_type":"Exports","currency":"ETHIOPIAN
+        BIRR","code":"ETB","date":"2009-09","rate":174.9123},{"exchange_type":"Exports","currency":"EURO","code":"EUR","date":"2009-09","rate":2948.065},{"exchange_type":"Exports","currency":"FRENCH
+        FRANCS","code":"FRF","date":"2009-09","rate":null},{"exchange_type":"Exports","currency":"GHANAIAN
+        NEW CEDI","code":"GHS","date":"2009-09","rate":null},{"exchange_type":"Exports","currency":"HONG
+        KONG DOLLAR","code":"HKD","date":"2009-09","rate":267.3146},{"exchange_type":"Exports","currency":"HUNGARIAN
+        FORINT","code":"HUF","date":"2009-09","rate":null},{"exchange_type":"Exports","currency":"INDIAN
+        RUPEE","code":"INR","date":"2009-09","rate":42.509},{"exchange_type":"Exports","currency":"INDONESIAN
+        RUPIAH","code":"IDR","date":"2009-09","rate":0.2068},{"exchange_type":"Exports","currency":"IRAN
+        RIAL","code":"IRR","date":"2009-09","rate":0.2055},{"exchange_type":"Exports","currency":"ISRAEL
+        SHEKEL","code":"ILS","date":"2009-09","rate":544.0988},{"exchange_type":"Exports","currency":"JAPANESE
+        YEN","code":"JPY","date":"2009-09","rate":21.7582},{"exchange_type":"Exports","currency":"JORDANIAN
+        DINAR","code":"JOD","date":"2009-09","rate":2906.1161},{"exchange_type":"Exports","currency":"KENYA
+        SHILLING","code":"KES","date":"2009-09","rate":27.1055},{"exchange_type":"Exports","currency":"KOREAN
+        WON","code":"KRW","date":"2009-09","rate":1.6629},{"exchange_type":"Exports","currency":"KUWAITI
+        DINNARIES","code":"KWD","date":"2009-09","rate":null},{"exchange_type":"Exports","currency":"LEBANESE
+        POUND","code":"LBP","date":"2009-09","rate":1.3684},{"exchange_type":"Exports","currency":"LESOTHO
+        MALOTI","code":"LSL","date":"2009-09","rate":260.9859},{"exchange_type":"Exports","currency":"LIBYAN
+        DINAR","code":"LYD","date":"2009-09","rate":null},{"exchange_type":"Exports","currency":"MALAWIAN
+        KWACHA","code":"MWK","date":"2009-09","rate":14.72},{"exchange_type":"Exports","currency":"MALAYSIAN
+        RINGGIT","code":"MYR","date":"2009-09","rate":588.3966},{"exchange_type":"Exports","currency":"MAURITIAN
+        RUPEES","code":"MUR","date":"2009-09","rate":65.1627},{"exchange_type":"Exports","currency":"MEXICAN
+        PESO","code":"MXN","date":"2009-09","rate":null},{"exchange_type":"Exports","currency":"MOROCCAN
+        DIRHAM","code":"MAD","date":"2009-09","rate":260.6482},{"exchange_type":"Exports","currency":"NAMIBIAN
+        DOLLAR","code":"NAD","date":"2009-09","rate":262.0071},{"exchange_type":"Exports","currency":"NEW
+        ZEALAND DOLLAR","code":"NZD","date":"2009-09","rate":1387.0673},{"exchange_type":"Exports","currency":"NIGERIAN
+        NAIRA","code":"NGN","date":"2009-09","rate":13.2197},{"exchange_type":"Exports","currency":"NORWEGIAN
+        KRONER","code":"NOK","date":"2009-09","rate":338.6041},{"exchange_type":"Exports","currency":"OMANI
+        RIAL","code":"OMR","date":"2009-09","rate":5365.7858},{"exchange_type":"Exports","currency":"PAKISTAN
+        RUPEE","code":"PKR","date":"2009-09","rate":25.0088},{"exchange_type":"Exports","currency":"PERUVIAN
+        SOL","code":"PEN","date":"2009-09","rate":null},{"exchange_type":"Exports","currency":"PHILIPPINE
+        PESO","code":"PHP","date":"2009-09","rate":null},{"exchange_type":"Exports","currency":"POLISH
+        ZLOTY","code":"PLZ","date":"2009-09","rate":721.0852},{"exchange_type":"Exports","currency":"POUND
+        STERLING","code":"GBP","date":"2009-09","rate":3434.605},{"exchange_type":"Exports","currency":"QATARI
+        RIYAL","code":"QAR","date":"2009-09","rate":null},{"exchange_type":"Exports","currency":"RUSSIAN
+        ROUBLE","code":"RUB","date":"2009-09","rate":65.7152},{"exchange_type":"Exports","currency":"RWANDA
+        FRANCS","code":"RWF","date":"2009-09","rate":3.6425},{"exchange_type":"Exports","currency":"SAUDI
+        ARABIAN RIYAL","code":"SAR","date":"2009-09","rate":551.8034},{"exchange_type":"Exports","currency":"SINGAPORE
+        DOLLAR","code":"SGD","date":"2009-09","rate":1438.2212},{"exchange_type":"Exports","currency":"SOUTH
+        AFRICA RAND","code":"ZAR","date":"2009-09","rate":260.9836},{"exchange_type":"Exports","currency":"SRI
+        LANKA RUPEES","code":"LKR","date":"2009-09","rate":null},{"exchange_type":"Exports","currency":"SUDANESE
+        DINARS","code":"SDD","date":"2009-09","rate":10.3319},{"exchange_type":"Exports","currency":"SUDANESE
+        POUND","code":"SDG","date":"2009-09","rate":null},{"exchange_type":"Exports","currency":"SWAZILAND
+        LILANGEN","code":"SZL","date":"2009-09","rate":260.9982},{"exchange_type":"Exports","currency":"SWEDISH
+        KRONER","code":"SEK","date":"2009-09","rate":286.1332},{"exchange_type":"Exports","currency":"SWISS
+        FRANC","code":"CHF","date":"2009-09","rate":1932.3627},{"exchange_type":"Exports","currency":"SYRIAN
+        POUND","code":"SYP","date":"2009-09","rate":44.0573},{"exchange_type":"Exports","currency":"TAIWAN
+        DOLLAR","code":"TWD","date":"2009-09","rate":62.9892},{"exchange_type":"Exports","currency":"TANZANIAN
+        SHILLINGS","code":"TZS","date":"2009-09","rate":1.5814},{"exchange_type":"Exports","currency":"THAI
+        BAHT","code":"THB","date":"2009-09","rate":60.6527},{"exchange_type":"Exports","currency":"TURKISH
+        LIRA","code":"TRY","date":"2009-09","rate":null},{"exchange_type":"Exports","currency":"UAPTA","code":"SDR","date":"2009-09","rate":3229.4082},{"exchange_type":"Exports","currency":"UGANDA
+        SHILLINGS","code":"UGX","date":"2009-09","rate":null},{"exchange_type":"Exports","currency":"URUGUAYAN
+        PESO","code":"UYU","date":"2009-09","rate":null},{"exchange_type":"Exports","currency":"US
+        DOLLAR","code":"USD","date":"2009-09","rate":2071.9445},{"exchange_type":"Exports","currency":"VIETNAMESE
+        DONG","code":"VND","date":"2009-09","rate":null},{"exchange_type":"Exports","currency":"ZAMBIAN
+        KWACHA","code":"ZMK","date":"2009-09","rate":0.4217},{"exchange_type":"Exports","currency":"ZIMBABWE
+        DOLLAR","code":"ZWD","date":"2009-09","rate":5.7188}]}'
+  recorded_at: Sun, 13 Dec 2026 10:03:38 GMT
+- request:
+    method: get
+    uri: https://ura.go.ug/wp-admin/admin-ajax.php?action=render_exchange_rate_init&chosen_currency=all&endDate=2026-12-01&exchange_type=Income%20Tax&searchDate=2026-12-01&search_criteria=range&startDate=2026-12-01
+    body:
+      encoding: ASCII-8BIT
+      string: ''
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Host:
+      - ura.go.ug
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Strict-Transport-Security:
+      - max-age=15768000; includeSubDomains
+      Server:
+      - nginx
+      Date:
+      - Sun, 13 Dec 2026 10:03:39 GMT
+      Content-Type:
+      - text/html; charset=UTF-8
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      Vary:
+      - Accept-Encoding
+      Set-Cookie:
+      - __wpdm_client=08e2046efbc974465c848ea376350d9d; path=/; domain=ura.go.ug;
+        secure; HttpOnly
+      - wordpress_test_cookie=WP%20Cookie%20check; path=/; domain=ura.go.ug
+      X-Robots-Tag:
+      - noindex
+      X-Content-Type-Options:
+      - nosniff
+      Referrer-Policy:
+      - strict-origin-when-cross-origin
+      X-Frame-Options:
+      - SAMEORIGIN
+      - SAMEORIGIN
+      Content-Security-Policy:
+      - frame-ancestors 'self';
+      Expires:
+      - Wed, 11 Jan 1984 05:00:00 GMT
+      Cache-Control:
+      - no-cache, must-revalidate, max-age=0, no-store, private
+    body:
+      encoding: UTF-8
+      string: '{"result":"success","message":"Results found, please proceed","req_body":{"CurrencyCode":"all","Date":"2026-12-01"},"notice":null,"data":[{"exchange_type":"Income
+        Tax","currency":"ARAB EMIRATES DIRHAM","code":"AED","date":"2026-12-01","rate":1174.6916},{"exchange_type":"Income
+        Tax","currency":"AUSTRALIAN DOLLAR","code":"AUD","date":"2026-12-01","rate":2862.1},{"exchange_type":"Income
+        Tax","currency":"BAHRAINI DINAR","code":"BHD","date":"2026-12-01","rate":11474.1755},{"exchange_type":"Income
+        Tax","currency":"BOTSWANA PULA","code":"BWP","date":"2026-12-01","rate":312.5019},{"exchange_type":"Income
+        Tax","currency":"BRAZIL REAL","code":"BRL","date":"2026-12-01","rate":793.3255},{"exchange_type":"Income
+        Tax","currency":"BRUNEI DOLLAR","code":"BND","date":"2026-12-01","rate":3373.5037},{"exchange_type":"Income
+        Tax","currency":"BURUNDESE FRANCS","code":"BIF","date":"2026-12-01","rate":1.4356},{"exchange_type":"Income
+        Tax","currency":"CAMEROON FRANC","code":"XAF","date":"2026-12-01","rate":7.3343},{"exchange_type":"Income
+        Tax","currency":"CANADIAN DOLLAR","code":"CAD","date":"2026-12-01","rate":3024.7064},{"exchange_type":"Income
+        Tax","currency":"CHILEAN PESO","code":"CLP","date":"2026-12-01","rate":4.4132},{"exchange_type":"Income
+        Tax","currency":"CHINESE YUAN","code":"CNY","date":"2026-12-01","rate":648.5021},{"exchange_type":"Income
+        Tax","currency":"COLOMBIAN PESO","code":"COP","date":"2026-12-01","rate":1.3455},{"exchange_type":"Income
+        Tax","currency":"COMOROS FRANCS","code":"KMF","date":"2026-12-01","rate":9.5186},{"exchange_type":"Income
+        Tax","currency":"COSTA RICAN COL\u00d3N","code":"CRC","date":"2026-12-01","rate":9.5028},{"exchange_type":"Income
+        Tax","currency":"CZECH KORUNA","code":"CZK","date":"2026-12-01","rate":198.6599},{"exchange_type":"Income
+        Tax","currency":"DANISH KRONE","code":"DKK","date":"2026-12-01","rate":628.5662},{"exchange_type":"Income
+        Tax","currency":"DEMOCRATIC REPUBLIC OF CONGO FRANCS","code":"CDF","date":"2026-12-01","rate":1.8551},{"exchange_type":"Income
+        Tax","currency":"DJIBOUTI FRANCS","code":"DJF","date":"2026-12-01","rate":24.2274},{"exchange_type":"Income
+        Tax","currency":"DOMINICAN PESO","code":"DOP","date":"2026-12-01","rate":71.0712},{"exchange_type":"Income
+        Tax","currency":"EGYPTIAN POUND","code":"EGP","date":"2026-12-01","rate":77.9277},{"exchange_type":"Income
+        Tax","currency":"ETHIOPIAN BIRR","code":"ETB","date":"2026-12-01","rate":26.6319},{"exchange_type":"Income
+        Tax","currency":"EURO","code":"EUR","date":"2026-12-01","rate":4697.8304},{"exchange_type":"Income
+        Tax","currency":"FRENCH FRANCS","code":"FRF","date":"2026-12-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"GHANAIAN NEW CEDI","code":"GHS","date":"2026-12-01","rate":370.4524},{"exchange_type":"Income
+        Tax","currency":"HONG KONG DOLLAR","code":"HKD","date":"2026-12-01","rate":549.8511},{"exchange_type":"Income
+        Tax","currency":"HUNGARIAN FORINT","code":"HUF","date":"2026-12-01","rate":107.3472},{"exchange_type":"Income
+        Tax","currency":"INDIAN RUPEE","code":"INR","date":"2026-12-01","rate":46.8766},{"exchange_type":"Income
+        Tax","currency":"INDONESIAN RUPIAH","code":"IDR","date":"2026-12-01","rate":0.2381},{"exchange_type":"Income
+        Tax","currency":"IRAN RIAL","code":"IRR","date":"2026-12-01","rate":0.0023},{"exchange_type":"Income
+        Tax","currency":"ISRAEL SHEKEL","code":"ILS","date":"2026-12-01","rate":1373.9511},{"exchange_type":"Income
+        Tax","currency":"JAPANESE YEN","code":"JPY","date":"2026-12-01","rate":26.9803},{"exchange_type":"Income
+        Tax","currency":"JORDANIAN DINAR","code":"JOD","date":"2026-12-01","rate":6085.0352},{"exchange_type":"Income
+        Tax","currency":"KENYA SHILLING","code":"KES","date":"2026-12-01","rate":33.1232},{"exchange_type":"Income
+        Tax","currency":"KOREAN WON","code":"KRW","date":"2026-12-01","rate":3.2562},{"exchange_type":"Income
+        Tax","currency":"KUWAITI DINNARIES","code":"KWD","date":"2026-12-01","rate":13955.33},{"exchange_type":"Income
+        Tax","currency":"LEBANESE POUND","code":"LBP","date":"2026-12-01","rate":0.048},{"exchange_type":"Income
+        Tax","currency":"LESOTHO MALOTI","code":"LSL","date":"2026-12-01","rate":248.7956},{"exchange_type":"Income
+        Tax","currency":"LIBYAN DINAR","code":"LYD","date":"2026-12-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"MALAWIAN KWACHA","code":"MWK","date":"2026-12-01","rate":2.4885},{"exchange_type":"Income
+        Tax","currency":"MALAYSIAN RINGGIT","code":"MYR","date":"2026-12-01","rate":1059.5694},{"exchange_type":"Income
+        Tax","currency":"MAURITIAN RUPEES","code":"MUR","date":"2026-12-01","rate":91.3657},{"exchange_type":"Income
+        Tax","currency":"MEXICAN PESO","code":"MXN","date":"2026-12-01","rate":232.378},{"exchange_type":"Income
+        Tax","currency":"MOROCCAN DIRHAM","code":"MAD","date":"2026-12-01","rate":439.531},{"exchange_type":"Income
+        Tax","currency":"NAMIBIAN DOLLAR","code":"NAD","date":"2026-12-01","rate":260.1485},{"exchange_type":"Income
+        Tax","currency":"NEW ZEALAND DOLLAR","code":"NZD","date":"2026-12-01","rate":2343.9538},{"exchange_type":"Income
+        Tax","currency":"NIGERIAN NAIRA","code":"NGN","date":"2026-12-01","rate":3.2176},{"exchange_type":"Income
+        Tax","currency":"NORWEGIAN KRONER","code":"NOK","date":"2026-12-01","rate":439.8253},{"exchange_type":"Income
+        Tax","currency":"OMANI RIAL","code":"OMR","date":"2026-12-01","rate":11213.0106},{"exchange_type":"Income
+        Tax","currency":"PAKISTAN RUPEE","code":"PKR","date":"2026-12-01","rate":15.5999},{"exchange_type":"Income
+        Tax","currency":"PERUVIAN SOL","code":"PEN","date":"2026-12-01","rate":1246.8205},{"exchange_type":"Income
+        Tax","currency":"PHILIPPINE PESO","code":"PHP","date":"2026-12-01","rate":68.2127},{"exchange_type":"Income
+        Tax","currency":"POLISH ZLOTY","code":"PLZ","date":"2026-12-01","rate":1093.9852},{"exchange_type":"Income
+        Tax","currency":"POUND STERLING","code":"GBP","date":"2026-12-01","rate":5630.1485},{"exchange_type":"Income
+        Tax","currency":"QATARI RIYAL","code":"QAR","date":"2026-12-01","rate":1185.24},{"exchange_type":"Income
+        Tax","currency":"RUSSIAN ROUBLE","code":"RUB","date":"2026-12-01","rate":51.7715},{"exchange_type":"Income
+        Tax","currency":"RWANDA FRANCS","code":"RWF","date":"2026-12-01","rate":2.9187},{"exchange_type":"Income
+        Tax","currency":"SAUDI ARABIAN RIYAL","code":"SAR","date":"2026-12-01","rate":1149.7415},{"exchange_type":"Income
+        Tax","currency":"SINGAPORE DOLLAR","code":"SGD","date":"2026-12-01","rate":3372.864},{"exchange_type":"Income
+        Tax","currency":"SOUTH AFRICA RAND","code":"ZAR","date":"2026-12-01","rate":248.7899},{"exchange_type":"Income
+        Tax","currency":"SRI LANKA RUPEES","code":"LKR","date":"2026-12-01","rate":12.9818},{"exchange_type":"Income
+        Tax","currency":"SUDANESE DINARS","code":"SDD","date":"2026-12-01","rate":null},{"exchange_type":"Income
+        Tax","currency":"SUDANESE POUND","code":"SDG","date":"2026-12-01","rate":0.7133},{"exchange_type":"Income
+        Tax","currency":"SWAZILAND LILANGEN","code":"SZL","date":"2026-12-01","rate":248.7956},{"exchange_type":"Income
+        Tax","currency":"SWEDISH KRONER","code":"SEK","date":"2026-12-01","rate":419.4944},{"exchange_type":"Income
+        Tax","currency":"SWISS FRANC","code":"CHF","date":"2026-12-01","rate":5129.3425},{"exchange_type":"Income
+        Tax","currency":"SYRIAN POUND","code":"SYP","date":"2026-12-01","rate":35.3772},{"exchange_type":"Income
+        Tax","currency":"TAIWAN DOLLAR","code":"TWD","date":"2026-12-01","rate":132.3974},{"exchange_type":"Income
+        Tax","currency":"TANZANIAN SHILLINGS","code":"TZS","date":"2026-12-01","rate":1.625},{"exchange_type":"Income
+        Tax","currency":"THAI BAHT","code":"THB","date":"2026-12-01","rate":127.982},{"exchange_type":"Income
+        Tax","currency":"TURKISH LIRA","code":"TRY","date":"2026-12-01","rate":86.34},{"exchange_type":"Income
+        Tax","currency":"UAPTA","code":"SDR","date":"2026-12-01","rate":5785.2342},{"exchange_type":"Income
+        Tax","currency":"UGANDA SHILLINGS","code":"UGX","date":"2026-12-01","rate":1},{"exchange_type":"Income
+        Tax","currency":"URUGUAYAN PESO","code":"UYU","date":"2026-12-01","rate":107.3472},{"exchange_type":"Income
+        Tax","currency":"US DOLLAR","code":"USD","date":"2026-12-01","rate":4314.29},{"exchange_type":"Income
+        Tax","currency":"VIETNAMESE DONG","code":"VND","date":"2026-12-01","rate":0.1674},{"exchange_type":"Income
+        Tax","currency":"ZAMBIAN KWACHA","code":"ZMK","date":"2026-12-01","rate":205.9327},{"exchange_type":"Income
+        Tax","currency":"ZIMBABWE DOLLAR","code":"ZWD","date":"2026-12-01","rate":133.6882}]}'
+  recorded_at: Sun, 13 Dec 2026 10:03:39 GMT
+- request:
+    method: get
+    uri: https://ura.go.ug/wp-admin/admin-ajax.php?action=render_exchange_rate_init&chosen_currency=all&endDate=2026-12-01&exchange_type=Imports&searchDate=2026-12-01&search_criteria=range&startDate=2026-12-01
+    body:
+      encoding: ASCII-8BIT
+      string: ''
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Host:
+      - ura.go.ug
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Strict-Transport-Security:
+      - max-age=15768000; includeSubDomains
+      Server:
+      - nginx
+      Date:
+      - Sun, 13 Dec 2026 10:03:41 GMT
+      Content-Type:
+      - text/html; charset=UTF-8
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      Vary:
+      - Accept-Encoding
+      Set-Cookie:
+      - __wpdm_client=a82f1ccb190804a456a19bab9e336d33; path=/; domain=ura.go.ug;
+        secure; HttpOnly
+      - wordpress_test_cookie=WP%20Cookie%20check; path=/; domain=ura.go.ug
+      X-Robots-Tag:
+      - noindex
+      X-Content-Type-Options:
+      - nosniff
+      Referrer-Policy:
+      - strict-origin-when-cross-origin
+      X-Frame-Options:
+      - SAMEORIGIN
+      - SAMEORIGIN
+      Content-Security-Policy:
+      - frame-ancestors 'self';
+      Expires:
+      - Wed, 11 Jan 1984 05:00:00 GMT
+      Cache-Control:
+      - no-cache, must-revalidate, max-age=0, no-store, private
+    body:
+      encoding: UTF-8
+      string: '{"result":"success","message":"Results found, please proceed","req_body":{"CurrencyCode":"all","Date":"2026-12-01"},"notice":null,"data":[{"exchange_type":"Imports","currency":"ARAB
+        EMIRATES DIRHAM","code":"AED","date":"2026-12","rate":1143.1317},{"exchange_type":"Imports","currency":"AUSTRALIAN
+        DOLLAR","code":"AUD","date":"2026-12","rate":2853.2519},{"exchange_type":"Imports","currency":"BAHRAINI
+        DINAR","code":"BHD","date":"2026-12","rate":11166.1024},{"exchange_type":"Imports","currency":"BOTSWANA
+        PULA","code":"BWP","date":"2026-12","rate":304.1114},{"exchange_type":"Imports","currency":"BRAZIL
+        REAL","code":"BRL","date":"2026-12","rate":772.0253},{"exchange_type":"Imports","currency":"BRUNEI
+        DOLLAR","code":"BND","date":"2026-12","rate":3282.9276},{"exchange_type":"Imports","currency":"BURUNDESE
+        FRANCS","code":"BIF","date":"2026-12","rate":1.398},{"exchange_type":"Imports","currency":"CAMEROON
+        FRANC","code":"XAF","date":"2026-12","rate":7.1374},{"exchange_type":"Imports","currency":"CANADIAN
+        DOLLAR","code":"CAD","date":"2026-12","rate":2958.4976},{"exchange_type":"Imports","currency":"CHILEAN
+        PESO","code":"CLP","date":"2026-12","rate":4.2947},{"exchange_type":"Imports","currency":"CHINESE
+        YUAN","code":"CNY","date":"2026-12","rate":629.6803},{"exchange_type":"Imports","currency":"COLOMBIAN
+        PESO","code":"COP","date":"2026-12","rate":1.3094},{"exchange_type":"Imports","currency":"COMOROS
+        FRANCS","code":"KMF","date":"2026-12","rate":9.4322},{"exchange_type":"Imports","currency":"COSTA
+        RICAN COL\u00d3N","code":"CRC","date":"2026-12","rate":9.2476},{"exchange_type":"Imports","currency":"CZECH
+        KORUNA","code":"CZK","date":"2026-12","rate":193.326},{"exchange_type":"Imports","currency":"DANISH
+        KRONE","code":"DKK","date":"2026-12","rate":622.0202},{"exchange_type":"Imports","currency":"DEMOCRATIC
+        REPUBLIC OF CONGO FRANCS","code":"CDF","date":"2026-12","rate":1.8053},{"exchange_type":"Imports","currency":"DJIBOUTI
+        FRANCS","code":"DJF","date":"2026-12","rate":23.5769},{"exchange_type":"Imports","currency":"DOMINICAN
+        PESO","code":"DOP","date":"2026-12","rate":69.163},{"exchange_type":"Imports","currency":"EGYPTIAN
+        POUND","code":"EGP","date":"2026-12","rate":75.8354},{"exchange_type":"Imports","currency":"ETHIOPIAN
+        BIRR","code":"ETB","date":"2026-12","rate":25.6964},{"exchange_type":"Imports","currency":"EURO","code":"EUR","date":"2026-12","rate":4649.318},{"exchange_type":"Imports","currency":"FRENCH
+        FRANCS","code":"FRF","date":"2026-12","rate":null},{"exchange_type":"Imports","currency":"GHANAIAN
+        NEW CEDI","code":"GHS","date":"2026-12","rate":360.506},{"exchange_type":"Imports","currency":"HONG
+        KONG DOLLAR","code":"HKD","date":"2026-12","rate":535.088},{"exchange_type":"Imports","currency":"HUNGARIAN
+        FORINT","code":"HUF","date":"2026-12","rate":12.9024},{"exchange_type":"Imports","currency":"INDIAN
+        RUPEE","code":"INR","date":"2026-12","rate":44.8171},{"exchange_type":"Imports","currency":"INDONESIAN
+        RUPIAH","code":"IDR","date":"2026-12","rate":0.2317},{"exchange_type":"Imports","currency":"IRAN
+        RIAL","code":"IRR","date":"2026-12","rate":0.0022},{"exchange_type":"Imports","currency":"ISRAEL
+        SHEKEL","code":"ILS","date":"2026-12","rate":1337.0615},{"exchange_type":"Imports","currency":"JAPANESE
+        YEN","code":"JPY","date":"2026-12","rate":26.4301},{"exchange_type":"Imports","currency":"JORDANIAN
+        DINAR","code":"JOD","date":"2026-12","rate":5921.6565},{"exchange_type":"Imports","currency":"KENYA
+        SHILLING","code":"KES","date":"2026-12","rate":32.2875},{"exchange_type":"Imports","currency":"KOREAN
+        WON","code":"KRW","date":"2026-12","rate":3.1336},{"exchange_type":"Imports","currency":"KUWAITI
+        DINNARIES","code":"KWD","date":"2026-12","rate":13607.477},{"exchange_type":"Imports","currency":"LEBANESE
+        POUND","code":"LBP","date":"2026-12","rate":0.0467},{"exchange_type":"Imports","currency":"LESOTHO
+        MALOTI","code":"LSL","date":"2026-12","rate":248.0649},{"exchange_type":"Imports","currency":"LIBYAN
+        DINAR","code":"LYD","date":"2026-12","rate":null},{"exchange_type":"Imports","currency":"MALAWIAN
+        KWACHA","code":"MWK","date":"2026-12","rate":2.4217},{"exchange_type":"Imports","currency":"MALAYSIAN
+        RINGGIT","code":"MYR","date":"2026-12","rate":1031.1208},{"exchange_type":"Imports","currency":"MAURITIAN
+        RUPEES","code":"MUR","date":"2026-12","rate":89.0097},{"exchange_type":"Imports","currency":"MEXICAN
+        PESO","code":"MXN","date":"2026-12","rate":226.1388},{"exchange_type":"Imports","currency":"MOROCCAN
+        DIRHAM","code":"MAD","date":"2026-12","rate":427.7299},{"exchange_type":"Imports","currency":"NAMIBIAN
+        DOLLAR","code":"NAD","date":"2026-12","rate":253.1637},{"exchange_type":"Imports","currency":"NEW
+        ZEALAND DOLLAR","code":"NZD","date":"2026-12","rate":2326.7278},{"exchange_type":"Imports","currency":"NIGERIAN
+        NAIRA","code":"NGN","date":"2026-12","rate":3.1312},{"exchange_type":"Imports","currency":"NORWEGIAN
+        KRONER","code":"NOK","date":"2026-12","rate":439.4686},{"exchange_type":"Imports","currency":"OMANI
+        RIAL","code":"OMR","date":"2026-12","rate":10911.9496},{"exchange_type":"Imports","currency":"PAKISTAN
+        RUPEE","code":"PKR","date":"2026-12","rate":15.1811},{"exchange_type":"Imports","currency":"PERUVIAN
+        SOL","code":"PEN","date":"2026-12","rate":1213.3443},{"exchange_type":"Imports","currency":"PHILIPPINE
+        PESO","code":"PHP","date":"2026-12","rate":66.3812},{"exchange_type":"Imports","currency":"POLISH
+        ZLOTY","code":"PLZ","date":"2026-12","rate":1064.6125},{"exchange_type":"Imports","currency":"POUND
+        STERLING","code":"GBP","date":"2026-12","rate":5566.1394},{"exchange_type":"Imports","currency":"QATARI
+        RIYAL","code":"QAR","date":"2026-12","rate":1153.4215},{"exchange_type":"Imports","currency":"RUSSIAN
+        ROUBLE","code":"RUB","date":"2026-12","rate":50.3815},{"exchange_type":"Imports","currency":"RWANDA
+        FRANCS","code":"RWF","date":"2026-12","rate":2.8417},{"exchange_type":"Imports","currency":"SAUDI
+        ARABIAN RIYAL","code":"SAR","date":"2026-12","rate":1118.7885},{"exchange_type":"Imports","currency":"SINGAPORE
+        DOLLAR","code":"SGD","date":"2026-12","rate":3282.3051},{"exchange_type":"Imports","currency":"SOUTH
+        AFRICA RAND","code":"ZAR","date":"2026-12","rate":248.015},{"exchange_type":"Imports","currency":"SRI
+        LANKA RUPEES","code":"LKR","date":"2026-12","rate":12.6333},{"exchange_type":"Imports","currency":"SUDANESE
+        DINARS","code":"SDD","date":"2026-12","rate":null},{"exchange_type":"Imports","currency":"SUDANESE
+        POUND","code":"SDG","date":"2026-12","rate":0.7211},{"exchange_type":"Imports","currency":"SWAZILAND
+        LILANGEN","code":"SZL","date":"2026-12","rate":248.0449},{"exchange_type":"Imports","currency":"SWEDISH
+        KRONER","code":"SEK","date":"2026-12","rate":419.3559},{"exchange_type":"Imports","currency":"SWISS
+        FRANC","code":"CHF","date":"2026-12","rate":5055.2462},{"exchange_type":"Imports","currency":"SYRIAN
+        POUND","code":"SYP","date":"2026-12","rate":34.4273},{"exchange_type":"Imports","currency":"TAIWAN
+        DOLLAR","code":"TWD","date":"2026-12","rate":128.8426},{"exchange_type":"Imports","currency":"TANZANIAN
+        SHILLINGS","code":"TZS","date":"2026-12","rate":1.5812},{"exchange_type":"Imports","currency":"THAI
+        BAHT","code":"THB","date":"2026-12","rate":124.5458},{"exchange_type":"Imports","currency":"TURKISH
+        LIRA","code":"TRY","date":"2026-12","rate":84.0203},{"exchange_type":"Imports","currency":"UAPTA","code":"SDR","date":"2026-12","rate":5664.3167},{"exchange_type":"Imports","currency":"UGANDA
+        SHILLINGS","code":"UGX","date":"2026-12","rate":1},{"exchange_type":"Imports","currency":"URUGUAYAN
+        PESO","code":"UYU","date":"2026-12","rate":104.465},{"exchange_type":"Imports","currency":"US
+        DOLLAR","code":"USD","date":"2026-12","rate":4198.4545},{"exchange_type":"Imports","currency":"VIETNAMESE
+        DONG","code":"VND","date":"2026-12","rate":0.1629},{"exchange_type":"Imports","currency":"ZAMBIAN
+        KWACHA","code":"ZMK","date":"2026-12","rate":205.2949},{"exchange_type":"Imports","currency":"ZIMBABWE
+        DOLLAR","code":"ZWD","date":"2026-12","rate":134.4346}]}'
+  recorded_at: Sun, 13 Dec 2026 10:03:41 GMT
+- request:
+    method: get
+    uri: https://ura.go.ug/wp-admin/admin-ajax.php?action=render_exchange_rate_init&chosen_currency=all&endDate=2026-12-01&exchange_type=Exports&searchDate=2026-12-01&search_criteria=range&startDate=2026-12-01
+    body:
+      encoding: ASCII-8BIT
+      string: ''
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Host:
+      - ura.go.ug
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Strict-Transport-Security:
+      - max-age=15768000; includeSubDomains
+      Server:
+      - nginx
+      Date:
+      - Sun, 13 Dec 2026 10:03:43 GMT
+      Content-Type:
+      - text/html; charset=UTF-8
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      Vary:
+      - Accept-Encoding
+      Set-Cookie:
+      - __wpdm_client=25fa93ee27d27c284b96c2a3bdaf2299; path=/; domain=ura.go.ug;
+        secure; HttpOnly
+      - wordpress_test_cookie=WP%20Cookie%20check; path=/; domain=ura.go.ug
+      X-Robots-Tag:
+      - noindex
+      X-Content-Type-Options:
+      - nosniff
+      Referrer-Policy:
+      - strict-origin-when-cross-origin
+      X-Frame-Options:
+      - SAMEORIGIN
+      - SAMEORIGIN
+      Content-Security-Policy:
+      - frame-ancestors 'self';
+      Expires:
+      - Wed, 11 Jan 1984 05:00:00 GMT
+      Cache-Control:
+      - no-cache, must-revalidate, max-age=0, no-store, private
+    body:
+      encoding: UTF-8
+      string: '{"result":"success","message":"Results found, please proceed","req_body":{"CurrencyCode":"all","Date":"2026-12-01"},"notice":null,"data":[{"exchange_type":"Exports","currency":"ARAB
+        EMIRATES DIRHAM","code":"AED","date":"2026-12","rate":1132.2407},{"exchange_type":"Exports","currency":"AUSTRALIAN
+        DOLLAR","code":"AUD","date":"2026-12","rate":2826.0642},{"exchange_type":"Exports","currency":"BAHRAINI
+        DINAR","code":"BHD","date":"2026-12","rate":11059.7194},{"exchange_type":"Exports","currency":"BOTSWANA
+        PULA","code":"BWP","date":"2026-12","rate":301.2141},{"exchange_type":"Exports","currency":"BRAZIL
+        REAL","code":"BRL","date":"2026-12","rate":764.67},{"exchange_type":"Exports","currency":"BRUNEI
+        DOLLAR","code":"BND","date":"2026-12","rate":3251.6501},{"exchange_type":"Exports","currency":"BURUNDESE
+        FRANCS","code":"BIF","date":"2026-12","rate":1.3847},{"exchange_type":"Exports","currency":"CAMEROON
+        FRANC","code":"XAF","date":"2026-12","rate":7.0694},{"exchange_type":"Exports","currency":"CANADIAN
+        DOLLAR","code":"CAD","date":"2026-12","rate":2930.3106},{"exchange_type":"Exports","currency":"CHILEAN
+        PESO","code":"CLP","date":"2026-12","rate":4.2538},{"exchange_type":"Exports","currency":"CHINESE
+        YUAN","code":"CNY","date":"2026-12","rate":623.6812},{"exchange_type":"Exports","currency":"COLOMBIAN
+        PESO","code":"COP","date":"2026-12","rate":1.2969},{"exchange_type":"Exports","currency":"COMOROS
+        FRANCS","code":"KMF","date":"2026-12","rate":9.3423},{"exchange_type":"Exports","currency":"COSTA
+        RICAN COL\u00d3N","code":"CRC","date":"2026-12","rate":9.1595},{"exchange_type":"Exports","currency":"CZECH
+        KORUNA","code":"CZK","date":"2026-12","rate":191.4841},{"exchange_type":"Exports","currency":"DANISH
+        KRONE","code":"DKK","date":"2026-12","rate":616.0936},{"exchange_type":"Exports","currency":"DEMOCRATIC
+        REPUBLIC OF CONGO FRANCS","code":"CDF","date":"2026-12","rate":1.7881},{"exchange_type":"Exports","currency":"DJIBOUTI
+        FRANCS","code":"DJF","date":"2026-12","rate":23.3523},{"exchange_type":"Exports","currency":"DOMINICAN
+        PESO","code":"DOP","date":"2026-12","rate":68.5041},{"exchange_type":"Exports","currency":"EGYPTIAN
+        POUND","code":"EGP","date":"2026-12","rate":75.1129},{"exchange_type":"Exports","currency":"ETHIOPIAN
+        BIRR","code":"ETB","date":"2026-12","rate":25.4516},{"exchange_type":"Exports","currency":"EURO","code":"EUR","date":"2026-12","rate":4605.0188},{"exchange_type":"Exports","currency":"FRENCH
+        FRANCS","code":"FRF","date":"2026-12","rate":null},{"exchange_type":"Exports","currency":"GHANAIAN
+        NEW CEDI","code":"GHS","date":"2026-12","rate":357.0714},{"exchange_type":"Exports","currency":"HONG
+        KONG DOLLAR","code":"HKD","date":"2026-12","rate":529.99},{"exchange_type":"Exports","currency":"HUNGARIAN
+        FORINT","code":"HUF","date":"2026-12","rate":12.7795},{"exchange_type":"Exports","currency":"INDIAN
+        RUPEE","code":"INR","date":"2026-12","rate":44.3902},{"exchange_type":"Exports","currency":"INDONESIAN
+        RUPIAH","code":"IDR","date":"2026-12","rate":0.2295},{"exchange_type":"Exports","currency":"IRAN
+        RIAL","code":"IRR","date":"2026-12","rate":0.0022},{"exchange_type":"Exports","currency":"ISRAEL
+        SHEKEL","code":"ILS","date":"2026-12","rate":1324.3229},{"exchange_type":"Exports","currency":"JAPANESE
+        YEN","code":"JPY","date":"2026-12","rate":26.1783},{"exchange_type":"Exports","currency":"JORDANIAN
+        DINAR","code":"JOD","date":"2026-12","rate":5865.239},{"exchange_type":"Exports","currency":"KENYA
+        SHILLING","code":"KES","date":"2026-12","rate":31.9798},{"exchange_type":"Exports","currency":"KOREAN
+        WON","code":"KRW","date":"2026-12","rate":3.1038},{"exchange_type":"Exports","currency":"KUWAITI
+        DINNARIES","code":"KWD","date":"2026-12","rate":13477.8329},{"exchange_type":"Exports","currency":"LEBANESE
+        POUND","code":"LBP","date":"2026-12","rate":0.0463},{"exchange_type":"Exports","currency":"LESOTHO
+        MALOTI","code":"LSL","date":"2026-12","rate":245.7008},{"exchange_type":"Exports","currency":"LIBYAN
+        DINAR","code":"LYD","date":"2026-12","rate":null},{"exchange_type":"Exports","currency":"MALAWIAN
+        KWACHA","code":"MWK","date":"2026-12","rate":2.3986},{"exchange_type":"Exports","currency":"MALAYSIAN
+        RINGGIT","code":"MYR","date":"2026-12","rate":1021.297},{"exchange_type":"Exports","currency":"MAURITIAN
+        RUPEES","code":"MUR","date":"2026-12","rate":88.1617},{"exchange_type":"Exports","currency":"MEXICAN
+        PESO","code":"MXN","date":"2026-12","rate":223.9843},{"exchange_type":"Exports","currency":"MOROCCAN
+        DIRHAM","code":"MAD","date":"2026-12","rate":423.6548},{"exchange_type":"Exports","currency":"NAMIBIAN
+        DOLLAR","code":"NAD","date":"2026-12","rate":250.7517},{"exchange_type":"Exports","currency":"NEW
+        ZEALAND DOLLAR","code":"NZD","date":"2026-12","rate":2304.5584},{"exchange_type":"Exports","currency":"NIGERIAN
+        NAIRA","code":"NGN","date":"2026-12","rate":3.1013},{"exchange_type":"Exports","currency":"NORWEGIAN
+        KRONER","code":"NOK","date":"2026-12","rate":435.2811},{"exchange_type":"Exports","currency":"OMANI
+        RIAL","code":"OMR","date":"2026-12","rate":10807.988},{"exchange_type":"Exports","currency":"PAKISTAN
+        RUPEE","code":"PKR","date":"2026-12","rate":15.0364},{"exchange_type":"Exports","currency":"PERUVIAN
+        SOL","code":"PEN","date":"2026-12","rate":1201.7844},{"exchange_type":"Exports","currency":"PHILIPPINE
+        PESO","code":"PHP","date":"2026-12","rate":65.7488},{"exchange_type":"Exports","currency":"POLISH
+        ZLOTY","code":"PLZ","date":"2026-12","rate":1054.4696},{"exchange_type":"Exports","currency":"POUND
+        STERLING","code":"GBP","date":"2026-12","rate":5513.104},{"exchange_type":"Exports","currency":"QATARI
+        RIYAL","code":"QAR","date":"2026-12","rate":1142.4325},{"exchange_type":"Exports","currency":"RUSSIAN
+        ROUBLE","code":"RUB","date":"2026-12","rate":49.9015},{"exchange_type":"Exports","currency":"RWANDA
+        FRANCS","code":"RWF","date":"2026-12","rate":2.8146},{"exchange_type":"Exports","currency":"SAUDI
+        ARABIAN RIYAL","code":"SAR","date":"2026-12","rate":1108.1295},{"exchange_type":"Exports","currency":"SINGAPORE
+        DOLLAR","code":"SGD","date":"2026-12","rate":3251.0335},{"exchange_type":"Exports","currency":"SOUTH
+        AFRICA RAND","code":"ZAR","date":"2026-12","rate":245.6514},{"exchange_type":"Exports","currency":"SRI
+        LANKA RUPEES","code":"LKR","date":"2026-12","rate":12.5129},{"exchange_type":"Exports","currency":"SUDANESE
+        DINARS","code":"SDD","date":"2026-12","rate":null},{"exchange_type":"Exports","currency":"SUDANESE
+        POUND","code":"SDG","date":"2026-12","rate":0.7164},{"exchange_type":"Exports","currency":"SWAZILAND
+        LILANGEN","code":"SZL","date":"2026-12","rate":245.681},{"exchange_type":"Exports","currency":"SWEDISH
+        KRONER","code":"SEK","date":"2026-12","rate":415.3599},{"exchange_type":"Exports","currency":"SWISS
+        FRANC","code":"CHF","date":"2026-12","rate":5007.0803},{"exchange_type":"Exports","currency":"SYRIAN
+        POUND","code":"SYP","date":"2026-12","rate":34.0993},{"exchange_type":"Exports","currency":"TAIWAN
+        DOLLAR","code":"TWD","date":"2026-12","rate":127.6151},{"exchange_type":"Exports","currency":"TANZANIAN
+        SHILLINGS","code":"TZS","date":"2026-12","rate":1.5661},{"exchange_type":"Exports","currency":"THAI
+        BAHT","code":"THB","date":"2026-12","rate":123.3592},{"exchange_type":"Exports","currency":"TURKISH
+        LIRA","code":"TRY","date":"2026-12","rate":83.2198},{"exchange_type":"Exports","currency":"UAPTA","code":"SDR","date":"2026-12","rate":5610.3487},{"exchange_type":"Exports","currency":"UGANDA
+        SHILLINGS","code":"UGX","date":"2026-12","rate":1},{"exchange_type":"Exports","currency":"URUGUAYAN
+        PESO","code":"UYU","date":"2026-12","rate":103.4698},{"exchange_type":"Exports","currency":"US
+        DOLLAR","code":"USD","date":"2026-12","rate":4158.4545},{"exchange_type":"Exports","currency":"VIETNAMESE
+        DONG","code":"VND","date":"2026-12","rate":0.1614},{"exchange_type":"Exports","currency":"ZAMBIAN
+        KWACHA","code":"ZMK","date":"2026-12","rate":203.3388},{"exchange_type":"Exports","currency":"ZIMBABWE
+        DOLLAR","code":"ZWD","date":"2026-12","rate":132.9419}]}'
+  recorded_at: Sun, 13 Dec 2026 10:03:43 GMT
+- request:
+    method: get
+    uri: https://ura.go.ug/wp-admin/admin-ajax.php?action=render_exchange_rate_init&chosen_currency=all&endDate=2026-11-29&exchange_type=Income%20Tax&searchDate=2026-11-29&search_criteria=range&startDate=2026-11-29
+    body:
+      encoding: ASCII-8BIT
+      string: ''
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Host:
+      - ura.go.ug
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Strict-Transport-Security:
+      - max-age=15768000; includeSubDomains
+      Server:
+      - nginx
+      Date:
+      - Sun, 13 Dec 2026 10:03:45 GMT
+      Content-Type:
+      - text/html; charset=UTF-8
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      Vary:
+      - Accept-Encoding
+      Set-Cookie:
+      - __wpdm_client=2fdc0dbcaf2166b5838cab09fc6ee450; path=/; domain=ura.go.ug;
+        secure; HttpOnly
+      - wordpress_test_cookie=WP%20Cookie%20check; path=/; domain=ura.go.ug
+      X-Robots-Tag:
+      - noindex
+      X-Content-Type-Options:
+      - nosniff
+      Referrer-Policy:
+      - strict-origin-when-cross-origin
+      X-Frame-Options:
+      - SAMEORIGIN
+      - SAMEORIGIN
+      Content-Security-Policy:
+      - frame-ancestors 'self';
+      Expires:
+      - Wed, 11 Jan 1984 05:00:00 GMT
+      Cache-Control:
+      - no-cache, must-revalidate, max-age=0, no-store, private
+    body:
+      encoding: UTF-8
+      string: '{"result":"success","message":"Results found, please proceed","req_body":{"CurrencyCode":"all","Date":"2026-11-29"},"notice":null,"data":[{"exchange_type":"Income
+        Tax","currency":"ARAB EMIRATES DIRHAM","code":"AED","date":"2026-11-29","rate":1172.9424},{"exchange_type":"Income
+        Tax","currency":"AUSTRALIAN DOLLAR","code":"AUD","date":"2026-11-29","rate":2872.8565},{"exchange_type":"Income
+        Tax","currency":"BAHRAINI DINAR","code":"BHD","date":"2026-11-29","rate":11457.7127},{"exchange_type":"Income
+        Tax","currency":"BOTSWANA PULA","code":"BWP","date":"2026-11-29","rate":312.0535},{"exchange_type":"Income
+        Tax","currency":"BRAZIL REAL","code":"BRL","date":"2026-11-29","rate":792.1873},{"exchange_type":"Income
+        Tax","currency":"BRUNEI DOLLAR","code":"BND","date":"2026-11-29","rate":3368.6635},{"exchange_type":"Income
+        Tax","currency":"BURUNDESE FRANCS","code":"BIF","date":"2026-11-29","rate":1.4341},{"exchange_type":"Income
+        Tax","currency":"CAMEROON FRANC","code":"XAF","date":"2026-11-29","rate":7.3238},{"exchange_type":"Income
+        Tax","currency":"CANADIAN DOLLAR","code":"CAD","date":"2026-11-29","rate":3025.5636},{"exchange_type":"Income
+        Tax","currency":"CHILEAN PESO","code":"CLP","date":"2026-11-29","rate":4.4069},{"exchange_type":"Income
+        Tax","currency":"CHINESE YUAN","code":"CNY","date":"2026-11-29","rate":647.1777},{"exchange_type":"Income
+        Tax","currency":"COLOMBIAN PESO","code":"COP","date":"2026-11-29","rate":1.3436},{"exchange_type":"Income
+        Tax","currency":"COMOROS FRANCS","code":"KMF","date":"2026-11-29","rate":9.5663},{"exchange_type":"Income
+        Tax","currency":"COSTA RICAN COL\u00d3N","code":"CRC","date":"2026-11-29","rate":9.4892},{"exchange_type":"Income
+        Tax","currency":"CZECH KORUNA","code":"CZK","date":"2026-11-29","rate":198.3748},{"exchange_type":"Income
+        Tax","currency":"DANISH KRONE","code":"DKK","date":"2026-11-29","rate":632.8182},{"exchange_type":"Income
+        Tax","currency":"DEMOCRATIC REPUBLIC OF CONGO FRANCS","code":"CDF","date":"2026-11-29","rate":1.8525},{"exchange_type":"Income
+        Tax","currency":"DJIBOUTI FRANCS","code":"DJF","date":"2026-11-29","rate":24.1926},{"exchange_type":"Income
+        Tax","currency":"DOMINICAN PESO","code":"DOP","date":"2026-11-29","rate":70.9692},{"exchange_type":"Income
+        Tax","currency":"EGYPTIAN POUND","code":"EGP","date":"2026-11-29","rate":77.8159},{"exchange_type":"Income
+        Tax","currency":"ETHIOPIAN BIRR","code":"ETB","date":"2026-11-29","rate":26.3543},{"exchange_type":"Income
+        Tax","currency":"EURO","code":"EUR","date":"2026-11-29","rate":4729.4322},{"exchange_type":"Income
+        Tax","currency":"FRENCH FRANCS","code":"FRF","date":"2026-11-29","rate":null},{"exchange_type":"Income
+        Tax","currency":"GHANAIAN NEW CEDI","code":"GHS","date":"2026-11-29","rate":369.9209},{"exchange_type":"Income
+        Tax","currency":"HONG KONG DOLLAR","code":"HKD","date":"2026-11-29","rate":549.0622},{"exchange_type":"Income
+        Tax","currency":"HUNGARIAN FORINT","code":"HUF","date":"2026-11-29","rate":107.1932},{"exchange_type":"Income
+        Tax","currency":"INDIAN RUPEE","code":"INR","date":"2026-11-29","rate":46.381},{"exchange_type":"Income
+        Tax","currency":"INDONESIAN RUPIAH","code":"IDR","date":"2026-11-29","rate":0.2377},{"exchange_type":"Income
+        Tax","currency":"IRAN RIAL","code":"IRR","date":"2026-11-29","rate":0.0023},{"exchange_type":"Income
+        Tax","currency":"ISRAEL SHEKEL","code":"ILS","date":"2026-11-29","rate":1371.9798},{"exchange_type":"Income
+        Tax","currency":"JAPANESE YEN","code":"JPY","date":"2026-11-29","rate":27.0389},{"exchange_type":"Income
+        Tax","currency":"JORDANIAN DINAR","code":"JOD","date":"2026-11-29","rate":6076.3046},{"exchange_type":"Income
+        Tax","currency":"KENYA SHILLING","code":"KES","date":"2026-11-29","rate":33.0756},{"exchange_type":"Income
+        Tax","currency":"KOREAN WON","code":"KRW","date":"2026-11-29","rate":3.2157},{"exchange_type":"Income
+        Tax","currency":"KUWAITI DINNARIES","code":"KWD","date":"2026-11-29","rate":13946.58},{"exchange_type":"Income
+        Tax","currency":"LEBANESE POUND","code":"LBP","date":"2026-11-29","rate":0.0479},{"exchange_type":"Income
+        Tax","currency":"LESOTHO MALOTI","code":"LSL","date":"2026-11-29","rate":247.8605},{"exchange_type":"Income
+        Tax","currency":"LIBYAN DINAR","code":"LYD","date":"2026-11-29","rate":null},{"exchange_type":"Income
+        Tax","currency":"MALAWIAN KWACHA","code":"MWK","date":"2026-11-29","rate":2.485},{"exchange_type":"Income
+        Tax","currency":"MALAYSIAN RINGGIT","code":"MYR","date":"2026-11-29","rate":1058.0492},{"exchange_type":"Income
+        Tax","currency":"MAURITIAN RUPEES","code":"MUR","date":"2026-11-29","rate":91.9552},{"exchange_type":"Income
+        Tax","currency":"MEXICAN PESO","code":"MXN","date":"2026-11-29","rate":232.0446},{"exchange_type":"Income
+        Tax","currency":"MOROCCAN DIRHAM","code":"MAD","date":"2026-11-29","rate":438.9004},{"exchange_type":"Income
+        Tax","currency":"NAMIBIAN DOLLAR","code":"NAD","date":"2026-11-29","rate":259.7752},{"exchange_type":"Income
+        Tax","currency":"NEW ZEALAND DOLLAR","code":"NZD","date":"2026-11-29","rate":2364.7161},{"exchange_type":"Income
+        Tax","currency":"NIGERIAN NAIRA","code":"NGN","date":"2026-11-29","rate":3.2129},{"exchange_type":"Income
+        Tax","currency":"NORWEGIAN KRONER","code":"NOK","date":"2026-11-29","rate":442.9194},{"exchange_type":"Income
+        Tax","currency":"OMANI RIAL","code":"OMR","date":"2026-11-29","rate":11196.9226},{"exchange_type":"Income
+        Tax","currency":"PAKISTAN RUPEE","code":"PKR","date":"2026-11-29","rate":15.5775},{"exchange_type":"Income
+        Tax","currency":"PERUVIAN SOL","code":"PEN","date":"2026-11-29","rate":1245.0316},{"exchange_type":"Income
+        Tax","currency":"PHILIPPINE PESO","code":"PHP","date":"2026-11-29","rate":68.1148},{"exchange_type":"Income
+        Tax","currency":"POLISH ZLOTY","code":"PLZ","date":"2026-11-29","rate":1092.4156},{"exchange_type":"Income
+        Tax","currency":"POUND STERLING","code":"GBP","date":"2026-11-29","rate":5654.5967},{"exchange_type":"Income
+        Tax","currency":"QATARI RIYAL","code":"QAR","date":"2026-11-29","rate":1183.54},{"exchange_type":"Income
+        Tax","currency":"RUSSIAN ROUBLE","code":"RUB","date":"2026-11-29","rate":51.6972},{"exchange_type":"Income
+        Tax","currency":"RWANDA FRANCS","code":"RWF","date":"2026-11-29","rate":2.9151},{"exchange_type":"Income
+        Tax","currency":"SAUDI ARABIAN RIYAL","code":"SAR","date":"2026-11-29","rate":1148.2602},{"exchange_type":"Income
+        Tax","currency":"SINGAPORE DOLLAR","code":"SGD","date":"2026-11-29","rate":3368.0247},{"exchange_type":"Income
+        Tax","currency":"SOUTH AFRICA RAND","code":"ZAR","date":"2026-11-29","rate":247.8277},{"exchange_type":"Income
+        Tax","currency":"SRI LANKA RUPEES","code":"LKR","date":"2026-11-29","rate":12.9632},{"exchange_type":"Income
+        Tax","currency":"SUDANESE DINARS","code":"SDD","date":"2026-11-29","rate":null},{"exchange_type":"Income
+        Tax","currency":"SUDANESE POUND","code":"SDG","date":"2026-11-29","rate":0.7459},{"exchange_type":"Income
+        Tax","currency":"SWAZILAND LILANGEN","code":"SZL","date":"2026-11-29","rate":247.8605},{"exchange_type":"Income
+        Tax","currency":"SWEDISH KRONER","code":"SEK","date":"2026-11-29","rate":422.9017},{"exchange_type":"Income
+        Tax","currency":"SWISS FRANC","code":"CHF","date":"2026-11-29","rate":5164.6586},{"exchange_type":"Income
+        Tax","currency":"SYRIAN POUND","code":"SYP","date":"2026-11-29","rate":35.3264},{"exchange_type":"Income
+        Tax","currency":"TAIWAN DOLLAR","code":"TWD","date":"2026-11-29","rate":132.2074},{"exchange_type":"Income
+        Tax","currency":"TANZANIAN SHILLINGS","code":"TZS","date":"2026-11-29","rate":1.6015},{"exchange_type":"Income
+        Tax","currency":"THAI BAHT","code":"THB","date":"2026-11-29","rate":127.7984},{"exchange_type":"Income
+        Tax","currency":"TURKISH LIRA","code":"TRY","date":"2026-11-29","rate":86.21},{"exchange_type":"Income
+        Tax","currency":"UAPTA","code":"SDR","date":"2026-11-29","rate":5780.363},{"exchange_type":"Income
+        Tax","currency":"UGANDA SHILLINGS","code":"UGX","date":"2026-11-29","rate":1},{"exchange_type":"Income
+        Tax","currency":"URUGUAYAN PESO","code":"UYU","date":"2026-11-29","rate":107.1932},{"exchange_type":"Income
+        Tax","currency":"US DOLLAR","code":"USD","date":"2026-11-29","rate":4308.1},{"exchange_type":"Income
+        Tax","currency":"VIETNAMESE DONG","code":"VND","date":"2026-11-29","rate":0.1672},{"exchange_type":"Income
+        Tax","currency":"ZAMBIAN KWACHA","code":"ZMK","date":"2026-11-29","rate":206.8716},{"exchange_type":"Income
+        Tax","currency":"ZIMBABWE DOLLAR","code":"ZWD","date":"2026-11-29","rate":133.6882}]}'
+  recorded_at: Sun, 13 Dec 2026 10:03:45 GMT
+- request:
+    method: get
+    uri: https://ura.go.ug/wp-admin/admin-ajax.php?action=render_exchange_rate_init&chosen_currency=all&endDate=2026-11-30&exchange_type=Income%20Tax&searchDate=2026-11-30&search_criteria=range&startDate=2026-11-30
+    body:
+      encoding: ASCII-8BIT
+      string: ''
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Host:
+      - ura.go.ug
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Strict-Transport-Security:
+      - max-age=15768000; includeSubDomains
+      Server:
+      - nginx
+      Date:
+      - Sun, 13 Dec 2026 10:03:46 GMT
+      Content-Type:
+      - text/html; charset=UTF-8
+      Transfer-Encoding:
+      - chunked
+      Connection:
+      - close
+      Vary:
+      - Accept-Encoding
+      Set-Cookie:
+      - __wpdm_client=446383a76f830bf4c28dea1bf9246361; path=/; domain=ura.go.ug;
+        secure; HttpOnly
+      - wordpress_test_cookie=WP%20Cookie%20check; path=/; domain=ura.go.ug
+      X-Robots-Tag:
+      - noindex
+      X-Content-Type-Options:
+      - nosniff
+      Referrer-Policy:
+      - strict-origin-when-cross-origin
+      X-Frame-Options:
+      - SAMEORIGIN
+      - SAMEORIGIN
+      Content-Security-Policy:
+      - frame-ancestors 'self';
+      Expires:
+      - Wed, 11 Jan 1984 05:00:00 GMT
+      Cache-Control:
+      - no-cache, must-revalidate, max-age=0, no-store, private
+    body:
+      encoding: UTF-8
+      string: '{"result":"success","message":"Results found, please proceed","req_body":{"CurrencyCode":"all","Date":"2026-11-30"},"notice":null,"data":[{"exchange_type":"Income
+        Tax","currency":"ARAB EMIRATES DIRHAM","code":"AED","date":"2026-11-30","rate":1172.9424},{"exchange_type":"Income
+        Tax","currency":"AUSTRALIAN DOLLAR","code":"AUD","date":"2026-11-30","rate":2872.8565},{"exchange_type":"Income
+        Tax","currency":"BAHRAINI DINAR","code":"BHD","date":"2026-11-30","rate":11457.7127},{"exchange_type":"Income
+        Tax","currency":"BOTSWANA PULA","code":"BWP","date":"2026-11-30","rate":312.0535},{"exchange_type":"Income
+        Tax","currency":"BRAZIL REAL","code":"BRL","date":"2026-11-30","rate":792.1873},{"exchange_type":"Income
+        Tax","currency":"BRUNEI DOLLAR","code":"BND","date":"2026-11-30","rate":3368.6635},{"exchange_type":"Income
+        Tax","currency":"BURUNDESE FRANCS","code":"BIF","date":"2026-11-30","rate":1.4341},{"exchange_type":"Income
+        Tax","currency":"CAMEROON FRANC","code":"XAF","date":"2026-11-30","rate":7.3238},{"exchange_type":"Income
+        Tax","currency":"CANADIAN DOLLAR","code":"CAD","date":"2026-11-30","rate":3025.5636},{"exchange_type":"Income
+        Tax","currency":"CHILEAN PESO","code":"CLP","date":"2026-11-30","rate":4.4069},{"exchange_type":"Income
+        Tax","currency":"CHINESE YUAN","code":"CNY","date":"2026-11-30","rate":647.1777},{"exchange_type":"Income
+        Tax","currency":"COLOMBIAN PESO","code":"COP","date":"2026-11-30","rate":1.3436},{"exchange_type":"Income
+        Tax","currency":"COMOROS FRANCS","code":"KMF","date":"2026-11-30","rate":9.5663},{"exchange_type":"Income
+        Tax","currency":"COSTA RICAN COL\u00d3N","code":"CRC","date":"2026-11-30","rate":9.4892},{"exchange_type":"Income
+        Tax","currency":"CZECH KORUNA","code":"CZK","date":"2026-11-30","rate":198.3748},{"exchange_type":"Income
+        Tax","currency":"DANISH KRONE","code":"DKK","date":"2026-11-30","rate":632.8182},{"exchange_type":"Income
+        Tax","currency":"DEMOCRATIC REPUBLIC OF CONGO FRANCS","code":"CDF","date":"2026-11-30","rate":1.8525},{"exchange_type":"Income
+        Tax","currency":"DJIBOUTI FRANCS","code":"DJF","date":"2026-11-30","rate":24.1926},{"exchange_type":"Income
+        Tax","currency":"DOMINICAN PESO","code":"DOP","date":"2026-11-30","rate":70.9692},{"exchange_type":"Income
+        Tax","currency":"EGYPTIAN POUND","code":"EGP","date":"2026-11-30","rate":77.8159},{"exchange_type":"Income
+        Tax","currency":"ETHIOPIAN BIRR","code":"ETB","date":"2026-11-30","rate":26.3543},{"exchange_type":"Income
+        Tax","currency":"EURO","code":"EUR","date":"2026-11-30","rate":4729.4322},{"exchange_type":"Income
+        Tax","currency":"FRENCH FRANCS","code":"FRF","date":"2026-11-30","rate":null},{"exchange_type":"Income
+        Tax","currency":"GHANAIAN NEW CEDI","code":"GHS","date":"2026-11-30","rate":369.9209},{"exchange_type":"Income
+        Tax","currency":"HONG KONG DOLLAR","code":"HKD","date":"2026-11-30","rate":549.0622},{"exchange_type":"Income
+        Tax","currency":"HUNGARIAN FORINT","code":"HUF","date":"2026-11-30","rate":107.1932},{"exchange_type":"Income
+        Tax","currency":"INDIAN RUPEE","code":"INR","date":"2026-11-30","rate":46.381},{"exchange_type":"Income
+        Tax","currency":"INDONESIAN RUPIAH","code":"IDR","date":"2026-11-30","rate":0.2377},{"exchange_type":"Income
+        Tax","currency":"IRAN RIAL","code":"IRR","date":"2026-11-30","rate":0.0023},{"exchange_type":"Income
+        Tax","currency":"ISRAEL SHEKEL","code":"ILS","date":"2026-11-30","rate":1371.9798},{"exchange_type":"Income
+        Tax","currency":"JAPANESE YEN","code":"JPY","date":"2026-11-30","rate":27.0389},{"exchange_type":"Income
+        Tax","currency":"JORDANIAN DINAR","code":"JOD","date":"2026-11-30","rate":6076.3046},{"exchange_type":"Income
+        Tax","currency":"KENYA SHILLING","code":"KES","date":"2026-11-30","rate":33.0756},{"exchange_type":"Income
+        Tax","currency":"KOREAN WON","code":"KRW","date":"2026-11-30","rate":3.2157},{"exchange_type":"Income
+        Tax","currency":"KUWAITI DINNARIES","code":"KWD","date":"2026-11-30","rate":13977.51},{"exchange_type":"Income
+        Tax","currency":"LEBANESE POUND","code":"LBP","date":"2026-11-30","rate":0.0479},{"exchange_type":"Income
+        Tax","currency":"LESOTHO MALOTI","code":"LSL","date":"2026-11-30","rate":247.8605},{"exchange_type":"Income
+        Tax","currency":"LIBYAN DINAR","code":"LYD","date":"2026-11-30","rate":null},{"exchange_type":"Income
+        Tax","currency":"MALAWIAN KWACHA","code":"MWK","date":"2026-11-30","rate":2.485},{"exchange_type":"Income
+        Tax","currency":"MALAYSIAN RINGGIT","code":"MYR","date":"2026-11-30","rate":1058.0492},{"exchange_type":"Income
+        Tax","currency":"MAURITIAN RUPEES","code":"MUR","date":"2026-11-30","rate":91.9552},{"exchange_type":"Income
+        Tax","currency":"MEXICAN PESO","code":"MXN","date":"2026-11-30","rate":232.0446},{"exchange_type":"Income
+        Tax","currency":"MOROCCAN DIRHAM","code":"MAD","date":"2026-11-30","rate":438.9004},{"exchange_type":"Income
+        Tax","currency":"NAMIBIAN DOLLAR","code":"NAD","date":"2026-11-30","rate":259.7752},{"exchange_type":"Income
+        Tax","currency":"NEW ZEALAND DOLLAR","code":"NZD","date":"2026-11-30","rate":2364.7161},{"exchange_type":"Income
+        Tax","currency":"NIGERIAN NAIRA","code":"NGN","date":"2026-11-30","rate":3.2129},{"exchange_type":"Income
+        Tax","currency":"NORWEGIAN KRONER","code":"NOK","date":"2026-11-30","rate":442.9194},{"exchange_type":"Income
+        Tax","currency":"OMANI RIAL","code":"OMR","date":"2026-11-30","rate":11196.9226},{"exchange_type":"Income
+        Tax","currency":"PAKISTAN RUPEE","code":"PKR","date":"2026-11-30","rate":15.5775},{"exchange_type":"Income
+        Tax","currency":"PERUVIAN SOL","code":"PEN","date":"2026-11-30","rate":1245.0316},{"exchange_type":"Income
+        Tax","currency":"PHILIPPINE PESO","code":"PHP","date":"2026-11-30","rate":68.1148},{"exchange_type":"Income
+        Tax","currency":"POLISH ZLOTY","code":"PLZ","date":"2026-11-30","rate":1092.4156},{"exchange_type":"Income
+        Tax","currency":"POUND STERLING","code":"GBP","date":"2026-11-30","rate":5654.5967},{"exchange_type":"Income
+        Tax","currency":"QATARI RIYAL","code":"QAR","date":"2026-11-30","rate":1186.55},{"exchange_type":"Income
+        Tax","currency":"RUSSIAN ROUBLE","code":"RUB","date":"2026-11-30","rate":51.6972},{"exchange_type":"Income
+        Tax","currency":"RWANDA FRANCS","code":"RWF","date":"2026-11-30","rate":2.9151},{"exchange_type":"Income
+        Tax","currency":"SAUDI ARABIAN RIYAL","code":"SAR","date":"2026-11-30","rate":1148.2602},{"exchange_type":"Income
+        Tax","currency":"SINGAPORE DOLLAR","code":"SGD","date":"2026-11-30","rate":3368.0247},{"exchange_type":"Income
+        Tax","currency":"SOUTH AFRICA RAND","code":"ZAR","date":"2026-11-30","rate":247.8277},{"exchange_type":"Income
+        Tax","currency":"SRI LANKA RUPEES","code":"LKR","date":"2026-11-30","rate":12.9632},{"exchange_type":"Income
+        Tax","currency":"SUDANESE DINARS","code":"SDD","date":"2026-11-30","rate":null},{"exchange_type":"Income
+        Tax","currency":"SUDANESE POUND","code":"SDG","date":"2026-11-30","rate":0.7459},{"exchange_type":"Income
+        Tax","currency":"SWAZILAND LILANGEN","code":"SZL","date":"2026-11-30","rate":247.8605},{"exchange_type":"Income
+        Tax","currency":"SWEDISH KRONER","code":"SEK","date":"2026-11-30","rate":422.9017},{"exchange_type":"Income
+        Tax","currency":"SWISS FRANC","code":"CHF","date":"2026-11-30","rate":5164.6586},{"exchange_type":"Income
+        Tax","currency":"SYRIAN POUND","code":"SYP","date":"2026-11-30","rate":35.3264},{"exchange_type":"Income
+        Tax","currency":"TAIWAN DOLLAR","code":"TWD","date":"2026-11-30","rate":132.2074},{"exchange_type":"Income
+        Tax","currency":"TANZANIAN SHILLINGS","code":"TZS","date":"2026-11-30","rate":1.6015},{"exchange_type":"Income
+        Tax","currency":"THAI BAHT","code":"THB","date":"2026-11-30","rate":127.7984},{"exchange_type":"Income
+        Tax","currency":"TURKISH LIRA","code":"TRY","date":"2026-11-30","rate":86.43},{"exchange_type":"Income
+        Tax","currency":"UAPTA","code":"SDR","date":"2026-11-30","rate":5780.363},{"exchange_type":"Income
+        Tax","currency":"UGANDA SHILLINGS","code":"UGX","date":"2026-11-30","rate":1},{"exchange_type":"Income
+        Tax","currency":"URUGUAYAN PESO","code":"UYU","date":"2026-11-30","rate":107.1932},{"exchange_type":"Income
+        Tax","currency":"US DOLLAR","code":"USD","date":"2026-11-30","rate":4308.1},{"exchange_type":"Income
+        Tax","currency":"VIETNAMESE DONG","code":"VND","date":"2026-11-30","rate":0.1672},{"exchange_type":"Income
+        Tax","currency":"ZAMBIAN KWACHA","code":"ZMK","date":"2026-11-30","rate":206.8716},{"exchange_type":"Income
+        Tax","currency":"ZIMBABWE DOLLAR","code":"ZWD","date":"2026-11-30","rate":133.6882}]}'
+  recorded_at: Sun, 13 Dec 2026 10:03:46 GMT
+recorded_with: VCR 6.4.0
