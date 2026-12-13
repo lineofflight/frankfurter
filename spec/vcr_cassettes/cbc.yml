@@ -4,15 +4,15 @@ http_interactions:
     method: get
     uri: https://cpx.cbc.gov.tw/API/DataAPI/Get?FileName=BP01D01
     body:
-      encoding: US-ASCII
+      encoding: ASCII-8BIT
       string: ''
     headers:
-      Accept-Encoding:
-      - gzip;q=1.0,deflate;q=0.6,identity;q=0.3
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
       Accept:
       - "*/*"
-      User-Agent:
-      - Ruby
+      Connection:
+      - close
       Host:
       - cpx.cbc.gov.tw
   response:
@@ -23,11 +23,13 @@ http_interactions:
       Server:
       - HiNetCDN
       Date:
-      - Mon, 30 Mar 2026 22:40:21 GMT
+      - Sun, 13 Dec 2026 01:34:15 GMT
       Content-Type:
       - text/plain; charset=utf-8
+      Content-Length:
+      - '1896'
       Connection:
-      - keep-alive
+      - close
       Vary:
       - Accept-Encoding
       Cache-Control:
@@ -55,13 +57,506 @@ http_interactions:
       X-Cache:
       - HIT
       X-Request-Id:
-      - 6eb37b2927b137e3b68e586af8079d6a
-      Content-Length:
-      - '1895'
+      - c893f9a796a23e31052bfe9c5a069092
+      Accept-Ranges:
+      - bytes
     body:
       encoding: UTF-8
-      string: '{"meta":{"title":"我國與主要貿易對手通貨對美元之匯率依期間","sender":"中央銀行","prepared":"2026/3/31
-        上午 06:35:24","filename":"BP01D01.px","links":"https://cpx.cbc.gov.tw/api/DataAPI/Get?FileName=BP01D01","note":"1.本匯率資料僅供研究參考之用，國際貿易的出、進口匯率宜使用銀行對顧客#的買入、賣出匯率。#2.日資料係台灣當日時間16:00各通貨銀行間即期交易的即時匯率；月、年資料#部分，新台幣由本行計算，其餘匯率來源為IMF之國際金融統計，若IMF尚未#公布數字，則以本行計算日資料與月資料平均值暫代。#3.另配合歐元於2002年3月1日成為歐元區唯一法償貨幣，自2002年起不再有#馬克、法郎及荷蘭幣之匯率資料。","refperiod":"","last_updated":"2026-03-02","units":"匯率","matrix":"BP01"},"data":{"dataSets":[["20260130","31.468","153.80","1.3770","7.8066","1440.4","1.3514","1.2666","6.9486","0.6999","16785.0","31.365","3.9390","58.888","1.1938","-","-","-","25911.5"],["20260203","31.570","155.40","1.3697","7.8135","1442.2","1.3656","1.2685","6.9362","0.7043","16760.0","31.400","3.9255","58.911","1.1816","-","-","-","26006.5"],["20260206","31.678","156.89","1.3567","7.8124","1469.0","1.3689","1.2740","6.9401","0.6960","16865.0","31.685","3.9490","58.590","1.1792","-","-","-","25970.0"]],"structure":{"Table1":[{"data":"新台幣NTD/USD"},{"data":"日圓JPY/USD"},{"data":"英鎊USD/GBP"},{"data":"港幣HKD/USD"},{"data":"韓元KRW/USD"},{"data":"加拿大幣CAD/USD"},{"data":"新加坡元SGD/USD"},{"data":"人民幣CNY/USD"},{"data":"澳幣USD/AUD"},{"data":"印尼盾IDR/USD"},{"data":"泰銖THB/USD"},{"data":"馬來西亞幣MYR/USD"},{"data":"
+      string: '{"meta":{"title":"我國與主要貿易對手通貨對美元之匯率依期間","sender":"中央銀行","prepared":"2026/12/13
+        上午 09:29:54","filename":"BP01D01.px","links":"https://cpx.cbc.gov.tw/api/DataAPI/Get?FileName=BP01D01","note":"1.本匯率資料僅供研究參考之用，國際貿易的出、進口匯率宜使用銀行對顧客#的買入、賣出匯率。#2.日資料係台灣當日時間16:00各通貨銀行間即期交易的即時匯率；月、年資料#部分，新台幣由本行計算，其餘匯率來源為IMF之國際金融統計，若IMF尚未#公布數字，則以本行計算日資料與月資料平均值暫代。#3.另配合歐元於2002年3月1日成為歐元區唯一法償貨幣，自2002年起不再有#馬克、法郎及荷蘭幣之匯率資料。","refperiod":"","last_updated":"2026-12-01","units":"匯率","matrix":"BP01"},"data":{"dataSets":[["20261126","32.947","159.17","1.3104","7.8378","1343.9","1.4223","1.2903","6.6600","0.6636","18340.0","34.040","4.1170","63.732","1.0974","-","-","-","25851.5"],["20261127","32.935","159.35","1.3121","7.8306","1335.5","1.4236","1.2890","6.6544","0.6669","18290.0","33.920","4.1200","63.692","1.0977","-","-","-","25856.5"],["20261130","32.946","159.62","1.3074","7.8322","1328.3","1.4267","1.2901","6.6527","0.6629","18390.0","33.835","4.1225","63.806","1.0916","-","-","-","25853.0"]],"structure":{"Table1":[{"data":"新台幣NTD/USD"},{"data":"日圓JPY/USD"},{"data":"英鎊USD/GBP"},{"data":"港幣HKD/USD"},{"data":"韓元KRW/USD"},{"data":"加拿大幣CAD/USD"},{"data":"新加坡元SGD/USD"},{"data":"人民幣CNY/USD"},{"data":"澳幣USD/AUD"},{"data":"印尼盾IDR/USD"},{"data":"泰銖THB/USD"},{"data":"馬來西亞幣MYR/USD"},{"data":"
         菲律賓披索PHP/USD"},{"data":"歐元USD/EUR"},{"data":"馬克DEM/USD"},{"data":"法國法郎FRF/USD"},{"data":"荷蘭幣NLG/USD"},{"data":"越南盾VND/USD"}]}}}'
-  recorded_at: Mon, 30 Mar 2026 22:40:22 GMT
+  recorded_at: Sun, 13 Dec 2026 01:34:16 GMT
+- request:
+    method: get
+    uri: https://www.cbc.gov.tw/tw/lp-645-1-1-60.html
+    body:
+      encoding: ASCII-8BIT
+      string: ''
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Host:
+      - www.cbc.gov.tw
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Server:
+      - HiNetCDN
+      Date:
+      - Sun, 13 Dec 2026 01:34:18 GMT
+      Content-Type:
+      - text/html; charset=utf-8
+      Content-Length:
+      - '42700'
+      Connection:
+      - close
+      Vary:
+      - Accept-Encoding
+      Cache-Control:
+      - private,no-cache
+      X-Ua-Compatible:
+      - IE=edge
+      X-Frame-Options:
+      - SAMEORIGIN
+      X-Xss-Protection:
+      - 1; mode=block
+      X-Content-Type-Options:
+      - nosniff
+      Referrer-Policy:
+      - same-origin
+      Permissions-Policy:
+      - fullscreen=()
+      Content-Security-Policy:
+      - 'default-src ''self'' ''unsafe-inline'' ''unsafe-eval'' data: code.jquery.com
+        *.googletagmanager.com www.google-analytics.com *.googleapis.com *.gstatic.com
+        *.google.com *.facebook.com *.facebook.net *.doubleclick.net *.youtube.com
+        *.ntpc.gov.tw; frame-ancestors ''self'';'
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains; preload
+      X-Powered-By:
+      - ''
+      X-Aspnet-Version:
+      - ''
+      X-Request-Id:
+      - 22adaae9f393694e61b1e303d5048411
+      X-Cache:
+      - "-"
+      Accept-Ranges:
+      - bytes
+    body:
+      encoding: UTF-8
+      string: "<!DOCTYPE html><html lang=\"zh-Hant-TW\" class=\"no-js\">\r\n  <head>\r\n
+        \   <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\">\r\n
+        \   <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\" charset=\"utf-8\">\r\n
+        \   <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><!--
+        Global site tag (gtag.js) - Google Analytics --><script async src=\"https://www.googletagmanager.com/gtag/js?id=UA-6597739-1\"></script><script>
+        \ window.dataLayer = window.dataLayer || [];  function gtag(){dataLayer.push(arguments);}
+        \ gtag('js', new Date());  gtag('config', 'UA-6597739-1');</script><title>中央銀行-中文版-中文版首頁區塊-首頁資訊-重要指標-新臺幣/美元
+        銀行間收盤匯率</title><script src=\"https://code.jquery.com/jquery-3.6.4.min.js\"
+        integrity=\"sha256-oP6HI9z1XaZNBrJURtCoUT5SUnxFr8s3BzRl+cbzUq8=\" crossorigin=\"anonymous\"></script>\r\n\t\t<!--
+        HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries
+        -->\r\n\t\t<!-- WARNING: Respond.js doesn't work if you view the page via
+        file:// -->\r\n\t\t<!--[if lt IE 9]>\r\n\t\t\t<script src=\"/Styles/Unit001/js/html5shiv.js\"></script>\r\n\t\t\t<script
+        src=\"/Styles/Unit001/js/respond.min.js\"></script>\r\n\t\t<![endif]-->\r\n\t\t<link
+        rel=\"stylesheet\" type=\"text/css\" href=\"/Styles/Unit001/vendor/slick/slick.css\">\r\n
+        \   <link rel=\"stylesheet\" type=\"text/css\" href=\"/Styles/Unit001/vendor/slick/slick-theme.css\">\r\n
+        \   <link rel=\"stylesheet\" type=\"text/css\" href=\"/Styles/Unit001/css/cbc.css\"
+        id=\"cssStyle\">\r\n    <link rel=\"stylesheet\" type=\"text/css\" href=\"/Styles/Unit001/vendor/PgwSlider/2.3.1/pgwslider.css\">\r\n
+        \   <link rel=\"icon\" type=\"image/ico\" href=\"/Styles/Unit001/images/favicon.png\">\r\n
+        \ </head>\r\n  <body><a class=\"goCenter\" href=\"#aC\">按 Enter 到中央內容區塊</a><div
+        class=\"wrapper\"><header class=\"header\"><div class=\"container\"><a class=\"accesskey\"
+        href=\"#aU\" id=\"aU\" accesskey=\"U\" title=\"上方主導覽選單區塊\">:::</a><nav class=\"navigation\"><ul>\r\n
+        \             <li><a href=\"/tw/mp-1.html\">回首頁</a></li>\r\n              <li><a
+        target=\"_blank\" href=\"https://knowledge.cbc.gov.tw/child/\" title=\"兒童網頁(另開新視窗)\">兒童網頁</a></li>\r\n
+        \             <li><a href=\"sitemap-1.html\">網站導覽</a></li>\r\n              <li><a
+        href=\"sp-opma-form-1.html\">意見信箱</a></li>\r\n              <li><a href=\"np-317-1.html\">雙語詞彙</a></li>\r\n
+        \             <li><a href=\"np-685-1.html\">常見問答</a></li>\r\n              <li><a
+        target=\"_blank\" href=\"https://qna.cbc.gov.tw/webchat/index.html?botid=cbc_qna_bot\"
+        title=\"智能客服(另開新視窗)\">智能客服</a></li>\r\n              <li><a href=\"/en/mp-2.html\">English</a></li>\r\n
+        \           </ul></nav><h1><a href=\"mp-1.html\" title=\"中央銀行-中文版\"><img src=\"/Styles/Unit001/images/logo.png\"
+        alt=\"中央銀行-中文版\"></a></h1>\r\n          <div class=\"search\">\r\n            <form
+        class=\"form_inline\" method=\"get\" action=\"sp-search-1.html\">\r\n              <div
+        class=\"form_grp\"><label for=\"Query\">網站搜尋:</label><input name=\"Query\"
+        id=\"Query\" type=\"text\" placeholder=\"請輸入文字\" accesskey=\"S\"><input name=\"\"
+        id=\"btnSearch\" type=\"submit\" value=\"查詢\"></div>\r\n              <div
+        class=\"btn_grp\"><a id=\"btn_Advanced\" name=\"btn_Advanced\" title=\"進階查詢(另開新視窗)\"
+        href=\"javascript:window.open('https://www.google.com.tw/advanced_search?as_sitesearch=www.cbc.gov.tw');\">進階查詢</a><script>\n\t\t\t\t\t\t$(\"#btn_Advanced\").keypress(function
+        (e) {\n\t\t\t\t\t\t\tif( e.which == 13) {\n\t\t\t\t\t\t\t\t$(\"#btn_Advanced\").click();\n\t\t\t\t\t\t\t}\n\t\t\t\t\t\t});\n\t\t\t\t\t</script></div><input
+        type=\"hidden\" name=\"gstoken\" id=\"gstoken\" value=\"\"></form>\r\n            <div
+        class=\"keywordHot\">\r\n\t\t\t熱門 :\r\n\t\t\t<ul>\r\n                <li><a
+        id=\"keywordHot_1\" href=\"javascript:search($('#keywordHot_1').text());\">人民幣</a></li>\r\n
+        \               <li><a id=\"keywordHot_2\" href=\"javascript:search($('#keywordHot_2').text());\">匯率</a></li>\r\n
+        \               <li><a id=\"keywordHot_3\" href=\"javascript:search($('#keywordHot_3').text());\">利率</a></li>\r\n
+        \               <li><a id=\"keywordHot_4\" href=\"javascript:search($('#keywordHot_4').text());\">外匯存底</a></li>\r\n
+        \               <li><a id=\"keywordHot_5\" href=\"javascript:search($('#keywordHot_5').text());\">開放資料</a></li>\r\n
+        \             </ul>\r\n            </div><script>$('#gstoken').val(Math.round(Math.random()*10000000000));</script></div><script>\n\t\t\tfunction
+        search(value){\n\t\t\t\twindow.location.href = \"sp-search-1.html?Query=\"
+        + encodeURIComponent(value) + \"#gsc.tab=0&gsc.q=\" + encodeURIComponent(value)
+        + \"&gsc.sort=date\";\n\t\t\t};\n\t\t\t$(\".icon-search\").click(function(){\n\t\t\t\t//alert('run2');\n\t\t\t\tif($(\"#Query\").val()
+        != \"\"){\n\t\t\t\t\tsearch($(\"#Query\").val());\n\t\t\t\t}\n\t\t\t});\n\t\t\t$(\"#btnSearch\").click(function(){\n\t\t\t\t//alert('run');\n\t\t\t\tif($(\"#Query\").val()
+        != \"\"){\n\t\t\t\t\tsearch($(\"#Query\").val());\n\t\t\t\t}\n\t\t\t});\n\t\t\t$(\"#Query\").keypress(function
+        (e) {\n\t\t\t\tif( e.which == 13) {\n\t\t\t\t\te.preventDefault();\n\t\t\t\t\t$(\".icon-search\").click();\n\t\t\t\t}\n\t\t\t});\n\t\t\t$(\"#Query\").click(function
+        (e) {\n\t\t\t\tif( $(this).val()==\"請輸入文字\") {\n\t\t\t\t\t$(this).val(\"\");\n\t\t\t\t}\n\t\t\t});\n\t\t</script><noscript>您的瀏覽器不支援JavaScript語法，JavaScript語法並不影響內容的陳述。您可使用按鍵盤上的Ctrl鍵+
+        (+)鍵放大/(-)鍵縮小來改變字型大小；回到上一頁可使用瀏覽器提供的 Alt+左方向鍵(←) 快速鍵功能；列印可使用瀏覽器提供的(Ctrl+P)功能。您的瀏覽器，不支援script語法，若您的瀏覽器無法支援請點選此超連結
+        <a title=\"Sitemap\" href=\"sitemap-1.html\">Sitemap</a></noscript><nav class=\"menu\"><ul>\r\n
+        \             <li><a href=\"/tw/np-1040-1.html\">最新消息</a><ul>\r\n                  <li><a
+        href=\"sp-news-list-1.html\">最新消息</a></li>\r\n                  <li><a href=\"/tw/lp-302-1.html\">新聞稿</a></li>\r\n
+        \                 <li><a href=\"/tw/lp-1164-1.html\">即時新聞澄清</a></li>\r\n                </ul>\r\n
+        \             </li>\r\n              <li><a href=\"/tw/np-1037-1.html\">貨幣政策與支付系統</a><ul>\r\n
+        \                 <li><a href=\"/tw/np-2170-1.html\">貨幣政策簡介</a><ul>\r\n                      <li><a
+        href=\"/tw/np-2174-1.html\">貨幣政策最終目標</a></li>\r\n                      <li><a
+        href=\"/tw/np-2173-1.html\">貨幣政策架構及相關考量</a></li>\r\n                      <li><a
+        href=\"/tw/np-2171-1.html\">貨幣政策制定及執行</a></li>\r\n                      <li><a
+        href=\"/tw/np-2172-1.html\">貨幣政策工具及政策傳遞管道</a></li>\r\n                      <li><a
+        href=\"/tw/np-2175-1.html\">貨幣政策溝通策略</a></li>\r\n                    </ul>\r\n
+        \                 </li>\r\n                  <li><a href=\"/tw/lp-2169-1.html\">向立法院業務及專題報告</a></li>\r\n
+        \                 <li><a href=\"/tw/np-299-1.html\">重要支付系統概述</a><ul>\r\n                      <li><a
+        href=\"/tw/lp-392-1.html\">中央銀行同業資金調撥清算作業系統</a></li>\r\n                      <li><a
+        href=\"/tw/lp-394-1.html\">票據交換結算系統</a></li>\r\n                      <li><a
+        href=\"/tw/lp-393-1.html\">跨行金融資訊系統</a></li>\r\n                      <li><a
+        href=\"/tw/lp-396-1.html\">中央銀行中央登錄債券清算交割系統</a></li>\r\n                    </ul>\r\n
+        \                 </li>\r\n                  <li><a href=\"/tw/np-1000-1.html\">貨幣政策工具</a><ul>\r\n
+        \                     <li><a href=\"/tw/np-1003-1.html\">準備金制度</a></li>\r\n
+        \                     <li><a href=\"/tw/np-1004-1.html\">貼現窗口制度</a></li>\r\n
+        \                     <li><a href=\"/tw/np-1005-1.html\">公開市場操作</a><ul>\r\n
+        \                         <li><a href=\"/tw/lp-1008-1.html\">公開市場操作相關統計資料</a></li>\r\n
+        \                         <li><a href=\"/tw/lp-1006-1.html\">公開市場操作制度</a></li>\r\n
+        \                         <li><a href=\"/tw/np-1007-1.html\">公開市埸操作相關法規</a></li>\r\n
+        \                         <li><a href=\"/tw/np-2177-1.html\">小規模附買回測試操作</a></li>\r\n
+        \                       </ul>\r\n                      </li>\r\n                      <li><a
+        href=\"/tw/np-1009-1.html\">金融機構轉存款</a></li>\r\n                      <li><a
+        href=\"/tw/np-1010-1.html\">選擇性信用管理</a></li>\r\n                    </ul>\r\n
+        \                 </li>\r\n                  <li><a href=\"lp-357-1.html\">理監事會議決議</a></li>\r\n
+        \                 <li><a href=\"/tw/np-296-1.html\">利率及準備率</a><ul>\r\n                      <li><a
+        href=\"/tw/np-369-1.html\">利率</a><ul>\r\n                          <li><a
+        href=\"https://www.cbc.gov.tw/tw/lp-640-1-1-20.html\">央行貼放利率</a></li>\r\n
+        \                         <li><a href=\"https://www.cbc.gov.tw/public/data/bkrldc.txt\">前日金融機構牌告存放款利率異動資訊</a></li>\r\n
+        \                         <li><a href=\"/tw/np-371-1.html\">「五大銀行平均存款利率」與「五大銀行平均基準利率」</a></li>\r\n
+        \                         <li><a target=\"_blank\" href=\"https://cpx.cbc.gov.tw/BIRWEB/Range/IRangeSelect\"
+        title=\"金融機構牌告利率資訊查詢專區(另開新視窗)\">金融機構牌告利率資訊查詢專區</a></li>\r\n                          <li><a
+        href=\"/tw/np-1166-1.html\">五大銀行存放款利率歷史月資料</a></li>\r\n                        </ul>\r\n
+        \                     </li>\r\n                      <li><a href=\"/tw/np-560-1.html\">準備率</a><ul>\r\n
+        \                         <li><a href=\"/tw/lp-561-1.html\">存款及其他各種負債準備金比率</a></li>\r\n
+        \                         <li><a href=\"/tw/np-563-1.html\">銀行存放央行準備金乙戶利率</a></li>\r\n
+        \                         <li><a href=\"/tw/lp-980-1.html\">準備金調整申報作業</a></li>\r\n
+        \                       </ul>\r\n                      </li>\r\n                    </ul>\r\n
+        \                 </li>\r\n                </ul>\r\n              </li>\r\n
+        \             <li><a href=\"/tw/np-301-1.html\">發行貨幣</a><ul>\r\n                  <li><a
+        target=\"_blank\" href=\"https://museum.cbc.gov.tw/web/zh-zh\" title=\"發行貨幣專區(另開新視窗)\">發行貨幣專區</a></li>\r\n
+        \                 <li><a href=\"/tw/np-409-1.html\">統計資料</a><ul>\r\n                      <li><a
+        href=\"/tw/lp-410-1.html\">每日通貨發行數</a></li>\r\n                      <li><a
+        href=\"/tw/lp-411-1.html\">每季新臺幣發行數額及準備狀況</a></li>\r\n                    </ul>\r\n
+        \                 </li>\r\n                  <li><a href=\"/tw/np-412-1.html\">破獲偽造新臺幣案件之獎金核發原則</a><ul>\r\n
+        \                     <li><a href=\"/tw/np-413-1.html\">偽造鈔券案件</a></li>\r\n
+        \                     <li><a href=\"/tw/np-414-1.html\">偽造硬幣案件</a></li>\r\n
+        \                   </ul>\r\n                  </li>\r\n                  <li><a
+        href=\"/tw/lp-704-1.html\">相關規定事項 </a></li>\r\n                  <li><a href=\"/tw/np-1089-1.html\">新臺幣短片及防偽</a></li>\r\n
+        \                 <li><a target=\"_blank\" href=\"https://www.cepp.gov.tw\"
+        title=\"中央印製廠(另開新視窗)\">中央印製廠</a></li>\r\n                  <li><a target=\"_blank\"
+        href=\"https://www.cmc.gov.tw/\" title=\"中央造幣廠(另開新視窗)\">中央造幣廠</a></li>\r\n
+        \               </ul>\r\n              </li>\r\n              <li><a href=\"/tw/np-297-1.html\">外匯資訊</a><ul>\r\n
+        \                 <li><a href=\"/tw/lp-378-1.html\">外匯法規</a></li>\r\n                  <li><a
+        href=\"/tw/lp-379-1.html\">外匯通函彙編</a></li>\r\n                  <li><a href=\"/tw/np-382-1.html\">新臺幣對美元銀行間成交之收盤匯率</a></li>\r\n
+        \                 <li><a href=\"/tw/np-1062-1.html\">兩岸貨幣清算</a><ul>\r\n                      <li><a
+        href=\"/tw/lp-1063-1.html\">兩岸貨幣清算通函</a></li>\r\n                      <li><a
+        href=\"/tw/lp-1064-1.html\">兩岸貨幣清算新聞稿</a></li>\r\n                      <li><a
+        href=\"cp-1066-50689-06F4A-1.html\">兩岸貨幣清算機制簡介</a></li>\r\n                    </ul>\r\n
+        \                 </li>\r\n                  <li><a href=\"/tw/np-819-1.html\">出進口外匯收支統計</a><ul>\r\n
+        \                     <li><a href=\"https://www.cbc.gov.tw/tw/lp-821-1.html\">出進口外匯收支統計</a></li>\r\n
+        \                   </ul>\r\n                  </li>\r\n                  <li><a
+        href=\"/tw/lp-1015-1.html\">地區性金融統計填表資訊</a></li>\r\n                  <li><a
+        href=\"cp-1059-50642-FBE2A-1.html\">外幣結算平台</a></li>\r\n                  <li><a
+        href=\"/tw/lp-1162-1.html\">國際金融業務分行(OBU)概況</a></li>\r\n                  <li><a
+        href=\"/tw/lp-4197-1.html\">中央銀行新臺幣兌美元換匯交易餘額及外幣拆款餘額</a></li>\r\n                  <li><a
+        href=\"/tw/lp-6305-1.html\">買賣外匯淨額</a></li>\r\n                  <li><a href=\"/tw/lp-6294-1.html\">國際準備與外幣流動性</a></li>\r\n
+        \               </ul>\r\n              </li>\r\n              <li><a href=\"/tw/np-300-1.html\">國庫收支與政府債券</a><ul>\r\n
+        \                 <li><a href=\"/tw/lp-1077-1.html\">國庫收支</a></li>\r\n                  <li><a
+        href=\"/tw/lp-1078-1.html\">中央政府債券</a></li>\r\n                </ul>\r\n              </li>\r\n
+        \             <li><a href=\"/tw/np-1038-1.html\">統計與出版品</a><ul>\r\n                  <li><a
+        href=\"/tw/np-305-1.html\">統計</a><ul>\r\n                      <li><a target=\"_blank\"
+        href=\"https://cpx.cbc.gov.tw/Tree/TreeSelect\" title=\"統計資料庫(另開新視窗)\">統計資料庫</a></li>\r\n
+        \                     <li><a target=\"_blank\" href=\"https://www.stat.gov.tw/News_NoticeCalendar.aspx?n=3717&IsControl=0&_Hide=1&Dept=A59000000N\"
+        title=\"預告統計資料發布時間表(連結至行政院主計總處網頁)(另開新視窗)\">預告統計資料發布時間表(連結至行政院主計總處網頁)</a></li>\r\n
+        \                     <li><a href=\"/tw/np-978-1.html\">重要統計事項變更預告專區</a></li>\r\n
+        \                     <li><a href=\"/tw/np-520-1.html\">我國與主要貿易對手通貨對美元之匯率</a></li>\r\n
+        \                     <li><a href=\"/tw/np-521-1.html\">金融統計</a><ul>\r\n                          <li><a
+        href=\"/tw/lp-523-1.html\">重要金融指標</a></li>\r\n                          <li><a
+        href=\"/tw/np-524-1.html\">金融機構放款與投資及金融市場票債券發行餘額/變動數</a></li>\r\n                          <li><a
+        href=\"/tw/np-974-1.html\">證券劃撥存款</a></li>\r\n                          <li><a
+        href=\"/tw/np-526-1.html\">消費者貸款及建築貸款餘額</a></li>\r\n                          <li><a
+        href=\"/tw/np-528-1.html\">五大銀行(台銀、合庫銀、土銀、華銀及一銀)新承做放款金額與利率</a></li>\r\n                          <li><a
+        href=\"/tw/np-529-1.html\">存放款加權平均利率</a></li>\r\n                          <li><a
+        href=\"/tw/np-530-1.html\">金融統計月報（IMF格式) </a></li>\r\n                          <li><a
+        href=\"/tw/np-532-1.html\">金融統計月報</a></li>\r\n                          <li><a
+        href=\"/tw/lp-725-1.html\">本國銀行營運績效季報</a></li>\r\n                          <li><a
+        href=\"/tw/np-534-1.html\">銀行衍生性金融商品交易量統計</a></li>\r\n                          <li><a
+        href=\"/tw/np-536-1.html\">銀行衍生性金融商品名目本金餘額統計</a></li>\r\n                          <li><a
+        href=\"/tw/lp-1053-1.html\">金融健全指標</a></li>\r\n                        </ul>\r\n
+        \                     </li>\r\n                      <li><a href=\"/tw/np-537-1.html\">國際收支與國際投資部位</a><ul>\r\n
+        \                         <li><a href=\"/tw/lp-538-1.html\">國際收支</a></li>\r\n
+        \                         <li><a href=\"/tw/lp-539-1.html\">國際投資部位</a></li>\r\n
+        \                       </ul>\r\n                      </li>\r\n                      <li><a
+        href=\"/tw/np-540-1.html\">資金流量統計</a><ul>\r\n                          <li><a
+        href=\"/tw/lp-727-1.html\">公民營企業資金狀況調查</a></li>\r\n                          <li><a
+        href=\"/tw/lp-728-1.html\">資金流量統計 </a></li>\r\n                        </ul>\r\n
+        \                     </li>\r\n                      <li><a href=\"/tw/np-543-1.html\">中央銀行財務報表</a><ul>\r\n
+        \                         <li><a href=\"/tw/lp-544-1.html\">中央銀行資產負債簡表</a></li>\r\n
+        \                         <li><a href=\"/tw/lp-545-1.html\">中央銀行損益簡表</a></li>\r\n
+        \                       </ul>\r\n                      </li>\r\n                      <li><a
+        href=\"/tw/lp-894-1.html\">統計編報手冊</a></li>\r\n                      <li><a
+        href=\"/tw/lp-6300-1.html\">公務統計報表程式</a></li>\r\n                    </ul>\r\n
+        \                 </li>\r\n                  <li><a href=\"/tw/np-969-1.html\">出版品</a></li>\r\n
+        \               </ul>\r\n              </li>\r\n              <li><a href=\"/tw/np-1039-1.html\">主題服務</a><ul>\r\n
+        \                 <li><a href=\"/tw/np-4216-1.html\">央行辦理健全房地產市場方案專區</a><ul>\r\n
+        \                     <li><a href=\"/tw/lp-4217-1.html\">作業規定</a></li>\r\n
+        \                     <li><a href=\"/tw/np-4218-1.html\">問與答</a><ul>\r\n                          <li><a
+        href=\"https://www.cbc.gov.tw/tw/cp-4223-124873-79d4c-1.html\">全文檔案</a></li>\r\n
+        \                         <li><a href=\"/tw/lp-6299-1.html\">購置住宅貸款</a></li>\r\n
+        \                         <li><a href=\"/tw/lp-4225-1.html\">購地貸款</a></li>\r\n
+        \                         <li><a href=\"/tw/lp-4226-1.html\">餘屋貸款</a></li>\r\n
+        \                         <li><a href=\"/tw/lp-5243-1.html\">工業區閒置土地抵押貸款</a></li>\r\n
+        \                         <li><a href=\"/tw/lp-4227-1.html\">其他</a></li>\r\n
+        \                       </ul>\r\n                      </li>\r\n                      <li><a
+        href=\"/tw/lp-4220-1.html\">本行相關新聞稿</a></li>\r\n                      <li><a
+        href=\"/tw/lp-4221-1.html\">相關網站連結</a></li>\r\n                      <li><a
+        href=\"/tw/lp-5241-1.html\">辦理情形</a></li>\r\n                    </ul>\r\n
+        \                 </li>\r\n                  <li><a href=\"/tw/lp-4209-1.html\">焦點金融議題與常見問題</a></li>\r\n
+        \                 <li><a target=\"_blank\" href=\"/tw/np-1047-1.html\" title=\"央行主管法令規章（含訴願決定）(另開新視窗)\">央行主管法令規章（含訴願決定）</a><ul>\r\n
+        \                     <li><a href=\"https://www.law.cbc.gov.tw\">法令規章及訴願決定查詢系統</a></li>\r\n
+        \                     <li><a href=\"/tw/lp-6297-1.html\">法規英譯徵集意見專區</a></li>\r\n
+        \                   </ul>\r\n                  </li>\r\n                  <li><a
+        href=\"/tw/lp-6295-1.html\">法規命令草案年度立法計畫專區</a></li>\r\n                  <li><a
+        href=\"/tw/np-298-1.html\">金融穩定與監理 </a><ul>\r\n                      <li><a
+        href=\"/tw/np-658-1.html\">金融穩定</a><ul>\r\n                          <li><a
+        href=\"/tw/lp-659-1.html\">金融穩定-簡介</a></li>\r\n                          <li><a
+        href=\"/tw/lp-1054-1.html\">總體審慎措施</a></li>\r\n                          <li><a
+        href=\"/tw/lp-661-1.html\">各國金融穩定報告網站連結</a></li>\r\n                          <li><a
+        href=\"/tw/lp-660-1.html\">金融健全指標</a></li>\r\n                          <li><a
+        href=\"/tw/np-899-1.html\">中華民國金融穩定報告</a></li>\r\n                          <li><a
+        href=\"/tw/lp-1055-1.html\">金融穩定相關研究報告</a></li>\r\n                        </ul>\r\n
+        \                     </li>\r\n                      <li><a href=\"/tw/np-386-1.html\">金融監理資訊</a><ul>\r\n
+        \                         <li><a href=\"/tw/np-1056-1.html\">中央銀行金融檢查制度</a></li>\r\n
+        \                         <li><a href=\"/tw/lp-387-1.html\">報表申報作業</a></li>\r\n
+        \                         <li><a href=\"np-721-1.html\">本國銀行營運績效季報</a></li>\r\n
+        \                         <li><a href=\"/tw/lp-388-1.html\">金融法規查詢</a></li>\r\n
+        \                         <li><a href=\"/tw/lp-389-1.html\">全國金融機構一覽</a></li>\r\n
+        \                       </ul>\r\n                      </li>\r\n                    </ul>\r\n
+        \                 </li>\r\n                  <li><a href=\"/tw/np-295-1.html\">主動公開政府資訊</a><ul>\r\n
+        \                     <li><a href=\"https://www.law.cbc.gov.tw/DOrder/Search\">請願之處理結果及訴願之決定</a></li>\r\n
+        \                     <li><a href=\"https://www.cbc.gov.tw/tw/lp-1048-1.html\">經濟金融動態</a></li>\r\n
+        \                     <li><a href=\"np-325-1.html\">組織與職掌</a></li>\r\n                      <li><a
+        href=\"/tw/np-335-1.html\">施政計畫及執行情形</a><ul>\r\n                          <li><a
+        href=\"/tw/lp-336-1.html\">經營政策</a></li>\r\n                        </ul>\r\n
+        \                     </li>\r\n                      <li><a href=\"/tw/lp-1126-1.html\">內部控制聲明書</a></li>\r\n
+        \                     <li><a href=\"https://www.cbc.gov.tw/tw/lp-2169-1.html\">向立法院業務及專題報告
+        </a></li>\r\n                      <li><a href=\"/tw/np-338-1.html\">業務統計</a><ul>\r\n
+        \                         <li><a href=\"np-296-1.html\">利率及準備率</a></li>\r\n
+        \                         <li><a href=\"np-297-1.html\">外匯資訊 </a></li>\r\n
+        \                         <li><a href=\"np-298-1.html\">金融穩定與監理 </a></li>\r\n
+        \                         <li><a href=\"np-299-1.html\">支付系統運作 </a></li>\r\n
+        \                         <li><a href=\"https://www.cbc.gov.tw/tw/lp-2140-1.html\">經理國庫
+        </a></li>\r\n                          <li><a href=\"np-301-1.html\">發行貨幣</a></li>\r\n
+        \                         <li><a href=\"np-305-1.html\">金融、國際收支、資金流量統計等 </a></li>\r\n
+        \                         <li><a href=\"np-304-1.html\">出版品</a></li>\r\n                          <li><a
+        href=\"/tw/lp-991-1.html\">辦理人民申請提供政府資訊案件統計</a></li>\r\n                          <li><a
+        href=\"/tw/np-1030-1.html\">國家賠償案件統計</a></li>\r\n                        </ul>\r\n
+        \                     </li>\r\n                      <li><a href=\"/tw/np-346-1.html\">研究報告</a><ul>\r\n
+        \                         <li><a href=\"/tw/lp-347-1.html\">委託研究報告</a></li>\r\n
+        \                       </ul>\r\n                      </li>\r\n                      <li><a
+        target=\"_blank\" href=\"https://report.ndc.gov.tw/ReportFront/\" title=\"公務出國報告(另開新視窗)\">公務出國報告</a></li>\r\n
+        \                     <li><a href=\"/tw/np-691-1.html\">預算及決算資料</a><ul>\r\n
+        \                         <li><a href=\"/tw/lp-692-1.html\">預算</a></li>\r\n
+        \                         <li><a href=\"/tw/lp-693-1.html\">決算</a></li>\r\n
+        \                         <li><a href=\"/tw/lp-1058-1.html\">會計報表</a></li>\r\n
+        \                       </ul>\r\n                      </li>\r\n                      <li><a
+        href=\"/tw/np-355-1.html\">書面之公共工程及採購契約</a></li>\r\n                      <li><a
+        href=\"/tw/np-992-1.html\">會費、補(捐)助、媒體政策及業務宣導、出國考察費用</a><ul>\r\n                          <li><a
+        href=\"/tw/lp-995-1.html\">委託調查及會費捐助</a></li>\r\n                          <li><a
+        href=\"/tw/lp-993-1.html\">對民間團體及個人補(捐)助</a></li>\r\n                          <li><a
+        href=\"/tw/np-4231-1.html\">媒體政策及業務宣導</a></li>\r\n                          <li><a
+        href=\"/tw/lp-6303-1.html\">因公派員出國考察費用</a></li>\r\n                        </ul>\r\n
+        \                     </li>\r\n                      <li><a href=\"/tw/lp-357-1.html\">中央銀行理監事聯席會議決議</a></li>\r\n
+        \                     <li><a href=\"/tw/np-358-1.html\">與民眾有關宣導事項</a><ul>\r\n
+        \                         <li><a target=\"_blank\" href=\"https://museum.cbc.gov.tw/web/security.aspx?menu=1\"
+        title=\"流通鈔券真偽之辨識(另開新視窗)\">流通鈔券真偽之辨識</a></li>\r\n                          <li><a
+        href=\"cp-704-52538-CAEFA-1.html\">舊版新臺幣券兌換</a></li>\r\n                          <li><a
+        target=\"_blank\" href=\"https://ipost.post.gov.tw/pst/home.html?targetTxn=EB060100\"
+        title=\"郵政儲金機動利率(另開新視窗)\">郵政儲金機動利率</a></li>\r\n                          <li><a
+        href=\"cp-704-1840-42868-1.html\">愛惜鈔券</a></li>\r\n                        </ul>\r\n
+        \                     </li>\r\n                      <li><a href=\"/tw/lp-990-1.html\">穩定物價</a></li>\r\n
+        \                     <li><a href=\"/tw/np-1012-1.html\">個人資料保護</a><ul>\r\n
+        \                         <li><a href=\"/tw/np-1014-1.html\">中央銀行保有個人資料檔案公開項目彙整表</a></li>\r\n
+        \                       </ul>\r\n                      </li>\r\n                      <li><a
+        href=\"/tw/np-1018-1.html\">遊說法資訊專區</a></li>\r\n                      <li><a
+        href=\"/tw/np-1031-1.html\">公股股權管理</a></li>\r\n                      <li><a
+        href=\"/tw/lp-1122-1.html\">行動應用軟體服務績效</a></li>\r\n                      <li><a
+        href=\"/tw/lp-6304-1.html\">永續發展資訊</a></li>\r\n                    </ul>\r\n
+        \                 </li>\r\n                  <li><a href=\"/tw/lp-1032-1.html\">資料開放</a></li>\r\n
+        \                 <li><a href=\"/tw/lp-1087-1.html\">消費者資訊</a></li>\r\n                  <li><a
+        href=\"/tw/np-6250-1.html\">性別平等專區</a><ul>\r\n                      <li><a
+        href=\"/tw/lp-6251-1.html\">中央銀行性別平等推動計畫及成果報告</a></li>\r\n                      <li><a
+        href=\"/tw/lp-6252-1.html\">中央銀行性別平等專案小組</a></li>\r\n                      <li><a
+        href=\"/tw/np-6257-1.html\">性別統計專區</a><ul>\r\n                          <li><a
+        href=\"/tw/np-6258-1.html\">性別統計指標</a></li>\r\n                          <li><a
+        href=\"/tw/lp-6292-1.html\">中央銀行所屬委員會性別比例達成情形</a></li>\r\n                          <li><a
+        href=\"/tw/lp-6261-1.html\">相關網站連結</a></li>\r\n                        </ul>\r\n
+        \                     </li>\r\n                      <li><a href=\"/tw/lp-6293-1.html\">性別分析報告</a></li>\r\n
+        \                     <li><a href=\"/tw/lp-6298-1.html\">性別意識培力</a></li>\r\n
+        \                     <li><a href=\"/tw/lp-6254-1.html\">CEDAW專區</a></li>\r\n
+        \                     <li><a href=\"/tw/lp-6255-1.html\">性騷擾防治專區</a></li>\r\n
+        \                     <li><a href=\"/tw/lp-6256-1.html\">其他相關連結</a></li>\r\n
+        \                   </ul>\r\n                  </li>\r\n                  <li><a
+        href=\"/tw/np-2158-1.html\">財團法人資訊公開專區</a><ul>\r\n                      <li><a
+        href=\"/tw/lp-2159-1.html\">財團法人名冊及相關規範</a></li>\r\n                      <li><a
+        href=\"/tw/lp-2160-1.html\">財團法人基本資料</a></li>\r\n                      <li><a
+        href=\"/tw/lp-2161-1.html\">預決算資料</a></li>\r\n                      <li><a
+        href=\"/tw/lp-2162-1.html\">查核資料</a></li>\r\n                      <li><a
+        href=\"/tw/lp-2163-1.html\">其他資料</a></li>\r\n                      <li><a
+        href=\"/tw/lp-2164-1.html\">連結網站</a></li>\r\n                    </ul>\r\n
+        \                 </li>\r\n                </ul>\r\n              </li>\r\n
+        \             <li><a href=\"/tw/np-294-1.html\">認識央行</a><ul>\r\n                  <li><a
+        href=\"/tw/np-324-1.html\">央行簡介</a></li>\r\n                  <li><a href=\"/tw/lp-326-1.html\">現任首長</a></li>\r\n
+        \                 <li><a href=\"/tw/lp-327-1.html\">歷任首長</a></li>\r\n                  <li><a
+        href=\"/tw/np-325-1.html\">組織與職掌 </a></li>\r\n                  <li><a href=\"/tw/np-328-1.html\">理監事名單
+        </a></li>\r\n                  <li><a href=\"/tw/np-329-1.html\">現任一級主管 </a></li>\r\n
+        \                 <li><a href=\"/tw/np-330-1.html\">職員進用方式 </a></li>\r\n                  <li><a
+        href=\"/tw/lp-303-1.html\">首長演講辭 </a></li>\r\n                  <li><a target=\"_blank\"
+        href=\"https://www.law.cbc.gov.tw/Law/Info?LawID=LA01001005\" title=\"中央銀行法(另開新視窗)\">中央銀行法</a></li>\r\n
+        \                 <li><a target=\"_blank\" href=\"https://knowledge.cbc.gov.tw/child/\"
+        title=\"兒童網頁(另開新視窗)\">兒童網頁</a></li>\r\n                </ul>\r\n              </li>\r\n
+        \           </ul></nav></div></header><div id=\"center\" class=\"main innerpage\"
+        role=\"main\"><a class=\"accesskey\" href=\"#aC\" id=\"aC\" accesskey=\"C\"
+        title=\"中央內容區塊\">:::</a><div class=\"innerpage_img\"></div><div class=\"container\">\r\n
+        \         <div class=\"breadcrumb\">\r\n            <ul>\r\n              <li><a
+        title=\"首頁\" href=\"mp-1.html\">\r\n\t\t\t\t\t\t首頁\r\n\t\t\t\t\t</a></li>\r\n
+        \             <li><a title=\"中文版首頁區塊\" href=\"np-291-1.html\">中文版首頁區塊</a></li>\r\n
+        \             <li><a title=\"首頁資訊\" href=\"np-463-1.html\">首頁資訊</a></li>\r\n
+        \             <li><a title=\"重要指標\" href=\"np-639-1.html\">重要指標</a></li>\r\n
+        \             <li><a title=\"新臺幣/美元 銀行間收盤匯率\" href=\"np-645-1.html\">新臺幣/美元
+        銀行間收盤匯率</a></li>\r\n            </ul>\r\n          </div>\r\n          <h2
+        class=\"title\">新臺幣/美元 銀行間收盤匯率</h2>\r\n          <div class=\"function_panel\">\r\n
+        \           <div class=\"font_size\"><span>字型大小：</span><ul>\r\n                <li><a
+        href=\"#\" title=\"小字級\" class=\"small\">小</a></li>\r\n                <li><a
+        href=\"#\" title=\"中字級\" class=\"medium\">中</a></li>\r\n                <li><a
+        href=\"#\" title=\"大字級\" class=\"large\">大</a></li>\r\n              </ul>\r\n
+        \           </div>\r\n            <div class=\"function\">\r\n              <ul>\r\n
+        \               <li class=\"back\"><a href=\"javascript:history.back()\">回上一頁</a></li>\r\n
+        \             </ul>\r\n            </div>\r\n          </div><section class=\"lp\"><p>新臺幣對美元銀行間成交之收盤匯率(資料來源：台北外匯經紀股份有限公司)</p><article
+        class=\"Nucleus\"><section><table class=\"rwd-table\">\r\n                  <tr>\r\n
+        \                   <th>標題(日期)</th>\r\n                    <th>NTD/USD</th>\r\n
+        \                 </tr>\r\n                  <tr>\r\n                    <td
+        data-th=\"標題(日期)\"><span>2026/12/04</span></td>\r\n                    <td
+        data-th=\"NTD/USD\"><span>32.981</span></td>\r\n                  </tr>\r\n
+        \                 <tr>\r\n                    <td data-th=\"標題(日期)\"><span>2026/12/03</span></td>\r\n
+        \                   <td data-th=\"NTD/USD\"><span>32.946</span></td>\r\n                  </tr>\r\n
+        \                 <tr>\r\n                    <td data-th=\"標題(日期)\"><span>2026/12/02</span></td>\r\n
+        \                   <td data-th=\"NTD/USD\"><span>32.991</span></td>\r\n                  </tr>\r\n
+        \                 <tr>\r\n                    <td data-th=\"標題(日期)\"><span>2026/12/01</span></td>\r\n
+        \                   <td data-th=\"NTD/USD\"><span>32.943</span></td>\r\n                  </tr>\r\n
+        \                 <tr>\r\n                    <td data-th=\"標題(日期)\"><span>2026/11/30</span></td>\r\n
+        \                   <td data-th=\"NTD/USD\"><span>32.946</span></td>\r\n                  </tr>\r\n
+        \                 <tr>\r\n                    <td data-th=\"標題(日期)\"><span>2026/11/27</span></td>\r\n
+        \                   <td data-th=\"NTD/USD\"><span>32.935</span></td>\r\n                  </tr>\r\n
+        \                 <tr>\r\n                    <td data-th=\"標題(日期)\"><span>2026/11/26</span></td>\r\n
+        \                   <td data-th=\"NTD/USD\"><span>32.947</span></td>\r\n                  </tr>\r\n
+        \                 <tr>\r\n                    <td data-th=\"標題(日期)\"><span>2026/11/25</span></td>\r\n
+        \                   <td data-th=\"NTD/USD\"><span>33.126</span></td>\r\n                  </tr>\r\n
+        \               </table></section></article><p>*每一日工作日下午4:00至5:00，提供本日銀行間成交收盤匯率。</p><div
+        class=\"pagination\">\r\n              <form id=\"PageSizeForm\" class=\"form_inline\"
+        action=\"lp-645-1-1-60.html\">\r\n                <div class=\"total\">共<span>3427</span>筆資料，第<span>1/58</span>頁，<label
+        for=\"PageSize\">每頁顯示</label><select name=\"PageSize\" id=\"PageSize\"><option
+        value=\"20\" title=\"每頁顯示20筆\">20</option>\r\n                    <option
+        value=\"40\" title=\"每頁顯示40筆\">40</option>\r\n                    <option
+        value=\"60\" title=\"每頁顯示60筆\" selected>60</option></select> 筆， <input id=\"PageSizeBtn\"
+        type=\"button\" class=\"btn\" value=\"確定\"></div><script>\r\n\t\t\t\t\t$(\"#PageSizeBtn\").click(function(){\r\n\t\t\t\t\t\twindow.location.href
+        = 'lp-645-1-1-' + $('#PageSize').val() + '.html';\r\n\t\t\t\t\t});\r\n\t\t\t\t</script></form>\r\n
+        \             <ul class=\"page\">\r\n                <li class=\"active\"><a
+        title=\"到第1頁\" href=\"lp-645-1-1-60.html\">1</a></li>\r\n                <li><a
+        title=\"到第2頁\" href=\"lp-645-1-2-60.html\">2</a></li>\r\n                <li><a
+        title=\"到第3頁\" href=\"lp-645-1-3-60.html\">3</a></li>\r\n                <li><a
+        title=\"到第4頁\" href=\"lp-645-1-4-60.html\">4</a></li>\r\n                <li><a
+        title=\"到第5頁\" href=\"lp-645-1-5-60.html\">5</a></li>\r\n                <li><a
+        title=\"到第6頁\" href=\"lp-645-1-6-60.html\">6</a></li>\r\n                <li><a
+        title=\"到第7頁\" href=\"lp-645-1-7-60.html\">7</a></li>\r\n                <li><a
+        title=\"到第8頁\" href=\"lp-645-1-8-60.html\">8</a></li>\r\n                <li><a
+        title=\"到第9頁\" href=\"lp-645-1-9-60.html\">9</a></li>\r\n                <li><a
+        title=\"到第10頁\" href=\"lp-645-1-10-60.html\">10</a></li>\r\n                <li
+        class=\"next\"><a href=\"lp-645-1-2-60.html\">\r\n\t\t\t\t\t\t\t下一頁\r\n\t\t\t\t\t\t</a></li>\r\n
+        \               <li class=\"last\"><a href=\"lp-645-1-58-60.html\">\r\n\t\t\t\t\t\t\t最後一頁\r\n\t\t\t\t\t\t</a></li>\r\n
+        \             </ul>\r\n            </div></section></div>\r\n      </div><section
+        class=\"fatfooter\"><div class=\"container\"><button type=\"button\" name=\"展開\"
+        class=\"btn btn-fatfooter\" aria-expanded=\"false\">展開<br>OPEN</button><nav><ul>\r\n
+        \             <li><a href=\"/tw/np-1040-1.html\">最新消息</a><ul>\r\n                  <li><a
+        href=\"sp-news-list-1.html\">最新消息</a></li>\r\n                  <li><a href=\"/tw/lp-302-1.html\">新聞稿</a></li>\r\n
+        \                 <li><a href=\"/tw/lp-1164-1.html\">即時新聞澄清</a></li>\r\n                </ul>\r\n
+        \             </li>\r\n              <li><a href=\"/tw/np-1037-1.html\">貨幣政策與支付系統</a><ul>\r\n
+        \                 <li><a href=\"/tw/np-2170-1.html\">貨幣政策簡介</a></li>\r\n                  <li><a
+        href=\"/tw/lp-2169-1.html\">向立法院業務及專題報告</a></li>\r\n                  <li><a
+        href=\"/tw/np-299-1.html\">重要支付系統概述</a></li>\r\n                  <li><a href=\"/tw/np-1000-1.html\">貨幣政策工具</a></li>\r\n
+        \                 <li><a href=\"lp-357-1.html\">理監事會議決議</a></li>\r\n                  <li><a
+        href=\"/tw/np-296-1.html\">利率及準備率</a></li>\r\n                </ul>\r\n              </li>\r\n
+        \             <li><a href=\"/tw/np-301-1.html\">發行貨幣</a><ul>\r\n                  <li><a
+        target=\"_blank\" href=\"https://museum.cbc.gov.tw/web/zh-zh\" title=\"發行貨幣專區(另開新視窗)\">發行貨幣專區</a></li>\r\n
+        \                 <li><a href=\"/tw/np-409-1.html\">統計資料</a></li>\r\n                  <li><a
+        href=\"/tw/np-412-1.html\">破獲偽造新臺幣案件之獎金核發原則</a></li>\r\n                  <li><a
+        href=\"/tw/lp-704-1.html\">相關規定事項 </a></li>\r\n                  <li><a href=\"/tw/np-1089-1.html\">新臺幣短片及防偽</a></li>\r\n
+        \                 <li><a target=\"_blank\" href=\"https://www.cepp.gov.tw\"
+        title=\"中央印製廠(另開新視窗)\">中央印製廠</a></li>\r\n                  <li><a target=\"_blank\"
+        href=\"https://www.cmc.gov.tw/\" title=\"中央造幣廠(另開新視窗)\">中央造幣廠</a></li>\r\n
+        \               </ul>\r\n              </li>\r\n              <li><a href=\"/tw/np-297-1.html\">外匯資訊</a><ul>\r\n
+        \                 <li><a href=\"/tw/lp-378-1.html\">外匯法規</a></li>\r\n                  <li><a
+        href=\"/tw/lp-379-1.html\">外匯通函彙編</a></li>\r\n                  <li><a href=\"/tw/np-382-1.html\">新臺幣對美元銀行間成交之收盤匯率</a></li>\r\n
+        \                 <li><a href=\"/tw/np-1062-1.html\">兩岸貨幣清算</a></li>\r\n                  <li><a
+        href=\"/tw/np-819-1.html\">出進口外匯收支統計</a></li>\r\n                  <li><a
+        href=\"/tw/lp-1015-1.html\">地區性金融統計填表資訊</a></li>\r\n                  <li><a
+        href=\"cp-1059-50642-FBE2A-1.html\">外幣結算平台</a></li>\r\n                  <li><a
+        href=\"/tw/lp-1162-1.html\">國際金融業務分行(OBU)概況</a></li>\r\n                  <li><a
+        href=\"/tw/lp-4197-1.html\">中央銀行新臺幣兌美元換匯交易餘額及外幣拆款餘額</a></li>\r\n                  <li><a
+        href=\"/tw/lp-6294-1.html\">國際準備與外幣流動性</a></li>\r\n                </ul>\r\n
+        \             </li>\r\n              <li><a href=\"/tw/np-300-1.html\">國庫收支與政府債券</a><ul>\r\n
+        \                 <li><a href=\"/tw/lp-1077-1.html\">國庫收支</a></li>\r\n                  <li><a
+        href=\"/tw/lp-1078-1.html\">中央政府債券</a></li>\r\n                </ul>\r\n              </li>\r\n
+        \             <li><a href=\"/tw/np-1038-1.html\">統計與出版品</a><ul>\r\n                  <li><a
+        href=\"/tw/np-305-1.html\">統計</a></li>\r\n                  <li><a href=\"/tw/np-969-1.html\">出版品</a></li>\r\n
+        \               </ul>\r\n              </li>\r\n              <li><a href=\"/tw/np-1039-1.html\">主題服務</a><ul>\r\n
+        \                 <li><a href=\"/tw/np-4216-1.html\">央行辦理健全房地產市場方案專區</a></li>\r\n
+        \                 <li><a href=\"/tw/lp-4209-1.html\">焦點金融議題與常見問題</a></li>\r\n
+        \                 <li><a target=\"_blank\" href=\"/tw/np-1047-1.html\" title=\"央行主管法令規章（含訴願決定）(另開新視窗)\">央行主管法令規章（含訴願決定）</a></li>\r\n
+        \                 <li><a href=\"/tw/lp-6295-1.html\">法規命令草案年度立法計畫專區</a></li>\r\n
+        \                 <li><a href=\"/tw/np-298-1.html\">金融穩定與監理 </a></li>\r\n
+        \                 <li><a href=\"/tw/np-295-1.html\">主動公開政府資訊</a></li>\r\n
+        \                 <li><a href=\"/tw/lp-1032-1.html\">資料開放</a></li>\r\n                  <li><a
+        href=\"/tw/lp-1087-1.html\">消費者資訊</a></li>\r\n                  <li><a href=\"/tw/np-6250-1.html\">性別平等專區</a></li>\r\n
+        \                 <li><a href=\"/tw/np-2158-1.html\">財團法人資訊公開專區</a></li>\r\n
+        \               </ul>\r\n              </li>\r\n              <li><a href=\"/tw/np-294-1.html\">認識央行</a><ul>\r\n
+        \                 <li><a href=\"/tw/np-324-1.html\">央行簡介</a></li>\r\n                  <li><a
+        href=\"/tw/lp-326-1.html\">現任首長</a></li>\r\n                  <li><a href=\"/tw/lp-327-1.html\">歷任首長</a></li>\r\n
+        \                 <li><a href=\"/tw/np-325-1.html\">組織與職掌 </a></li>\r\n                  <li><a
+        href=\"/tw/np-328-1.html\">理監事名單 </a></li>\r\n                  <li><a href=\"/tw/np-329-1.html\">現任一級主管
+        </a></li>\r\n                  <li><a href=\"/tw/np-330-1.html\">職員進用方式 </a></li>\r\n
+        \                 <li><a href=\"/tw/lp-303-1.html\">首長演講辭 </a></li>\r\n                  <li><a
+        target=\"_blank\" href=\"https://www.law.cbc.gov.tw/Law/Info?LawID=LA01001005\"
+        title=\"中央銀行法(另開新視窗)\">中央銀行法</a></li>\r\n                  <li><a target=\"_blank\"
+        href=\"https://knowledge.cbc.gov.tw/child/\" title=\"兒童網頁(另開新視窗)\">兒童網頁</a></li>\r\n
+        \               </ul>\r\n              </li>\r\n            </ul></nav></div></section><footer
+        class=\"footer\"><div class=\"container\"><a class=\"accesskey\" href=\"#aB\"
+        id=\"aB\" accesskey=\"B\" title=\"頁尾區塊\">:::</a><div class=\"leftblock\"><div
+        class=\"footer_logo\"><img alt=\"中央銀行logo\" src=\"/Public/Images/201905/888190517182247e1b.png\"
+        /></div><p><a href=\"https://accessibility.moda.gov.tw/Applications/Detail?category=20260907153435\"
+        target=\"_blank\" title=\"無障礙標章2.0AA(另開視窗)\"><img alt=\"本站通過AA檢測等級無障礙網頁檢測\"
+        src=\"/Public/Images/201905/66819050716022d957.jpg\" /></a> <a href=\"https://www.gov.tw/?category=20200504142322\"
+        target=\"_blank\" title=\"我的E政府(另開視窗)\"><img alt=\"egov\" src=\"/Public/Images/201905/7151905071602d0354.png\"
+        /></a></p></div>\r\n          <div class=\"rightblock\"><div class=\"footer_info\"><ul
+        class=\"footer_link\">\t<li><a href=\"/tw/cp-307-36676-DE020-1.html\">政府網站資料開放宣告</a></li>\t<li><a
+        href=\"/tw/cp-307-1266-11216-1.html\">隱私權宣告</a></li>\t<li><a href=\"/tw/cp-307-1267-80C11-1.html\">資訊安全政策宣告</a></li>\t<li><a
+        href=\"/tw/cp-307-1268-ACC3A-1.html\">無障礙網頁快速鍵說明</a></li></ul><p>聯絡地址： 100243台北市中正區羅斯福路一段2號
+        <a href=\"https://maps.google.com/maps/ms?msid=203378435237394628137.0004d724baadbf04c298d&msa=0&ll=25.035216,121.511707&spn=0.043549,0.055189\"
+        target=\"_blank\" title=\"中央銀行地理位置圖(另開視窗)\">地圖</a><br />聯絡電話：(02)2357-1999,2393-6161
+        <a href=\"/tw/cp-307-26191-7696D-1.html\">營業時間</a><br />各局處室諮詢專線 免付費電話：0800-666268<br
+        />傳真： (02)2357-1974</p></div><span class=\"update\">更新日期：<em>2026-12-11</em></span></div>\r\n
+        \       </div></footer><div class=\"fixed_right_block\"><ul>\t<li><a class=\"cbcChat\"
+        href=\"https://qna.cbc.gov.tw/webchat/index.html?botid=cbc_qna_bot\" target=\"_blank\"
+        title=\"智能客服(另開新視窗)\">智能客服</a></li>\t<li><a class=\"facebook\" href=\"https://www.facebook.com/cbc.gov.tw/\"
+        target=\"_blank\" title=\"Facebook(另開新視窗)\">Facebook</a></li>\t<li><a class=\"youtube\"
+        href=\"https://www.youtube.com/user/TheCBCTube\" target=\"_blank\" title=\"Youtube(另開新視窗)\">Youtube</a></li>\t<li><a
+        class=\"ig\" href=\"https://www.instagram.com/cbc.gov.tw/\" target=\"_blank\"
+        title=\"IG(open new window)\">Instagram</a></li>\t<li><a class=\"app\" href=\"cp-890-46009-0D74C-1.html\"
+        title=\"中央銀行APP\">中央銀行APP</a></li>\t<li><a class=\"mailbox\" href=\"/tw/sp-opma-form-1.html\"
+        title=\"意見信箱\">意見信箱</a></li>\t<li><a accesskey=\"(另開新視窗)\" class=\"epaper\"
+        href=\"https://www.cbc.gov.tw/tw/rss-302-1.xml\" target=\"_blank\" title=\"RSS連結\">訂閱電子報</a></li></ul><a
+        class=\"right_menu close\" href=\"\">收合/CLOSE</a></div></div><a href=\"#aU\"
+        class=\"scrollToTop\" title=\"回頁首\">回頁首</a><script src=\"/Styles/Unit001/vendor/jquery.easing.min.js\"></script><script
+        src=\"/Styles/Unit001/vendor/slick/slick.js\"></script><script src=\"/Styles/Unit001/vendor/slick/slick-lightbox.js\"></script><script
+        src=\"/Styles/Unit001/js/hyui.js?ver=20020331\"></script><script src=\"/Styles/Unit001/js/customize.js\"></script><script
+        src=\"/Styles/Unit001/vendor/PgwSlider/2.3.1/pgwslider.js\"></script>\r\n\t\t<script>\r\n\t\t\t$(document).ready(function()
+        {\r\n\t\t\t\t$('.pgwSlider').pgwSlider({\r\n\t\t\t\t\tautoSlide: false,\r\n\t\t\t\t\tverticalCentering:
+        true,\r\n\t\t\t\t\tdisplayList: true,\r\n\t\t\t\t\tverticalCentering: true,\r\n\t\t\t\t\tlistPosition:
+        'right',\r\n\t\t\t\t\tdisplayControls:true,\r\n\t\t\t\t\ttouchControls:true,\r\n\t\t\t\t});\r\n\t\t\t});\r\n\t\t</script>\r\n\t\t</body>\r\n</html>"
+  recorded_at: Sun, 13 Dec 2026 01:34:19 GMT
 recorded_with: VCR 6.4.0
