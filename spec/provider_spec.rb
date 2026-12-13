@@ -735,5 +735,111 @@ describe Provider do
       _(logged).must_equal("#{provider.key}: RuntimeError: boom, skipping")
       _(Rate.where(dataset_key: provider.key, date: import_date).count).must_equal(0)
     end
+
+    describe "with a batch spanning several quarters" do
+      let(:dates) { [Date.new(2024, 2, 1), Date.new(2024, 5, 1), Date.new(2024, 8, 1)] }
+      let(:adapter) do
+        d = dates
+        Class.new(Provider::Adapters::Adapter) do
+          define_method(:fetch) { |**| d.map { |date| { date:, base: "EUR", quote: "USD", rate: 1.1 } } }
+        end
+      end
+
+      it "inserts and refreshes a quarter at a time, oldest first" do
+        windows = []
+        BlendedRate.stub(:refresh, ->(window) { windows << window }) do
+          provider.stub(:adapter, adapter) { provider.backfill(after: dates.first - 1) }
+        end
+
+        _(windows).must_equal(dates.map { |date| date..(date + CarryForward::LOOKBACK_DAYS) })
+      end
+
+      it "pauses between slices so a waiting writer can take the lock" do
+        slept = []
+        provider.stub(:sleep, ->(seconds) { slept << seconds }) do
+          provider.stub(:adapter, adapter) { provider.backfill(after: dates.first - 1) }
+        end
+
+        _(slept).must_equal([Provider::SLICE_PAUSE] * 2)
+      end
+
+      it "keeps the quarters committed before a refresh fails" do
+        logged = nil
+        failing = ->(window) { raise "boom" if window.begin.month == 5 }
+        Log.stub(:error, ->(message) { logged = message }) do
+          BlendedRate.stub(:refresh, failing) do
+            provider.stub(:adapter, adapter) { provider.backfill(after: dates.first - 1) }
+          end
+        end
+
+        _(logged).must_equal("#{provider.key}: RuntimeError: boom, skipping")
+        _(Rate.where(dataset_key: provider.key).select_map(:date)).must_equal([dates.first])
+      end
+
+      it "rescreens a quarter's last observation once the next quarter supplies its successor" do
+        spike = Date.new(2024, 12, 30)
+        series = { Date.new(2024, 12, 27) => 1.1, spike => 11.0, Date.new(2025, 1, 2) => 1.1 }
+        spiking = Class.new(Provider::Adapters::Adapter) do
+          define_method(:fetch) { |**| series.map { |date, rate| { date:, base: "EUR", quote: "USD", rate: } } }
+        end
+
+        windows = []
+        BlendedRate.stub(:refresh, ->(window) { windows << window }) do
+          provider.stub(:adapter, spiking) { provider.backfill(after: series.keys.first - 1) }
+        end
+
+        _(RateSpike.dataset.where(dataset_key: provider.key).select_map(:date)).must_equal([spike])
+        _(windows.last.begin).must_equal(spike)
+      end
+    end
+
+    describe "when another writer holds the lock" do
+      let(:writer) { Sequel.sqlite(DB.opts[:database]) }
+
+      before do
+        DB.synchronize { |conn| conn.busy_handler_timeout = 100 }
+        writer.run("BEGIN IMMEDIATE")
+      end
+
+      after do
+        writer.disconnect
+        DB.synchronize { |conn| conn.busy_handler_timeout = Integer(ENV.fetch("SQLITE_BUSY_TIMEOUT", 60_000)) }
+      end
+
+      it "retries the slice once the lock is released" do
+        warned = []
+        slept = []
+        Log.stub(:warn, ->(message) { warned << message }) do
+          provider.stub(:sleep, lambda { |seconds|
+            slept << seconds
+            writer.run("COMMIT")
+          },) do
+            provider.stub(:adapter, adapter) { provider.backfill }
+          end
+        end
+
+        _(slept).must_equal([Provider::BUSY_RETRY_DELAY])
+        _(warned).must_equal(["#{provider.key}: database is locked, retrying in #{Provider::BUSY_RETRY_DELAY}s " \
+                              "(1/#{Provider::BUSY_RETRIES})"])
+        _(Rate.where(dataset_key: provider.key, date: import_date).count).must_equal(1)
+      end
+
+      it "gives up after the last retry" do
+        logged = nil
+        slept = 0
+        Log.stub(:warn, ->(_) {}) do
+          Log.stub(:error, ->(message) { logged = message }) do
+            provider.stub(:sleep, ->(_) { slept += 1 }) do
+              provider.stub(:adapter, adapter) { provider.backfill }
+            end
+          end
+        end
+
+        _(slept).must_equal(Provider::BUSY_RETRIES)
+        _(logged).must_equal("#{provider.key}: Sequel::DatabaseError: SQLite3::BusyException: database is locked, " \
+                             "skipping")
+        _(Rate.where(dataset_key: provider.key, date: import_date).count).must_equal(0)
+      end
+    end
   end
 end
