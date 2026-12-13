@@ -1,0 +1,12 @@
+{
+  "key": "RMA",
+  "name": "Royal Monetary Authority of Bhutan",
+  "country_code": "BT",
+  "rate_type": "indicative rate",
+  "pivot_currency": "BTN",
+  "data_url": "https://www.rma.org.bt/exchangeRates/",
+  "terms_url": null,
+  "publish_schedule": "*/30 3-8 * * 1-5",
+  "publish_cadence": "daily",
+  "coverage_start": "2024-04-29"
+}
