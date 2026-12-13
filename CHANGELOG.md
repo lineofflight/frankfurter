@@ -22,6 +22,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Bank of Albania (BSH) as a data provider. (#371)
 - Banco Central de Nicaragua (BCN) as a data provider. (#300)
 - Banco Central de Reserva del Perú (BCRP) as a data provider. (#607)
+- Barbadian dollar (BBD), Belize dollar (BZD) and São Tomé and Príncipe dobra (STN) pegs. (#443, #451, #412)
 - Cash and banknote rates as datasets `TCMB.BANKNOTE`, `DAB.CASH` and `BCT.BUREAU`. (#803)
 - Central Board of Indirect Taxes and Customs (CBIC) as a data provider. (#789)
 - National Bank of Serbia (NBS) as a data provider. (#301)
