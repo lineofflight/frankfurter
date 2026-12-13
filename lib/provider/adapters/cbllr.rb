@@ -11,8 +11,8 @@ class Provider
     # dollar (LRD) on a Drupal-rendered HTML page. CBL is the only national authority quoting LRD; Liberia operates a
     # dollarized economy alongside the local currency.
     #
-    # The bare acronym "CBL" already collides with the Central Bank of Libya (#394, declined), so the adapter key
-    # smushes in the country code: CBLLR.
+    # The bare acronym "CBL" belongs to the Central Bank of Libya (#394), so the adapter key smushes in the country
+    # code: CBLLR.
     #
     # The page lists ~14 entries per page sorted newest-first, with a ?page=N 0-indexed pager reaching back to
     # 2012-07-05. The full archive is ~105 pages. The adapter walks pages newest-first and stops once it sees a row
