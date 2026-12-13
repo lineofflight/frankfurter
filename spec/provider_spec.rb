@@ -754,6 +754,15 @@ describe Provider do
         _(windows).must_equal(dates.map { |date| date..(date + CarryForward::LOOKBACK_DAYS) })
       end
 
+      it "pauses between slices so a waiting writer can take the lock" do
+        slept = []
+        provider.stub(:sleep, ->(seconds) { slept << seconds }) do
+          provider.stub(:adapter, adapter) { provider.backfill(after: dates.first - 1) }
+        end
+
+        _(slept).must_equal([Provider::SLICE_PAUSE] * 2)
+      end
+
       it "keeps the quarters committed before a refresh fails" do
         logged = nil
         failing = ->(window) { raise "boom" if window.begin.month == 5 }

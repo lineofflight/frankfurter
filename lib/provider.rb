@@ -30,6 +30,11 @@ class Provider < Sequel::Model(:providers)
   # refreshes one blend chunk and holds the write lock well under the busy timeout; a year held it for minutes.
   SLICE_MONTHS = 3
 
+  # Seconds between slices. The sqlite3 gem holds the GVL while a statement runs, so another backfill thread waiting in
+  # its busy handler gets to retry about once per scheduler tick and misses a release that lasts milliseconds. Sleeping
+  # releases the GVL and lets it in.
+  SLICE_PAUSE = 0.05
+
   # Attempts a slice makes to take SQLite's write lock after the busy timeout expires, and the pause between them.
   BUSY_RETRIES = 5
   BUSY_RETRY_DELAY = 10
@@ -207,7 +212,9 @@ class Provider < Sequel::Model(:providers)
       # would hold the write lock through the derived refresh of decades, twenty minutes for CNB, past the busy timeout
       # of every other backfill. A transaction per slice keeps the hold to seconds, and a crash keeps the slices done.
       # Oldest first, so each slice's last observation is rescreened when the next slice supplies its successor.
-      records.group_by { |r| [r[:date].year, (r[:date].month - 1) / SLICE_MONTHS] }.sort.each do |_, slice|
+      slices = records.group_by { |r| [r[:date].year, (r[:date].month - 1) / SLICE_MONTHS] }.sort
+      slices.each_with_index do |(_, slice), index|
+        sleep(SLICE_PAUSE) if index.positive?
         inserted = retrying_when_locked { ingest(slice, series) }
         Log.info("#{key}: inserted #{inserted} rates")
         next if inserted.zero?
