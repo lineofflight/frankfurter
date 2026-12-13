@@ -44,6 +44,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   CSV.
 - The first boot after upgrading a self-hosted install from before 2.6.1 rebuilds coverage, rollups and blends. (#797)
 - A base the selected providers never quote returns 422 rather than an empty list.
+- CBC's TWD rate updates daily instead of in monthly batches. (#845)
 
 ### Fixed
 
