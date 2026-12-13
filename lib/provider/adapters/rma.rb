@@ -2,6 +2,7 @@
 
 require "nokogiri"
 
+require "log"
 require "provider/adapters/adapter"
 
 class Provider
@@ -24,6 +25,16 @@ class Provider
       URL = "https://www.rma.org.bt/exchangeRates/"
       ALIASES = { "EURO" => "EUR" }.freeze
       UNITS = { "JPY" => 100 }.freeze
+
+      # Tables whose labels slipped out of step with their rows, by date: the labels as published, then the ones the
+      # rows belong to. On 2025-03-01 EURO repeats, USD is gone, and every row after the repeat carries the label of the
+      # row before it; the values are those of RMA's tables on 2025-02-28 and 2025-03-02.
+      SLIPPED_LABELS = {
+        Date.new(2025, 3, 1) => [
+          ["AUD", "CAD", "DKK", "EUR", "EUR", "HKD", "JPY", "NOK", "GBP", "SGD", "SEK", "CHF"],
+          ["AUD", "CAD", "DKK", "EUR", "HKD", "JPY", "NOK", "GBP", "SGD", "SEK", "CHF", "USD"],
+        ],
+      }.freeze
 
       class << self
         def backfill_range = 30
@@ -52,10 +63,14 @@ class Provider
 
         table = Nokogiri::HTML.parse(html).at_css("table#dataTable") || raise("RMA: no rates table for #{date}")
         rows = table.css("tbody tr").map { |row| row.css("td") }.select { |cells| cells.length >= 5 }
-        codes = rows.map { |cells| code(cells[0]) }
-        # A code listed twice means the labels slipped: on 2025-03-01 EURO repeats, USD is gone, and every row after the
-        # repeat carries the next currency's label. No label on such a table can be trusted.
-        return [] if codes.compact.uniq.size < codes.compact.size
+        codes = relabel(rows.map { |cells| code(cells[0]) }, date)
+        # A code listed twice means the labels slipped, as in SLIPPED_LABELS. Until that day is mapped, none of its
+        # labels can be trusted.
+        repeated = codes.compact.tally.select { |_, count| count > 1 }.keys
+        if repeated.any?
+          Log.warn("RMA: #{date} lists #{repeated.join(", ")} more than once, skipping the day")
+          return []
+        end
 
         rows.zip(codes).filter_map do |cells, code|
           buy = Float(cells[3].text.strip, exception: false)
@@ -74,6 +89,11 @@ class Provider
       end
 
       private
+
+      def relabel(codes, date)
+        published, corrected = SLIPPED_LABELS[date]
+        codes == published ? corrected : codes
+      end
 
       def code(cell)
         label = cell.at_css("p")&.text&.strip

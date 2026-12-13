@@ -72,11 +72,32 @@ class Provider
         _(records.first[:rate]).must_equal(13.5)
       end
 
-      it "drops a table whose labels slipped" do
-        rows = row("EURO", "-", "-", "91.2", "91.87") + row("EURO", "-", "-", "11.19", "11.27") +
-               row("HKD", "-", "-", "58.01", "58.46")
+      # RMA's 2025-03-01 table as published: EURO twice, no USD, and every label after the repeat one row early.
+      let(:slipped) do
+        [
+          ["AUD", "54.83", "55.22"], ["CAD", "60.7", "61.18"], ["DKK", "12.23", "12.32"], ["EURO", "91.2", "91.87"],
+          ["EURO", "11.19", "11.27"], ["HKD", "58.01", "58.46"], ["JPY", "7.79", "7.85"], ["NOK", "110.32", "111.08"],
+          ["GBP", "64.86", "65.38"], ["SGD", "8.16", "8.22"], ["SEK", "96.88", "97.64"], ["CHF", "86.99", "87.64"],
+        ].map { |code, buy, sell| row(code, "-", "-", buy, sell) }.join
+      end
 
-        _(adapter.parse(page(rows), date: Date.new(2025, 3, 1))).must_be_empty
+      it "relabels the slipped 2025-03-01 table" do
+        rates = adapter.parse(page(slipped), date: Date.new(2025, 3, 1)).to_h { |r| [r[:base], r[:rate]] }
+
+        _(rates).must_equal(
+          "AUD" => 55.025, "CAD" => 60.94, "DKK" => 12.275, "EUR" => 91.535, "HKD" => 11.23, "JPY" => 0.58235,
+          "NOK" => 7.82, "GBP" => 110.7, "SGD" => 65.12, "SEK" => 8.19, "CHF" => 97.26, "USD" => 87.315,
+        )
+      end
+
+      it "skips and warns on a repeated code on any other day" do
+        logged = nil
+        records = Log.stub(:warn, ->(message) { logged = message }) do
+          adapter.parse(page(slipped), date: Date.new(2026, 12, 11))
+        end
+
+        _(records).must_be_empty
+        _(logged).must_include("EUR")
       end
 
       it "returns nothing for a day without data" do
