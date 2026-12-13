@@ -15,17 +15,87 @@ class Provider < Sequel::Model(:providers)
       let(:adapter) { CBC.new }
 
       it "fetches rates with date range" do
-        dataset = adapter.fetch(after: Date.new(2026, 2, 1), upto: Date.new(2026, 2, 5))
+        dataset = adapter.fetch(after: Date.new(2026, 11, 27), upto: Date.new(2026, 11, 30))
 
         _(dataset).wont_be_empty
+        _(dataset.map { |r| r[:date] }.uniq.sort).must_equal([Date.new(2026, 11, 27), Date.new(2026, 11, 30)])
       end
 
       it "fetches multiple currencies per date" do
-        dataset = adapter.fetch(after: Date.new(2026, 2, 1), upto: Date.new(2026, 2, 5))
+        dataset = adapter.fetch(after: Date.new(2026, 11, 27), upto: Date.new(2026, 11, 30))
         dates = dataset.map { |r| r[:date] }.uniq
         sample = dataset.select { |r| r[:date] == dates.first }
 
         _(sample.size).must_be(:>, 1)
+      end
+
+      it "takes TWD from the closing rates for dates the file does not have yet" do
+        dataset = adapter.fetch(after: Date.new(2026, 11, 27), upto: Date.new(2026, 12, 3))
+        twd, others = dataset.partition { |r| r[:quote] == "TWD" }
+
+        _(twd.map { |r| r[:date] }.sort).must_equal(
+          [
+            Date.new(2026, 11, 27),
+            Date.new(2026, 11, 30),
+            Date.new(2026, 12, 1),
+            Date.new(2026, 12, 2),
+            Date.new(2026, 12, 3),
+          ],
+        )
+        _(twd.map { |r| r[:base] }.uniq).must_equal(["USD"])
+        _(others.map { |r| r[:date] }.uniq.sort).must_equal([Date.new(2026, 11, 27), Date.new(2026, 11, 30)])
+      end
+
+      it "yields revisited days apart from new ones" do
+        batches = []
+        CBC.fetch_each(after: Date.new(2026, 12, 2)) { |records| batches << records }
+        revisited, fresh = batches
+
+        _(batches.size).must_equal(2)
+        _(revisited.map { |r| r[:date] }.max).must_be(:<, Date.new(2026, 12, 2))
+        _(revisited.map { |r| r[:quote] }).must_include("JPY")
+        _(fresh).wont_be_empty
+        _(fresh.map { |r| r[:quote] }.uniq).must_equal(["TWD"])
+        _(fresh.map { |r| r[:date] }.min).must_equal(Date.new(2026, 12, 2))
+      end
+
+      it "parses closing rates as TWD per USD" do
+        html = <<~HTML
+          <table class="rwd-table">
+            <tr><th>標題(日期)</th><th>NTD/USD</th></tr>
+            <tr><td><span>2026/12/11</span></td><td><span>33.096</span></td></tr>
+            <tr><td><span>2026/1/5</span></td><td><span>31.512</span></td></tr>
+          </table>
+        HTML
+
+        records = adapter.parse_closing(html)
+
+        _(records).must_equal(
+          [
+            { date: Date.new(2026, 12, 11), base: "USD", quote: "TWD", rate: 33.096 },
+            { date: Date.new(2026, 1, 5), base: "USD", quote: "TWD", rate: 31.512 },
+          ],
+        )
+      end
+
+      it "filters closing rates by date range" do
+        html = <<~HTML
+          <table class="rwd-table">
+            <tr><td><span>2026/12/11</span></td><td><span>33.096</span></td></tr>
+            <tr><td><span>2026/12/10</span></td><td><span>33.008</span></td></tr>
+            <tr><td><span>2026/12/09</span></td><td><span>33.016</span></td></tr>
+          </table>
+        HTML
+
+        records = adapter.parse_closing(html, Date.new(2026, 12, 10), Date.new(2026, 12, 10))
+
+        _(records.map { |r| r[:rate] }).must_equal([33.008])
+      end
+
+      it "raises when the closing rates table is missing" do
+        error = _ { adapter.parse_closing("<html><body>維護中</body></html>") }.must_raise(RuntimeError)
+
+        _(error.message).must_match(/no closing rates/)
       end
 
       it "parses rows with correct base and quote for X/USD convention" do
