@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Bank of Albania (BSH) as a data provider. (#371)
 - Banco Central de Nicaragua (BCN) as a data provider. (#300)
 - Banco Central de Reserva del Perú (BCRP) as a data provider. (#607)
 - Cash and banknote rates as datasets `TCMB.BANKNOTE`, `DAB.CASH` and `BCT.BUREAU`. (#803)
