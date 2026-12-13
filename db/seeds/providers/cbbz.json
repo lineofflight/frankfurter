@@ -1,0 +1,12 @@
+{
+  "key": "CBBZ",
+  "name": "Central Bank of Belize",
+  "country_code": "BZ",
+  "rate_type": "official rate",
+  "pivot_currency": "BZD",
+  "data_url": "https://www.centralbank.org.bz/home/statistics/rates/exchange-rates",
+  "terms_url": null,
+  "publish_schedule": "*/30 21-23 * * 1-5",
+  "publish_cadence": "daily",
+  "coverage_start": "2010-01-04"
+}
