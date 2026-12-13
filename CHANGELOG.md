@@ -2,21 +2,15 @@
 
 All notable changes to the Frankfurter API will be documented in this file.
 
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
-and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
 ### Added
 
-- Central banks of Albania (BSH), Bangladesh (BB), Barbados (CBB), Belize (CBBZ), Bhutan (RMA), Bulgaria (BNB), Cabo
-  Verde (BCVCV), the Dominican Republic (BCRD), Ghana (BOG), Guinea (BCRG), Honduras (BCH), Iran (CBIIR), Laos (BOL),
-  Libya (CBL), Nicaragua (BCN), Peru (BCRP), São Tomé and Príncipe (BCSTP), Saudi Arabia (SAMA), Serbia (NBS), the UAE
-  (CBUAE) and Uganda (BOU) as data providers.
-- Customs and tax authorities of India (CBIC), Mauritius (MRA), New Zealand (NZCS), Switzerland (ESTV) and Uganda
-  (URA) as data providers.
-- Coin Metrics (CM) and the Japan Virtual and Crypto assets Exchange Association (JVCEA) as data providers, adding crypto
-  assets with CME futures or a CME CF Reference Rate, plus USDT and USDC. (#785)
+- Central banks of Albania (BSH), Bangladesh (BB), Barbados (CBB), Belize (CBBZ), Bhutan (RMA), Bulgaria (BNB), Cabo Verde (BCVCV), the Dominican Republic (BCRD), Ghana (BOG), Guinea (BCRG), Honduras (BCH), Iran (CBIIR), Laos (BOL), Libya (CBL), Nicaragua (BCN), Peru (BCRP), São Tomé and Príncipe (BCSTP), Saudi Arabia (SAMA), Serbia (NBS), the UAE (CBUAE) and Uganda (BOU) as data providers.
+- Customs and tax authorities of India (CBIC), Mauritius (MRA), New Zealand (NZCS), Switzerland (ESTV) and Uganda (URA) as data providers.
+- Coin Metrics (CM) and the Japan Virtual and Crypto assets Exchange Association (JVCEA) as data providers, adding crypto assets with CME futures or a CME CF Reference Rate, plus USDT and USDC. (#785)
 - Barbadian dollar, Belize dollar and São Tomé and Príncipe dobra pegs.
 - Cash and banknote rates as datasets `TCMB.BANKNOTE`, `DAB.CASH` and `BCT.BUREAU`. (#803)
 - Provider datasets, such as NBP's Table A and B, selectable by key in `providers=` and provider rate routes. (#797)
@@ -79,13 +73,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Czech National Bank's clearing ECU (XCU) of 1993 to 1995, missing from the currency catalogue. (#762)
 - Natsionalnyi Bank Ukrainy's somoni quotes, labelled ZAL from November 2000 to November 2002. (#762)
 
-Existing installs keep the days the old backfill skipped, since backfill resumes from the newest stored date. Run
-`bundle exec rake backfill FULL=1` once after upgrading to fill them; it refetches from each provider's coverage start
-and skips rows already stored, so it is safe but slow.
+Existing installs keep the days the old backfill skipped, since backfill resumes from the newest stored date. Run `bundle exec rake backfill FULL=1` once after upgrading to fill them; it refetches from each provider's coverage start and skips rows already stored, so it is safe but slow.
 
-Blends keep their old values for the relabelled history and the screened typos until rebuilt. Run
-`bundle exec rake blend:rebuild` once after upgrading; it rebuilds in place, so queries keep reading the tables while it
-runs.
+Blends keep their old values for the relabelled history and the screened typos until rebuilt. Run `bundle exec rake blend:rebuild` once after upgrading; it rebuilds in place, so queries keep reading the tables while it runs.
 
 ## [2.6.0] - 2026-09-30
 
