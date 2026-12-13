@@ -84,6 +84,17 @@ class Provider < Sequel::Model(:providers)
         end
       end
 
+      it "yields revisited days apart from new ones" do
+        batches = []
+        BOA.fetch_each(after: Date.new(2026, 5, 15)) { |records| batches << records }
+        revisited, fresh = batches
+
+        _(batches.size).must_equal(2)
+        _(revisited.map { |r| r[:date] }.max).must_equal(Date.new(2026, 4, 30))
+        _(revisited.map { |r| r[:date] }.min).must_be(:>=, Date.new(2026, 5, 15) - BOA::LOOKBACK)
+        _(fresh.map { |r| r[:date] }.min).must_equal(Date.new(2026, 12, 7))
+      end
+
       describe "#parse_daily" do
         let(:html) do
           <<~HTML

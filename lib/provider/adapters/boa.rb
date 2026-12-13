@@ -15,8 +15,8 @@ class Provider
     # month, so it lags by up to ~3 weeks. A daily page carries the same rates for the five latest business days and
     # bridges the gap until the next refresh. The archive wins where both have a rate.
     #
-    # Backfill resumes from the latest stored date, so a refresh does not reach back for dates the page dropped before
-    # we caught them (an outage of a week or more). Those need a hand backfill from before the gap.
+    # The page keeps the row backfill resumes from current, so each fetch also revisits the archive a few months back: a
+    # refresh then fills any date the page dropped before we caught it (an outage of a week or more).
     #
     # The XLSX URL embeds the publication year and month under /stoodroa/YYYY/MM/, so the adapter scrapes the
     # donnees-historiques hub for the current link rather than hardcoding a path.
@@ -40,6 +40,9 @@ class Provider
       DAILY_URL = "https://www.bank-of-algeria.dz/taux-de-change-journalier/"
       EXCEL_EPOCH = Date.new(1899, 12, 30)
       JPY_UNITS = 100
+      # Days before the newest stored row to revisit the archive. A refresh lands up to about three weeks into the next
+      # month, so a dropped date can be some 50 days old by then. Three months still catches a refresh a month late.
+      LOOKBACK = 92
 
       # Map non-ISO sheet labels back to ISO 4217 codes. The workbook uses "EURO" in place of "EUR".
       SHEET_NAME_OVERRIDES = {
@@ -47,20 +50,30 @@ class Provider
       }.freeze
 
       class << self
-        # Whole-archive fetch — backfill rebuilds the full series each time the consolidated XLSX is refreshed (roughly
-        # monthly). Large range keeps it in a single fetch.
-        def backfill_range = 36_525
+        # A page rate is stored before the archive covers its date, and backfill never overwrites, so flag any day the
+        # archive disagrees.
+        def revises? = true
+
+        # Yields the revisited days apart from the new ones: backfill refreshes everything derived from a batch that
+        # adds a row, and the revisited days are already stored except when a refresh fills a gap.
+        def fetch_each(after: nil)
+          return if after && after >= Date.today
+
+          adapter = new
+          if after
+            revisited = adapter.fetch(after: after - LOOKBACK, upto: after - 1)
+            yield revisited if revisited.any?
+          end
+          records = adapter.fetch(after:)
+          yield records if records.any?
+        end
       end
 
       def fetch(after: nil, upto: nil)
-        archive = parse(download(locate_archive_url), after: after, upto: upto)
-        archived = archive.to_set { |r| [r[:date], r[:base]] }
-        daily = parse_daily(download(DAILY_URL), after: after, upto: upto)
-
-        archive + daily.reject { |r| archived.include?([r[:date], r[:base]]) }
+        records.select { |r| (after.nil? || r[:date] >= after) && (upto.nil? || r[:date] <= upto) }
       end
 
-      def parse_daily(html, after: nil, upto: nil)
+      def parse_daily(html)
         tables = Nokogiri::HTML.parse(html).css("table")
         codes = tables.first&.css("tbody tr")&.map { |row| row.css("td").first.text.strip }
         raise "BoA: no rate table on #{DAILY_URL}" if codes.nil? || codes.empty?
@@ -69,8 +82,6 @@ class Provider
           date = Date.strptime(table.css("thead th").last.text.strip, "%d-%m-%Y")
           values = table.css("tbody tr").map { |row| row.css("td").last.text.strip }
           raise "BoA: #{date} has #{values.size} rates for #{codes.size} currencies" unless values.size == codes.size
-          next [] if after && date < after
-          next [] if upto && date > upto
 
           codes.zip(values).filter_map do |code, text|
             next if code == "SDR"
@@ -81,7 +92,7 @@ class Provider
         end
       end
 
-      def parse(xlsx_data, after: nil, upto: nil)
+      def parse(xlsx_data)
         dataset = []
 
         Zip::File.open_buffer(StringIO.new(xlsx_data)) do |zip|
@@ -98,7 +109,7 @@ class Provider
 
             sheet_path = "xl/#{target}"
             sheet_xml = zip.read(sheet_path)
-            dataset.concat(parse_sheet(sheet_xml, base, after: after, upto: upto))
+            dataset.concat(parse_sheet(sheet_xml, base))
           end
         end
 
@@ -106,6 +117,16 @@ class Provider
       end
 
       private
+
+      # Both sources in full, fetched once per adapter so the revisited and new batches share them. The archive wins
+      # where both have a rate.
+      def records
+        @records ||= begin
+          archive = parse(download(locate_archive_url))
+          archived = archive.to_set { |r| [r[:date], r[:base]] }
+          archive + parse_daily(download(DAILY_URL)).reject { |r| archived.include?([r[:date], r[:base]]) }
+        end
+      end
 
       def locate_archive_url
         body = download(HUB_URL)
@@ -135,7 +156,7 @@ class Provider
         code
       end
 
-      def parse_sheet(xml, base, after:, upto:)
+      def parse_sheet(xml, base)
         doc = Ox.parse(xml)
         records = []
 
@@ -168,9 +189,6 @@ class Provider
           next unless serial && value
 
           date = EXCEL_EPOCH + serial
-          next if after && date < after
-          next if upto && date > upto
-
           rate = base == "JPY" ? value / JPY_UNITS : value
           next if rate.zero?
 
