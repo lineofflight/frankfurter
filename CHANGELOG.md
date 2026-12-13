@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Banco Central de Reserva del Perú (BCRP) as a data provider. (#607)
 - Cash and banknote rates as datasets `TCMB.BANKNOTE`, `DAB.CASH` and `BCT.BUREAU`. (#803)
 - Central Board of Indirect Taxes and Customs (CBIC) as a data provider. (#789)
 - National Bank of Serbia (NBS) as a data provider. (#301)
