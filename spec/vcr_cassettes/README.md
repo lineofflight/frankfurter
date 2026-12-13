@@ -1,16 +1,10 @@
 # VCR cassettes
 
-Record real responses with fixed `after:` and `upto:` dates, usually 3–5 days apart.
-For feeds that return whole archives, trim the recorded payload to at most 100
-parsed rate records per response. Aim for 30–50 when coverage allows it.
+Record real responses with fixed `after:` and `upto:` dates, usually 3–5 days apart. For feeds that return whole archives, trim the recorded payload to at most 100 parsed rate records per response. Aim for 30–50 when coverage allows it.
 
-Retain published values, headers, relevant sheets and representative edge cases.
-Keep dates outside the requested bounds so filtering assertions still prove
-something. Preserve missing values, hidden rows, unit changes and overlapping
-sources where the tests depend on them. Update `Content-Length` after trimming.
+Retain published values, headers, relevant sheets and representative edge cases. Keep dates outside the requested bounds so filtering assertions still prove something. Preserve missing values, hidden rows, unit changes and overlapping sources where the tests depend on them. Update `Content-Length` after trimming.
 
-Compare parsed records before and after: every retained record must match the
-original recording. Run the existing suite without weakening its assertions:
+Compare parsed records before and after: every retained record must match the original recording. Run the existing suite without weakening its assertions:
 
 ```sh
 APP_ENV=test bundle exec rake
@@ -37,5 +31,4 @@ The September 2026 workbook sweep retained:
 | RBV | 35 | Value dates, date bounds |
 | BOJA | 42 | Headline currencies, date bounds |
 
-Other existing cassettes may exceed the limit. Profile with
-`bundle exec rake spec TESTOPTS=--verbose` before choosing the next ones to trim.
+Other existing cassettes may exceed the limit. Profile with `bundle exec rake spec TESTOPTS=--verbose` before choosing the next ones to trim.
