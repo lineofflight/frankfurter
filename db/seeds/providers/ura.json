@@ -1,0 +1,41 @@
+{
+  "key": "URA",
+  "name": "Uganda Revenue Authority",
+  "country_code": "UG",
+  "terms_url": "https://ura.go.ug/en/terms-of-use/",
+  "datasets": [
+    {
+      "key": "URA.INCOME",
+      "default": true,
+      "blends": false,
+      "rate_type": "income tax exchange rate",
+      "pivot_currency": "UGX",
+      "data_url": "https://ura.go.ug/en/exchange-rates/",
+      "publish_schedule": "0 6,12,18 * * *",
+      "publish_cadence": "daily",
+      "coverage_start": "2009-05-01"
+    },
+    {
+      "key": "URA.IMPORT",
+      "default": false,
+      "rate_type": "import customs rate",
+      "frequency": "monthly",
+      "pivot_currency": "UGX",
+      "data_url": "https://ura.go.ug/en/exchange-rates/",
+      "publish_schedule": "0 6,12,18 * * *",
+      "publish_cadence": "monthly",
+      "coverage_start": "2005-01-01"
+    },
+    {
+      "key": "URA.EXPORT",
+      "default": false,
+      "rate_type": "export customs rate",
+      "frequency": "monthly",
+      "pivot_currency": "UGX",
+      "data_url": "https://ura.go.ug/en/exchange-rates/",
+      "publish_schedule": "0 6,12,18 * * *",
+      "publish_cadence": "monthly",
+      "coverage_start": "2009-09-01"
+    }
+  ]
+}
