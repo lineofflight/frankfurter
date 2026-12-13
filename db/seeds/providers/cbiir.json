@@ -1,0 +1,12 @@
+{
+  "key": "CBIIR",
+  "name": "Central Bank of Iran",
+  "country_code": "IR",
+  "rate_type": "reference rate",
+  "pivot_currency": "IRR",
+  "data_url": "https://www.cbi.ir/ExRates/rates_en.aspx",
+  "terms_url": "https://www.cbi.ir/page/legal_en.aspx",
+  "publish_schedule": "*/30 5-7 * * 0-4,6",
+  "publish_cadence": "daily",
+  "coverage_start": "1992-03-25"
+}
