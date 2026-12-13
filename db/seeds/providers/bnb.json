@@ -1,0 +1,12 @@
+{
+  "key": "BNB",
+  "name": "Bulgarian National Bank",
+  "country_code": "BG",
+  "rate_type": "historical reference",
+  "pivot_currency": "BGN",
+  "data_url": "https://www.bnb.bg/Statistics/StExternalSector/StExchangeRates/StERForeignCurrencies/index.htm",
+  "terms_url": "https://www.bnb.bg/AboutUs/PressOffice/PORightsUsing/index.htm",
+  "publish_schedule": null,
+  "publish_cadence": null,
+  "coverage_start": "1991-02-19"
+}
