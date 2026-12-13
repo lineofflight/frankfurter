@@ -11,7 +11,8 @@ class Provider
     # Banco Central de Honduras. Publishes the daily price of the US dollar as one full-history XLSX from 2000-01-03,
     # with a row per date and side: the Excel serial date in column A, "Compra" or "Venta" in column B, and lempiras per
     # dollar in column C. The buying price is the official reference rate (Tipo de Cambio de Referencia); the selling
-    # price adds a margin, so only Compra rows are kept.
+    # price adds a margin, so only Compra rows are kept. Prices are stored as doubles and displayed to four decimals, so
+    # rates are rounded to four to keep float noise out of stored digits.
     #
     # Each rate is dated the business day after it is published, which puts it up to ten days ahead across the Holy Week
     # and Morazán week holidays.
@@ -32,14 +33,14 @@ class Provider
 
       def parse(xlsx, after: nil, upto: nil)
         strings, sheet = read_workbook(xlsx)
-        records = Ox.parse(sheet).locate("worksheet/sheetData/row").filter_map do |row|
+        records = Ox.parse(sheet).locate("*/sheetData/row").filter_map do |row|
           cells = row.locate("c").to_h { |cell| [cell["r"].to_s.sub(/\d+\z/, ""), cell] }
           next unless cells["B"] && cells["B"]["t"] == "s" && strings[cell_text(cells["B"]).to_i] == "Compra"
 
           rate = Float(cell_text(cells["C"]), exception: false) if cells["C"]
           next unless rate
 
-          { date: EXCEL_EPOCH + Integer(cell_text(cells["A"])), base: "USD", quote: "HNL", rate: }
+          { date: EXCEL_EPOCH + Integer(cell_text(cells["A"])), base: "USD", quote: "HNL", rate: rate.round(4) }
         end
         raise "BCH: no Compra rows in workbook" if records.empty?
 
@@ -59,7 +60,7 @@ class Provider
         raise "BCH: sheet1.xml missing from workbook" unless sheet
         raise "BCH: sharedStrings.xml missing from workbook" unless strings
 
-        [Ox.parse(strings).locate("sst/si").map { |si| si.locate("t").map(&:text).join }, sheet]
+        [Ox.parse(strings).locate("*/si").map { |si| si.locate("t").map(&:text).join }, sheet]
       end
 
       def cell_text(cell)

@@ -3,7 +3,7 @@
   "name": "Banco Central de Honduras",
   "country_code": "HN",
   "rate_type": "reference rate",
-  "pivot_currency": "USD",
+  "pivot_currency": "HNL",
   "data_url": "https://www.bch.hn/estadisticas-y-publicaciones-economicas/reportes-dinamicos/tipo-de-cambio/tipo-de-cambio-nominal",
   "terms_url": "https://www.bch.hn/marco-legal/aviso-legal",
   "publish_schedule": "*/30 20-23 * * 1-5",

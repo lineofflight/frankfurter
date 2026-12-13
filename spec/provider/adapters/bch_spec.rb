@@ -39,15 +39,24 @@ class Provider < Sequel::Model(:providers)
         _(rows.map { |r| r[:date] }).must_equal([Date.new(2025, 9, 26), Date.new(2025, 10, 6)])
       end
 
-      it "raises on a workbook without Compra rows" do
-        buffer = Zip::OutputStream.write_buffer do |zip|
-          zip.put_next_entry("xl/sharedStrings.xml")
-          zip.write("<sst><si><t>Fecha</t></si></sst>")
-          zip.put_next_entry("xl/worksheets/sheet1.xml")
-          zip.write('<worksheet><sheetData><row r="1"><c r="A1" t="s"><v>0</v></c></row></sheetData></worksheet>')
-        end
+      it "rounds float noise to the four decimals the workbook displays" do
+        cells = '<c r="A2"><v>46367</v></c><c r="B2" t="s"><v>1</v></c><c r="C2"><v>26.889100000000013</v></c>'
+        rows = adapter.parse(workbook("<row r=\"2\">#{cells}</row>"))
 
-        _ { adapter.parse(buffer.string) }.must_raise(RuntimeError)
+        _(rows).must_equal([{ date: Date.new(2026, 12, 11), base: "USD", quote: "HNL", rate: 26.8891 }])
+      end
+
+      it "raises on a workbook without Compra rows" do
+        _ { adapter.parse(workbook('<row r="1"><c r="A1" t="s"><v>0</v></c></row>')) }.must_raise(RuntimeError)
+      end
+
+      def workbook(rows)
+        Zip::OutputStream.write_buffer do |zip|
+          zip.put_next_entry("xl/sharedStrings.xml")
+          zip.write("<sst><si><t>Fecha</t></si><si><t>Compra</t></si></sst>")
+          zip.put_next_entry("xl/worksheets/sheet1.xml")
+          zip.write("<worksheet><sheetData>#{rows}</sheetData></worksheet>")
+        end.string
       end
     end
   end
