@@ -14,10 +14,13 @@ describe Dataset do
       _(dataset.lookback_days).must_equal(14)
     end
 
-    it "keeps monthly and quarterly values out of the blend and carries them across their period" do
+    it "keeps fortnightly, monthly and quarterly values out of the blend and carries them across their period" do
+      fortnightly = Dataset.new { |d| d.frequency = "fortnightly" }
       monthly = Dataset.new { |d| d.frequency = "monthly" }
       quarterly = Dataset.new { |d| d.frequency = "quarterly" }
 
+      _(fortnightly.blends?).must_equal(false)
+      _(fortnightly.lookback_days).must_equal(28)
       _(monthly.blends?).must_equal(false)
       _(monthly.lookback_days).must_equal(45)
       _(quarterly.blends?).must_equal(false)
