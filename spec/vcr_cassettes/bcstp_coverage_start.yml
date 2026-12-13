@@ -1,0 +1,1916 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: https://www.bcstp.st/Cambio
+    body:
+      encoding: ASCII-8BIT
+      string: ''
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Host:
+      - www.bcstp.st
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Cache-Control:
+      - private
+      Content-Type:
+      - text/html; charset=utf-8
+      Server:
+      - Microsoft-IIS/10.0
+      Content-Security-Policy:
+      - default-src 'self'; script-src 'self' 'nonce-D8JIL5ohukmRPXIjm9DJcw=='; style-src
+        'self' 'nonce-D8JIL5ohukmRPXIjm9DJcw=='; img-src 'self' data:; frame-src 'self'
+        https://www.youtube.com;
+      Set-Cookie:
+      - ASP.NET_SessionId=qenyama4ihu3it5xlwnrodsr; path=/; HttpOnly; SameSite=Lax
+      X-Aspnet-Version:
+      - 4.0.30319
+      X-Powered-By:
+      - ASP.NET
+      Strict-Transport-Security:
+      - max-age=15768000; includeSubDomains; preload
+      X-Frame-Options:
+      - DENY
+      X-Content-Type-Options:
+      - nosniff
+      Referrer-Policy:
+      - strict-origin-when-cross-origin
+      Permissions-Policy:
+      - camera=(), microphone=(), geolocation=()
+      Date:
+      - Sun, 13 Dec 2026 01:22:22 GMT
+      Connection:
+      - close
+      Content-Length:
+      - '42523'
+    body:
+      encoding: UTF-8
+      string: "\r\n\r\n<!DOCTYPE html>\r\n\r\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\r\n<head><meta
+        charset=\"UTF-8\" /><meta name=\"viewport\" content=\"width=device-width,
+        initial-scale=1\" /><meta name=\"viewport\" content=\"width=device-width,
+        initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no\"
+        /><title>\r\n\tBanco Central de S.Tomé e Príncipe\r\n</title><link rel=\"canonical\"
+        href=\"https://www.bcstp.st/\" /><link rel=\"shortlink\" href=\"https://www.bcstp.st/\"
+        />\r\n    \r\n     <script nonce=\"D8JIL5ohukmRPXIjm9DJcw==\"  src=\"Scripts/jquery-2.2.1.js\"
+        type=\"text/javascript\">  </script>\r\n\r\n   \r\n    <script nonce=\"D8JIL5ohukmRPXIjm9DJcw==\"
+        \ src=\"assets/js/boot_compiler.js \" type=\"text/javascript\" ></script>\r\n\r\n
+        \    <script nonce=\"D8JIL5ohukmRPXIjm9DJcw==\" src=\"Daylson_Charts/js/echarts/dist/echarts.min.js\"
+        ></script>\r\n    \r\n\r\n    <script nonce=\"D8JIL5ohukmRPXIjm9DJcw==\"  src=\"assets/js/SlideShowFoco.js\"
+        ></script>\r\n    <script nonce=\"D8JIL5ohukmRPXIjm9DJcw==\"  src=\"assets/js/bootstrap-datepicker.js\"
+        ></script>\r\n    <script nonce=\"D8JIL5ohukmRPXIjm9DJcw==\"  src=\"assets/js/functions.js\"
+        ></script>\r\n    \r\n    <script nonce=\"D8JIL5ohukmRPXIjm9DJcw==\"  src=\"assets/CSP_texte.js\"></script>\r\n
+        \  \r\n     \r\n\r\n    \r\n    \r\n<style nonce=\"D8JIL5ohukmRPXIjm9DJcw==\">\r\n
+        \   /*.calendar-container {\n    width: 30px;\n    height: 30px;\n}*/\n\n.search-column
+        {\n    margin-top: 50px;\n}\r\n\r\n.calendar-container {\n    display: flex;\n
+        \   align-items: center;\n    gap: 5px;\n    width:100%;\n}\n\n.calendar-icon
+        {\n    width: 30px;\n    height: 30px;\n}\r\n\r\n.txtimpri{\r\n    display:none;\r\n}\r\n</style>\r\n
+        \    \r\n<meta name=\"description\" /><link nonce=\"&lt;%= CspNonce %>\" href=\"assets/fonts/Roboto_bold/stylesheet.css\"
+        rel=\"stylesheet\" />\r\n    <!-- CSS -->\r\n    <link nonce=\"&lt;%= CspNonce
+        %>\" href=\"assets/css/preload.css\" rel=\"stylesheet\" />\r\n\r\n    <!--
+        Compiled in vendors.js -->\r\n    <!--\r\n    <link href=\"assets/css/bootstrap.min.css\"
+        rel=\"stylesheet\" /><link href=\"assets/css/bootstrap-switch.min.css\" rel=\"stylesheet\"
+        /><link href=\"assets/css/font-awesome.min.css\" rel=\"stylesheet\" /><link
+        href=\"assets/css/animate.min.css\" rel=\"stylesheet\" /><link href=\"assets/css/slidebars.min.css\"
+        rel=\"stylesheet\" /><link href=\"assets/css/lightbox.css\" rel=\"stylesheet\"
+        /><link href=\"assets/css/jquery.bxslider.css\" rel=\"stylesheet\" /><link
+        href=\"assets/css/buttons.css\" rel=\"stylesheet\" />\r\n    -->\r\n\r\n    <link
+        nonce=\"&lt;%= CspNonce %>\" href=\"assets/css/vendors.css\" rel=\"stylesheet\"
+        /><link nonce=\"&lt;%= CspNonce %>\" href=\"assets/css/syntaxhighlighter/shCore.css\"
+        rel=\"stylesheet\" /><link nonce=\"&lt;%= CspNonce %>\" href=\"assets/css/bcstp.css\"
+        rel=\"stylesheet\" title=\"default\" />\r\n    \r\n\r\n  \r\n\r\n    <!--
+        HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries
+        -->\r\n    <!--[if lt IE 9]>\r\n        <script nonce=\"D8JIL5ohukmRPXIjm9DJcw==\"
+        src=\"assets/js/html5shiv.min.js\"></script>\r\n        <script nonce=\"D8JIL5ohukmRPXIjm9DJcw==\"
+        src=\"assets/js/respond.min.js\"></script>\r\n    <![endif]-->\r\n</head>\r\n<body>\r\n
+        \   <form method=\"post\" action=\"./Cambio\" onkeypress=\"javascript:return
+        WebForm_FireDefaultButton(event, 'Button1')\" id=\"form1\">\r\n<div class=\"aspNetHidden\">\r\n<input
+        type=\"hidden\" name=\"__EVENTTARGET\" id=\"__EVENTTARGET\" value=\"\" />\r\n<input
+        type=\"hidden\" name=\"__EVENTARGUMENT\" id=\"__EVENTARGUMENT\" value=\"\"
+        />\r\n<input type=\"hidden\" name=\"__LASTFOCUS\" id=\"__LASTFOCUS\" value=\"\"
+        />\r\n<input type=\"hidden\" name=\"__VIEWSTATE\" id=\"__VIEWSTATE\" value=\"Ilblpq9jE+tx/92VDe1OGy6L/4AuHbv85WzKtgsSZpdq84ZWDfnpH4QepUYAUh2sMIXRbZ08bodboETTenxsu9CY1iWl3zfrXOcZ/2dOANN7tCyqWHRxdz5TFXrud/6yqZFFXabt3i8OgJF2w8EeOIOcDa7iYGF5QVyJuORvF97i46xnIiBnFNfPMd9V79T7\"
+        />\r\n</div>\r\n\r\n<script nonce=\"D8JIL5ohukmRPXIjm9DJcw==\" type=\"text/javascript\">\r\n//<![CDATA[\r\nvar
+        theForm = document.forms['form1'];\r\nif (!theForm) {\r\n    theForm = document.form1;\r\n}\r\nfunction
+        __doPostBack(eventTarget, eventArgument) {\r\n    if (!theForm.onsubmit ||
+        (theForm.onsubmit() != false)) {\r\n        theForm.__EVENTTARGET.value =
+        eventTarget;\r\n        theForm.__EVENTARGUMENT.value = eventArgument;\r\n
+        \       theForm.submit();\r\n    }\r\n}\r\n//]]>\r\n</script>\r\n\r\n\r\n<script
+        nonce=\"D8JIL5ohukmRPXIjm9DJcw==\" src=\"/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZLZYJ6MkaMZtAmcZGbGxN5aizvaacdKJJLrHRe2vHCrbVlw_2G1z0b318FyhqzFoHw2&amp;t=639202632265548063\"
+        type=\"text/javascript\"></script>\r\n\r\n\r\n<script nonce=\"D8JIL5ohukmRPXIjm9DJcw==\"
+        src=\"/ScriptResource.axd?d=uHIkleVeDJf4xS50Krz-yG8Z4macQhIjZ71jhAG_Zty_okykMsoUjkfjBUsYMNrckyZLLQLDs31oBdl4EPJv3hiYESfTBQBVnUYlqN0_wl3NNiutSCMgehCj6qGcDOgcUC9LbtoDyQwtK5yKbe_YXeR6R32Mpxq7vANAeWo1xM01&amp;t=fffffffff7f39b88\"
+        type=\"text/javascript\"></script>\r\n<script nonce=\"D8JIL5ohukmRPXIjm9DJcw==\"
+        src=\"/ScriptResource.axd?d=Jw6tUGWnA15YEa3ai3FadFGTkC8-66qV9bncZknu6cBdXph9QNeZbceTK-dXT7mDSWP7Zspu1bbVjz--T_BoNsbxmbJiGO_m0eiPV2aobzIqaUgKHyOra5-MHyAal25GgbCTSMq15si91fCyIRhB_XK5zOci4e1JpvagmxvVgFg1&amp;t=fffffffff7f39b88\"
+        type=\"text/javascript\"></script>\r\n<script nonce=\"D8JIL5ohukmRPXIjm9DJcw==\"
+        src=\"/WebResource.axd?d=JoBkLzP19aTuxbWOhHobYom0GLDTVqSQ1mhnIETGdr75e2aN1LNkHeMJZCqrL5WsjUrP7dML1WqksvKoSpoZ1w2&amp;t=639202632265548063\"
+        type=\"text/javascript\"></script>\r\n    <div> \r\n        <script nonce=\"D8JIL5ohukmRPXIjm9DJcw==\"
+        type=\"text/javascript\">\r\n//<![CDATA[\r\nSys.WebForms.PageRequestManager._initialize('ctl00$ScriptManager1',
+        'form1', [], [], [], 90, 'ctl00');\r\n//]]>\r\n</script>\r\n\r\n<div id=\"sb-site\">\r\n<div
+        class=\"boxed\">\r\n\r\n<header id=\"header-full-top\" class=\"hidden-xs header-full\">\r\n
+        \  <div class=\"container\">\r\n        <div class=\"row\">  \r\n            <div
+        class=\"col-sm-6\">\r\n        <div class=\"header-full-title\">\r\n            <a
+        href=\"/Inicio\">\r\n            <img src=\"/Bcstp/img/logo_teste.png\"  width=\"349\"
+        /></a>\r\n            \r\n        </div>\r\n            </div>\r\n\r\n\r\n
+        \          <div class=\"col-sm-6\">\r\n        <nav class=\"top-nav mg-top-25
+        \ \">\r\n               <div class=\"row\">\r\n                   <div class=\"col-sm-12\">\r\n
+        \                      <div class=\"lang\">\r\n                           <ul>\r\n
+        \                              <li>\r\n                                   <a
+        href=\"/Faq\">FAQ´s</a>\r\n                               </li>\r\n                                 <li
+        class=\"sep\">\r\n                                   <span>|</span>\r\n                               </li>\r\n
+        \                              <li>\r\n                                   <a>Recrutamento</a>\r\n
+        \                              </li>\r\n                                 <li
+        class=\"sep\">\r\n                                   <span>|</span>\r\n                               </li>\r\n
+        \                                <li>\r\n                                   <a
+        href=\"/Contactos\">Contacte-nos</a>\r\n                               </li>\r\n
+        \                             \r\n                             \r\n                           </ul>\r\n\r\n
+        \                      </div>\r\n                   </div>\r\n                   </div>\r\n
+        \              <div class=\"row mg-top-25\">\r\n                   <div class=\"col-sm-12
+        \">\r\n                       <div class=\"top-nav-pesquisar\">\r\n                           \r\n
+        \                            \r\n                       <input name=\"ctl00$txtpesquisa\"
+        type=\"text\" id=\"txtpesquisa\" class=\"form-control-pesquisa\" placeholder=\"Pesquisar...\"
+        />\r\n                              \r\n                        <input type=\"submit\"
+        name=\"ctl00$Button1\" value=\"\" id=\"Button1\" class=\"btn-pesquisar\" />\r\n
+        \                                \r\n                        </div>\r\n                   </div>\r\n
+        \                 \r\n                   \r\n                   </div>\r\n
+        \         \r\n           \r\n            \r\n        </nav>\r\n            </div>\r\n
+        \       </div>\r\n</div> <!-- container -->\r\n</header> <!-- header-full
+        -->\r\n\r\n<nav class=\"navbar navbar-static-top navbar-default navbar-header-full
+        navbar-inverse yamm \" role=\"navigation\" id=\"header\">\r\n        <div
+        class=\"container\">\r\n            <!-- Brand and toggle get grouped for
+        better mobile display -->\r\n            <div class=\"navbar-header\">\r\n
+        \               <button type=\"button\" class=\"navbar-toggle\" data-toggle=\"collapse\"
+        data-target=\"#bs-example-navbar-collapse-1\">\r\n                    <span
+        class=\"sr-only\">Toggle navigation</span>\r\n                    <i class=\"fa
+        fa-bars\"></i>\r\n                </button>\r\n                <!--<a id=\"ar-brand\"
+        class=\"navbar-brand hidden-lg hidden-md hidden-sm\" href=\"index.html\">Artificial
+        <span>Reason</span></a>-->\r\n            </div> <!-- navbar-header -->\r\n
+        \           <!-- Collect the nav links, forms, and other content for toggling
+        -->\r\n                      \r\n            <div class=\"collapse navbar-collapse\"
+        aria-expanded=\"false\" id=\"bs-example-navbar-collapse-1\">              \r\n
+        \            \r\n               \r\n\r\n               \r\n                  <ul
+        id=\"my_menu\" style=\"list-style-position:inside;\" class=\"nav navbar-nav\">\r\n\r\n
+        \                    \r\n\r\n                    <li class=\"dropdown yamm-fw\"><a
+        href=\"javascript:void(0);\"class=\"dropdown-toggle\"data-toggle=\"dropdown\">BANCO</a>
+        <ul class=\"dropdown-menu dropdown-menu-banco\"> <li> <div class=\"yamm-content\">
+        \ <div class=\"row\"> <div class=\"col-md-4 col-sm-4 col-megamenu\"> <div
+        class=\"megamenu-block\"> <ul> <li><a href=\"/Banco-Central?x=YxQopwdWTjzY80JlI1egeg==&&z=mC8wH4oebMoEKRu%2B/R/2Mg==\">História</a></li>
+        <li><a href=\"/Banco-Central?x=YxQopwdWTjzY80JlI1egeg==&&z=jQskNOBQ7rc4mUOvyRxc9A==\">Missão
+        e Funções</a></li> <li><a href=\"/Banco-Central?x=YxQopwdWTjzY80JlI1egeg==&&z=lU1YMYa7kefuE8TJFsQvpw==\">Lei
+        Orgânica</a></li> <li><a href=\"/Organograma\">Organograma</a></li> <li><a
+        href=\"/Conselho-Administracao-Banco-Central\">Conselho de Administração</a></li>
+        </ul></div></div> <div class=\"col-md-4 col-sm-4 col-megamenu\"> <div class=\"megamenu-block\">
+        <ul> <li><a href=\"/Conselho-Auditoria-Banco-Central\">Comité de Auditoria</a></li>
+        <li><a href=\"/Banco-Central?x=YxQopwdWTjzY80JlI1egeg==&&z=E0Zzod4wXbUvhOt51ORKTA==\">Intervenção</a></li>
+        <li><a href=\"/Banco-Central?x=YxQopwdWTjzY80JlI1egeg==&&z=FMl7jyttIuyHS5jCS3sjbg==\">Código
+        de Conduta</a></li> <li><a href=\"/Banco-Central?x=YxQopwdWTjzY80JlI1egeg==&&z=C274BhmYkGm94Y3wyIBfpA==\">Delegação
+        de Competências</a></li> <li><a href=\"/Banco-Central?x=YxQopwdWTjzY80JlI1egeg==&&z=ysBEXqLHBudKjKfL4rkPKQ==\">Media</a></li>
+        </ul></div></div> <div class=\"col-md-4 col-sm-4 col-megamenu\"> <div class=\"megamenu-block\">
+        <ul> </div> </div></li></ul></li><li class=\"dropdown yamm-fw1\"><a href=\"javascript:void(0);\"
+        class=\"dropdown-toggle\" data-toggle=\"dropdown\">POLÍTICA MONETÁRIA</a>
+        <ul class=\"dropdown-menu dropdown-menu-politica_monetaria\"> <li> <div class=\"yamm-content\">
+        \ <div class=\"row\"> <div class=\"col-md-6 col-sm-6 col-megamenu\"> <div
+        class=\"megamenu-block\"> <ul> <li><a href=\"/Banco-Central?x=FnXRfDgImztv8lL/9D03Og==&&z=1Vwcfshs8MTKnr%2BDA9jneQ==\">Objectivos</a></li>
+        <li><a href=\"/Banco-Central?x=FnXRfDgImztv8lL/9D03Og==&&z=QjqVnyhLakjQX3aJkMEx8Q==\">Estratégia
+        Operacional</a></li> <li><a href=\"/Banco-Central?x=FnXRfDgImztv8lL/9D03Og==&&z=wNHmSnVzPgI37O0yMLOsmw==\">Implementação</a></li>
+        <li><a href=\"/Banco-Central?x=FnXRfDgImztv8lL/9D03Og==&&z=BvCYZRKge4bDN8kBefNhQw==\">Taxas
+        de Juro</a></li> <li><a href=\"/Banco-Central?x=FnXRfDgImztv8lL/9D03Og==&&z=4KqjlcpT49wAKv%2B6nriAlw==\">Relatório
+        de CPM</a></li> </ul></div></div> <div class=\"col-md-6 col-sm-6 col-megamenu\">
+        <div class=\"megamenu-block\"> <ul> <li><a href=\"/Banco-Central?x=FnXRfDgImztv8lL/9D03Og==&&z=eCvciC5uHOoceJ/i9knReQ==\">Relatório
+        de inflação</a></li> <li><a href=\"/Banco-Central?x=FnXRfDgImztv8lL/9D03Og==&&z=D8awy7jtjG4abNlKnqqMEg==\">Decisões
+        de Política Monetária</a></li> <li><a href=\"/Banco-Central?x=FnXRfDgImztv8lL/9D03Og==&&z=lv9pfyq1%2BTHGCV3d87G2bA==\">Sobre
+        CPM / calendarização das sessões CPM</a></li> </ul></div></div> </div> </div></li></ul></li>
+        <li class=\"dropdown yamm-fw\"><a href=\"javascript:void(0);\"class=\"dropdown-toggle\"data-toggle=\"dropdown\">SUPERVISÃO</a>
+        <ul class=\"dropdown-menu dropdown-menu-left\"> <li> <div class=\"yamm-content\">
+        \ <div class=\"row\"> <div class=\"col-md-3 col-sm-3 col-megamenu\"> <div
+        class=\"megamenu-block\"> <ul> <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=m9qXsxWZfzguFepk1oQa6Q==\">Sobre
+        Supervisão</a></li> <li><a href=\"/Container.aspx?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=wnHDTqJ2v%2Bu%2BR6irNM5Tgg==\">Comportamental</a></li>
+        <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=Z7C6P4ahJeC5Hm8EXxsNmA==\">Legislação</a></li>
+        <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=j33uozqxCjd0Tvfqe/9geg==\">Licenciamento</a></li>
+        <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=VFjtDudtY6oc8er5C6eIUw==\">Instituições
+        Bancárias</a></li> </ul></div></div> <div class=\"col-md-3 col-sm-3 col-megamenu\">
+        <div class=\"megamenu-block\"> <ul> <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=e7pHX56moyeeYqrLxTGFBQ==\">Empresas
+        de Seguros</a></li> <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=xrDSlD3uyf4HrDpzW7xB9A==\">Estatísticas
+        de  Seguros</a></li> <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=IAFjHaMJoDUU/bkeskJZKw==\">Estatísticas
+        do Sistema Bancário</a></li> <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=RC%2BFdwX6wC8X86YP0MILRg==\">Evolução
+        do Sistema Bancário</a></li> <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=l4XJCjfyNyBYlE2bRBU9QQ==\">Casas
+        de Câmbio</a></li> </ul></div></div> <div class=\"col-md-3 col-sm-3 col-megamenu\">
+        <div class=\"megamenu-block\"> <ul> <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=Wka6Dz5ON7m%2BrRugefEErQ==\">Relatório
+        de  Actividade Seguradora</a></li> <li><a href=\"/Container.aspx?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=0MuOvzuwwgZ7akLcawUp5A==\">Central
+        de Risco de Crédito</a></li> <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=KCPYby6hhXZx/KKdLm2mcw==\">Macroprudencial</a></li>
+        <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=SFc3gLK0aBkpXlGZ5Kxdxw==\">Instituições
+        de Microfinanças</a></li> <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=e3bnfz7DLSNO4%2BRWJmEEgQ==\">Prestadores
+        de Serviços de Pagamento</a></li> </ul></div></div> <div class=\"col-md-3
+        col-sm-3 col-megamenu\"> <div class=\"megamenu-block\"> <ul> <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=Ft6aHkJxxl7VxDTedDmr2Q==\">Operadores
+        de Sistema de Pagamento</a></li> </ul></div></div> </div> </div></li></ul></li>
+        <li class=\"dropdown yamm-fw\"><a href=\"javascript:void(0);\"class=\"dropdown-toggle\"data-toggle=\"dropdown\">ESTATÍSTICAS</a>
+        <ul class=\"dropdown-menu dropdown-menu-left\"> <li> <div class=\"yamm-content\">
+        \ <div class=\"row\"> <div class=\"col-md-4 col-sm-4 col-megamenu\"> <div
+        class=\"megamenu-block\"> <ul> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=%2BCZnFpU/eL86j/u4Yxn%2BEA==\">Sobre
+        Estatísticas</a></li> <li><a href=\"/Container_plus.aspx?y=5rSv8DlV3VbCi7pDX%2BkUtA==\">Destaque
+        Estatístico</a></li> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=IKLg%2BmHuRXI190%2BTXHuH6Q==\">Normativos
+        e Circulares</a></li> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=oMkE0MDNiMk%2BnnmiuNWwWA==\">Manuais
+        e Instrutivos</a></li> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=s2EMS9Lp8bmsW27kZKr0Ow==\">Estatísticas
+        Monetárias e Financeiras</a></li> </ul></div></div> <div class=\"col-md-4
+        col-sm-4 col-megamenu\"> <div class=\"megamenu-block\"> <ul> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=cSv1rm9PMi0Zwbfa2IRzzw==\">Estatísticas
+        de Taxas de Câmbio</a></li> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=mCLJy8EbGDua1xVDQp043w==\">Estatísticas
+        \ de Sector Externo</a></li> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=MQ9pUZLiR%2BYScEF43ktfRA==\">Contas
+        Nacionais e Inflação</a></li> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=xeXdw3gLrGHyaVGvvB5nEA==\">Estatísticas
+        \ de Finanças Públicas</a></li> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=DgGbkxjxG0xQ9vCdsDTt2w==\">Estatísticas
+        \ de Dívida Externa</a></li> </ul></div></div> <div class=\"col-md-4 col-sm-4
+        col-megamenu\"> <div class=\"megamenu-block\"> <ul> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=57hr8x61IXdXw/tWwVNoGA==\">Estatísticas
+        \ de Central de Riscos de Crédito</a></li> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=UaqDemAwZxwMBbembGGx9g==\">Estatísticas
+        \ de Sistema de Pagamentos</a></li> <li><a href=\"/Container.aspx?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=fodZuM%2BLVeT8s9Ma8YQAfA==\">Boletim
+        Estatístico</a></li> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=OaTbaXWhtLfD4BcwPmJKsQ==\">Séries
+        Longas</a></li> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=aa/kC3zA6/fC3J1pp1ot9g==\">Inquéritos</a></li>
+        </ul></div></div> <div class=\"col-md-4 col-sm-4 col-megamenu\"> <div class=\"megamenu-block\">
+        <ul> </div> </div></li></ul></li> <li class=\"dropdown\"><a href=\"javascript:void(0);\"class=\"dropdown-toggle\"data-toggle=\"dropdown\">SISTEMAS
+        DE PAGAMENTOS</a><ul class=\"dropdown-menu dropdown-menu-left\"><li><a href=\"/Banco-Central?x=1TO4%2Bebti5rf2nJ1j8MKBg==&&z=pwDonccsFFyTxv1%2B3AKbZw==\">Enquadramento</a></li><li><a
+        href=\"/Banco-Central?x=1TO4%2Bebti5rf2nJ1j8MKBg==&&z=TxcyYMVrDyFqwgFjnsNijg==\">Superintendência</a></li><li><a
+        href=\"/Banco-Central?x=1TO4%2Bebti5rf2nJ1j8MKBg==&&z=Tw6ht%2BUbehLhfdU6D5k6gQ==\">Instrumentos
+        de Pagamentos</a></li><li><a href=\"/Banco-Central?x=1TO4%2Bebti5rf2nJ1j8MKBg==&&z=HLmFRhNpzoz03SR63m7Sgg==\">Infraestrutura
+        de Pagamentos</a></li><li><a href=\"/Banco-Central?x=1TO4%2Bebti5rf2nJ1j8MKBg==&&z=C2im%2BH0SvXYxbX7SU4Hq3A==\">Relatório
+        de Sistema de Pagamentos</a></li><li><a href=\"/Banco-Central?x=1TO4%2Bebti5rf2nJ1j8MKBg==&&z=URE9LJTzt7HI7RZvsLP1qQ==\">Preçário
+        Praticado pelo BCSTP</a></li>  </ul> </li> <li class=\"dropdown\"><a href=\"javascript:void(0);\"class=\"dropdown-toggle\"data-toggle=\"dropdown\">MERCADOS</a><ul
+        class=\"dropdown-menu dropdown-menu-left\"><li><a href=\"/Banco-Central-MMI?x=khMZ5XOM5dFO7BVAMIu77A==&&z=mNz1N57%2Bh43UXTrBsS8v9g==\">Mercado
+        monetário interbancário (MMI)</a></li><li><a href=\"/Banco-Central?x=khMZ5XOM5dFO7BVAMIu77A==&&z=pEvrI8hJvZcfm/czXZ8ZQA==\">Bilhetes
+        do Tesouro (BT)</a></li><li><a href=\"/Banco-Central?x=khMZ5XOM5dFO7BVAMIu77A==&&z=WBvu1PW01rGuZXUS5xrmww==\">Operações
+        de Mercado Aberto (OMA)</a></li><li><a href=\"/Banco-Central?x=khMZ5XOM5dFO7BVAMIu77A==&&z=BnDincEGYCVi0mYNrOkuOQ==\">Facilidade
+        Permanente (FP)</a></li><li><a href=\"/Banco-Central?x=khMZ5XOM5dFO7BVAMIu77A==&&z=qXQv4urHiyJ3Kzyii%2B7/KA==\">Obrigações
+        do Tesouro (OT)</a></li><li><a href=\"/Banco-Central?x=khMZ5XOM5dFO7BVAMIu77A==&&z=FKtnPNju1zkbh/0ZlX0hCg==\">Reserva
+        Mínimas de Caixa (RMC)</a></li>  </ul> </li><li class=><a href=\"Legislacoes-e-Normas\"class=\"dropdown-toggle\">LEGISLAÇÕES
+        E NORMAS</a></li>  <li class=\"dropdown\"><a href=\"javascript:void(0);\"class=\"dropdown-toggle\"data-toggle=\"dropdown\">PUBLICAÇÕES
+        E ESTUDOS</a><ul class=\"dropdown-menu dropdown-menu-left\"><li><a href=\"/Banco-Central?x=aGHR30HKLyNnRfCCoRbm/w==&&z=5dAeEsI2itBaC1f2kbrc4A==\">Publicações</a></li><li><a
+        href=\"/Banco-Central?x=aGHR30HKLyNnRfCCoRbm/w==&&z=xZB1HVUS%2B7kkYSMrRnb3jg==\">Estudos</a></li>
+        \ </ul> </li> <li class=\"dropdown\"><a href=\"javascript:void(0);\"class=\"dropdown-toggle\"data-toggle=\"dropdown\">NOTAS
+        E MOEDAS</a><ul class=\"dropdown-menu dropdown-menu-left\"><li><a href=\"/Reforma_Monetaria\">A
+        Reforma Monetária</a></li><li><a href=\"/Familia_Actual\">A Família atual</a></li><li><a
+        href=\"/Banco-Central?x=zpsXBFLtUzFFudesGUK7xA==&&z=WM11hUeOmr6OkamwPUynbg==\">Medalhística
+        e Numismática</a></li><li><a href=\"/Banco-Central?x=zpsXBFLtUzFFudesGUK7xA==&&z=aSBJBPuYFJtD8Y95HcozdA==\">Combate
+        à contrafação</a></li>  </ul> </li> <li class=\"dropdown\"><a href=\"javascript:void(0);\"class=\"dropdown-toggle\"data-toggle=\"dropdown\">LITERACIA
+        FINANCEIRA</a><ul class=\"dropdown-menu dropdown-menu-apoio_consumidor\"><li><a
+        href=\"/Banco-Central?x=nOZQcukXrfCzBSX7Xc3odA==&&z=q0u56C9GoYj9KoXAisf/MQ==\">Vídeos
+        Educativos</a></li><li><a href=\"/Banco-Central?x=nOZQcukXrfCzBSX7Xc3odA==&&z=4jr8pJAunGWrld1iEMvPfA==\">Caderno
+        de Educação Financeira</a></li><li><a href=\"/Banco-Central?x=nOZQcukXrfCzBSX7Xc3odA==&&z=%2B3FJePbv2aw7mwtMycIDVQ==\">Legislação</a></li><li><a
+        href=\"/Reclamacoes\">Fale Connosco</a></li><li><a href=\"/Banco-Central?x=nOZQcukXrfCzBSX7Xc3odA==&&z=Lid58MrGXIm91MwgzPR1Uw==\">Consulta
+        Pública</a></li><li><a href=\"/Faq\">Faq´s</a></li>  </ul> </li></ul>\r\n
+        \                 \r\n\r\n            </div>\r\n            \r\n            <!--
+        navbar-collapse -->\r\n        </div><!-- container -->\r\n    </nav>\r\n\r\n\r\n\r\n\r\n
+        \     <hr />\r\n     <div class=\"container\">\r\n       <div class=\"row\">\r\n
+        \           <div class=\"col-sm-12\">\r\n     <ol id=\"breadcrumbs\" class=\"breadcrumb\">\r\n
+        \           <li >\r\n                 <a  href=\"/Index.aspx\">\r\n                    <span
+        \ class=\"fa fa-home\"></span>\r\n                 </a>\r\n            </li>\r\n
+        \           <li class=\"active\">\r\n                <span id=\"head_text\">Taxas
+        de Câmbio</span>\r\n              \r\n            </li> \r\n\r\n        </ol>\r\n
+        \                 </div>\r\n        </div>\r\n\r\n      <section class=\"margin-bottom\">\r\n
+        \       <div class=\"container\">\r\n            <div>\r\n              <div
+        class=\"row\">\r\n                    <div class=\"col-sm-12\">\r\n                        <div
+        class=\"title_header_1\">\r\n                            <h2>Taxas de Câmbio</h2>\r\n
+        \                       </div>                       \r\n                    </div>\r\n
+        \                  </div>\r\n            \r\n             \r\n             <div
+        class=\"row\">    \r\n             <div class=\"col-sm-12\">\r\n            \r\n
+        \          \r\n            \r\n            <div class=\"row\">\r\n                <div
+        class=\"col-sm-9\">\r\n                    \r\n                    <div class=\"row\">\r\n
+        \                       <div class=\"col-sm-12\">\r\n                            <div
+        class=\"BC_Title\">\r\n                                \r\n                            </div>\r\n
+        \                       </div>\r\n                    </div>\r\n                    \r\n
+        \                     <div class=\"row\">\r\n                        <div
+        class=\"col-sm-4\">\r\n                            <div class=\"BC_data\">\r\n
+        \                               <h2>Data Referência: <span id=\"data-ref-bc\"><span
+        id=\"ContentPlaceHolder1_data_ref_bc\">11/12/2026</span></span></h2>\r\n                            </div>\r\n
+        \                       </div>\r\n                           <div class=\"col-sm-4\">\r\n
+        \                           <div class=\"BC_data\">\r\n                                <h2>Arbitragem
+        Euro/Dolar: <span id=\"arbit-bc\"><span id=\"ContentPlaceHolder1_arbit_bc\">1,0855</span></span></h2>\r\n
+        \                           </div>\r\n                        </div>\r\n                    </div>\r\n\r\n
+        \                   <div class=\"row\">\r\n                        <div class=\"col-sm-12\">\r\n
+        \                   <div id=\"ContentPlaceHolder1_Boletim_Cambio\"><table
+        style=\"position:relative;\" class=\"table table-striped bc mg-bt-2\"><tbody>
+        <tr class=\"back_trans\"><td class=\"border-top-no\">PAÍS/ZONA MONETÁRIA</td><td
+        class=\"border-left-white\" align=\"center\">MOEDA</td><td class=\"border-left-white\"
+        align=\"center\">COD</td><td class=\"border-left-white\" align=\"center\"><table
+        class=\"width-100\"><tr><td class=\"align-center width-100\">COMPRA</td></tr><tr
+        class=\"mg-top-15\"></tr></table></td><td class=\"border-left-white\" align
+        =\"center\"><table class=\"width-100\"><tr><td class=\"align-center width-100\">
+        VENDA</td></tr> <tr class=\"mg-top-15\"></tr></table></td> <td class=\"border-left-white\"
+        align =\"center\"><table class=\"width-100\"><tr><td class=\"align-center
+        width-100\"> CÂMBIO MÉDIO</td></tr><tr class=\"mg -top-15\"></tr></table></td></tr><tr><td>ZONA
+        EURO</td><td align=\"left\">Euro</td><td align=\"center\">EUR</td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">24,5000</td></tr></table></td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">24,5000</td></tr></table></td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">24,5000</ td></tr></table></td></tr><tr><td>JAPÃO</td><td
+        align=\"left\">Iene</td><td align=\"center\">JPY</td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">0,1400</td></tr></table></td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">0,1421</td></tr></table></td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">0,1411</ td></tr></table></td></tr><tr><td>PAISES
+        A. Z. FRANCA</td><td align=\"left\">Franco CFA</td><td align=\"center\">XAF</td><td
+        align=\"center\"><table class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td
+        class=\"width-50 align-center inline-block bold\">0,0374</td></tr></table></td><td
+        align=\"center\"><table class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td
+        class=\"width-50 align-center inline-block bold\">0,0379</td></tr></table></td><td
+        align=\"center\"><table class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td
+        class=\"width-50 align-center inline-block bold\">0,0376</ td></tr></table></td></tr><tr><td>REINO
+        UNIDO</td><td align=\"left\">Libra Esterlina</td><td align=\"center\">GBP</td><td
+        align=\"center\"><table class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td
+        class=\"width-50 align-center inline-block bold\">29,3702</td></tr></table></td><td
+        align=\"center\"><table class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td
+        class=\"width-50 align-center inline-block bold\">29,8107</td></tr></table></td><td
+        align=\"center\"><table class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td
+        class=\"width-50 align-center inline-block bold\">29,5904</ td></tr></table></td></tr><tr><td>ESTADOS
+        UNIDOS</td><td align=\"left\">Dolar Americano</td><td align=\"center\">USD</td><td
+        align=\"center\"><table class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td
+        class=\"width-50 align-center inline-block bold\">22,5702</td></tr></table></td><td
+        align=\"center\"><table class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td
+        class=\"width-50 align-center inline-block bold\">22,9088</td></tr></table></td><td
+        align=\"center\"><table class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td
+        class=\"width-50 align-center inline-block bold\">22,7395</ td></tr></table></td></tr><tr><td>CANADÁ</td><td
+        align=\"left\">Dolar Canadense</td><td align=\"center\">CAD</td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">15,7759</td></tr></table></td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">16,0126</td></tr></table></td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">15,8942</ td></tr></table></td></tr><tr><td>SUIÇA</td><td
+        align=\"left\">Franco Suíço</td><td align=\"center\">CHF</td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">26,2763</td></tr></table></td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">26,6704</td></tr></table></td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">26,4733</ td></tr></table></td></tr><tr><td>NORUEGA</td><td
+        align=\"left\">Coroa Norueguesa</td><td align=\"center\">NOK</td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">2,3009</td></tr></table></td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">2,3354</td></tr></table></td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">2,3182</ td></tr></table></td></tr><tr><td>SUÉCIA</td><td
+        align=\"left\">Coroa Sueca</td><td align=\"center\">SEK</td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">2,1730</td></tr></table></td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">2,2056</td></tr></table></td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">2,1893</ td></tr></table></td></tr><tr><td>DINAMARCA</td><td
+        align=\"left\">Coroa Dinamarquesa</td><td align=\"center\">DKK</td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">3,2780</td></tr></table></td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">3,3272</td></tr></table></td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">3,3026</ td></tr></table></td></tr><tr><td>BRASIL</td><td
+        align=\"left\">Real</td><td align=\"center\">BRL</td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">3,9514</td></tr></table></td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">4,0107</td></tr></table></td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">3,9811</ td></tr></table></td></tr><tr><td>R.
+        P. CHINA</td><td align=\"left\">Yuan</td><td align=\"center\">CNY</td><td
+        align=\"center\"><table class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td
+        class=\"width-50 align-center inline-block bold\">3,3827</td></tr></table></td><td
+        align=\"center\"><table class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td
+        class=\"width-50 align-center inline-block bold\">3,4335</td></tr></table></td><td
+        align=\"center\"><table class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td
+        class=\"width-50 align-center inline-block bold\">3,4081</ td></tr></table></td></tr><tr><td>ÁFRICA
+        DO SUL</td><td align=\"left\">Rand</td><td align=\"center\">ZAR</td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">1,2956</td></tr></table></td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">1,3151</td></tr></table></td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">1,3053</ td></tr></table></td></tr><tr><td>Direito
+        Especial de Saque</td><td align=\"left\">DES</td><td align=\"center\">DES</td><td
+        align=\"center\"><table class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td
+        class=\"width-50 align-center inline-block bold\">30,1896</td></tr></table></td><td
+        align=\"center\"><table class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td
+        class=\"width-50 align-center inline-block bold\">30,1896</td></tr></table></td><td
+        align=\"center\"><table class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td
+        class=\"width-50 align-center inline-block bold\">30,1896</ td></tr></table></td></tr></tbody></table></div>
+        \                          \r\n                   \r\n                      \r\n
+        \                           \r\n                           \r\n                   \r\n
+        \                       </div>                       \r\n\r\n                    </div>\r\n
+        \                   </div>\r\n                 <div class=\"col-sm-3 search-column\"
+        >\r\n                     <div class=\"row\">\r\n                        <div
+        class=\"col-sm-12\">\r\n                            <div class=\"BC_Title_P\">\r\n
+        \                               <h2>Pesquisar</h2>\r\n                            </div>\r\n
+        \                       </div>\r\n                    </div>\r\n\r\n                     <div
+        class=\"row\">\r\n                          <div class=\"pes_camb\">\r\n                         <div
+        class=\"col-sm-12\">\r\n                      \r\n                             <div
+        class=\"row\">\r\n                                 <div class=\"col-sm-12\">\r\n
+        \                                    <h2 class=\"hjk\">\r\n                                         Data
+        de Referência\r\n                                     </h2>                               \r\n\r\n
+        \                                </div>\r\n\r\n                             </div>\r\n
+        \                        \r\n                                 <div class=\"row\">\r\n
+        \                                    <div class=\"col-sm-8 align-right\">\r\n
+        \                                     \r\n                                \r\n
+        \                                    <div class=\"calendar-container\">\n\n
+        \                                   \n\n                                    <input
+        name=\"ctl00$ContentPlaceHolder1$TXTCAL\" type=\"date\" onchange=\"javascript:setTimeout(&#39;__doPostBack(\\&#39;ctl00$ContentPlaceHolder1$TXTCAL\\&#39;,\\&#39;\\&#39;)&#39;,
+        0)\" onkeypress=\"if (WebForm_TextBoxKeyHandler(event) == false) return false;\"
+        id=\"TXTCAL\" class=\"form-control\" />\n\n                                </div>\r\n
+        \                                    \r\n                                     \r\n
+        \                                    \r\n                                     </div>\r\n
+        \                            </div> \r\n                            \r\n                         </div>\r\n
+        \                    </div>\r\n                    \r\n                     <div
+        class=\"row\">\r\n                         <div class=\"col-sm-12 mg-top-15\">\r\n
+        \                            \r\n                             <input name=\"ctl00$ContentPlaceHolder1$dataa\"
+        type=\"text\" id=\"ContentPlaceHolder1_dataa\" class=\"txtimpri\" value=\"11/12/2026\"
+        />\r\n                             <span class=\"fa fa-print prt-bt\"></span>\r\n
+        \                             \r\n\r\n                             <input
+        type=\"submit\" name=\"ctl00$ContentPlaceHolder1$imprimir\" value=\"Imprimir
+        Boletim de Câmbio\" id=\"ContentPlaceHolder1_imprimir\" class=\"form-control
+        print-buttom\" />\r\n                             \r\n                      \r\n\r\n
+        \  \r\n<script nonce=\"D8JIL5ohukmRPXIjm9DJcw==\">\n    document.getElementById('TXTCAL').addEventListener('change',
+        function () {\n        __doPostBack('TXTCAL', '');\n    });\n</script>\r\n
+        \        \r\n             \r\n      \r\n\r\n\r\n                         </div>\r\n
+        \                         \r\n                     </div>\r\n                </div>\r\n
+        \                    \r\n                </div>\r\n            </div>\r\n\r\n
+        \       </div>\r\n                </div>\r\n            </div>\r\n       </div>\r\n
+        \           </section>\r\n          </div>\r\n\r\n\r\n\r\n\r\n<aside id=\"footer-widgets\">\r\n
+        \   <div class=\"container\">\r\n        <div class=\"row\">\r\n            <div
+        class=\"col-sm-3\" >\r\n                <h3 class=\"footer-widget-title\">Links
+        Rápidos</h3>\r\n                <ul class=\"list-unstyled \">\r\n                     <li><a
+        href=\"/Upload/Documentos/Gabinete_Governador/Lei_organica.pdf\">Lei Orgânica
+        do Banco Central</a></li>\r\n                     <li><a href=\"/upload/NAP/Dr_n.9.92.pdf\">Lei
+        de Instituições Financeiras</a></li>\r\n                    <li><a href=\"/Upload/Lei_Cambial.pdf\">Lei
+        Câmbial de S.Tomé e Príncipe</a></li>\r\n                    <li><a href=\"/Instituicoes-Financeiras-Detalhes?cod=BAN\">Bancos
+        Comerciais</a></li>\r\n                    <li><a href=\"/Instituicoes-Financeiras-Detalhes?cod=SEG\">Empresas
+        de Seguro</a></li>\r\n                    <li><a href=\"/Legislacoes-e-Normas\">Normas
+        de Aplicação Permanente (NAP)</a></li>               \r\n                </ul>\r\n
+        \           </div>\r\n            <div class=\"col-sm-3\" >\r\n                <h3
+        class=\"footer-widget-title\">Outros Links</h3>\r\n                <ul class=\"list-unstyled
+        \">\r\n                    <li><a target=\"_blank\" href=\"https://www.bcplp.org/pt-PT/Paginas/PaginaInicial.aspx\">Bancos
+        Centrais CPLP</a></li>\r\n                    <li><a target=\"_blank\" href=\"http://www.afdb.org/en/\">Banco
+        Africano de Desenvolvimento</a></li>\r\n                    <li><a target=\"_blank\"
+        href=\"http://www.worldbank.org/\">Banco Mundial</a></li>\r\n                    <li><a
+        target=\"_blank\" href=\"https://www.bcplp.org/pt-PT/Paginas/PaginaInicial.aspx\">Portal
+        dos Bancos Centrais da CPLP</a></li>\r\n                    <li><a target=\"_blank\"
+        href=\"http://www.imf.org/external/index.htm\">Fundo Monetário Internacional</a></li>\r\n
+        \                   <li><a target=\"_blank\" href=\"http://www.min-financas.st/index.php/pt/\">Ministério
+        das Finanças e Administração Pública</a></li> \r\n                </ul>\r\n
+        \              \r\n            </div>\r\n           <div class=\"col-sm-3\"
+        >\r\n                <h3 class=\"footer-widget-title\">Atendimento e Reclamações</h3>\r\n
+        \               <ul class=\"list-unstyled \">\r\n                  \r\n                    <li><a
+        \ href=\"/Banco-Central?x=nOZQcukXrfCzBSX7Xc3odA==&&z=4jr8pJAunGWrld1iEMvPfA==\">Caderno
+        de Educação Financeira</a></li>\r\n                    <li><a  href=\"/Reclamacoes\">Ficha
+        de Reclamação</a></li>\r\n                    \r\n                </ul>\r\n
+        \              \r\n            </div>\r\n\r\n             <div class=\"col-sm-3\"
+        >\r\n                <h3 class=\"footer-widget-title\">Relatórios</h3>\r\n
+        \               <ul class=\"list-unstyled \">\r\n                    <li><a
+        href=\"/Banco-Central-STome-Principe?y=er3XsfhwD%2Bbaw7zrGqewmQ==\">Boletins
+        Estatísticos Economicos</a></li>\r\n                    <li><a  href=\"/Banco-Central-STome-Principe?y=pwDonccsFFyTxv1%2b3AKbZw%3d%3d\">Relatórios
+        Anuais do Banco Central</a></li>\r\n                    <li><a  href=\"/Banco-Central-STome-Principe?y=aSBJBPuYFJtD8Y95HcozdA==\">Boletim
+        Mensal</a></li>\r\n                     <li><a  href=\"/Banco-Central-STome-Principe?y=xl/HxAP4DCs6THGZd2Tu1A==\">Relatórios
+        de Conta Anuais do Banco Central</a></li>\r\n                    <li><a  href=\"/Banco-Central-STome-Principe?y=V5lT5m1UK8ZHY0bSnTWncg==\">Relatórios
+        de Conta Auditoria Externa</a></li>\r\n                    \r\n                </ul>\r\n
+        \              \r\n            </div>\r\n          \r\n        </div> <!--
+        row -->\r\n    </div> <!-- container -->\r\n</aside> <!-- footer-widgets -->\r\n
+        \r\n\r\n<footer id=\"footer\">\r\n    <p>&copy; <script nonce=\"D8JIL5ohukmRPXIjm9DJcw==\">document.write(new
+        Date().getFullYear())</script> Banco Central de S.Tomé e Príncipe.</p>\r\n
+        \   <p>Todos os direitos reservados.</p>\r\n</footer>\r\n\r\n</div> <!-- boxed
+        -->\r\n</div> <!-- sb-site -->\r\n          \r\n\r\n <!-- sb-slidebar sb-right
+        -->\r\n<div id=\"back-top\">\r\n    <a href=\"#header\"><i class=\"fa fa-chevron-up\"></i></a>\r\n</div>\r\n\r\n<!--
+        Scripts -->\r\n<!-- Compiled in vendors.js -->\r\n<!--\r\n<script nonce=\"D8JIL5ohukmRPXIjm9DJcw==\"
+        src=\"assets/js/jquery.min.js\"></script>\r\n<script nonce=\"D8JIL5ohukmRPXIjm9DJcw==\"
+        src=\"assets/js/jquery.cookie.js\"></script>\r\n<script nonce=\"D8JIL5ohukmRPXIjm9DJcw==\"
+        src=\"assets/js/imagesloaded.pkgd.min.js\"></script>\r\n<script nonce=\"D8JIL5ohukmRPXIjm9DJcw==\"
+        src=\"assets/js/bootstrap.min.js\"></script>\r\n<script nonce=\"D8JIL5ohukmRPXIjm9DJcw==\"
+        src=\"assets/js/bootstrap-switch.min.js\"></script>\r\n<script nonce=\"D8JIL5ohukmRPXIjm9DJcw==\"
+        src=\"assets/js/wow.min.js\"></script>\r\n<script nonce=\"D8JIL5ohukmRPXIjm9DJcw==\"
+        src=\"assets/js/slidebars.min.js\"></script>\r\n<script nonce=\"D8JIL5ohukmRPXIjm9DJcw==\"
+        src=\"assets/js/jquery.bxslider.min.js\"></script>\r\n<script nonce=\"D8JIL5ohukmRPXIjm9DJcw==\"
+        src=\"assets/js/holder.js\"></script>\r\n<script nonce=\"D8JIL5ohukmRPXIjm9DJcw==\"
+        src=\"assets/js/buttons.js\"></script>\r\n<script nonce=\"D8JIL5ohukmRPXIjm9DJcw==\"
+        src=\"assets/js/jquery.mixitup.min.js\"></script>\r\n<script nonce=\"D8JIL5ohukmRPXIjm9DJcw==\"
+        src=\"assets/js/circles.min.js\"></script>\r\n<script nonce=\"D8JIL5ohukmRPXIjm9DJcw==\"
+        src=\"assets/js/masonry.pkgd.min.js\"></script>\r\n<script nonce=\"D8JIL5ohukmRPXIjm9DJcw==\"
+        src=\"assets/js/jquery.matchHeight-min.js\"></script>\r\n-->\r\n\r\n<script
+        nonce=\"D8JIL5ohukmRPXIjm9DJcw==\" src=\"assets/js/vendors.js\" ></script>\r\n\r\n<!--
+        Syntaxhighlighter -->\r\n<script nonce=\"D8JIL5ohukmRPXIjm9DJcw==\" src=\"assets/js/syntaxhighlighter/shCore.js\"
+        ></script>\r\n<script nonce=\"D8JIL5ohukmRPXIjm9DJcw==\" src=\"assets/js/syntaxhighlighter/shBrushXml.js\"
+        ></script>\r\n<script nonce=\"D8JIL5ohukmRPXIjm9DJcw==\" src=\"assets/js/syntaxhighlighter/shBrushJScript.js\"
+        ></script>\r\n\r\n<script nonce=\"D8JIL5ohukmRPXIjm9DJcw==\" src=\"assets/js/app.js\"
+        ></script>\r\n<script nonce=\"D8JIL5ohukmRPXIjm9DJcw==\" src=\"assets/js/index.js\"
+        ></script>\r\n     \r\n  <script nonce=\"D8JIL5ohukmRPXIjm9DJcw==\" type=\"text/javascript\"
+        \">\r\n   \r\n    $(document).ready(function () {\r\n\r\n\r\n      \r\n\r\n
+        \       $(\"#my_menu\").on('click', 'li', function () {\r\n            var
+        menu = $(this).index();           \r\n            sessionStorage.setItem(\"menutext\",
+        $(this).children('a').eq(0).text());\r\n\r\n\r\n            if (typeof (Storage)
+        !== \"undefined\") {\r\n                sessionStorage.setItem(\"menu\", $(this).index());\r\n\r\n
+        \           } else {\r\n              \r\n            }\r\n        });\r\n
+        \       if (sessionStorage.getItem(\"menu\") == null)            \r\n        {\r\n
+        \           sessionStorage.setItem(\"menu\", 100);\r\n        }\r\n        $(\"#my_menu\").children(\"li\").eq(sessionStorage.getItem(\"menu\")).addClass(\"active\");\r\n\r\n
+        \   });\r\n\r\n    \r\n    \r\n\r\n</script>\r\n    <script nonce=\"D8JIL5ohukmRPXIjm9DJcw==\"
+        >\r\n    document.addEventListener(\"DOMContentLoaded\", function () {\r\n
+        \       var ddl = document.querySelector('.js-dropdown-postback');\r\n        if
+        (ddl) {\r\n            ddl.addEventListener('change', function () {\r\n                //
+        Executa o postback padrão do Web Forms via código seguro com Nonce\r\n                if
+        (typeof __doPostBack !== 'undefined') {\r\n                    __doPostBack(ddl.name,
+        '');\r\n                }\r\n            });\r\n        }\r\n    });\r\n</script>
+        \ \r\n</div>\r\n\r\n<div class=\"aspNetHidden\">\r\n\r\n\t<input type=\"hidden\"
+        name=\"__VIEWSTATEGENERATOR\" id=\"__VIEWSTATEGENERATOR\" value=\"89590F78\"
+        />\r\n\t<input type=\"hidden\" name=\"__EVENTVALIDATION\" id=\"__EVENTVALIDATION\"
+        value=\"K1J5nf3KMiBLIwPHpyHPDYb0ds9c0Q09jp4MGqx46x8NU8F6BrEx7Wm4PixkL5lEa/FVJcuqyHMFIN2PmNCeqNXZaJzWmYDRfQ3hn7StrxvG0xi4YwCXw/RniL5BEEfoGwIoZzmM7PSB0CoOS1MEmohKLblZ4lpGVOBQ+vak2zj3KvKz/F3KvcOwf+PpPa+nE4q83s+u6MoqiYoZsmXnJA==\"
+        />\r\n</div>\r\n\r\n<script nonce=\"D8JIL5ohukmRPXIjm9DJcw==\" type=\"text/javascript\">\r\n//<![CDATA[\r\nWebForm_AutoFocus('Button1');//]]>\r\n</script>\r\n</form>\r\n</body>\r\n</html>\r\n"
+  recorded_at: Sun, 13 Dec 2026 01:24:00 GMT
+- request:
+    method: post
+    uri: https://www.bcstp.st/Cambio
+    body:
+      encoding: ASCII-8BIT
+      string: __VIEWSTATE=Ilblpq9jE%2Btx%2F92VDe1OGy6L%2F4AuHbv85WzKtgsSZpdq84ZWDfnpH4QepUYAUh2sMIXRbZ08bodboETTenxsu9CY1iWl3zfrXOcZ%2F2dOANN7tCyqWHRxdz5TFXrud%2F6yqZFFXabt3i8OgJF2w8EeOIOcDa7iYGF5QVyJuORvF97i46xnIiBnFNfPMd9V79T7&__VIEWSTATEGENERATOR=89590F78&__EVENTVALIDATION=K1J5nf3KMiBLIwPHpyHPDYb0ds9c0Q09jp4MGqx46x8NU8F6BrEx7Wm4PixkL5lEa%2FFVJcuqyHMFIN2PmNCeqNXZaJzWmYDRfQ3hn7StrxvG0xi4YwCXw%2FRniL5BEEfoGwIoZzmM7PSB0CoOS1MEmohKLblZ4lpGVOBQ%2Bvak2zj3KvKz%2FF3KvcOwf%2BPpPa%2BnE4q83s%2Bu6MoqiYoZsmXnJA%3D%3D&__EVENTTARGET=ctl00%24ContentPlaceHolder1%24TXTCAL&ctl00%24ContentPlaceHolder1%24TXTCAL=2011-12-30
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Content-Type:
+      - application/x-www-form-urlencoded
+      Host:
+      - www.bcstp.st
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Cache-Control:
+      - private
+      Content-Type:
+      - text/html; charset=utf-8
+      Server:
+      - Microsoft-IIS/10.0
+      Content-Security-Policy:
+      - default-src 'self'; script-src 'self' 'nonce-yK3eDgY6a0mUK+5mdi401A=='; style-src
+        'self' 'nonce-yK3eDgY6a0mUK+5mdi401A=='; img-src 'self' data:; frame-src 'self'
+        https://www.youtube.com;
+      Set-Cookie:
+      - ASP.NET_SessionId=n2okmqu0k0y4d1s5anfostuq; path=/; HttpOnly; SameSite=Lax
+      X-Aspnet-Version:
+      - 4.0.30319
+      X-Powered-By:
+      - ASP.NET
+      Strict-Transport-Security:
+      - max-age=15768000; includeSubDomains; preload
+      X-Frame-Options:
+      - DENY
+      X-Content-Type-Options:
+      - nosniff
+      Referrer-Policy:
+      - strict-origin-when-cross-origin
+      Permissions-Policy:
+      - camera=(), microphone=(), geolocation=()
+      Date:
+      - Sun, 13 Dec 2026 01:22:23 GMT
+      Connection:
+      - close
+      Content-Length:
+      - '34506'
+    body:
+      encoding: UTF-8
+      string: "\r\n\r\n<!DOCTYPE html>\r\n\r\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\r\n<head><meta
+        charset=\"UTF-8\" /><meta name=\"viewport\" content=\"width=device-width,
+        initial-scale=1\" /><meta name=\"viewport\" content=\"width=device-width,
+        initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no\"
+        /><title>\r\n\tBanco Central de S.Tomé e Príncipe\r\n</title><link rel=\"canonical\"
+        href=\"https://www.bcstp.st/\" /><link rel=\"shortlink\" href=\"https://www.bcstp.st/\"
+        />\r\n    \r\n     <script nonce=\"yK3eDgY6a0mUK+5mdi401A==\"  src=\"Scripts/jquery-2.2.1.js\"
+        type=\"text/javascript\">  </script>\r\n\r\n   \r\n    <script nonce=\"yK3eDgY6a0mUK+5mdi401A==\"
+        \ src=\"assets/js/boot_compiler.js \" type=\"text/javascript\" ></script>\r\n\r\n
+        \    <script nonce=\"yK3eDgY6a0mUK+5mdi401A==\" src=\"Daylson_Charts/js/echarts/dist/echarts.min.js\"
+        ></script>\r\n    \r\n\r\n    <script nonce=\"yK3eDgY6a0mUK+5mdi401A==\"  src=\"assets/js/SlideShowFoco.js\"
+        ></script>\r\n    <script nonce=\"yK3eDgY6a0mUK+5mdi401A==\"  src=\"assets/js/bootstrap-datepicker.js\"
+        ></script>\r\n    <script nonce=\"yK3eDgY6a0mUK+5mdi401A==\"  src=\"assets/js/functions.js\"
+        ></script>\r\n    \r\n    <script nonce=\"yK3eDgY6a0mUK+5mdi401A==\"  src=\"assets/CSP_texte.js\"></script>\r\n
+        \  \r\n     \r\n\r\n    \r\n    \r\n<style nonce=\"yK3eDgY6a0mUK+5mdi401A==\">\r\n
+        \   /*.calendar-container {\n    width: 30px;\n    height: 30px;\n}*/\n\n.search-column
+        {\n    margin-top: 50px;\n}\r\n\r\n.calendar-container {\n    display: flex;\n
+        \   align-items: center;\n    gap: 5px;\n    width:100%;\n}\n\n.calendar-icon
+        {\n    width: 30px;\n    height: 30px;\n}\r\n\r\n.txtimpri{\r\n    display:none;\r\n}\r\n</style>\r\n
+        \    \r\n<meta name=\"description\" /><link nonce=\"&lt;%= CspNonce %>\" href=\"assets/fonts/Roboto_bold/stylesheet.css\"
+        rel=\"stylesheet\" />\r\n    <!-- CSS -->\r\n    <link nonce=\"&lt;%= CspNonce
+        %>\" href=\"assets/css/preload.css\" rel=\"stylesheet\" />\r\n\r\n    <!--
+        Compiled in vendors.js -->\r\n    <!--\r\n    <link href=\"assets/css/bootstrap.min.css\"
+        rel=\"stylesheet\" /><link href=\"assets/css/bootstrap-switch.min.css\" rel=\"stylesheet\"
+        /><link href=\"assets/css/font-awesome.min.css\" rel=\"stylesheet\" /><link
+        href=\"assets/css/animate.min.css\" rel=\"stylesheet\" /><link href=\"assets/css/slidebars.min.css\"
+        rel=\"stylesheet\" /><link href=\"assets/css/lightbox.css\" rel=\"stylesheet\"
+        /><link href=\"assets/css/jquery.bxslider.css\" rel=\"stylesheet\" /><link
+        href=\"assets/css/buttons.css\" rel=\"stylesheet\" />\r\n    -->\r\n\r\n    <link
+        nonce=\"&lt;%= CspNonce %>\" href=\"assets/css/vendors.css\" rel=\"stylesheet\"
+        /><link nonce=\"&lt;%= CspNonce %>\" href=\"assets/css/syntaxhighlighter/shCore.css\"
+        rel=\"stylesheet\" /><link nonce=\"&lt;%= CspNonce %>\" href=\"assets/css/bcstp.css\"
+        rel=\"stylesheet\" title=\"default\" />\r\n    \r\n\r\n  \r\n\r\n    <!--
+        HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries
+        -->\r\n    <!--[if lt IE 9]>\r\n        <script nonce=\"yK3eDgY6a0mUK+5mdi401A==\"
+        src=\"assets/js/html5shiv.min.js\"></script>\r\n        <script nonce=\"yK3eDgY6a0mUK+5mdi401A==\"
+        src=\"assets/js/respond.min.js\"></script>\r\n    <![endif]-->\r\n</head>\r\n<body>\r\n
+        \   <form method=\"post\" action=\"./Cambio\" onkeypress=\"javascript:return
+        WebForm_FireDefaultButton(event, 'Button1')\" id=\"form1\">\r\n<div class=\"aspNetHidden\">\r\n<input
+        type=\"hidden\" name=\"__EVENTTARGET\" id=\"__EVENTTARGET\" value=\"\" />\r\n<input
+        type=\"hidden\" name=\"__EVENTARGUMENT\" id=\"__EVENTARGUMENT\" value=\"\"
+        />\r\n<input type=\"hidden\" name=\"__LASTFOCUS\" id=\"__LASTFOCUS\" value=\"\"
+        />\r\n<input type=\"hidden\" name=\"__VIEWSTATE\" id=\"__VIEWSTATE\" value=\"slcWdAzDOUPDZ4qxespPvOVxy6kGBPc8OwJyuLsBwjSo4mGwwKULJErf0IQHSNSjXCxbxwZ+mBewvgo0fsiUwIg+t6Cc3yCuKuP4oAzuH4l1LNl7DJLG+2q62PDHvmOD121c5uP/BRxfXAxOm9qQcsXNtzA148cJzxeZOwB9S3GCg7eALHsZXF+DBOy5YqrB\"
+        />\r\n</div>\r\n\r\n<script nonce=\"yK3eDgY6a0mUK+5mdi401A==\" type=\"text/javascript\">\r\n//<![CDATA[\r\nvar
+        theForm = document.forms['form1'];\r\nif (!theForm) {\r\n    theForm = document.form1;\r\n}\r\nfunction
+        __doPostBack(eventTarget, eventArgument) {\r\n    if (!theForm.onsubmit ||
+        (theForm.onsubmit() != false)) {\r\n        theForm.__EVENTTARGET.value =
+        eventTarget;\r\n        theForm.__EVENTARGUMENT.value = eventArgument;\r\n
+        \       theForm.submit();\r\n    }\r\n}\r\n//]]>\r\n</script>\r\n\r\n\r\n<script
+        nonce=\"yK3eDgY6a0mUK+5mdi401A==\" src=\"/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZLZYJ6MkaMZtAmcZGbGxN5aizvaacdKJJLrHRe2vHCrbVlw_2G1z0b318FyhqzFoHw2&amp;t=639202632265548063\"
+        type=\"text/javascript\"></script>\r\n\r\n\r\n<script nonce=\"yK3eDgY6a0mUK+5mdi401A==\"
+        src=\"/ScriptResource.axd?d=uHIkleVeDJf4xS50Krz-yG8Z4macQhIjZ71jhAG_Zty_okykMsoUjkfjBUsYMNrckyZLLQLDs31oBdl4EPJv3hiYESfTBQBVnUYlqN0_wl3NNiutSCMgehCj6qGcDOgcUC9LbtoDyQwtK5yKbe_YXeR6R32Mpxq7vANAeWo1xM01&amp;t=fffffffff7f39b88\"
+        type=\"text/javascript\"></script>\r\n<script nonce=\"yK3eDgY6a0mUK+5mdi401A==\"
+        src=\"/ScriptResource.axd?d=Jw6tUGWnA15YEa3ai3FadFGTkC8-66qV9bncZknu6cBdXph9QNeZbceTK-dXT7mDSWP7Zspu1bbVjz--T_BoNsbxmbJiGO_m0eiPV2aobzIqaUgKHyOra5-MHyAal25GgbCTSMq15si91fCyIRhB_XK5zOci4e1JpvagmxvVgFg1&amp;t=fffffffff7f39b88\"
+        type=\"text/javascript\"></script>\r\n<script nonce=\"yK3eDgY6a0mUK+5mdi401A==\"
+        src=\"/WebResource.axd?d=JoBkLzP19aTuxbWOhHobYom0GLDTVqSQ1mhnIETGdr75e2aN1LNkHeMJZCqrL5WsjUrP7dML1WqksvKoSpoZ1w2&amp;t=639202632265548063\"
+        type=\"text/javascript\"></script>\r\n    <div> \r\n        <script nonce=\"yK3eDgY6a0mUK+5mdi401A==\"
+        type=\"text/javascript\">\r\n//<![CDATA[\r\nSys.WebForms.PageRequestManager._initialize('ctl00$ScriptManager1',
+        'form1', [], [], [], 90, 'ctl00');\r\n//]]>\r\n</script>\r\n\r\n<div id=\"sb-site\">\r\n<div
+        class=\"boxed\">\r\n\r\n<header id=\"header-full-top\" class=\"hidden-xs header-full\">\r\n
+        \  <div class=\"container\">\r\n        <div class=\"row\">  \r\n            <div
+        class=\"col-sm-6\">\r\n        <div class=\"header-full-title\">\r\n            <a
+        href=\"/Inicio\">\r\n            <img src=\"/Bcstp/img/logo_teste.png\"  width=\"349\"
+        /></a>\r\n            \r\n        </div>\r\n            </div>\r\n\r\n\r\n
+        \          <div class=\"col-sm-6\">\r\n        <nav class=\"top-nav mg-top-25
+        \ \">\r\n               <div class=\"row\">\r\n                   <div class=\"col-sm-12\">\r\n
+        \                      <div class=\"lang\">\r\n                           <ul>\r\n
+        \                              <li>\r\n                                   <a
+        href=\"/Faq\">FAQ´s</a>\r\n                               </li>\r\n                                 <li
+        class=\"sep\">\r\n                                   <span>|</span>\r\n                               </li>\r\n
+        \                              <li>\r\n                                   <a>Recrutamento</a>\r\n
+        \                              </li>\r\n                                 <li
+        class=\"sep\">\r\n                                   <span>|</span>\r\n                               </li>\r\n
+        \                                <li>\r\n                                   <a
+        href=\"/Contactos\">Contacte-nos</a>\r\n                               </li>\r\n
+        \                             \r\n                             \r\n                           </ul>\r\n\r\n
+        \                      </div>\r\n                   </div>\r\n                   </div>\r\n
+        \              <div class=\"row mg-top-25\">\r\n                   <div class=\"col-sm-12
+        \">\r\n                       <div class=\"top-nav-pesquisar\">\r\n                           \r\n
+        \                            \r\n                       <input name=\"ctl00$txtpesquisa\"
+        type=\"text\" id=\"txtpesquisa\" class=\"form-control-pesquisa\" placeholder=\"Pesquisar...\"
+        />\r\n                              \r\n                        <input type=\"submit\"
+        name=\"ctl00$Button1\" value=\"\" id=\"Button1\" class=\"btn-pesquisar\" />\r\n
+        \                                \r\n                        </div>\r\n                   </div>\r\n
+        \                 \r\n                   \r\n                   </div>\r\n
+        \         \r\n           \r\n            \r\n        </nav>\r\n            </div>\r\n
+        \       </div>\r\n</div> <!-- container -->\r\n</header> <!-- header-full
+        -->\r\n\r\n<nav class=\"navbar navbar-static-top navbar-default navbar-header-full
+        navbar-inverse yamm \" role=\"navigation\" id=\"header\">\r\n        <div
+        class=\"container\">\r\n            <!-- Brand and toggle get grouped for
+        better mobile display -->\r\n            <div class=\"navbar-header\">\r\n
+        \               <button type=\"button\" class=\"navbar-toggle\" data-toggle=\"collapse\"
+        data-target=\"#bs-example-navbar-collapse-1\">\r\n                    <span
+        class=\"sr-only\">Toggle navigation</span>\r\n                    <i class=\"fa
+        fa-bars\"></i>\r\n                </button>\r\n                <!--<a id=\"ar-brand\"
+        class=\"navbar-brand hidden-lg hidden-md hidden-sm\" href=\"index.html\">Artificial
+        <span>Reason</span></a>-->\r\n            </div> <!-- navbar-header -->\r\n
+        \           <!-- Collect the nav links, forms, and other content for toggling
+        -->\r\n                      \r\n            <div class=\"collapse navbar-collapse\"
+        aria-expanded=\"false\" id=\"bs-example-navbar-collapse-1\">              \r\n
+        \            \r\n               \r\n\r\n               \r\n                  <ul
+        id=\"my_menu\" style=\"list-style-position:inside;\" class=\"nav navbar-nav\">\r\n\r\n
+        \                    \r\n\r\n                    <li class=\"dropdown yamm-fw\"><a
+        href=\"javascript:void(0);\"class=\"dropdown-toggle\"data-toggle=\"dropdown\">BANCO</a>
+        <ul class=\"dropdown-menu dropdown-menu-banco\"> <li> <div class=\"yamm-content\">
+        \ <div class=\"row\"> <div class=\"col-md-4 col-sm-4 col-megamenu\"> <div
+        class=\"megamenu-block\"> <ul> <li><a href=\"/Banco-Central?x=YxQopwdWTjzY80JlI1egeg==&&z=mC8wH4oebMoEKRu%2B/R/2Mg==\">História</a></li>
+        <li><a href=\"/Banco-Central?x=YxQopwdWTjzY80JlI1egeg==&&z=jQskNOBQ7rc4mUOvyRxc9A==\">Missão
+        e Funções</a></li> <li><a href=\"/Banco-Central?x=YxQopwdWTjzY80JlI1egeg==&&z=lU1YMYa7kefuE8TJFsQvpw==\">Lei
+        Orgânica</a></li> <li><a href=\"/Organograma\">Organograma</a></li> <li><a
+        href=\"/Conselho-Administracao-Banco-Central\">Conselho de Administração</a></li>
+        </ul></div></div> <div class=\"col-md-4 col-sm-4 col-megamenu\"> <div class=\"megamenu-block\">
+        <ul> <li><a href=\"/Conselho-Auditoria-Banco-Central\">Comité de Auditoria</a></li>
+        <li><a href=\"/Banco-Central?x=YxQopwdWTjzY80JlI1egeg==&&z=E0Zzod4wXbUvhOt51ORKTA==\">Intervenção</a></li>
+        <li><a href=\"/Banco-Central?x=YxQopwdWTjzY80JlI1egeg==&&z=FMl7jyttIuyHS5jCS3sjbg==\">Código
+        de Conduta</a></li> <li><a href=\"/Banco-Central?x=YxQopwdWTjzY80JlI1egeg==&&z=C274BhmYkGm94Y3wyIBfpA==\">Delegação
+        de Competências</a></li> <li><a href=\"/Banco-Central?x=YxQopwdWTjzY80JlI1egeg==&&z=ysBEXqLHBudKjKfL4rkPKQ==\">Media</a></li>
+        </ul></div></div> <div class=\"col-md-4 col-sm-4 col-megamenu\"> <div class=\"megamenu-block\">
+        <ul> </div> </div></li></ul></li><li class=\"dropdown yamm-fw1\"><a href=\"javascript:void(0);\"
+        class=\"dropdown-toggle\" data-toggle=\"dropdown\">POLÍTICA MONETÁRIA</a>
+        <ul class=\"dropdown-menu dropdown-menu-politica_monetaria\"> <li> <div class=\"yamm-content\">
+        \ <div class=\"row\"> <div class=\"col-md-6 col-sm-6 col-megamenu\"> <div
+        class=\"megamenu-block\"> <ul> <li><a href=\"/Banco-Central?x=FnXRfDgImztv8lL/9D03Og==&&z=1Vwcfshs8MTKnr%2BDA9jneQ==\">Objectivos</a></li>
+        <li><a href=\"/Banco-Central?x=FnXRfDgImztv8lL/9D03Og==&&z=QjqVnyhLakjQX3aJkMEx8Q==\">Estratégia
+        Operacional</a></li> <li><a href=\"/Banco-Central?x=FnXRfDgImztv8lL/9D03Og==&&z=wNHmSnVzPgI37O0yMLOsmw==\">Implementação</a></li>
+        <li><a href=\"/Banco-Central?x=FnXRfDgImztv8lL/9D03Og==&&z=BvCYZRKge4bDN8kBefNhQw==\">Taxas
+        de Juro</a></li> <li><a href=\"/Banco-Central?x=FnXRfDgImztv8lL/9D03Og==&&z=4KqjlcpT49wAKv%2B6nriAlw==\">Relatório
+        de CPM</a></li> </ul></div></div> <div class=\"col-md-6 col-sm-6 col-megamenu\">
+        <div class=\"megamenu-block\"> <ul> <li><a href=\"/Banco-Central?x=FnXRfDgImztv8lL/9D03Og==&&z=eCvciC5uHOoceJ/i9knReQ==\">Relatório
+        de inflação</a></li> <li><a href=\"/Banco-Central?x=FnXRfDgImztv8lL/9D03Og==&&z=D8awy7jtjG4abNlKnqqMEg==\">Decisões
+        de Política Monetária</a></li> <li><a href=\"/Banco-Central?x=FnXRfDgImztv8lL/9D03Og==&&z=lv9pfyq1%2BTHGCV3d87G2bA==\">Sobre
+        CPM / calendarização das sessões CPM</a></li> </ul></div></div> </div> </div></li></ul></li>
+        <li class=\"dropdown yamm-fw\"><a href=\"javascript:void(0);\"class=\"dropdown-toggle\"data-toggle=\"dropdown\">SUPERVISÃO</a>
+        <ul class=\"dropdown-menu dropdown-menu-left\"> <li> <div class=\"yamm-content\">
+        \ <div class=\"row\"> <div class=\"col-md-3 col-sm-3 col-megamenu\"> <div
+        class=\"megamenu-block\"> <ul> <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=m9qXsxWZfzguFepk1oQa6Q==\">Sobre
+        Supervisão</a></li> <li><a href=\"/Container.aspx?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=wnHDTqJ2v%2Bu%2BR6irNM5Tgg==\">Comportamental</a></li>
+        <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=Z7C6P4ahJeC5Hm8EXxsNmA==\">Legislação</a></li>
+        <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=j33uozqxCjd0Tvfqe/9geg==\">Licenciamento</a></li>
+        <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=VFjtDudtY6oc8er5C6eIUw==\">Instituições
+        Bancárias</a></li> </ul></div></div> <div class=\"col-md-3 col-sm-3 col-megamenu\">
+        <div class=\"megamenu-block\"> <ul> <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=e7pHX56moyeeYqrLxTGFBQ==\">Empresas
+        de Seguros</a></li> <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=xrDSlD3uyf4HrDpzW7xB9A==\">Estatísticas
+        de  Seguros</a></li> <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=IAFjHaMJoDUU/bkeskJZKw==\">Estatísticas
+        do Sistema Bancário</a></li> <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=RC%2BFdwX6wC8X86YP0MILRg==\">Evolução
+        do Sistema Bancário</a></li> <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=l4XJCjfyNyBYlE2bRBU9QQ==\">Casas
+        de Câmbio</a></li> </ul></div></div> <div class=\"col-md-3 col-sm-3 col-megamenu\">
+        <div class=\"megamenu-block\"> <ul> <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=Wka6Dz5ON7m%2BrRugefEErQ==\">Relatório
+        de  Actividade Seguradora</a></li> <li><a href=\"/Container.aspx?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=0MuOvzuwwgZ7akLcawUp5A==\">Central
+        de Risco de Crédito</a></li> <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=KCPYby6hhXZx/KKdLm2mcw==\">Macroprudencial</a></li>
+        <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=SFc3gLK0aBkpXlGZ5Kxdxw==\">Instituições
+        de Microfinanças</a></li> <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=e3bnfz7DLSNO4%2BRWJmEEgQ==\">Prestadores
+        de Serviços de Pagamento</a></li> </ul></div></div> <div class=\"col-md-3
+        col-sm-3 col-megamenu\"> <div class=\"megamenu-block\"> <ul> <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=Ft6aHkJxxl7VxDTedDmr2Q==\">Operadores
+        de Sistema de Pagamento</a></li> </ul></div></div> </div> </div></li></ul></li>
+        <li class=\"dropdown yamm-fw\"><a href=\"javascript:void(0);\"class=\"dropdown-toggle\"data-toggle=\"dropdown\">ESTATÍSTICAS</a>
+        <ul class=\"dropdown-menu dropdown-menu-left\"> <li> <div class=\"yamm-content\">
+        \ <div class=\"row\"> <div class=\"col-md-4 col-sm-4 col-megamenu\"> <div
+        class=\"megamenu-block\"> <ul> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=%2BCZnFpU/eL86j/u4Yxn%2BEA==\">Sobre
+        Estatísticas</a></li> <li><a href=\"/Container_plus.aspx?y=5rSv8DlV3VbCi7pDX%2BkUtA==\">Destaque
+        Estatístico</a></li> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=IKLg%2BmHuRXI190%2BTXHuH6Q==\">Normativos
+        e Circulares</a></li> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=oMkE0MDNiMk%2BnnmiuNWwWA==\">Manuais
+        e Instrutivos</a></li> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=s2EMS9Lp8bmsW27kZKr0Ow==\">Estatísticas
+        Monetárias e Financeiras</a></li> </ul></div></div> <div class=\"col-md-4
+        col-sm-4 col-megamenu\"> <div class=\"megamenu-block\"> <ul> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=cSv1rm9PMi0Zwbfa2IRzzw==\">Estatísticas
+        de Taxas de Câmbio</a></li> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=mCLJy8EbGDua1xVDQp043w==\">Estatísticas
+        \ de Sector Externo</a></li> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=MQ9pUZLiR%2BYScEF43ktfRA==\">Contas
+        Nacionais e Inflação</a></li> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=xeXdw3gLrGHyaVGvvB5nEA==\">Estatísticas
+        \ de Finanças Públicas</a></li> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=DgGbkxjxG0xQ9vCdsDTt2w==\">Estatísticas
+        \ de Dívida Externa</a></li> </ul></div></div> <div class=\"col-md-4 col-sm-4
+        col-megamenu\"> <div class=\"megamenu-block\"> <ul> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=57hr8x61IXdXw/tWwVNoGA==\">Estatísticas
+        \ de Central de Riscos de Crédito</a></li> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=UaqDemAwZxwMBbembGGx9g==\">Estatísticas
+        \ de Sistema de Pagamentos</a></li> <li><a href=\"/Container.aspx?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=fodZuM%2BLVeT8s9Ma8YQAfA==\">Boletim
+        Estatístico</a></li> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=OaTbaXWhtLfD4BcwPmJKsQ==\">Séries
+        Longas</a></li> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=aa/kC3zA6/fC3J1pp1ot9g==\">Inquéritos</a></li>
+        </ul></div></div> <div class=\"col-md-4 col-sm-4 col-megamenu\"> <div class=\"megamenu-block\">
+        <ul> </div> </div></li></ul></li> <li class=\"dropdown\"><a href=\"javascript:void(0);\"class=\"dropdown-toggle\"data-toggle=\"dropdown\">SISTEMAS
+        DE PAGAMENTOS</a><ul class=\"dropdown-menu dropdown-menu-left\"><li><a href=\"/Banco-Central?x=1TO4%2Bebti5rf2nJ1j8MKBg==&&z=pwDonccsFFyTxv1%2B3AKbZw==\">Enquadramento</a></li><li><a
+        href=\"/Banco-Central?x=1TO4%2Bebti5rf2nJ1j8MKBg==&&z=TxcyYMVrDyFqwgFjnsNijg==\">Superintendência</a></li><li><a
+        href=\"/Banco-Central?x=1TO4%2Bebti5rf2nJ1j8MKBg==&&z=Tw6ht%2BUbehLhfdU6D5k6gQ==\">Instrumentos
+        de Pagamentos</a></li><li><a href=\"/Banco-Central?x=1TO4%2Bebti5rf2nJ1j8MKBg==&&z=HLmFRhNpzoz03SR63m7Sgg==\">Infraestrutura
+        de Pagamentos</a></li><li><a href=\"/Banco-Central?x=1TO4%2Bebti5rf2nJ1j8MKBg==&&z=C2im%2BH0SvXYxbX7SU4Hq3A==\">Relatório
+        de Sistema de Pagamentos</a></li><li><a href=\"/Banco-Central?x=1TO4%2Bebti5rf2nJ1j8MKBg==&&z=URE9LJTzt7HI7RZvsLP1qQ==\">Preçário
+        Praticado pelo BCSTP</a></li>  </ul> </li> <li class=\"dropdown\"><a href=\"javascript:void(0);\"class=\"dropdown-toggle\"data-toggle=\"dropdown\">MERCADOS</a><ul
+        class=\"dropdown-menu dropdown-menu-left\"><li><a href=\"/Banco-Central-MMI?x=khMZ5XOM5dFO7BVAMIu77A==&&z=mNz1N57%2Bh43UXTrBsS8v9g==\">Mercado
+        monetário interbancário (MMI)</a></li><li><a href=\"/Banco-Central?x=khMZ5XOM5dFO7BVAMIu77A==&&z=pEvrI8hJvZcfm/czXZ8ZQA==\">Bilhetes
+        do Tesouro (BT)</a></li><li><a href=\"/Banco-Central?x=khMZ5XOM5dFO7BVAMIu77A==&&z=WBvu1PW01rGuZXUS5xrmww==\">Operações
+        de Mercado Aberto (OMA)</a></li><li><a href=\"/Banco-Central?x=khMZ5XOM5dFO7BVAMIu77A==&&z=BnDincEGYCVi0mYNrOkuOQ==\">Facilidade
+        Permanente (FP)</a></li><li><a href=\"/Banco-Central?x=khMZ5XOM5dFO7BVAMIu77A==&&z=qXQv4urHiyJ3Kzyii%2B7/KA==\">Obrigações
+        do Tesouro (OT)</a></li><li><a href=\"/Banco-Central?x=khMZ5XOM5dFO7BVAMIu77A==&&z=FKtnPNju1zkbh/0ZlX0hCg==\">Reserva
+        Mínimas de Caixa (RMC)</a></li>  </ul> </li><li class=><a href=\"Legislacoes-e-Normas\"class=\"dropdown-toggle\">LEGISLAÇÕES
+        E NORMAS</a></li>  <li class=\"dropdown\"><a href=\"javascript:void(0);\"class=\"dropdown-toggle\"data-toggle=\"dropdown\">PUBLICAÇÕES
+        E ESTUDOS</a><ul class=\"dropdown-menu dropdown-menu-left\"><li><a href=\"/Banco-Central?x=aGHR30HKLyNnRfCCoRbm/w==&&z=5dAeEsI2itBaC1f2kbrc4A==\">Publicações</a></li><li><a
+        href=\"/Banco-Central?x=aGHR30HKLyNnRfCCoRbm/w==&&z=xZB1HVUS%2B7kkYSMrRnb3jg==\">Estudos</a></li>
+        \ </ul> </li> <li class=\"dropdown\"><a href=\"javascript:void(0);\"class=\"dropdown-toggle\"data-toggle=\"dropdown\">NOTAS
+        E MOEDAS</a><ul class=\"dropdown-menu dropdown-menu-left\"><li><a href=\"/Reforma_Monetaria\">A
+        Reforma Monetária</a></li><li><a href=\"/Familia_Actual\">A Família atual</a></li><li><a
+        href=\"/Banco-Central?x=zpsXBFLtUzFFudesGUK7xA==&&z=WM11hUeOmr6OkamwPUynbg==\">Medalhística
+        e Numismática</a></li><li><a href=\"/Banco-Central?x=zpsXBFLtUzFFudesGUK7xA==&&z=aSBJBPuYFJtD8Y95HcozdA==\">Combate
+        à contrafação</a></li>  </ul> </li> <li class=\"dropdown\"><a href=\"javascript:void(0);\"class=\"dropdown-toggle\"data-toggle=\"dropdown\">LITERACIA
+        FINANCEIRA</a><ul class=\"dropdown-menu dropdown-menu-apoio_consumidor\"><li><a
+        href=\"/Banco-Central?x=nOZQcukXrfCzBSX7Xc3odA==&&z=q0u56C9GoYj9KoXAisf/MQ==\">Vídeos
+        Educativos</a></li><li><a href=\"/Banco-Central?x=nOZQcukXrfCzBSX7Xc3odA==&&z=4jr8pJAunGWrld1iEMvPfA==\">Caderno
+        de Educação Financeira</a></li><li><a href=\"/Banco-Central?x=nOZQcukXrfCzBSX7Xc3odA==&&z=%2B3FJePbv2aw7mwtMycIDVQ==\">Legislação</a></li><li><a
+        href=\"/Reclamacoes\">Fale Connosco</a></li><li><a href=\"/Banco-Central?x=nOZQcukXrfCzBSX7Xc3odA==&&z=Lid58MrGXIm91MwgzPR1Uw==\">Consulta
+        Pública</a></li><li><a href=\"/Faq\">Faq´s</a></li>  </ul> </li></ul>\r\n
+        \                 \r\n\r\n            </div>\r\n            \r\n            <!--
+        navbar-collapse -->\r\n        </div><!-- container -->\r\n    </nav>\r\n\r\n\r\n\r\n\r\n
+        \     <hr />\r\n     <div class=\"container\">\r\n       <div class=\"row\">\r\n
+        \           <div class=\"col-sm-12\">\r\n     <ol id=\"breadcrumbs\" class=\"breadcrumb\">\r\n
+        \           <li >\r\n                 <a  href=\"/Index.aspx\">\r\n                    <span
+        \ class=\"fa fa-home\"></span>\r\n                 </a>\r\n            </li>\r\n
+        \           <li class=\"active\">\r\n                <span id=\"head_text\">Taxas
+        de Câmbio</span>\r\n              \r\n            </li> \r\n\r\n        </ol>\r\n
+        \                 </div>\r\n        </div>\r\n\r\n      <section class=\"margin-bottom\">\r\n
+        \       <div class=\"container\">\r\n            <div>\r\n              <div
+        class=\"row\">\r\n                    <div class=\"col-sm-12\">\r\n                        <div
+        class=\"title_header_1\">\r\n                            <h2>Taxas de Câmbio</h2>\r\n
+        \                       </div>                       \r\n                    </div>\r\n
+        \                  </div>\r\n            \r\n             \r\n             <div
+        class=\"row\">    \r\n             <div class=\"col-sm-12\">\r\n            \r\n
+        \          \r\n            \r\n            <div class=\"row\">\r\n                <div
+        class=\"col-sm-9\">\r\n                    \r\n                    <div class=\"row\">\r\n
+        \                       <div class=\"col-sm-12\">\r\n                            <div
+        class=\"BC_Title\">\r\n                                \r\n                            </div>\r\n
+        \                       </div>\r\n                    </div>\r\n                    \r\n
+        \                     <div class=\"row\">\r\n                        <div
+        class=\"col-sm-4\">\r\n                            <div class=\"BC_data\">\r\n
+        \                               <h2>Data Referência: <span id=\"data-ref-bc\"><span
+        id=\"ContentPlaceHolder1_data_ref_bc\"></span></span></h2>\r\n                            </div>\r\n
+        \                       </div>\r\n                           <div class=\"col-sm-4\">\r\n
+        \                           <div class=\"BC_data\">\r\n                                <h2>Arbitragem
+        Euro/Dolar: <span id=\"arbit-bc\"><span id=\"ContentPlaceHolder1_arbit_bc\"></span></span></h2>\r\n
+        \                           </div>\r\n                        </div>\r\n                    </div>\r\n\r\n
+        \                   <div class=\"row\">\r\n                        <div class=\"col-sm-12\">\r\n
+        \                   <div id=\"ContentPlaceHolder1_Boletim_Cambio\"><table
+        style=\"position:relative;\" class=\"table table-striped bc mg-bt-2\"><tbody>
+        <tr class=\"back_trans\"><td class=\"border-top-no\">PAÍS/ZONA MONETÁRIA</td><td
+        class=\"border-left-white\" align=\"center\">MOEDA</td><td class=\"border-left-white\"
+        align=\"center\">COD</td><td class=\"border-left-white\" align=\"center\"><table
+        class=\"width-100\"><tr><td class=\"align-center width-100\">COMPRA</td></tr><tr
+        class=\"mg-top-15\"></tr></table></td><td class=\"border-left-white\" align
+        =\"center\"><table class=\"width-100\"><tr><td class=\"align-center width-100\">
+        VENDA</td></tr> <tr class=\"mg-top-15\"></tr></table></td> <td class=\"border-left-white\"
+        align =\"center\"><table class=\"width-100\"><tr><td class=\"align-center
+        width-100\"> CÂMBIO MÉDIO</td></tr><tr class=\"mg -top-15\"></tr></table></td></tr></tbody></table></div>
+        \                          \r\n                   \r\n                      \r\n
+        \                           \r\n                           \r\n                   \r\n
+        \                       </div>                       \r\n\r\n                    </div>\r\n
+        \                   </div>\r\n                 <div class=\"col-sm-3 search-column\"
+        >\r\n                     <div class=\"row\">\r\n                        <div
+        class=\"col-sm-12\">\r\n                            <div class=\"BC_Title_P\">\r\n
+        \                               <h2>Pesquisar</h2>\r\n                            </div>\r\n
+        \                       </div>\r\n                    </div>\r\n\r\n                     <div
+        class=\"row\">\r\n                          <div class=\"pes_camb\">\r\n                         <div
+        class=\"col-sm-12\">\r\n                      \r\n                             <div
+        class=\"row\">\r\n                                 <div class=\"col-sm-12\">\r\n
+        \                                    <h2 class=\"hjk\">\r\n                                         Data
+        de Referência\r\n                                     </h2>                               \r\n\r\n
+        \                                </div>\r\n\r\n                             </div>\r\n
+        \                        \r\n                                 <div class=\"row\">\r\n
+        \                                    <div class=\"col-sm-8 align-right\">\r\n
+        \                                     \r\n                                \r\n
+        \                                    <div class=\"calendar-container\">\n\n
+        \                                   \n\n                                    <input
+        name=\"ctl00$ContentPlaceHolder1$TXTCAL\" type=\"date\" value=\"2011-12-30\"
+        onchange=\"javascript:setTimeout(&#39;__doPostBack(\\&#39;ctl00$ContentPlaceHolder1$TXTCAL\\&#39;,\\&#39;\\&#39;)&#39;,
+        0)\" onkeypress=\"if (WebForm_TextBoxKeyHandler(event) == false) return false;\"
+        id=\"TXTCAL\" class=\"form-control\" />\n\n                                </div>\r\n
+        \                                    \r\n                                     \r\n
+        \                                    \r\n                                     </div>\r\n
+        \                            </div> \r\n                            \r\n                         </div>\r\n
+        \                    </div>\r\n                    \r\n                     <div
+        class=\"row\">\r\n                         <div class=\"col-sm-12 mg-top-15\">\r\n
+        \                            \r\n                             <input name=\"ctl00$ContentPlaceHolder1$dataa\"
+        type=\"text\" id=\"ContentPlaceHolder1_dataa\" class=\"txtimpri\" value=\"11/12/2026\"
+        />\r\n                             <span class=\"fa fa-print prt-bt\"></span>\r\n
+        \                             \r\n\r\n                             <input
+        type=\"submit\" name=\"ctl00$ContentPlaceHolder1$imprimir\" value=\"Imprimir
+        Boletim de Câmbio\" id=\"ContentPlaceHolder1_imprimir\" class=\"form-control
+        print-buttom\" />\r\n                             \r\n                      \r\n\r\n
+        \  \r\n<script nonce=\"yK3eDgY6a0mUK+5mdi401A==\">\n    document.getElementById('TXTCAL').addEventListener('change',
+        function () {\n        __doPostBack('TXTCAL', '');\n    });\n</script>\r\n
+        \        \r\n             \r\n      \r\n\r\n\r\n                         </div>\r\n
+        \                         \r\n                     </div>\r\n                </div>\r\n
+        \                    \r\n                </div>\r\n            </div>\r\n\r\n
+        \       </div>\r\n                </div>\r\n            </div>\r\n       </div>\r\n
+        \           </section>\r\n          </div>\r\n\r\n\r\n\r\n\r\n<aside id=\"footer-widgets\">\r\n
+        \   <div class=\"container\">\r\n        <div class=\"row\">\r\n            <div
+        class=\"col-sm-3\" >\r\n                <h3 class=\"footer-widget-title\">Links
+        Rápidos</h3>\r\n                <ul class=\"list-unstyled \">\r\n                     <li><a
+        href=\"/Upload/Documentos/Gabinete_Governador/Lei_organica.pdf\">Lei Orgânica
+        do Banco Central</a></li>\r\n                     <li><a href=\"/upload/NAP/Dr_n.9.92.pdf\">Lei
+        de Instituições Financeiras</a></li>\r\n                    <li><a href=\"/Upload/Lei_Cambial.pdf\">Lei
+        Câmbial de S.Tomé e Príncipe</a></li>\r\n                    <li><a href=\"/Instituicoes-Financeiras-Detalhes?cod=BAN\">Bancos
+        Comerciais</a></li>\r\n                    <li><a href=\"/Instituicoes-Financeiras-Detalhes?cod=SEG\">Empresas
+        de Seguro</a></li>\r\n                    <li><a href=\"/Legislacoes-e-Normas\">Normas
+        de Aplicação Permanente (NAP)</a></li>               \r\n                </ul>\r\n
+        \           </div>\r\n            <div class=\"col-sm-3\" >\r\n                <h3
+        class=\"footer-widget-title\">Outros Links</h3>\r\n                <ul class=\"list-unstyled
+        \">\r\n                    <li><a target=\"_blank\" href=\"https://www.bcplp.org/pt-PT/Paginas/PaginaInicial.aspx\">Bancos
+        Centrais CPLP</a></li>\r\n                    <li><a target=\"_blank\" href=\"http://www.afdb.org/en/\">Banco
+        Africano de Desenvolvimento</a></li>\r\n                    <li><a target=\"_blank\"
+        href=\"http://www.worldbank.org/\">Banco Mundial</a></li>\r\n                    <li><a
+        target=\"_blank\" href=\"https://www.bcplp.org/pt-PT/Paginas/PaginaInicial.aspx\">Portal
+        dos Bancos Centrais da CPLP</a></li>\r\n                    <li><a target=\"_blank\"
+        href=\"http://www.imf.org/external/index.htm\">Fundo Monetário Internacional</a></li>\r\n
+        \                   <li><a target=\"_blank\" href=\"http://www.min-financas.st/index.php/pt/\">Ministério
+        das Finanças e Administração Pública</a></li> \r\n                </ul>\r\n
+        \              \r\n            </div>\r\n           <div class=\"col-sm-3\"
+        >\r\n                <h3 class=\"footer-widget-title\">Atendimento e Reclamações</h3>\r\n
+        \               <ul class=\"list-unstyled \">\r\n                  \r\n                    <li><a
+        \ href=\"/Banco-Central?x=nOZQcukXrfCzBSX7Xc3odA==&&z=4jr8pJAunGWrld1iEMvPfA==\">Caderno
+        de Educação Financeira</a></li>\r\n                    <li><a  href=\"/Reclamacoes\">Ficha
+        de Reclamação</a></li>\r\n                    \r\n                </ul>\r\n
+        \              \r\n            </div>\r\n\r\n             <div class=\"col-sm-3\"
+        >\r\n                <h3 class=\"footer-widget-title\">Relatórios</h3>\r\n
+        \               <ul class=\"list-unstyled \">\r\n                    <li><a
+        href=\"/Banco-Central-STome-Principe?y=er3XsfhwD%2Bbaw7zrGqewmQ==\">Boletins
+        Estatísticos Economicos</a></li>\r\n                    <li><a  href=\"/Banco-Central-STome-Principe?y=pwDonccsFFyTxv1%2b3AKbZw%3d%3d\">Relatórios
+        Anuais do Banco Central</a></li>\r\n                    <li><a  href=\"/Banco-Central-STome-Principe?y=aSBJBPuYFJtD8Y95HcozdA==\">Boletim
+        Mensal</a></li>\r\n                     <li><a  href=\"/Banco-Central-STome-Principe?y=xl/HxAP4DCs6THGZd2Tu1A==\">Relatórios
+        de Conta Anuais do Banco Central</a></li>\r\n                    <li><a  href=\"/Banco-Central-STome-Principe?y=V5lT5m1UK8ZHY0bSnTWncg==\">Relatórios
+        de Conta Auditoria Externa</a></li>\r\n                    \r\n                </ul>\r\n
+        \              \r\n            </div>\r\n          \r\n        </div> <!--
+        row -->\r\n    </div> <!-- container -->\r\n</aside> <!-- footer-widgets -->\r\n
+        \r\n\r\n<footer id=\"footer\">\r\n    <p>&copy; <script nonce=\"yK3eDgY6a0mUK+5mdi401A==\">document.write(new
+        Date().getFullYear())</script> Banco Central de S.Tomé e Príncipe.</p>\r\n
+        \   <p>Todos os direitos reservados.</p>\r\n</footer>\r\n\r\n</div> <!-- boxed
+        -->\r\n</div> <!-- sb-site -->\r\n          \r\n\r\n <!-- sb-slidebar sb-right
+        -->\r\n<div id=\"back-top\">\r\n    <a href=\"#header\"><i class=\"fa fa-chevron-up\"></i></a>\r\n</div>\r\n\r\n<!--
+        Scripts -->\r\n<!-- Compiled in vendors.js -->\r\n<!--\r\n<script nonce=\"yK3eDgY6a0mUK+5mdi401A==\"
+        src=\"assets/js/jquery.min.js\"></script>\r\n<script nonce=\"yK3eDgY6a0mUK+5mdi401A==\"
+        src=\"assets/js/jquery.cookie.js\"></script>\r\n<script nonce=\"yK3eDgY6a0mUK+5mdi401A==\"
+        src=\"assets/js/imagesloaded.pkgd.min.js\"></script>\r\n<script nonce=\"yK3eDgY6a0mUK+5mdi401A==\"
+        src=\"assets/js/bootstrap.min.js\"></script>\r\n<script nonce=\"yK3eDgY6a0mUK+5mdi401A==\"
+        src=\"assets/js/bootstrap-switch.min.js\"></script>\r\n<script nonce=\"yK3eDgY6a0mUK+5mdi401A==\"
+        src=\"assets/js/wow.min.js\"></script>\r\n<script nonce=\"yK3eDgY6a0mUK+5mdi401A==\"
+        src=\"assets/js/slidebars.min.js\"></script>\r\n<script nonce=\"yK3eDgY6a0mUK+5mdi401A==\"
+        src=\"assets/js/jquery.bxslider.min.js\"></script>\r\n<script nonce=\"yK3eDgY6a0mUK+5mdi401A==\"
+        src=\"assets/js/holder.js\"></script>\r\n<script nonce=\"yK3eDgY6a0mUK+5mdi401A==\"
+        src=\"assets/js/buttons.js\"></script>\r\n<script nonce=\"yK3eDgY6a0mUK+5mdi401A==\"
+        src=\"assets/js/jquery.mixitup.min.js\"></script>\r\n<script nonce=\"yK3eDgY6a0mUK+5mdi401A==\"
+        src=\"assets/js/circles.min.js\"></script>\r\n<script nonce=\"yK3eDgY6a0mUK+5mdi401A==\"
+        src=\"assets/js/masonry.pkgd.min.js\"></script>\r\n<script nonce=\"yK3eDgY6a0mUK+5mdi401A==\"
+        src=\"assets/js/jquery.matchHeight-min.js\"></script>\r\n-->\r\n\r\n<script
+        nonce=\"yK3eDgY6a0mUK+5mdi401A==\" src=\"assets/js/vendors.js\" ></script>\r\n\r\n<!--
+        Syntaxhighlighter -->\r\n<script nonce=\"yK3eDgY6a0mUK+5mdi401A==\" src=\"assets/js/syntaxhighlighter/shCore.js\"
+        ></script>\r\n<script nonce=\"yK3eDgY6a0mUK+5mdi401A==\" src=\"assets/js/syntaxhighlighter/shBrushXml.js\"
+        ></script>\r\n<script nonce=\"yK3eDgY6a0mUK+5mdi401A==\" src=\"assets/js/syntaxhighlighter/shBrushJScript.js\"
+        ></script>\r\n\r\n<script nonce=\"yK3eDgY6a0mUK+5mdi401A==\" src=\"assets/js/app.js\"
+        ></script>\r\n<script nonce=\"yK3eDgY6a0mUK+5mdi401A==\" src=\"assets/js/index.js\"
+        ></script>\r\n     \r\n  <script nonce=\"yK3eDgY6a0mUK+5mdi401A==\" type=\"text/javascript\"
+        \">\r\n   \r\n    $(document).ready(function () {\r\n\r\n\r\n      \r\n\r\n
+        \       $(\"#my_menu\").on('click', 'li', function () {\r\n            var
+        menu = $(this).index();           \r\n            sessionStorage.setItem(\"menutext\",
+        $(this).children('a').eq(0).text());\r\n\r\n\r\n            if (typeof (Storage)
+        !== \"undefined\") {\r\n                sessionStorage.setItem(\"menu\", $(this).index());\r\n\r\n
+        \           } else {\r\n              \r\n            }\r\n        });\r\n
+        \       if (sessionStorage.getItem(\"menu\") == null)            \r\n        {\r\n
+        \           sessionStorage.setItem(\"menu\", 100);\r\n        }\r\n        $(\"#my_menu\").children(\"li\").eq(sessionStorage.getItem(\"menu\")).addClass(\"active\");\r\n\r\n
+        \   });\r\n\r\n    \r\n    \r\n\r\n</script>\r\n    <script nonce=\"yK3eDgY6a0mUK+5mdi401A==\"
+        >\r\n    document.addEventListener(\"DOMContentLoaded\", function () {\r\n
+        \       var ddl = document.querySelector('.js-dropdown-postback');\r\n        if
+        (ddl) {\r\n            ddl.addEventListener('change', function () {\r\n                //
+        Executa o postback padrão do Web Forms via código seguro com Nonce\r\n                if
+        (typeof __doPostBack !== 'undefined') {\r\n                    __doPostBack(ddl.name,
+        '');\r\n                }\r\n            });\r\n        }\r\n    });\r\n</script>
+        \ \r\n</div>\r\n\r\n<div class=\"aspNetHidden\">\r\n\r\n\t<input type=\"hidden\"
+        name=\"__VIEWSTATEGENERATOR\" id=\"__VIEWSTATEGENERATOR\" value=\"89590F78\"
+        />\r\n\t<input type=\"hidden\" name=\"__EVENTVALIDATION\" id=\"__EVENTVALIDATION\"
+        value=\"SZA5Ymwtt2C/s3IXbWXGnKZ0TKnKEm6VoZeD9Rf9TDBO6/db/BGvvYukjUgY4+CGXbptxx9bxldV84Iy4rgoXB8/CRyW6Ad7tslvz5HrvWbyzMnHXPa3u+JT4ogYGo4MCfJxlCjPTeTkxDgVq0stnXnuF4rpfuze5Vcn3i3yfXkYdhJ8NUV/05eqCgu20QX6VeyQw2deHm4my8+oSe5Qpg==\"
+        />\r\n</div>\r\n\r\n<script nonce=\"yK3eDgY6a0mUK+5mdi401A==\" type=\"text/javascript\">\r\n//<![CDATA[\r\nWebForm_AutoFocus('Button1');//]]>\r\n</script>\r\n</form>\r\n</body>\r\n</html>\r\n"
+  recorded_at: Sun, 13 Dec 2026 01:24:01 GMT
+- request:
+    method: post
+    uri: https://www.bcstp.st/Cambio
+    body:
+      encoding: ASCII-8BIT
+      string: __VIEWSTATE=Ilblpq9jE%2Btx%2F92VDe1OGy6L%2F4AuHbv85WzKtgsSZpdq84ZWDfnpH4QepUYAUh2sMIXRbZ08bodboETTenxsu9CY1iWl3zfrXOcZ%2F2dOANN7tCyqWHRxdz5TFXrud%2F6yqZFFXabt3i8OgJF2w8EeOIOcDa7iYGF5QVyJuORvF97i46xnIiBnFNfPMd9V79T7&__VIEWSTATEGENERATOR=89590F78&__EVENTVALIDATION=K1J5nf3KMiBLIwPHpyHPDYb0ds9c0Q09jp4MGqx46x8NU8F6BrEx7Wm4PixkL5lEa%2FFVJcuqyHMFIN2PmNCeqNXZaJzWmYDRfQ3hn7StrxvG0xi4YwCXw%2FRniL5BEEfoGwIoZzmM7PSB0CoOS1MEmohKLblZ4lpGVOBQ%2Bvak2zj3KvKz%2FF3KvcOwf%2BPpPa%2BnE4q83s%2Bu6MoqiYoZsmXnJA%3D%3D&__EVENTTARGET=ctl00%24ContentPlaceHolder1%24TXTCAL&ctl00%24ContentPlaceHolder1%24TXTCAL=2012-01-02
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Content-Type:
+      - application/x-www-form-urlencoded
+      Host:
+      - www.bcstp.st
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Cache-Control:
+      - private
+      Content-Type:
+      - text/html; charset=utf-8
+      Server:
+      - Microsoft-IIS/10.0
+      Content-Security-Policy:
+      - default-src 'self'; script-src 'self' 'nonce-16EesslAREGuaOXtkgG0CA=='; style-src
+        'self' 'nonce-16EesslAREGuaOXtkgG0CA=='; img-src 'self' data:; frame-src 'self'
+        https://www.youtube.com;
+      Set-Cookie:
+      - ASP.NET_SessionId=vqccxfmw355wv3axhavelxv3; path=/; HttpOnly; SameSite=Lax
+      X-Aspnet-Version:
+      - 4.0.30319
+      X-Powered-By:
+      - ASP.NET
+      Strict-Transport-Security:
+      - max-age=15768000; includeSubDomains; preload
+      X-Frame-Options:
+      - DENY
+      X-Content-Type-Options:
+      - nosniff
+      Referrer-Policy:
+      - strict-origin-when-cross-origin
+      Permissions-Policy:
+      - camera=(), microphone=(), geolocation=()
+      Date:
+      - Sun, 13 Dec 2026 01:22:24 GMT
+      Connection:
+      - close
+      Content-Length:
+      - '34506'
+    body:
+      encoding: UTF-8
+      string: "\r\n\r\n<!DOCTYPE html>\r\n\r\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\r\n<head><meta
+        charset=\"UTF-8\" /><meta name=\"viewport\" content=\"width=device-width,
+        initial-scale=1\" /><meta name=\"viewport\" content=\"width=device-width,
+        initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no\"
+        /><title>\r\n\tBanco Central de S.Tomé e Príncipe\r\n</title><link rel=\"canonical\"
+        href=\"https://www.bcstp.st/\" /><link rel=\"shortlink\" href=\"https://www.bcstp.st/\"
+        />\r\n    \r\n     <script nonce=\"16EesslAREGuaOXtkgG0CA==\"  src=\"Scripts/jquery-2.2.1.js\"
+        type=\"text/javascript\">  </script>\r\n\r\n   \r\n    <script nonce=\"16EesslAREGuaOXtkgG0CA==\"
+        \ src=\"assets/js/boot_compiler.js \" type=\"text/javascript\" ></script>\r\n\r\n
+        \    <script nonce=\"16EesslAREGuaOXtkgG0CA==\" src=\"Daylson_Charts/js/echarts/dist/echarts.min.js\"
+        ></script>\r\n    \r\n\r\n    <script nonce=\"16EesslAREGuaOXtkgG0CA==\"  src=\"assets/js/SlideShowFoco.js\"
+        ></script>\r\n    <script nonce=\"16EesslAREGuaOXtkgG0CA==\"  src=\"assets/js/bootstrap-datepicker.js\"
+        ></script>\r\n    <script nonce=\"16EesslAREGuaOXtkgG0CA==\"  src=\"assets/js/functions.js\"
+        ></script>\r\n    \r\n    <script nonce=\"16EesslAREGuaOXtkgG0CA==\"  src=\"assets/CSP_texte.js\"></script>\r\n
+        \  \r\n     \r\n\r\n    \r\n    \r\n<style nonce=\"16EesslAREGuaOXtkgG0CA==\">\r\n
+        \   /*.calendar-container {\n    width: 30px;\n    height: 30px;\n}*/\n\n.search-column
+        {\n    margin-top: 50px;\n}\r\n\r\n.calendar-container {\n    display: flex;\n
+        \   align-items: center;\n    gap: 5px;\n    width:100%;\n}\n\n.calendar-icon
+        {\n    width: 30px;\n    height: 30px;\n}\r\n\r\n.txtimpri{\r\n    display:none;\r\n}\r\n</style>\r\n
+        \    \r\n<meta name=\"description\" /><link nonce=\"&lt;%= CspNonce %>\" href=\"assets/fonts/Roboto_bold/stylesheet.css\"
+        rel=\"stylesheet\" />\r\n    <!-- CSS -->\r\n    <link nonce=\"&lt;%= CspNonce
+        %>\" href=\"assets/css/preload.css\" rel=\"stylesheet\" />\r\n\r\n    <!--
+        Compiled in vendors.js -->\r\n    <!--\r\n    <link href=\"assets/css/bootstrap.min.css\"
+        rel=\"stylesheet\" /><link href=\"assets/css/bootstrap-switch.min.css\" rel=\"stylesheet\"
+        /><link href=\"assets/css/font-awesome.min.css\" rel=\"stylesheet\" /><link
+        href=\"assets/css/animate.min.css\" rel=\"stylesheet\" /><link href=\"assets/css/slidebars.min.css\"
+        rel=\"stylesheet\" /><link href=\"assets/css/lightbox.css\" rel=\"stylesheet\"
+        /><link href=\"assets/css/jquery.bxslider.css\" rel=\"stylesheet\" /><link
+        href=\"assets/css/buttons.css\" rel=\"stylesheet\" />\r\n    -->\r\n\r\n    <link
+        nonce=\"&lt;%= CspNonce %>\" href=\"assets/css/vendors.css\" rel=\"stylesheet\"
+        /><link nonce=\"&lt;%= CspNonce %>\" href=\"assets/css/syntaxhighlighter/shCore.css\"
+        rel=\"stylesheet\" /><link nonce=\"&lt;%= CspNonce %>\" href=\"assets/css/bcstp.css\"
+        rel=\"stylesheet\" title=\"default\" />\r\n    \r\n\r\n  \r\n\r\n    <!--
+        HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries
+        -->\r\n    <!--[if lt IE 9]>\r\n        <script nonce=\"16EesslAREGuaOXtkgG0CA==\"
+        src=\"assets/js/html5shiv.min.js\"></script>\r\n        <script nonce=\"16EesslAREGuaOXtkgG0CA==\"
+        src=\"assets/js/respond.min.js\"></script>\r\n    <![endif]-->\r\n</head>\r\n<body>\r\n
+        \   <form method=\"post\" action=\"./Cambio\" onkeypress=\"javascript:return
+        WebForm_FireDefaultButton(event, 'Button1')\" id=\"form1\">\r\n<div class=\"aspNetHidden\">\r\n<input
+        type=\"hidden\" name=\"__EVENTTARGET\" id=\"__EVENTTARGET\" value=\"\" />\r\n<input
+        type=\"hidden\" name=\"__EVENTARGUMENT\" id=\"__EVENTARGUMENT\" value=\"\"
+        />\r\n<input type=\"hidden\" name=\"__LASTFOCUS\" id=\"__LASTFOCUS\" value=\"\"
+        />\r\n<input type=\"hidden\" name=\"__VIEWSTATE\" id=\"__VIEWSTATE\" value=\"urtY7mUfX4sdqxGRPInEpgrAxSDKSGYCDlmQG0uMCdKh6H/96drN3KGl73FcgZ26yzFVRp8EWc2ri7GyjceQs+5ZOvR3iOnjtDR2Y927ggOAiMzgC+kH0k0c+B3YPyzhFO8N9dLwXivjxZvIkbkaV4rKqALsEPCEmvzkIVtGOaMLTImwJbKih6OoMENS1rnk\"
+        />\r\n</div>\r\n\r\n<script nonce=\"16EesslAREGuaOXtkgG0CA==\" type=\"text/javascript\">\r\n//<![CDATA[\r\nvar
+        theForm = document.forms['form1'];\r\nif (!theForm) {\r\n    theForm = document.form1;\r\n}\r\nfunction
+        __doPostBack(eventTarget, eventArgument) {\r\n    if (!theForm.onsubmit ||
+        (theForm.onsubmit() != false)) {\r\n        theForm.__EVENTTARGET.value =
+        eventTarget;\r\n        theForm.__EVENTARGUMENT.value = eventArgument;\r\n
+        \       theForm.submit();\r\n    }\r\n}\r\n//]]>\r\n</script>\r\n\r\n\r\n<script
+        nonce=\"16EesslAREGuaOXtkgG0CA==\" src=\"/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZLZYJ6MkaMZtAmcZGbGxN5aizvaacdKJJLrHRe2vHCrbVlw_2G1z0b318FyhqzFoHw2&amp;t=639202632265548063\"
+        type=\"text/javascript\"></script>\r\n\r\n\r\n<script nonce=\"16EesslAREGuaOXtkgG0CA==\"
+        src=\"/ScriptResource.axd?d=uHIkleVeDJf4xS50Krz-yG8Z4macQhIjZ71jhAG_Zty_okykMsoUjkfjBUsYMNrckyZLLQLDs31oBdl4EPJv3hiYESfTBQBVnUYlqN0_wl3NNiutSCMgehCj6qGcDOgcUC9LbtoDyQwtK5yKbe_YXeR6R32Mpxq7vANAeWo1xM01&amp;t=fffffffff7f39b88\"
+        type=\"text/javascript\"></script>\r\n<script nonce=\"16EesslAREGuaOXtkgG0CA==\"
+        src=\"/ScriptResource.axd?d=Jw6tUGWnA15YEa3ai3FadFGTkC8-66qV9bncZknu6cBdXph9QNeZbceTK-dXT7mDSWP7Zspu1bbVjz--T_BoNsbxmbJiGO_m0eiPV2aobzIqaUgKHyOra5-MHyAal25GgbCTSMq15si91fCyIRhB_XK5zOci4e1JpvagmxvVgFg1&amp;t=fffffffff7f39b88\"
+        type=\"text/javascript\"></script>\r\n<script nonce=\"16EesslAREGuaOXtkgG0CA==\"
+        src=\"/WebResource.axd?d=JoBkLzP19aTuxbWOhHobYom0GLDTVqSQ1mhnIETGdr75e2aN1LNkHeMJZCqrL5WsjUrP7dML1WqksvKoSpoZ1w2&amp;t=639202632265548063\"
+        type=\"text/javascript\"></script>\r\n    <div> \r\n        <script nonce=\"16EesslAREGuaOXtkgG0CA==\"
+        type=\"text/javascript\">\r\n//<![CDATA[\r\nSys.WebForms.PageRequestManager._initialize('ctl00$ScriptManager1',
+        'form1', [], [], [], 90, 'ctl00');\r\n//]]>\r\n</script>\r\n\r\n<div id=\"sb-site\">\r\n<div
+        class=\"boxed\">\r\n\r\n<header id=\"header-full-top\" class=\"hidden-xs header-full\">\r\n
+        \  <div class=\"container\">\r\n        <div class=\"row\">  \r\n            <div
+        class=\"col-sm-6\">\r\n        <div class=\"header-full-title\">\r\n            <a
+        href=\"/Inicio\">\r\n            <img src=\"/Bcstp/img/logo_teste.png\"  width=\"349\"
+        /></a>\r\n            \r\n        </div>\r\n            </div>\r\n\r\n\r\n
+        \          <div class=\"col-sm-6\">\r\n        <nav class=\"top-nav mg-top-25
+        \ \">\r\n               <div class=\"row\">\r\n                   <div class=\"col-sm-12\">\r\n
+        \                      <div class=\"lang\">\r\n                           <ul>\r\n
+        \                              <li>\r\n                                   <a
+        href=\"/Faq\">FAQ´s</a>\r\n                               </li>\r\n                                 <li
+        class=\"sep\">\r\n                                   <span>|</span>\r\n                               </li>\r\n
+        \                              <li>\r\n                                   <a>Recrutamento</a>\r\n
+        \                              </li>\r\n                                 <li
+        class=\"sep\">\r\n                                   <span>|</span>\r\n                               </li>\r\n
+        \                                <li>\r\n                                   <a
+        href=\"/Contactos\">Contacte-nos</a>\r\n                               </li>\r\n
+        \                             \r\n                             \r\n                           </ul>\r\n\r\n
+        \                      </div>\r\n                   </div>\r\n                   </div>\r\n
+        \              <div class=\"row mg-top-25\">\r\n                   <div class=\"col-sm-12
+        \">\r\n                       <div class=\"top-nav-pesquisar\">\r\n                           \r\n
+        \                            \r\n                       <input name=\"ctl00$txtpesquisa\"
+        type=\"text\" id=\"txtpesquisa\" class=\"form-control-pesquisa\" placeholder=\"Pesquisar...\"
+        />\r\n                              \r\n                        <input type=\"submit\"
+        name=\"ctl00$Button1\" value=\"\" id=\"Button1\" class=\"btn-pesquisar\" />\r\n
+        \                                \r\n                        </div>\r\n                   </div>\r\n
+        \                 \r\n                   \r\n                   </div>\r\n
+        \         \r\n           \r\n            \r\n        </nav>\r\n            </div>\r\n
+        \       </div>\r\n</div> <!-- container -->\r\n</header> <!-- header-full
+        -->\r\n\r\n<nav class=\"navbar navbar-static-top navbar-default navbar-header-full
+        navbar-inverse yamm \" role=\"navigation\" id=\"header\">\r\n        <div
+        class=\"container\">\r\n            <!-- Brand and toggle get grouped for
+        better mobile display -->\r\n            <div class=\"navbar-header\">\r\n
+        \               <button type=\"button\" class=\"navbar-toggle\" data-toggle=\"collapse\"
+        data-target=\"#bs-example-navbar-collapse-1\">\r\n                    <span
+        class=\"sr-only\">Toggle navigation</span>\r\n                    <i class=\"fa
+        fa-bars\"></i>\r\n                </button>\r\n                <!--<a id=\"ar-brand\"
+        class=\"navbar-brand hidden-lg hidden-md hidden-sm\" href=\"index.html\">Artificial
+        <span>Reason</span></a>-->\r\n            </div> <!-- navbar-header -->\r\n
+        \           <!-- Collect the nav links, forms, and other content for toggling
+        -->\r\n                      \r\n            <div class=\"collapse navbar-collapse\"
+        aria-expanded=\"false\" id=\"bs-example-navbar-collapse-1\">              \r\n
+        \            \r\n               \r\n\r\n               \r\n                  <ul
+        id=\"my_menu\" style=\"list-style-position:inside;\" class=\"nav navbar-nav\">\r\n\r\n
+        \                    \r\n\r\n                    <li class=\"dropdown yamm-fw\"><a
+        href=\"javascript:void(0);\"class=\"dropdown-toggle\"data-toggle=\"dropdown\">BANCO</a>
+        <ul class=\"dropdown-menu dropdown-menu-banco\"> <li> <div class=\"yamm-content\">
+        \ <div class=\"row\"> <div class=\"col-md-4 col-sm-4 col-megamenu\"> <div
+        class=\"megamenu-block\"> <ul> <li><a href=\"/Banco-Central?x=YxQopwdWTjzY80JlI1egeg==&&z=mC8wH4oebMoEKRu%2B/R/2Mg==\">História</a></li>
+        <li><a href=\"/Banco-Central?x=YxQopwdWTjzY80JlI1egeg==&&z=jQskNOBQ7rc4mUOvyRxc9A==\">Missão
+        e Funções</a></li> <li><a href=\"/Banco-Central?x=YxQopwdWTjzY80JlI1egeg==&&z=lU1YMYa7kefuE8TJFsQvpw==\">Lei
+        Orgânica</a></li> <li><a href=\"/Organograma\">Organograma</a></li> <li><a
+        href=\"/Conselho-Administracao-Banco-Central\">Conselho de Administração</a></li>
+        </ul></div></div> <div class=\"col-md-4 col-sm-4 col-megamenu\"> <div class=\"megamenu-block\">
+        <ul> <li><a href=\"/Conselho-Auditoria-Banco-Central\">Comité de Auditoria</a></li>
+        <li><a href=\"/Banco-Central?x=YxQopwdWTjzY80JlI1egeg==&&z=E0Zzod4wXbUvhOt51ORKTA==\">Intervenção</a></li>
+        <li><a href=\"/Banco-Central?x=YxQopwdWTjzY80JlI1egeg==&&z=FMl7jyttIuyHS5jCS3sjbg==\">Código
+        de Conduta</a></li> <li><a href=\"/Banco-Central?x=YxQopwdWTjzY80JlI1egeg==&&z=C274BhmYkGm94Y3wyIBfpA==\">Delegação
+        de Competências</a></li> <li><a href=\"/Banco-Central?x=YxQopwdWTjzY80JlI1egeg==&&z=ysBEXqLHBudKjKfL4rkPKQ==\">Media</a></li>
+        </ul></div></div> <div class=\"col-md-4 col-sm-4 col-megamenu\"> <div class=\"megamenu-block\">
+        <ul> </div> </div></li></ul></li><li class=\"dropdown yamm-fw1\"><a href=\"javascript:void(0);\"
+        class=\"dropdown-toggle\" data-toggle=\"dropdown\">POLÍTICA MONETÁRIA</a>
+        <ul class=\"dropdown-menu dropdown-menu-politica_monetaria\"> <li> <div class=\"yamm-content\">
+        \ <div class=\"row\"> <div class=\"col-md-6 col-sm-6 col-megamenu\"> <div
+        class=\"megamenu-block\"> <ul> <li><a href=\"/Banco-Central?x=FnXRfDgImztv8lL/9D03Og==&&z=1Vwcfshs8MTKnr%2BDA9jneQ==\">Objectivos</a></li>
+        <li><a href=\"/Banco-Central?x=FnXRfDgImztv8lL/9D03Og==&&z=QjqVnyhLakjQX3aJkMEx8Q==\">Estratégia
+        Operacional</a></li> <li><a href=\"/Banco-Central?x=FnXRfDgImztv8lL/9D03Og==&&z=wNHmSnVzPgI37O0yMLOsmw==\">Implementação</a></li>
+        <li><a href=\"/Banco-Central?x=FnXRfDgImztv8lL/9D03Og==&&z=BvCYZRKge4bDN8kBefNhQw==\">Taxas
+        de Juro</a></li> <li><a href=\"/Banco-Central?x=FnXRfDgImztv8lL/9D03Og==&&z=4KqjlcpT49wAKv%2B6nriAlw==\">Relatório
+        de CPM</a></li> </ul></div></div> <div class=\"col-md-6 col-sm-6 col-megamenu\">
+        <div class=\"megamenu-block\"> <ul> <li><a href=\"/Banco-Central?x=FnXRfDgImztv8lL/9D03Og==&&z=eCvciC5uHOoceJ/i9knReQ==\">Relatório
+        de inflação</a></li> <li><a href=\"/Banco-Central?x=FnXRfDgImztv8lL/9D03Og==&&z=D8awy7jtjG4abNlKnqqMEg==\">Decisões
+        de Política Monetária</a></li> <li><a href=\"/Banco-Central?x=FnXRfDgImztv8lL/9D03Og==&&z=lv9pfyq1%2BTHGCV3d87G2bA==\">Sobre
+        CPM / calendarização das sessões CPM</a></li> </ul></div></div> </div> </div></li></ul></li>
+        <li class=\"dropdown yamm-fw\"><a href=\"javascript:void(0);\"class=\"dropdown-toggle\"data-toggle=\"dropdown\">SUPERVISÃO</a>
+        <ul class=\"dropdown-menu dropdown-menu-left\"> <li> <div class=\"yamm-content\">
+        \ <div class=\"row\"> <div class=\"col-md-3 col-sm-3 col-megamenu\"> <div
+        class=\"megamenu-block\"> <ul> <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=m9qXsxWZfzguFepk1oQa6Q==\">Sobre
+        Supervisão</a></li> <li><a href=\"/Container.aspx?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=wnHDTqJ2v%2Bu%2BR6irNM5Tgg==\">Comportamental</a></li>
+        <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=Z7C6P4ahJeC5Hm8EXxsNmA==\">Legislação</a></li>
+        <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=j33uozqxCjd0Tvfqe/9geg==\">Licenciamento</a></li>
+        <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=VFjtDudtY6oc8er5C6eIUw==\">Instituições
+        Bancárias</a></li> </ul></div></div> <div class=\"col-md-3 col-sm-3 col-megamenu\">
+        <div class=\"megamenu-block\"> <ul> <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=e7pHX56moyeeYqrLxTGFBQ==\">Empresas
+        de Seguros</a></li> <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=xrDSlD3uyf4HrDpzW7xB9A==\">Estatísticas
+        de  Seguros</a></li> <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=IAFjHaMJoDUU/bkeskJZKw==\">Estatísticas
+        do Sistema Bancário</a></li> <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=RC%2BFdwX6wC8X86YP0MILRg==\">Evolução
+        do Sistema Bancário</a></li> <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=l4XJCjfyNyBYlE2bRBU9QQ==\">Casas
+        de Câmbio</a></li> </ul></div></div> <div class=\"col-md-3 col-sm-3 col-megamenu\">
+        <div class=\"megamenu-block\"> <ul> <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=Wka6Dz5ON7m%2BrRugefEErQ==\">Relatório
+        de  Actividade Seguradora</a></li> <li><a href=\"/Container.aspx?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=0MuOvzuwwgZ7akLcawUp5A==\">Central
+        de Risco de Crédito</a></li> <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=KCPYby6hhXZx/KKdLm2mcw==\">Macroprudencial</a></li>
+        <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=SFc3gLK0aBkpXlGZ5Kxdxw==\">Instituições
+        de Microfinanças</a></li> <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=e3bnfz7DLSNO4%2BRWJmEEgQ==\">Prestadores
+        de Serviços de Pagamento</a></li> </ul></div></div> <div class=\"col-md-3
+        col-sm-3 col-megamenu\"> <div class=\"megamenu-block\"> <ul> <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=Ft6aHkJxxl7VxDTedDmr2Q==\">Operadores
+        de Sistema de Pagamento</a></li> </ul></div></div> </div> </div></li></ul></li>
+        <li class=\"dropdown yamm-fw\"><a href=\"javascript:void(0);\"class=\"dropdown-toggle\"data-toggle=\"dropdown\">ESTATÍSTICAS</a>
+        <ul class=\"dropdown-menu dropdown-menu-left\"> <li> <div class=\"yamm-content\">
+        \ <div class=\"row\"> <div class=\"col-md-4 col-sm-4 col-megamenu\"> <div
+        class=\"megamenu-block\"> <ul> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=%2BCZnFpU/eL86j/u4Yxn%2BEA==\">Sobre
+        Estatísticas</a></li> <li><a href=\"/Container_plus.aspx?y=5rSv8DlV3VbCi7pDX%2BkUtA==\">Destaque
+        Estatístico</a></li> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=IKLg%2BmHuRXI190%2BTXHuH6Q==\">Normativos
+        e Circulares</a></li> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=oMkE0MDNiMk%2BnnmiuNWwWA==\">Manuais
+        e Instrutivos</a></li> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=s2EMS9Lp8bmsW27kZKr0Ow==\">Estatísticas
+        Monetárias e Financeiras</a></li> </ul></div></div> <div class=\"col-md-4
+        col-sm-4 col-megamenu\"> <div class=\"megamenu-block\"> <ul> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=cSv1rm9PMi0Zwbfa2IRzzw==\">Estatísticas
+        de Taxas de Câmbio</a></li> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=mCLJy8EbGDua1xVDQp043w==\">Estatísticas
+        \ de Sector Externo</a></li> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=MQ9pUZLiR%2BYScEF43ktfRA==\">Contas
+        Nacionais e Inflação</a></li> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=xeXdw3gLrGHyaVGvvB5nEA==\">Estatísticas
+        \ de Finanças Públicas</a></li> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=DgGbkxjxG0xQ9vCdsDTt2w==\">Estatísticas
+        \ de Dívida Externa</a></li> </ul></div></div> <div class=\"col-md-4 col-sm-4
+        col-megamenu\"> <div class=\"megamenu-block\"> <ul> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=57hr8x61IXdXw/tWwVNoGA==\">Estatísticas
+        \ de Central de Riscos de Crédito</a></li> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=UaqDemAwZxwMBbembGGx9g==\">Estatísticas
+        \ de Sistema de Pagamentos</a></li> <li><a href=\"/Container.aspx?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=fodZuM%2BLVeT8s9Ma8YQAfA==\">Boletim
+        Estatístico</a></li> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=OaTbaXWhtLfD4BcwPmJKsQ==\">Séries
+        Longas</a></li> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=aa/kC3zA6/fC3J1pp1ot9g==\">Inquéritos</a></li>
+        </ul></div></div> <div class=\"col-md-4 col-sm-4 col-megamenu\"> <div class=\"megamenu-block\">
+        <ul> </div> </div></li></ul></li> <li class=\"dropdown\"><a href=\"javascript:void(0);\"class=\"dropdown-toggle\"data-toggle=\"dropdown\">SISTEMAS
+        DE PAGAMENTOS</a><ul class=\"dropdown-menu dropdown-menu-left\"><li><a href=\"/Banco-Central?x=1TO4%2Bebti5rf2nJ1j8MKBg==&&z=pwDonccsFFyTxv1%2B3AKbZw==\">Enquadramento</a></li><li><a
+        href=\"/Banco-Central?x=1TO4%2Bebti5rf2nJ1j8MKBg==&&z=TxcyYMVrDyFqwgFjnsNijg==\">Superintendência</a></li><li><a
+        href=\"/Banco-Central?x=1TO4%2Bebti5rf2nJ1j8MKBg==&&z=Tw6ht%2BUbehLhfdU6D5k6gQ==\">Instrumentos
+        de Pagamentos</a></li><li><a href=\"/Banco-Central?x=1TO4%2Bebti5rf2nJ1j8MKBg==&&z=HLmFRhNpzoz03SR63m7Sgg==\">Infraestrutura
+        de Pagamentos</a></li><li><a href=\"/Banco-Central?x=1TO4%2Bebti5rf2nJ1j8MKBg==&&z=C2im%2BH0SvXYxbX7SU4Hq3A==\">Relatório
+        de Sistema de Pagamentos</a></li><li><a href=\"/Banco-Central?x=1TO4%2Bebti5rf2nJ1j8MKBg==&&z=URE9LJTzt7HI7RZvsLP1qQ==\">Preçário
+        Praticado pelo BCSTP</a></li>  </ul> </li> <li class=\"dropdown\"><a href=\"javascript:void(0);\"class=\"dropdown-toggle\"data-toggle=\"dropdown\">MERCADOS</a><ul
+        class=\"dropdown-menu dropdown-menu-left\"><li><a href=\"/Banco-Central-MMI?x=khMZ5XOM5dFO7BVAMIu77A==&&z=mNz1N57%2Bh43UXTrBsS8v9g==\">Mercado
+        monetário interbancário (MMI)</a></li><li><a href=\"/Banco-Central?x=khMZ5XOM5dFO7BVAMIu77A==&&z=pEvrI8hJvZcfm/czXZ8ZQA==\">Bilhetes
+        do Tesouro (BT)</a></li><li><a href=\"/Banco-Central?x=khMZ5XOM5dFO7BVAMIu77A==&&z=WBvu1PW01rGuZXUS5xrmww==\">Operações
+        de Mercado Aberto (OMA)</a></li><li><a href=\"/Banco-Central?x=khMZ5XOM5dFO7BVAMIu77A==&&z=BnDincEGYCVi0mYNrOkuOQ==\">Facilidade
+        Permanente (FP)</a></li><li><a href=\"/Banco-Central?x=khMZ5XOM5dFO7BVAMIu77A==&&z=qXQv4urHiyJ3Kzyii%2B7/KA==\">Obrigações
+        do Tesouro (OT)</a></li><li><a href=\"/Banco-Central?x=khMZ5XOM5dFO7BVAMIu77A==&&z=FKtnPNju1zkbh/0ZlX0hCg==\">Reserva
+        Mínimas de Caixa (RMC)</a></li>  </ul> </li><li class=><a href=\"Legislacoes-e-Normas\"class=\"dropdown-toggle\">LEGISLAÇÕES
+        E NORMAS</a></li>  <li class=\"dropdown\"><a href=\"javascript:void(0);\"class=\"dropdown-toggle\"data-toggle=\"dropdown\">PUBLICAÇÕES
+        E ESTUDOS</a><ul class=\"dropdown-menu dropdown-menu-left\"><li><a href=\"/Banco-Central?x=aGHR30HKLyNnRfCCoRbm/w==&&z=5dAeEsI2itBaC1f2kbrc4A==\">Publicações</a></li><li><a
+        href=\"/Banco-Central?x=aGHR30HKLyNnRfCCoRbm/w==&&z=xZB1HVUS%2B7kkYSMrRnb3jg==\">Estudos</a></li>
+        \ </ul> </li> <li class=\"dropdown\"><a href=\"javascript:void(0);\"class=\"dropdown-toggle\"data-toggle=\"dropdown\">NOTAS
+        E MOEDAS</a><ul class=\"dropdown-menu dropdown-menu-left\"><li><a href=\"/Reforma_Monetaria\">A
+        Reforma Monetária</a></li><li><a href=\"/Familia_Actual\">A Família atual</a></li><li><a
+        href=\"/Banco-Central?x=zpsXBFLtUzFFudesGUK7xA==&&z=WM11hUeOmr6OkamwPUynbg==\">Medalhística
+        e Numismática</a></li><li><a href=\"/Banco-Central?x=zpsXBFLtUzFFudesGUK7xA==&&z=aSBJBPuYFJtD8Y95HcozdA==\">Combate
+        à contrafação</a></li>  </ul> </li> <li class=\"dropdown\"><a href=\"javascript:void(0);\"class=\"dropdown-toggle\"data-toggle=\"dropdown\">LITERACIA
+        FINANCEIRA</a><ul class=\"dropdown-menu dropdown-menu-apoio_consumidor\"><li><a
+        href=\"/Banco-Central?x=nOZQcukXrfCzBSX7Xc3odA==&&z=q0u56C9GoYj9KoXAisf/MQ==\">Vídeos
+        Educativos</a></li><li><a href=\"/Banco-Central?x=nOZQcukXrfCzBSX7Xc3odA==&&z=4jr8pJAunGWrld1iEMvPfA==\">Caderno
+        de Educação Financeira</a></li><li><a href=\"/Banco-Central?x=nOZQcukXrfCzBSX7Xc3odA==&&z=%2B3FJePbv2aw7mwtMycIDVQ==\">Legislação</a></li><li><a
+        href=\"/Reclamacoes\">Fale Connosco</a></li><li><a href=\"/Banco-Central?x=nOZQcukXrfCzBSX7Xc3odA==&&z=Lid58MrGXIm91MwgzPR1Uw==\">Consulta
+        Pública</a></li><li><a href=\"/Faq\">Faq´s</a></li>  </ul> </li></ul>\r\n
+        \                 \r\n\r\n            </div>\r\n            \r\n            <!--
+        navbar-collapse -->\r\n        </div><!-- container -->\r\n    </nav>\r\n\r\n\r\n\r\n\r\n
+        \     <hr />\r\n     <div class=\"container\">\r\n       <div class=\"row\">\r\n
+        \           <div class=\"col-sm-12\">\r\n     <ol id=\"breadcrumbs\" class=\"breadcrumb\">\r\n
+        \           <li >\r\n                 <a  href=\"/Index.aspx\">\r\n                    <span
+        \ class=\"fa fa-home\"></span>\r\n                 </a>\r\n            </li>\r\n
+        \           <li class=\"active\">\r\n                <span id=\"head_text\">Taxas
+        de Câmbio</span>\r\n              \r\n            </li> \r\n\r\n        </ol>\r\n
+        \                 </div>\r\n        </div>\r\n\r\n      <section class=\"margin-bottom\">\r\n
+        \       <div class=\"container\">\r\n            <div>\r\n              <div
+        class=\"row\">\r\n                    <div class=\"col-sm-12\">\r\n                        <div
+        class=\"title_header_1\">\r\n                            <h2>Taxas de Câmbio</h2>\r\n
+        \                       </div>                       \r\n                    </div>\r\n
+        \                  </div>\r\n            \r\n             \r\n             <div
+        class=\"row\">    \r\n             <div class=\"col-sm-12\">\r\n            \r\n
+        \          \r\n            \r\n            <div class=\"row\">\r\n                <div
+        class=\"col-sm-9\">\r\n                    \r\n                    <div class=\"row\">\r\n
+        \                       <div class=\"col-sm-12\">\r\n                            <div
+        class=\"BC_Title\">\r\n                                \r\n                            </div>\r\n
+        \                       </div>\r\n                    </div>\r\n                    \r\n
+        \                     <div class=\"row\">\r\n                        <div
+        class=\"col-sm-4\">\r\n                            <div class=\"BC_data\">\r\n
+        \                               <h2>Data Referência: <span id=\"data-ref-bc\"><span
+        id=\"ContentPlaceHolder1_data_ref_bc\"></span></span></h2>\r\n                            </div>\r\n
+        \                       </div>\r\n                           <div class=\"col-sm-4\">\r\n
+        \                           <div class=\"BC_data\">\r\n                                <h2>Arbitragem
+        Euro/Dolar: <span id=\"arbit-bc\"><span id=\"ContentPlaceHolder1_arbit_bc\"></span></span></h2>\r\n
+        \                           </div>\r\n                        </div>\r\n                    </div>\r\n\r\n
+        \                   <div class=\"row\">\r\n                        <div class=\"col-sm-12\">\r\n
+        \                   <div id=\"ContentPlaceHolder1_Boletim_Cambio\"><table
+        style=\"position:relative;\" class=\"table table-striped bc mg-bt-2\"><tbody>
+        <tr class=\"back_trans\"><td class=\"border-top-no\">PAÍS/ZONA MONETÁRIA</td><td
+        class=\"border-left-white\" align=\"center\">MOEDA</td><td class=\"border-left-white\"
+        align=\"center\">COD</td><td class=\"border-left-white\" align=\"center\"><table
+        class=\"width-100\"><tr><td class=\"align-center width-100\">COMPRA</td></tr><tr
+        class=\"mg-top-15\"></tr></table></td><td class=\"border-left-white\" align
+        =\"center\"><table class=\"width-100\"><tr><td class=\"align-center width-100\">
+        VENDA</td></tr> <tr class=\"mg-top-15\"></tr></table></td> <td class=\"border-left-white\"
+        align =\"center\"><table class=\"width-100\"><tr><td class=\"align-center
+        width-100\"> CÂMBIO MÉDIO</td></tr><tr class=\"mg -top-15\"></tr></table></td></tr></tbody></table></div>
+        \                          \r\n                   \r\n                      \r\n
+        \                           \r\n                           \r\n                   \r\n
+        \                       </div>                       \r\n\r\n                    </div>\r\n
+        \                   </div>\r\n                 <div class=\"col-sm-3 search-column\"
+        >\r\n                     <div class=\"row\">\r\n                        <div
+        class=\"col-sm-12\">\r\n                            <div class=\"BC_Title_P\">\r\n
+        \                               <h2>Pesquisar</h2>\r\n                            </div>\r\n
+        \                       </div>\r\n                    </div>\r\n\r\n                     <div
+        class=\"row\">\r\n                          <div class=\"pes_camb\">\r\n                         <div
+        class=\"col-sm-12\">\r\n                      \r\n                             <div
+        class=\"row\">\r\n                                 <div class=\"col-sm-12\">\r\n
+        \                                    <h2 class=\"hjk\">\r\n                                         Data
+        de Referência\r\n                                     </h2>                               \r\n\r\n
+        \                                </div>\r\n\r\n                             </div>\r\n
+        \                        \r\n                                 <div class=\"row\">\r\n
+        \                                    <div class=\"col-sm-8 align-right\">\r\n
+        \                                     \r\n                                \r\n
+        \                                    <div class=\"calendar-container\">\n\n
+        \                                   \n\n                                    <input
+        name=\"ctl00$ContentPlaceHolder1$TXTCAL\" type=\"date\" value=\"2012-01-02\"
+        onchange=\"javascript:setTimeout(&#39;__doPostBack(\\&#39;ctl00$ContentPlaceHolder1$TXTCAL\\&#39;,\\&#39;\\&#39;)&#39;,
+        0)\" onkeypress=\"if (WebForm_TextBoxKeyHandler(event) == false) return false;\"
+        id=\"TXTCAL\" class=\"form-control\" />\n\n                                </div>\r\n
+        \                                    \r\n                                     \r\n
+        \                                    \r\n                                     </div>\r\n
+        \                            </div> \r\n                            \r\n                         </div>\r\n
+        \                    </div>\r\n                    \r\n                     <div
+        class=\"row\">\r\n                         <div class=\"col-sm-12 mg-top-15\">\r\n
+        \                            \r\n                             <input name=\"ctl00$ContentPlaceHolder1$dataa\"
+        type=\"text\" id=\"ContentPlaceHolder1_dataa\" class=\"txtimpri\" value=\"11/12/2026\"
+        />\r\n                             <span class=\"fa fa-print prt-bt\"></span>\r\n
+        \                             \r\n\r\n                             <input
+        type=\"submit\" name=\"ctl00$ContentPlaceHolder1$imprimir\" value=\"Imprimir
+        Boletim de Câmbio\" id=\"ContentPlaceHolder1_imprimir\" class=\"form-control
+        print-buttom\" />\r\n                             \r\n                      \r\n\r\n
+        \  \r\n<script nonce=\"16EesslAREGuaOXtkgG0CA==\">\n    document.getElementById('TXTCAL').addEventListener('change',
+        function () {\n        __doPostBack('TXTCAL', '');\n    });\n</script>\r\n
+        \        \r\n             \r\n      \r\n\r\n\r\n                         </div>\r\n
+        \                         \r\n                     </div>\r\n                </div>\r\n
+        \                    \r\n                </div>\r\n            </div>\r\n\r\n
+        \       </div>\r\n                </div>\r\n            </div>\r\n       </div>\r\n
+        \           </section>\r\n          </div>\r\n\r\n\r\n\r\n\r\n<aside id=\"footer-widgets\">\r\n
+        \   <div class=\"container\">\r\n        <div class=\"row\">\r\n            <div
+        class=\"col-sm-3\" >\r\n                <h3 class=\"footer-widget-title\">Links
+        Rápidos</h3>\r\n                <ul class=\"list-unstyled \">\r\n                     <li><a
+        href=\"/Upload/Documentos/Gabinete_Governador/Lei_organica.pdf\">Lei Orgânica
+        do Banco Central</a></li>\r\n                     <li><a href=\"/upload/NAP/Dr_n.9.92.pdf\">Lei
+        de Instituições Financeiras</a></li>\r\n                    <li><a href=\"/Upload/Lei_Cambial.pdf\">Lei
+        Câmbial de S.Tomé e Príncipe</a></li>\r\n                    <li><a href=\"/Instituicoes-Financeiras-Detalhes?cod=BAN\">Bancos
+        Comerciais</a></li>\r\n                    <li><a href=\"/Instituicoes-Financeiras-Detalhes?cod=SEG\">Empresas
+        de Seguro</a></li>\r\n                    <li><a href=\"/Legislacoes-e-Normas\">Normas
+        de Aplicação Permanente (NAP)</a></li>               \r\n                </ul>\r\n
+        \           </div>\r\n            <div class=\"col-sm-3\" >\r\n                <h3
+        class=\"footer-widget-title\">Outros Links</h3>\r\n                <ul class=\"list-unstyled
+        \">\r\n                    <li><a target=\"_blank\" href=\"https://www.bcplp.org/pt-PT/Paginas/PaginaInicial.aspx\">Bancos
+        Centrais CPLP</a></li>\r\n                    <li><a target=\"_blank\" href=\"http://www.afdb.org/en/\">Banco
+        Africano de Desenvolvimento</a></li>\r\n                    <li><a target=\"_blank\"
+        href=\"http://www.worldbank.org/\">Banco Mundial</a></li>\r\n                    <li><a
+        target=\"_blank\" href=\"https://www.bcplp.org/pt-PT/Paginas/PaginaInicial.aspx\">Portal
+        dos Bancos Centrais da CPLP</a></li>\r\n                    <li><a target=\"_blank\"
+        href=\"http://www.imf.org/external/index.htm\">Fundo Monetário Internacional</a></li>\r\n
+        \                   <li><a target=\"_blank\" href=\"http://www.min-financas.st/index.php/pt/\">Ministério
+        das Finanças e Administração Pública</a></li> \r\n                </ul>\r\n
+        \              \r\n            </div>\r\n           <div class=\"col-sm-3\"
+        >\r\n                <h3 class=\"footer-widget-title\">Atendimento e Reclamações</h3>\r\n
+        \               <ul class=\"list-unstyled \">\r\n                  \r\n                    <li><a
+        \ href=\"/Banco-Central?x=nOZQcukXrfCzBSX7Xc3odA==&&z=4jr8pJAunGWrld1iEMvPfA==\">Caderno
+        de Educação Financeira</a></li>\r\n                    <li><a  href=\"/Reclamacoes\">Ficha
+        de Reclamação</a></li>\r\n                    \r\n                </ul>\r\n
+        \              \r\n            </div>\r\n\r\n             <div class=\"col-sm-3\"
+        >\r\n                <h3 class=\"footer-widget-title\">Relatórios</h3>\r\n
+        \               <ul class=\"list-unstyled \">\r\n                    <li><a
+        href=\"/Banco-Central-STome-Principe?y=er3XsfhwD%2Bbaw7zrGqewmQ==\">Boletins
+        Estatísticos Economicos</a></li>\r\n                    <li><a  href=\"/Banco-Central-STome-Principe?y=pwDonccsFFyTxv1%2b3AKbZw%3d%3d\">Relatórios
+        Anuais do Banco Central</a></li>\r\n                    <li><a  href=\"/Banco-Central-STome-Principe?y=aSBJBPuYFJtD8Y95HcozdA==\">Boletim
+        Mensal</a></li>\r\n                     <li><a  href=\"/Banco-Central-STome-Principe?y=xl/HxAP4DCs6THGZd2Tu1A==\">Relatórios
+        de Conta Anuais do Banco Central</a></li>\r\n                    <li><a  href=\"/Banco-Central-STome-Principe?y=V5lT5m1UK8ZHY0bSnTWncg==\">Relatórios
+        de Conta Auditoria Externa</a></li>\r\n                    \r\n                </ul>\r\n
+        \              \r\n            </div>\r\n          \r\n        </div> <!--
+        row -->\r\n    </div> <!-- container -->\r\n</aside> <!-- footer-widgets -->\r\n
+        \r\n\r\n<footer id=\"footer\">\r\n    <p>&copy; <script nonce=\"16EesslAREGuaOXtkgG0CA==\">document.write(new
+        Date().getFullYear())</script> Banco Central de S.Tomé e Príncipe.</p>\r\n
+        \   <p>Todos os direitos reservados.</p>\r\n</footer>\r\n\r\n</div> <!-- boxed
+        -->\r\n</div> <!-- sb-site -->\r\n          \r\n\r\n <!-- sb-slidebar sb-right
+        -->\r\n<div id=\"back-top\">\r\n    <a href=\"#header\"><i class=\"fa fa-chevron-up\"></i></a>\r\n</div>\r\n\r\n<!--
+        Scripts -->\r\n<!-- Compiled in vendors.js -->\r\n<!--\r\n<script nonce=\"16EesslAREGuaOXtkgG0CA==\"
+        src=\"assets/js/jquery.min.js\"></script>\r\n<script nonce=\"16EesslAREGuaOXtkgG0CA==\"
+        src=\"assets/js/jquery.cookie.js\"></script>\r\n<script nonce=\"16EesslAREGuaOXtkgG0CA==\"
+        src=\"assets/js/imagesloaded.pkgd.min.js\"></script>\r\n<script nonce=\"16EesslAREGuaOXtkgG0CA==\"
+        src=\"assets/js/bootstrap.min.js\"></script>\r\n<script nonce=\"16EesslAREGuaOXtkgG0CA==\"
+        src=\"assets/js/bootstrap-switch.min.js\"></script>\r\n<script nonce=\"16EesslAREGuaOXtkgG0CA==\"
+        src=\"assets/js/wow.min.js\"></script>\r\n<script nonce=\"16EesslAREGuaOXtkgG0CA==\"
+        src=\"assets/js/slidebars.min.js\"></script>\r\n<script nonce=\"16EesslAREGuaOXtkgG0CA==\"
+        src=\"assets/js/jquery.bxslider.min.js\"></script>\r\n<script nonce=\"16EesslAREGuaOXtkgG0CA==\"
+        src=\"assets/js/holder.js\"></script>\r\n<script nonce=\"16EesslAREGuaOXtkgG0CA==\"
+        src=\"assets/js/buttons.js\"></script>\r\n<script nonce=\"16EesslAREGuaOXtkgG0CA==\"
+        src=\"assets/js/jquery.mixitup.min.js\"></script>\r\n<script nonce=\"16EesslAREGuaOXtkgG0CA==\"
+        src=\"assets/js/circles.min.js\"></script>\r\n<script nonce=\"16EesslAREGuaOXtkgG0CA==\"
+        src=\"assets/js/masonry.pkgd.min.js\"></script>\r\n<script nonce=\"16EesslAREGuaOXtkgG0CA==\"
+        src=\"assets/js/jquery.matchHeight-min.js\"></script>\r\n-->\r\n\r\n<script
+        nonce=\"16EesslAREGuaOXtkgG0CA==\" src=\"assets/js/vendors.js\" ></script>\r\n\r\n<!--
+        Syntaxhighlighter -->\r\n<script nonce=\"16EesslAREGuaOXtkgG0CA==\" src=\"assets/js/syntaxhighlighter/shCore.js\"
+        ></script>\r\n<script nonce=\"16EesslAREGuaOXtkgG0CA==\" src=\"assets/js/syntaxhighlighter/shBrushXml.js\"
+        ></script>\r\n<script nonce=\"16EesslAREGuaOXtkgG0CA==\" src=\"assets/js/syntaxhighlighter/shBrushJScript.js\"
+        ></script>\r\n\r\n<script nonce=\"16EesslAREGuaOXtkgG0CA==\" src=\"assets/js/app.js\"
+        ></script>\r\n<script nonce=\"16EesslAREGuaOXtkgG0CA==\" src=\"assets/js/index.js\"
+        ></script>\r\n     \r\n  <script nonce=\"16EesslAREGuaOXtkgG0CA==\" type=\"text/javascript\"
+        \">\r\n   \r\n    $(document).ready(function () {\r\n\r\n\r\n      \r\n\r\n
+        \       $(\"#my_menu\").on('click', 'li', function () {\r\n            var
+        menu = $(this).index();           \r\n            sessionStorage.setItem(\"menutext\",
+        $(this).children('a').eq(0).text());\r\n\r\n\r\n            if (typeof (Storage)
+        !== \"undefined\") {\r\n                sessionStorage.setItem(\"menu\", $(this).index());\r\n\r\n
+        \           } else {\r\n              \r\n            }\r\n        });\r\n
+        \       if (sessionStorage.getItem(\"menu\") == null)            \r\n        {\r\n
+        \           sessionStorage.setItem(\"menu\", 100);\r\n        }\r\n        $(\"#my_menu\").children(\"li\").eq(sessionStorage.getItem(\"menu\")).addClass(\"active\");\r\n\r\n
+        \   });\r\n\r\n    \r\n    \r\n\r\n</script>\r\n    <script nonce=\"16EesslAREGuaOXtkgG0CA==\"
+        >\r\n    document.addEventListener(\"DOMContentLoaded\", function () {\r\n
+        \       var ddl = document.querySelector('.js-dropdown-postback');\r\n        if
+        (ddl) {\r\n            ddl.addEventListener('change', function () {\r\n                //
+        Executa o postback padrão do Web Forms via código seguro com Nonce\r\n                if
+        (typeof __doPostBack !== 'undefined') {\r\n                    __doPostBack(ddl.name,
+        '');\r\n                }\r\n            });\r\n        }\r\n    });\r\n</script>
+        \ \r\n</div>\r\n\r\n<div class=\"aspNetHidden\">\r\n\r\n\t<input type=\"hidden\"
+        name=\"__VIEWSTATEGENERATOR\" id=\"__VIEWSTATEGENERATOR\" value=\"89590F78\"
+        />\r\n\t<input type=\"hidden\" name=\"__EVENTVALIDATION\" id=\"__EVENTVALIDATION\"
+        value=\"gQB8WXA4pZpLcp76eJPl/sSl8SCyPgWaa9CCABrvRbaFVRJwewplz/mPFfivAdZodwHAZT5/2r2vTocn1IcmF4XFSxZSzqX8q0JP8ancLQyLNdY666fjcIxqholqfUZp/Sn69tUlhpc3354WPxCMN2xha7dFopUvBL3amlAcuhzi/ixcqX9emBYwcEFnvnSr0GRcKLk4tufJf9dslY2X6g==\"
+        />\r\n</div>\r\n\r\n<script nonce=\"16EesslAREGuaOXtkgG0CA==\" type=\"text/javascript\">\r\n//<![CDATA[\r\nWebForm_AutoFocus('Button1');//]]>\r\n</script>\r\n</form>\r\n</body>\r\n</html>\r\n"
+  recorded_at: Sun, 13 Dec 2026 01:24:03 GMT
+- request:
+    method: post
+    uri: https://www.bcstp.st/Cambio
+    body:
+      encoding: ASCII-8BIT
+      string: __VIEWSTATE=Ilblpq9jE%2Btx%2F92VDe1OGy6L%2F4AuHbv85WzKtgsSZpdq84ZWDfnpH4QepUYAUh2sMIXRbZ08bodboETTenxsu9CY1iWl3zfrXOcZ%2F2dOANN7tCyqWHRxdz5TFXrud%2F6yqZFFXabt3i8OgJF2w8EeOIOcDa7iYGF5QVyJuORvF97i46xnIiBnFNfPMd9V79T7&__VIEWSTATEGENERATOR=89590F78&__EVENTVALIDATION=K1J5nf3KMiBLIwPHpyHPDYb0ds9c0Q09jp4MGqx46x8NU8F6BrEx7Wm4PixkL5lEa%2FFVJcuqyHMFIN2PmNCeqNXZaJzWmYDRfQ3hn7StrxvG0xi4YwCXw%2FRniL5BEEfoGwIoZzmM7PSB0CoOS1MEmohKLblZ4lpGVOBQ%2Bvak2zj3KvKz%2FF3KvcOwf%2BPpPa%2BnE4q83s%2Bu6MoqiYoZsmXnJA%3D%3D&__EVENTTARGET=ctl00%24ContentPlaceHolder1%24TXTCAL&ctl00%24ContentPlaceHolder1%24TXTCAL=2012-01-03
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Content-Type:
+      - application/x-www-form-urlencoded
+      Host:
+      - www.bcstp.st
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Cache-Control:
+      - private
+      Content-Type:
+      - text/html; charset=utf-8
+      Server:
+      - Microsoft-IIS/10.0
+      Content-Security-Policy:
+      - default-src 'self'; script-src 'self' 'nonce-+IZ5xo65Zk2rena13gJ3/w=='; style-src
+        'self' 'nonce-+IZ5xo65Zk2rena13gJ3/w=='; img-src 'self' data:; frame-src 'self'
+        https://www.youtube.com;
+      Set-Cookie:
+      - ASP.NET_SessionId=tm0ptozmllflbb53rytkeare; path=/; HttpOnly; SameSite=Lax
+      X-Aspnet-Version:
+      - 4.0.30319
+      X-Powered-By:
+      - ASP.NET
+      Strict-Transport-Security:
+      - max-age=15768000; includeSubDomains; preload
+      X-Frame-Options:
+      - DENY
+      X-Content-Type-Options:
+      - nosniff
+      Referrer-Policy:
+      - strict-origin-when-cross-origin
+      Permissions-Policy:
+      - camera=(), microphone=(), geolocation=()
+      Date:
+      - Sun, 13 Dec 2026 01:22:26 GMT
+      Connection:
+      - close
+      Content-Length:
+      - '42569'
+    body:
+      encoding: UTF-8
+      string: "\r\n\r\n<!DOCTYPE html>\r\n\r\n<html xmlns=\"http://www.w3.org/1999/xhtml\">\r\n<head><meta
+        charset=\"UTF-8\" /><meta name=\"viewport\" content=\"width=device-width,
+        initial-scale=1\" /><meta name=\"viewport\" content=\"width=device-width,
+        initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no\"
+        /><title>\r\n\tBanco Central de S.Tomé e Príncipe\r\n</title><link rel=\"canonical\"
+        href=\"https://www.bcstp.st/\" /><link rel=\"shortlink\" href=\"https://www.bcstp.st/\"
+        />\r\n    \r\n     <script nonce=\"+IZ5xo65Zk2rena13gJ3/w==\"  src=\"Scripts/jquery-2.2.1.js\"
+        type=\"text/javascript\">  </script>\r\n\r\n   \r\n    <script nonce=\"+IZ5xo65Zk2rena13gJ3/w==\"
+        \ src=\"assets/js/boot_compiler.js \" type=\"text/javascript\" ></script>\r\n\r\n
+        \    <script nonce=\"+IZ5xo65Zk2rena13gJ3/w==\" src=\"Daylson_Charts/js/echarts/dist/echarts.min.js\"
+        ></script>\r\n    \r\n\r\n    <script nonce=\"+IZ5xo65Zk2rena13gJ3/w==\"  src=\"assets/js/SlideShowFoco.js\"
+        ></script>\r\n    <script nonce=\"+IZ5xo65Zk2rena13gJ3/w==\"  src=\"assets/js/bootstrap-datepicker.js\"
+        ></script>\r\n    <script nonce=\"+IZ5xo65Zk2rena13gJ3/w==\"  src=\"assets/js/functions.js\"
+        ></script>\r\n    \r\n    <script nonce=\"+IZ5xo65Zk2rena13gJ3/w==\"  src=\"assets/CSP_texte.js\"></script>\r\n
+        \  \r\n     \r\n\r\n    \r\n    \r\n<style nonce=\"+IZ5xo65Zk2rena13gJ3/w==\">\r\n
+        \   /*.calendar-container {\n    width: 30px;\n    height: 30px;\n}*/\n\n.search-column
+        {\n    margin-top: 50px;\n}\r\n\r\n.calendar-container {\n    display: flex;\n
+        \   align-items: center;\n    gap: 5px;\n    width:100%;\n}\n\n.calendar-icon
+        {\n    width: 30px;\n    height: 30px;\n}\r\n\r\n.txtimpri{\r\n    display:none;\r\n}\r\n</style>\r\n
+        \    \r\n<meta name=\"description\" /><link nonce=\"&lt;%= CspNonce %>\" href=\"assets/fonts/Roboto_bold/stylesheet.css\"
+        rel=\"stylesheet\" />\r\n    <!-- CSS -->\r\n    <link nonce=\"&lt;%= CspNonce
+        %>\" href=\"assets/css/preload.css\" rel=\"stylesheet\" />\r\n\r\n    <!--
+        Compiled in vendors.js -->\r\n    <!--\r\n    <link href=\"assets/css/bootstrap.min.css\"
+        rel=\"stylesheet\" /><link href=\"assets/css/bootstrap-switch.min.css\" rel=\"stylesheet\"
+        /><link href=\"assets/css/font-awesome.min.css\" rel=\"stylesheet\" /><link
+        href=\"assets/css/animate.min.css\" rel=\"stylesheet\" /><link href=\"assets/css/slidebars.min.css\"
+        rel=\"stylesheet\" /><link href=\"assets/css/lightbox.css\" rel=\"stylesheet\"
+        /><link href=\"assets/css/jquery.bxslider.css\" rel=\"stylesheet\" /><link
+        href=\"assets/css/buttons.css\" rel=\"stylesheet\" />\r\n    -->\r\n\r\n    <link
+        nonce=\"&lt;%= CspNonce %>\" href=\"assets/css/vendors.css\" rel=\"stylesheet\"
+        /><link nonce=\"&lt;%= CspNonce %>\" href=\"assets/css/syntaxhighlighter/shCore.css\"
+        rel=\"stylesheet\" /><link nonce=\"&lt;%= CspNonce %>\" href=\"assets/css/bcstp.css\"
+        rel=\"stylesheet\" title=\"default\" />\r\n    \r\n\r\n  \r\n\r\n    <!--
+        HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries
+        -->\r\n    <!--[if lt IE 9]>\r\n        <script nonce=\"+IZ5xo65Zk2rena13gJ3/w==\"
+        src=\"assets/js/html5shiv.min.js\"></script>\r\n        <script nonce=\"+IZ5xo65Zk2rena13gJ3/w==\"
+        src=\"assets/js/respond.min.js\"></script>\r\n    <![endif]-->\r\n</head>\r\n<body>\r\n
+        \   <form method=\"post\" action=\"./Cambio\" onkeypress=\"javascript:return
+        WebForm_FireDefaultButton(event, 'Button1')\" id=\"form1\">\r\n<div class=\"aspNetHidden\">\r\n<input
+        type=\"hidden\" name=\"__EVENTTARGET\" id=\"__EVENTTARGET\" value=\"\" />\r\n<input
+        type=\"hidden\" name=\"__EVENTARGUMENT\" id=\"__EVENTARGUMENT\" value=\"\"
+        />\r\n<input type=\"hidden\" name=\"__LASTFOCUS\" id=\"__LASTFOCUS\" value=\"\"
+        />\r\n<input type=\"hidden\" name=\"__VIEWSTATE\" id=\"__VIEWSTATE\" value=\"zXcMuHq6yS8OL4Y5yR5JzmrkPMnuTZe2YstieW/+HFjf5mKfaBJIecUUTlb+hh0SwNFSipniude6llhFEHDATHdSiHafJBxrU+ZztAX4mI9bK8yJq1H+odbmpHfQNj7UBUTfygH7JotG4k9FVItvvpAkx9vAMJrEQZKAkWJf1aOIvtxpLl4rSopqeh/R+Wl4echm7StO+3OH7To8z0/BLQ==\"
+        />\r\n</div>\r\n\r\n<script nonce=\"+IZ5xo65Zk2rena13gJ3/w==\" type=\"text/javascript\">\r\n//<![CDATA[\r\nvar
+        theForm = document.forms['form1'];\r\nif (!theForm) {\r\n    theForm = document.form1;\r\n}\r\nfunction
+        __doPostBack(eventTarget, eventArgument) {\r\n    if (!theForm.onsubmit ||
+        (theForm.onsubmit() != false)) {\r\n        theForm.__EVENTTARGET.value =
+        eventTarget;\r\n        theForm.__EVENTARGUMENT.value = eventArgument;\r\n
+        \       theForm.submit();\r\n    }\r\n}\r\n//]]>\r\n</script>\r\n\r\n\r\n<script
+        nonce=\"+IZ5xo65Zk2rena13gJ3/w==\" src=\"/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZLZYJ6MkaMZtAmcZGbGxN5aizvaacdKJJLrHRe2vHCrbVlw_2G1z0b318FyhqzFoHw2&amp;t=639202632265548063\"
+        type=\"text/javascript\"></script>\r\n\r\n\r\n<script nonce=\"+IZ5xo65Zk2rena13gJ3/w==\"
+        src=\"/ScriptResource.axd?d=uHIkleVeDJf4xS50Krz-yG8Z4macQhIjZ71jhAG_Zty_okykMsoUjkfjBUsYMNrckyZLLQLDs31oBdl4EPJv3hiYESfTBQBVnUYlqN0_wl3NNiutSCMgehCj6qGcDOgcUC9LbtoDyQwtK5yKbe_YXeR6R32Mpxq7vANAeWo1xM01&amp;t=fffffffff7f39b88\"
+        type=\"text/javascript\"></script>\r\n<script nonce=\"+IZ5xo65Zk2rena13gJ3/w==\"
+        src=\"/ScriptResource.axd?d=Jw6tUGWnA15YEa3ai3FadFGTkC8-66qV9bncZknu6cBdXph9QNeZbceTK-dXT7mDSWP7Zspu1bbVjz--T_BoNsbxmbJiGO_m0eiPV2aobzIqaUgKHyOra5-MHyAal25GgbCTSMq15si91fCyIRhB_XK5zOci4e1JpvagmxvVgFg1&amp;t=fffffffff7f39b88\"
+        type=\"text/javascript\"></script>\r\n<script nonce=\"+IZ5xo65Zk2rena13gJ3/w==\"
+        src=\"/WebResource.axd?d=JoBkLzP19aTuxbWOhHobYom0GLDTVqSQ1mhnIETGdr75e2aN1LNkHeMJZCqrL5WsjUrP7dML1WqksvKoSpoZ1w2&amp;t=639202632265548063\"
+        type=\"text/javascript\"></script>\r\n    <div> \r\n        <script nonce=\"+IZ5xo65Zk2rena13gJ3/w==\"
+        type=\"text/javascript\">\r\n//<![CDATA[\r\nSys.WebForms.PageRequestManager._initialize('ctl00$ScriptManager1',
+        'form1', [], [], [], 90, 'ctl00');\r\n//]]>\r\n</script>\r\n\r\n<div id=\"sb-site\">\r\n<div
+        class=\"boxed\">\r\n\r\n<header id=\"header-full-top\" class=\"hidden-xs header-full\">\r\n
+        \  <div class=\"container\">\r\n        <div class=\"row\">  \r\n            <div
+        class=\"col-sm-6\">\r\n        <div class=\"header-full-title\">\r\n            <a
+        href=\"/Inicio\">\r\n            <img src=\"/Bcstp/img/logo_teste.png\"  width=\"349\"
+        /></a>\r\n            \r\n        </div>\r\n            </div>\r\n\r\n\r\n
+        \          <div class=\"col-sm-6\">\r\n        <nav class=\"top-nav mg-top-25
+        \ \">\r\n               <div class=\"row\">\r\n                   <div class=\"col-sm-12\">\r\n
+        \                      <div class=\"lang\">\r\n                           <ul>\r\n
+        \                              <li>\r\n                                   <a
+        href=\"/Faq\">FAQ´s</a>\r\n                               </li>\r\n                                 <li
+        class=\"sep\">\r\n                                   <span>|</span>\r\n                               </li>\r\n
+        \                              <li>\r\n                                   <a>Recrutamento</a>\r\n
+        \                              </li>\r\n                                 <li
+        class=\"sep\">\r\n                                   <span>|</span>\r\n                               </li>\r\n
+        \                                <li>\r\n                                   <a
+        href=\"/Contactos\">Contacte-nos</a>\r\n                               </li>\r\n
+        \                             \r\n                             \r\n                           </ul>\r\n\r\n
+        \                      </div>\r\n                   </div>\r\n                   </div>\r\n
+        \              <div class=\"row mg-top-25\">\r\n                   <div class=\"col-sm-12
+        \">\r\n                       <div class=\"top-nav-pesquisar\">\r\n                           \r\n
+        \                            \r\n                       <input name=\"ctl00$txtpesquisa\"
+        type=\"text\" id=\"txtpesquisa\" class=\"form-control-pesquisa\" placeholder=\"Pesquisar...\"
+        />\r\n                              \r\n                        <input type=\"submit\"
+        name=\"ctl00$Button1\" value=\"\" id=\"Button1\" class=\"btn-pesquisar\" />\r\n
+        \                                \r\n                        </div>\r\n                   </div>\r\n
+        \                 \r\n                   \r\n                   </div>\r\n
+        \         \r\n           \r\n            \r\n        </nav>\r\n            </div>\r\n
+        \       </div>\r\n</div> <!-- container -->\r\n</header> <!-- header-full
+        -->\r\n\r\n<nav class=\"navbar navbar-static-top navbar-default navbar-header-full
+        navbar-inverse yamm \" role=\"navigation\" id=\"header\">\r\n        <div
+        class=\"container\">\r\n            <!-- Brand and toggle get grouped for
+        better mobile display -->\r\n            <div class=\"navbar-header\">\r\n
+        \               <button type=\"button\" class=\"navbar-toggle\" data-toggle=\"collapse\"
+        data-target=\"#bs-example-navbar-collapse-1\">\r\n                    <span
+        class=\"sr-only\">Toggle navigation</span>\r\n                    <i class=\"fa
+        fa-bars\"></i>\r\n                </button>\r\n                <!--<a id=\"ar-brand\"
+        class=\"navbar-brand hidden-lg hidden-md hidden-sm\" href=\"index.html\">Artificial
+        <span>Reason</span></a>-->\r\n            </div> <!-- navbar-header -->\r\n
+        \           <!-- Collect the nav links, forms, and other content for toggling
+        -->\r\n                      \r\n            <div class=\"collapse navbar-collapse\"
+        aria-expanded=\"false\" id=\"bs-example-navbar-collapse-1\">              \r\n
+        \            \r\n               \r\n\r\n               \r\n                  <ul
+        id=\"my_menu\" style=\"list-style-position:inside;\" class=\"nav navbar-nav\">\r\n\r\n
+        \                    \r\n\r\n                    <li class=\"dropdown yamm-fw\"><a
+        href=\"javascript:void(0);\"class=\"dropdown-toggle\"data-toggle=\"dropdown\">BANCO</a>
+        <ul class=\"dropdown-menu dropdown-menu-banco\"> <li> <div class=\"yamm-content\">
+        \ <div class=\"row\"> <div class=\"col-md-4 col-sm-4 col-megamenu\"> <div
+        class=\"megamenu-block\"> <ul> <li><a href=\"/Banco-Central?x=YxQopwdWTjzY80JlI1egeg==&&z=mC8wH4oebMoEKRu%2B/R/2Mg==\">História</a></li>
+        <li><a href=\"/Banco-Central?x=YxQopwdWTjzY80JlI1egeg==&&z=jQskNOBQ7rc4mUOvyRxc9A==\">Missão
+        e Funções</a></li> <li><a href=\"/Banco-Central?x=YxQopwdWTjzY80JlI1egeg==&&z=lU1YMYa7kefuE8TJFsQvpw==\">Lei
+        Orgânica</a></li> <li><a href=\"/Organograma\">Organograma</a></li> <li><a
+        href=\"/Conselho-Administracao-Banco-Central\">Conselho de Administração</a></li>
+        </ul></div></div> <div class=\"col-md-4 col-sm-4 col-megamenu\"> <div class=\"megamenu-block\">
+        <ul> <li><a href=\"/Conselho-Auditoria-Banco-Central\">Comité de Auditoria</a></li>
+        <li><a href=\"/Banco-Central?x=YxQopwdWTjzY80JlI1egeg==&&z=E0Zzod4wXbUvhOt51ORKTA==\">Intervenção</a></li>
+        <li><a href=\"/Banco-Central?x=YxQopwdWTjzY80JlI1egeg==&&z=FMl7jyttIuyHS5jCS3sjbg==\">Código
+        de Conduta</a></li> <li><a href=\"/Banco-Central?x=YxQopwdWTjzY80JlI1egeg==&&z=C274BhmYkGm94Y3wyIBfpA==\">Delegação
+        de Competências</a></li> <li><a href=\"/Banco-Central?x=YxQopwdWTjzY80JlI1egeg==&&z=ysBEXqLHBudKjKfL4rkPKQ==\">Media</a></li>
+        </ul></div></div> <div class=\"col-md-4 col-sm-4 col-megamenu\"> <div class=\"megamenu-block\">
+        <ul> </div> </div></li></ul></li><li class=\"dropdown yamm-fw1\"><a href=\"javascript:void(0);\"
+        class=\"dropdown-toggle\" data-toggle=\"dropdown\">POLÍTICA MONETÁRIA</a>
+        <ul class=\"dropdown-menu dropdown-menu-politica_monetaria\"> <li> <div class=\"yamm-content\">
+        \ <div class=\"row\"> <div class=\"col-md-6 col-sm-6 col-megamenu\"> <div
+        class=\"megamenu-block\"> <ul> <li><a href=\"/Banco-Central?x=FnXRfDgImztv8lL/9D03Og==&&z=1Vwcfshs8MTKnr%2BDA9jneQ==\">Objectivos</a></li>
+        <li><a href=\"/Banco-Central?x=FnXRfDgImztv8lL/9D03Og==&&z=QjqVnyhLakjQX3aJkMEx8Q==\">Estratégia
+        Operacional</a></li> <li><a href=\"/Banco-Central?x=FnXRfDgImztv8lL/9D03Og==&&z=wNHmSnVzPgI37O0yMLOsmw==\">Implementação</a></li>
+        <li><a href=\"/Banco-Central?x=FnXRfDgImztv8lL/9D03Og==&&z=BvCYZRKge4bDN8kBefNhQw==\">Taxas
+        de Juro</a></li> <li><a href=\"/Banco-Central?x=FnXRfDgImztv8lL/9D03Og==&&z=4KqjlcpT49wAKv%2B6nriAlw==\">Relatório
+        de CPM</a></li> </ul></div></div> <div class=\"col-md-6 col-sm-6 col-megamenu\">
+        <div class=\"megamenu-block\"> <ul> <li><a href=\"/Banco-Central?x=FnXRfDgImztv8lL/9D03Og==&&z=eCvciC5uHOoceJ/i9knReQ==\">Relatório
+        de inflação</a></li> <li><a href=\"/Banco-Central?x=FnXRfDgImztv8lL/9D03Og==&&z=D8awy7jtjG4abNlKnqqMEg==\">Decisões
+        de Política Monetária</a></li> <li><a href=\"/Banco-Central?x=FnXRfDgImztv8lL/9D03Og==&&z=lv9pfyq1%2BTHGCV3d87G2bA==\">Sobre
+        CPM / calendarização das sessões CPM</a></li> </ul></div></div> </div> </div></li></ul></li>
+        <li class=\"dropdown yamm-fw\"><a href=\"javascript:void(0);\"class=\"dropdown-toggle\"data-toggle=\"dropdown\">SUPERVISÃO</a>
+        <ul class=\"dropdown-menu dropdown-menu-left\"> <li> <div class=\"yamm-content\">
+        \ <div class=\"row\"> <div class=\"col-md-3 col-sm-3 col-megamenu\"> <div
+        class=\"megamenu-block\"> <ul> <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=m9qXsxWZfzguFepk1oQa6Q==\">Sobre
+        Supervisão</a></li> <li><a href=\"/Container.aspx?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=wnHDTqJ2v%2Bu%2BR6irNM5Tgg==\">Comportamental</a></li>
+        <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=Z7C6P4ahJeC5Hm8EXxsNmA==\">Legislação</a></li>
+        <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=j33uozqxCjd0Tvfqe/9geg==\">Licenciamento</a></li>
+        <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=VFjtDudtY6oc8er5C6eIUw==\">Instituições
+        Bancárias</a></li> </ul></div></div> <div class=\"col-md-3 col-sm-3 col-megamenu\">
+        <div class=\"megamenu-block\"> <ul> <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=e7pHX56moyeeYqrLxTGFBQ==\">Empresas
+        de Seguros</a></li> <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=xrDSlD3uyf4HrDpzW7xB9A==\">Estatísticas
+        de  Seguros</a></li> <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=IAFjHaMJoDUU/bkeskJZKw==\">Estatísticas
+        do Sistema Bancário</a></li> <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=RC%2BFdwX6wC8X86YP0MILRg==\">Evolução
+        do Sistema Bancário</a></li> <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=l4XJCjfyNyBYlE2bRBU9QQ==\">Casas
+        de Câmbio</a></li> </ul></div></div> <div class=\"col-md-3 col-sm-3 col-megamenu\">
+        <div class=\"megamenu-block\"> <ul> <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=Wka6Dz5ON7m%2BrRugefEErQ==\">Relatório
+        de  Actividade Seguradora</a></li> <li><a href=\"/Container.aspx?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=0MuOvzuwwgZ7akLcawUp5A==\">Central
+        de Risco de Crédito</a></li> <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=KCPYby6hhXZx/KKdLm2mcw==\">Macroprudencial</a></li>
+        <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=SFc3gLK0aBkpXlGZ5Kxdxw==\">Instituições
+        de Microfinanças</a></li> <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=e3bnfz7DLSNO4%2BRWJmEEgQ==\">Prestadores
+        de Serviços de Pagamento</a></li> </ul></div></div> <div class=\"col-md-3
+        col-sm-3 col-megamenu\"> <div class=\"megamenu-block\"> <ul> <li><a href=\"/Banco-Central?x=SwLgBoNpb/7IcYkZfC6Zcg==&&z=Ft6aHkJxxl7VxDTedDmr2Q==\">Operadores
+        de Sistema de Pagamento</a></li> </ul></div></div> </div> </div></li></ul></li>
+        <li class=\"dropdown yamm-fw\"><a href=\"javascript:void(0);\"class=\"dropdown-toggle\"data-toggle=\"dropdown\">ESTATÍSTICAS</a>
+        <ul class=\"dropdown-menu dropdown-menu-left\"> <li> <div class=\"yamm-content\">
+        \ <div class=\"row\"> <div class=\"col-md-4 col-sm-4 col-megamenu\"> <div
+        class=\"megamenu-block\"> <ul> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=%2BCZnFpU/eL86j/u4Yxn%2BEA==\">Sobre
+        Estatísticas</a></li> <li><a href=\"/Container_plus.aspx?y=5rSv8DlV3VbCi7pDX%2BkUtA==\">Destaque
+        Estatístico</a></li> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=IKLg%2BmHuRXI190%2BTXHuH6Q==\">Normativos
+        e Circulares</a></li> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=oMkE0MDNiMk%2BnnmiuNWwWA==\">Manuais
+        e Instrutivos</a></li> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=s2EMS9Lp8bmsW27kZKr0Ow==\">Estatísticas
+        Monetárias e Financeiras</a></li> </ul></div></div> <div class=\"col-md-4
+        col-sm-4 col-megamenu\"> <div class=\"megamenu-block\"> <ul> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=cSv1rm9PMi0Zwbfa2IRzzw==\">Estatísticas
+        de Taxas de Câmbio</a></li> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=mCLJy8EbGDua1xVDQp043w==\">Estatísticas
+        \ de Sector Externo</a></li> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=MQ9pUZLiR%2BYScEF43ktfRA==\">Contas
+        Nacionais e Inflação</a></li> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=xeXdw3gLrGHyaVGvvB5nEA==\">Estatísticas
+        \ de Finanças Públicas</a></li> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=DgGbkxjxG0xQ9vCdsDTt2w==\">Estatísticas
+        \ de Dívida Externa</a></li> </ul></div></div> <div class=\"col-md-4 col-sm-4
+        col-megamenu\"> <div class=\"megamenu-block\"> <ul> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=57hr8x61IXdXw/tWwVNoGA==\">Estatísticas
+        \ de Central de Riscos de Crédito</a></li> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=UaqDemAwZxwMBbembGGx9g==\">Estatísticas
+        \ de Sistema de Pagamentos</a></li> <li><a href=\"/Container.aspx?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=fodZuM%2BLVeT8s9Ma8YQAfA==\">Boletim
+        Estatístico</a></li> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=OaTbaXWhtLfD4BcwPmJKsQ==\">Séries
+        Longas</a></li> <li><a href=\"/Banco-Central?x=wOgqPO8BlRrdHdPOd1%2BEuA==&&z=aa/kC3zA6/fC3J1pp1ot9g==\">Inquéritos</a></li>
+        </ul></div></div> <div class=\"col-md-4 col-sm-4 col-megamenu\"> <div class=\"megamenu-block\">
+        <ul> </div> </div></li></ul></li> <li class=\"dropdown\"><a href=\"javascript:void(0);\"class=\"dropdown-toggle\"data-toggle=\"dropdown\">SISTEMAS
+        DE PAGAMENTOS</a><ul class=\"dropdown-menu dropdown-menu-left\"><li><a href=\"/Banco-Central?x=1TO4%2Bebti5rf2nJ1j8MKBg==&&z=pwDonccsFFyTxv1%2B3AKbZw==\">Enquadramento</a></li><li><a
+        href=\"/Banco-Central?x=1TO4%2Bebti5rf2nJ1j8MKBg==&&z=TxcyYMVrDyFqwgFjnsNijg==\">Superintendência</a></li><li><a
+        href=\"/Banco-Central?x=1TO4%2Bebti5rf2nJ1j8MKBg==&&z=Tw6ht%2BUbehLhfdU6D5k6gQ==\">Instrumentos
+        de Pagamentos</a></li><li><a href=\"/Banco-Central?x=1TO4%2Bebti5rf2nJ1j8MKBg==&&z=HLmFRhNpzoz03SR63m7Sgg==\">Infraestrutura
+        de Pagamentos</a></li><li><a href=\"/Banco-Central?x=1TO4%2Bebti5rf2nJ1j8MKBg==&&z=C2im%2BH0SvXYxbX7SU4Hq3A==\">Relatório
+        de Sistema de Pagamentos</a></li><li><a href=\"/Banco-Central?x=1TO4%2Bebti5rf2nJ1j8MKBg==&&z=URE9LJTzt7HI7RZvsLP1qQ==\">Preçário
+        Praticado pelo BCSTP</a></li>  </ul> </li> <li class=\"dropdown\"><a href=\"javascript:void(0);\"class=\"dropdown-toggle\"data-toggle=\"dropdown\">MERCADOS</a><ul
+        class=\"dropdown-menu dropdown-menu-left\"><li><a href=\"/Banco-Central-MMI?x=khMZ5XOM5dFO7BVAMIu77A==&&z=mNz1N57%2Bh43UXTrBsS8v9g==\">Mercado
+        monetário interbancário (MMI)</a></li><li><a href=\"/Banco-Central?x=khMZ5XOM5dFO7BVAMIu77A==&&z=pEvrI8hJvZcfm/czXZ8ZQA==\">Bilhetes
+        do Tesouro (BT)</a></li><li><a href=\"/Banco-Central?x=khMZ5XOM5dFO7BVAMIu77A==&&z=WBvu1PW01rGuZXUS5xrmww==\">Operações
+        de Mercado Aberto (OMA)</a></li><li><a href=\"/Banco-Central?x=khMZ5XOM5dFO7BVAMIu77A==&&z=BnDincEGYCVi0mYNrOkuOQ==\">Facilidade
+        Permanente (FP)</a></li><li><a href=\"/Banco-Central?x=khMZ5XOM5dFO7BVAMIu77A==&&z=qXQv4urHiyJ3Kzyii%2B7/KA==\">Obrigações
+        do Tesouro (OT)</a></li><li><a href=\"/Banco-Central?x=khMZ5XOM5dFO7BVAMIu77A==&&z=FKtnPNju1zkbh/0ZlX0hCg==\">Reserva
+        Mínimas de Caixa (RMC)</a></li>  </ul> </li><li class=><a href=\"Legislacoes-e-Normas\"class=\"dropdown-toggle\">LEGISLAÇÕES
+        E NORMAS</a></li>  <li class=\"dropdown\"><a href=\"javascript:void(0);\"class=\"dropdown-toggle\"data-toggle=\"dropdown\">PUBLICAÇÕES
+        E ESTUDOS</a><ul class=\"dropdown-menu dropdown-menu-left\"><li><a href=\"/Banco-Central?x=aGHR30HKLyNnRfCCoRbm/w==&&z=5dAeEsI2itBaC1f2kbrc4A==\">Publicações</a></li><li><a
+        href=\"/Banco-Central?x=aGHR30HKLyNnRfCCoRbm/w==&&z=xZB1HVUS%2B7kkYSMrRnb3jg==\">Estudos</a></li>
+        \ </ul> </li> <li class=\"dropdown\"><a href=\"javascript:void(0);\"class=\"dropdown-toggle\"data-toggle=\"dropdown\">NOTAS
+        E MOEDAS</a><ul class=\"dropdown-menu dropdown-menu-left\"><li><a href=\"/Reforma_Monetaria\">A
+        Reforma Monetária</a></li><li><a href=\"/Familia_Actual\">A Família atual</a></li><li><a
+        href=\"/Banco-Central?x=zpsXBFLtUzFFudesGUK7xA==&&z=WM11hUeOmr6OkamwPUynbg==\">Medalhística
+        e Numismática</a></li><li><a href=\"/Banco-Central?x=zpsXBFLtUzFFudesGUK7xA==&&z=aSBJBPuYFJtD8Y95HcozdA==\">Combate
+        à contrafação</a></li>  </ul> </li> <li class=\"dropdown\"><a href=\"javascript:void(0);\"class=\"dropdown-toggle\"data-toggle=\"dropdown\">LITERACIA
+        FINANCEIRA</a><ul class=\"dropdown-menu dropdown-menu-apoio_consumidor\"><li><a
+        href=\"/Banco-Central?x=nOZQcukXrfCzBSX7Xc3odA==&&z=q0u56C9GoYj9KoXAisf/MQ==\">Vídeos
+        Educativos</a></li><li><a href=\"/Banco-Central?x=nOZQcukXrfCzBSX7Xc3odA==&&z=4jr8pJAunGWrld1iEMvPfA==\">Caderno
+        de Educação Financeira</a></li><li><a href=\"/Banco-Central?x=nOZQcukXrfCzBSX7Xc3odA==&&z=%2B3FJePbv2aw7mwtMycIDVQ==\">Legislação</a></li><li><a
+        href=\"/Reclamacoes\">Fale Connosco</a></li><li><a href=\"/Banco-Central?x=nOZQcukXrfCzBSX7Xc3odA==&&z=Lid58MrGXIm91MwgzPR1Uw==\">Consulta
+        Pública</a></li><li><a href=\"/Faq\">Faq´s</a></li>  </ul> </li></ul>\r\n
+        \                 \r\n\r\n            </div>\r\n            \r\n            <!--
+        navbar-collapse -->\r\n        </div><!-- container -->\r\n    </nav>\r\n\r\n\r\n\r\n\r\n
+        \     <hr />\r\n     <div class=\"container\">\r\n       <div class=\"row\">\r\n
+        \           <div class=\"col-sm-12\">\r\n     <ol id=\"breadcrumbs\" class=\"breadcrumb\">\r\n
+        \           <li >\r\n                 <a  href=\"/Index.aspx\">\r\n                    <span
+        \ class=\"fa fa-home\"></span>\r\n                 </a>\r\n            </li>\r\n
+        \           <li class=\"active\">\r\n                <span id=\"head_text\">Taxas
+        de Câmbio</span>\r\n              \r\n            </li> \r\n\r\n        </ol>\r\n
+        \                 </div>\r\n        </div>\r\n\r\n      <section class=\"margin-bottom\">\r\n
+        \       <div class=\"container\">\r\n            <div>\r\n              <div
+        class=\"row\">\r\n                    <div class=\"col-sm-12\">\r\n                        <div
+        class=\"title_header_1\">\r\n                            <h2>Taxas de Câmbio</h2>\r\n
+        \                       </div>                       \r\n                    </div>\r\n
+        \                  </div>\r\n            \r\n             \r\n             <div
+        class=\"row\">    \r\n             <div class=\"col-sm-12\">\r\n            \r\n
+        \          \r\n            \r\n            <div class=\"row\">\r\n                <div
+        class=\"col-sm-9\">\r\n                    \r\n                    <div class=\"row\">\r\n
+        \                       <div class=\"col-sm-12\">\r\n                            <div
+        class=\"BC_Title\">\r\n                                \r\n                            </div>\r\n
+        \                       </div>\r\n                    </div>\r\n                    \r\n
+        \                     <div class=\"row\">\r\n                        <div
+        class=\"col-sm-4\">\r\n                            <div class=\"BC_data\">\r\n
+        \                               <h2>Data Referência: <span id=\"data-ref-bc\"><span
+        id=\"ContentPlaceHolder1_data_ref_bc\">03/01/2012</span></span></h2>\r\n                            </div>\r\n
+        \                       </div>\r\n                           <div class=\"col-sm-4\">\r\n
+        \                           <div class=\"BC_data\">\r\n                                <h2>Arbitragem
+        Euro/Dolar: <span id=\"arbit-bc\"><span id=\"ContentPlaceHolder1_arbit_bc\">1,2935</span></span></h2>\r\n
+        \                           </div>\r\n                        </div>\r\n                    </div>\r\n\r\n
+        \                   <div class=\"row\">\r\n                        <div class=\"col-sm-12\">\r\n
+        \                   <div id=\"ContentPlaceHolder1_Boletim_Cambio\"><table
+        style=\"position:relative;\" class=\"table table-striped bc mg-bt-2\"><tbody>
+        <tr class=\"back_trans\"><td class=\"border-top-no\">PAÍS/ZONA MONETÁRIA</td><td
+        class=\"border-left-white\" align=\"center\">MOEDA</td><td class=\"border-left-white\"
+        align=\"center\">COD</td><td class=\"border-left-white\" align=\"center\"><table
+        class=\"width-100\"><tr><td class=\"align-center width-100\">COMPRA</td></tr><tr
+        class=\"mg-top-15\"></tr></table></td><td class=\"border-left-white\" align
+        =\"center\"><table class=\"width-100\"><tr><td class=\"align-center width-100\">
+        VENDA</td></tr> <tr class=\"mg-top-15\"></tr></table></td> <td class=\"border-left-white\"
+        align =\"center\"><table class=\"width-100\"><tr><td class=\"align-center
+        width-100\"> CÂMBIO MÉDIO</td></tr><tr class=\"mg -top-15\"></tr></table></td></tr><tr><td>ZONA
+        EURO</td><td align=\"left\">Euro</td><td align=\"center\">EUR</td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">24,5000</td></tr></table></td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">24,5000</td></tr></table></td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">24,5000</ td></tr></table></td></tr><tr><td>JAPÃO</td><td
+        align=\"left\">Iene</td><td align=\"center\">JPY</td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">0,2462</td></tr></table></td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">0,2499</td></tr></table></td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">0,2480</ td></tr></table></td></tr><tr><td>PAISES
+        A. Z. FRANCA</td><td align=\"left\">Franco CFA</td><td align=\"center\">XAF</td><td
+        align=\"center\"><table class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td
+        class=\"width-50 align-center inline-block bold\">0,0374</td></tr></table></td><td
+        align=\"center\"><table class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td
+        class=\"width-50 align-center inline-block bold\">0,0379</td></tr></table></td><td
+        align=\"center\"><table class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td
+        class=\"width-50 align-center inline-block bold\">0,0376</ td></tr></table></td></tr><tr><td>REINO
+        UNIDO</td><td align=\"left\">Libra Esterlina</td><td align=\"center\">GBP</td><td
+        align=\"center\"><table class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td
+        class=\"width-50 align-center inline-block bold\">29,3364</td></tr></table></td><td
+        align=\"center\"><table class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td
+        class=\"width-50 align-center inline-block bold\">29,7764</td></tr></table></td><td
+        align=\"center\"><table class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td
+        class=\"width-50 align-center inline-block bold\">29,5564</ td></tr></table></td></tr><tr><td>ESTADOS
+        UNIDOS</td><td align=\"left\">Dolar Americano</td><td align=\"center\">USD</td><td
+        align=\"center\"><table class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td
+        class=\"width-50 align-center inline-block bold\">18,9409</td></tr></table></td><td
+        align=\"center\"><table class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td
+        class=\"width-50 align-center inline-block bold\">19,2250</td></tr></table></td><td
+        align=\"center\"><table class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td
+        class=\"width-50 align-center inline-block bold\">19,0829</ td></tr></table></td></tr><tr><td>CANADÁ</td><td
+        align=\"left\">Dolar Canadense</td><td align=\"center\">CAD</td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">18,5676</td></tr></table></td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">18,8462</td></tr></table></td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">18,7069</ td></tr></table></td></tr><tr><td>SUIÇA</td><td
+        align=\"left\">Franco Suíço</td><td align=\"center\">CHF</td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">20,1563</td></tr></table></td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">20,4587</td></tr></table></td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">20,3075</ td></tr></table></td></tr><tr><td>NORUEGA</td><td
+        align=\"left\">Coroa Norueguesa</td><td align=\"center\">NOK</td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">3,1597</td></tr></table></td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">3,2070</td></tr></table></td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">3,1834</ td></tr></table></td></tr><tr><td>SUÉCIA</td><td
+        align=\"left\">Coroa Sueca</td><td align=\"center\">SEK</td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">2,7443</td></tr></table></td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">2,7855</td></tr></table></td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">2,7649</ td></tr></table></td></tr><tr><td>DINAMARCA</td><td
+        align=\"left\">Coroa Dinamarquesa</td><td align=\"center\">DKK</td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">3,2959</td></tr></table></td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">3,3453</td></tr></table></td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">3,3206</ td></tr></table></td></tr><tr><td>BRASIL</td><td
+        align=\"left\">Real</td><td align=\"center\">BRL</td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">10,1332</td></tr></table></td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">10,2852</td></tr></table></td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">10,2092</ td></tr></table></td></tr><tr><td>R.
+        P. CHINA</td><td align=\"left\">Yuan</td><td align=\"center\">CNY</td><td
+        align=\"center\"><table class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td
+        class=\"width-50 align-center inline-block bold\">3,0051</td></tr></table></td><td
+        align=\"center\"><table class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td
+        class=\"width-50 align-center inline-block bold\">3,0501</td></tr></table></td><td
+        align=\"center\"><table class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td
+        class=\"width-50 align-center inline-block bold\">3,0276</ td></tr></table></td></tr><tr><td>ÁFRICA
+        DO SUL</td><td align=\"left\">Rand</td><td align=\"center\">ZAR</td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">2,3423</td></tr></table></td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">2,3774</td></tr></table></td><td align=\"center\"><table
+        class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td class=\"width-50
+        align-center inline-block bold\">2,3598</ td></tr></table></td></tr><tr><td>Direito
+        Especial de Saque</td><td align=\"left\">DES</td><td align=\"center\">DES</td><td
+        align=\"center\"><table class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td
+        class=\"width-50 align-center inline-block bold\">29,0792</td></tr></table></td><td
+        align=\"center\"><table class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td
+        class=\"width-50 align-center inline-block bold\">29,0792</td></tr></table></td><td
+        align=\"center\"><table class=\"width-100\"><tr align=\"center\"class=\"mg-top-15\"><td
+        class=\"width-50 align-center inline-block bold\">29,0792</ td></tr></table></td></tr></tbody></table></div>
+        \                          \r\n                   \r\n                      \r\n
+        \                           \r\n                           \r\n                   \r\n
+        \                       </div>                       \r\n\r\n                    </div>\r\n
+        \                   </div>\r\n                 <div class=\"col-sm-3 search-column\"
+        >\r\n                     <div class=\"row\">\r\n                        <div
+        class=\"col-sm-12\">\r\n                            <div class=\"BC_Title_P\">\r\n
+        \                               <h2>Pesquisar</h2>\r\n                            </div>\r\n
+        \                       </div>\r\n                    </div>\r\n\r\n                     <div
+        class=\"row\">\r\n                          <div class=\"pes_camb\">\r\n                         <div
+        class=\"col-sm-12\">\r\n                      \r\n                             <div
+        class=\"row\">\r\n                                 <div class=\"col-sm-12\">\r\n
+        \                                    <h2 class=\"hjk\">\r\n                                         Data
+        de Referência\r\n                                     </h2>                               \r\n\r\n
+        \                                </div>\r\n\r\n                             </div>\r\n
+        \                        \r\n                                 <div class=\"row\">\r\n
+        \                                    <div class=\"col-sm-8 align-right\">\r\n
+        \                                     \r\n                                \r\n
+        \                                    <div class=\"calendar-container\">\n\n
+        \                                   \n\n                                    <input
+        name=\"ctl00$ContentPlaceHolder1$TXTCAL\" type=\"date\" value=\"2012-01-03\"
+        onchange=\"javascript:setTimeout(&#39;__doPostBack(\\&#39;ctl00$ContentPlaceHolder1$TXTCAL\\&#39;,\\&#39;\\&#39;)&#39;,
+        0)\" onkeypress=\"if (WebForm_TextBoxKeyHandler(event) == false) return false;\"
+        id=\"TXTCAL\" class=\"form-control\" />\n\n                                </div>\r\n
+        \                                    \r\n                                     \r\n
+        \                                    \r\n                                     </div>\r\n
+        \                            </div> \r\n                            \r\n                         </div>\r\n
+        \                    </div>\r\n                    \r\n                     <div
+        class=\"row\">\r\n                         <div class=\"col-sm-12 mg-top-15\">\r\n
+        \                            \r\n                             <input name=\"ctl00$ContentPlaceHolder1$dataa\"
+        type=\"text\" id=\"ContentPlaceHolder1_dataa\" class=\"txtimpri\" value=\"11/12/2026\"
+        />\r\n                             <span class=\"fa fa-print prt-bt\"></span>\r\n
+        \                             \r\n\r\n                             <input
+        type=\"submit\" name=\"ctl00$ContentPlaceHolder1$imprimir\" value=\"Imprimir
+        Boletim de Câmbio\" id=\"ContentPlaceHolder1_imprimir\" class=\"form-control
+        print-buttom\" />\r\n                             \r\n                      \r\n\r\n
+        \  \r\n<script nonce=\"+IZ5xo65Zk2rena13gJ3/w==\">\n    document.getElementById('TXTCAL').addEventListener('change',
+        function () {\n        __doPostBack('TXTCAL', '');\n    });\n</script>\r\n
+        \        \r\n             \r\n      \r\n\r\n\r\n                         </div>\r\n
+        \                         \r\n                     </div>\r\n                </div>\r\n
+        \                    \r\n                </div>\r\n            </div>\r\n\r\n
+        \       </div>\r\n                </div>\r\n            </div>\r\n       </div>\r\n
+        \           </section>\r\n          </div>\r\n\r\n\r\n\r\n\r\n<aside id=\"footer-widgets\">\r\n
+        \   <div class=\"container\">\r\n        <div class=\"row\">\r\n            <div
+        class=\"col-sm-3\" >\r\n                <h3 class=\"footer-widget-title\">Links
+        Rápidos</h3>\r\n                <ul class=\"list-unstyled \">\r\n                     <li><a
+        href=\"/Upload/Documentos/Gabinete_Governador/Lei_organica.pdf\">Lei Orgânica
+        do Banco Central</a></li>\r\n                     <li><a href=\"/upload/NAP/Dr_n.9.92.pdf\">Lei
+        de Instituições Financeiras</a></li>\r\n                    <li><a href=\"/Upload/Lei_Cambial.pdf\">Lei
+        Câmbial de S.Tomé e Príncipe</a></li>\r\n                    <li><a href=\"/Instituicoes-Financeiras-Detalhes?cod=BAN\">Bancos
+        Comerciais</a></li>\r\n                    <li><a href=\"/Instituicoes-Financeiras-Detalhes?cod=SEG\">Empresas
+        de Seguro</a></li>\r\n                    <li><a href=\"/Legislacoes-e-Normas\">Normas
+        de Aplicação Permanente (NAP)</a></li>               \r\n                </ul>\r\n
+        \           </div>\r\n            <div class=\"col-sm-3\" >\r\n                <h3
+        class=\"footer-widget-title\">Outros Links</h3>\r\n                <ul class=\"list-unstyled
+        \">\r\n                    <li><a target=\"_blank\" href=\"https://www.bcplp.org/pt-PT/Paginas/PaginaInicial.aspx\">Bancos
+        Centrais CPLP</a></li>\r\n                    <li><a target=\"_blank\" href=\"http://www.afdb.org/en/\">Banco
+        Africano de Desenvolvimento</a></li>\r\n                    <li><a target=\"_blank\"
+        href=\"http://www.worldbank.org/\">Banco Mundial</a></li>\r\n                    <li><a
+        target=\"_blank\" href=\"https://www.bcplp.org/pt-PT/Paginas/PaginaInicial.aspx\">Portal
+        dos Bancos Centrais da CPLP</a></li>\r\n                    <li><a target=\"_blank\"
+        href=\"http://www.imf.org/external/index.htm\">Fundo Monetário Internacional</a></li>\r\n
+        \                   <li><a target=\"_blank\" href=\"http://www.min-financas.st/index.php/pt/\">Ministério
+        das Finanças e Administração Pública</a></li> \r\n                </ul>\r\n
+        \              \r\n            </div>\r\n           <div class=\"col-sm-3\"
+        >\r\n                <h3 class=\"footer-widget-title\">Atendimento e Reclamações</h3>\r\n
+        \               <ul class=\"list-unstyled \">\r\n                  \r\n                    <li><a
+        \ href=\"/Banco-Central?x=nOZQcukXrfCzBSX7Xc3odA==&&z=4jr8pJAunGWrld1iEMvPfA==\">Caderno
+        de Educação Financeira</a></li>\r\n                    <li><a  href=\"/Reclamacoes\">Ficha
+        de Reclamação</a></li>\r\n                    \r\n                </ul>\r\n
+        \              \r\n            </div>\r\n\r\n             <div class=\"col-sm-3\"
+        >\r\n                <h3 class=\"footer-widget-title\">Relatórios</h3>\r\n
+        \               <ul class=\"list-unstyled \">\r\n                    <li><a
+        href=\"/Banco-Central-STome-Principe?y=er3XsfhwD%2Bbaw7zrGqewmQ==\">Boletins
+        Estatísticos Economicos</a></li>\r\n                    <li><a  href=\"/Banco-Central-STome-Principe?y=pwDonccsFFyTxv1%2b3AKbZw%3d%3d\">Relatórios
+        Anuais do Banco Central</a></li>\r\n                    <li><a  href=\"/Banco-Central-STome-Principe?y=aSBJBPuYFJtD8Y95HcozdA==\">Boletim
+        Mensal</a></li>\r\n                     <li><a  href=\"/Banco-Central-STome-Principe?y=xl/HxAP4DCs6THGZd2Tu1A==\">Relatórios
+        de Conta Anuais do Banco Central</a></li>\r\n                    <li><a  href=\"/Banco-Central-STome-Principe?y=V5lT5m1UK8ZHY0bSnTWncg==\">Relatórios
+        de Conta Auditoria Externa</a></li>\r\n                    \r\n                </ul>\r\n
+        \              \r\n            </div>\r\n          \r\n        </div> <!--
+        row -->\r\n    </div> <!-- container -->\r\n</aside> <!-- footer-widgets -->\r\n
+        \r\n\r\n<footer id=\"footer\">\r\n    <p>&copy; <script nonce=\"+IZ5xo65Zk2rena13gJ3/w==\">document.write(new
+        Date().getFullYear())</script> Banco Central de S.Tomé e Príncipe.</p>\r\n
+        \   <p>Todos os direitos reservados.</p>\r\n</footer>\r\n\r\n</div> <!-- boxed
+        -->\r\n</div> <!-- sb-site -->\r\n          \r\n\r\n <!-- sb-slidebar sb-right
+        -->\r\n<div id=\"back-top\">\r\n    <a href=\"#header\"><i class=\"fa fa-chevron-up\"></i></a>\r\n</div>\r\n\r\n<!--
+        Scripts -->\r\n<!-- Compiled in vendors.js -->\r\n<!--\r\n<script nonce=\"+IZ5xo65Zk2rena13gJ3/w==\"
+        src=\"assets/js/jquery.min.js\"></script>\r\n<script nonce=\"+IZ5xo65Zk2rena13gJ3/w==\"
+        src=\"assets/js/jquery.cookie.js\"></script>\r\n<script nonce=\"+IZ5xo65Zk2rena13gJ3/w==\"
+        src=\"assets/js/imagesloaded.pkgd.min.js\"></script>\r\n<script nonce=\"+IZ5xo65Zk2rena13gJ3/w==\"
+        src=\"assets/js/bootstrap.min.js\"></script>\r\n<script nonce=\"+IZ5xo65Zk2rena13gJ3/w==\"
+        src=\"assets/js/bootstrap-switch.min.js\"></script>\r\n<script nonce=\"+IZ5xo65Zk2rena13gJ3/w==\"
+        src=\"assets/js/wow.min.js\"></script>\r\n<script nonce=\"+IZ5xo65Zk2rena13gJ3/w==\"
+        src=\"assets/js/slidebars.min.js\"></script>\r\n<script nonce=\"+IZ5xo65Zk2rena13gJ3/w==\"
+        src=\"assets/js/jquery.bxslider.min.js\"></script>\r\n<script nonce=\"+IZ5xo65Zk2rena13gJ3/w==\"
+        src=\"assets/js/holder.js\"></script>\r\n<script nonce=\"+IZ5xo65Zk2rena13gJ3/w==\"
+        src=\"assets/js/buttons.js\"></script>\r\n<script nonce=\"+IZ5xo65Zk2rena13gJ3/w==\"
+        src=\"assets/js/jquery.mixitup.min.js\"></script>\r\n<script nonce=\"+IZ5xo65Zk2rena13gJ3/w==\"
+        src=\"assets/js/circles.min.js\"></script>\r\n<script nonce=\"+IZ5xo65Zk2rena13gJ3/w==\"
+        src=\"assets/js/masonry.pkgd.min.js\"></script>\r\n<script nonce=\"+IZ5xo65Zk2rena13gJ3/w==\"
+        src=\"assets/js/jquery.matchHeight-min.js\"></script>\r\n-->\r\n\r\n<script
+        nonce=\"+IZ5xo65Zk2rena13gJ3/w==\" src=\"assets/js/vendors.js\" ></script>\r\n\r\n<!--
+        Syntaxhighlighter -->\r\n<script nonce=\"+IZ5xo65Zk2rena13gJ3/w==\" src=\"assets/js/syntaxhighlighter/shCore.js\"
+        ></script>\r\n<script nonce=\"+IZ5xo65Zk2rena13gJ3/w==\" src=\"assets/js/syntaxhighlighter/shBrushXml.js\"
+        ></script>\r\n<script nonce=\"+IZ5xo65Zk2rena13gJ3/w==\" src=\"assets/js/syntaxhighlighter/shBrushJScript.js\"
+        ></script>\r\n\r\n<script nonce=\"+IZ5xo65Zk2rena13gJ3/w==\" src=\"assets/js/app.js\"
+        ></script>\r\n<script nonce=\"+IZ5xo65Zk2rena13gJ3/w==\" src=\"assets/js/index.js\"
+        ></script>\r\n     \r\n  <script nonce=\"+IZ5xo65Zk2rena13gJ3/w==\" type=\"text/javascript\"
+        \">\r\n   \r\n    $(document).ready(function () {\r\n\r\n\r\n      \r\n\r\n
+        \       $(\"#my_menu\").on('click', 'li', function () {\r\n            var
+        menu = $(this).index();           \r\n            sessionStorage.setItem(\"menutext\",
+        $(this).children('a').eq(0).text());\r\n\r\n\r\n            if (typeof (Storage)
+        !== \"undefined\") {\r\n                sessionStorage.setItem(\"menu\", $(this).index());\r\n\r\n
+        \           } else {\r\n              \r\n            }\r\n        });\r\n
+        \       if (sessionStorage.getItem(\"menu\") == null)            \r\n        {\r\n
+        \           sessionStorage.setItem(\"menu\", 100);\r\n        }\r\n        $(\"#my_menu\").children(\"li\").eq(sessionStorage.getItem(\"menu\")).addClass(\"active\");\r\n\r\n
+        \   });\r\n\r\n    \r\n    \r\n\r\n</script>\r\n    <script nonce=\"+IZ5xo65Zk2rena13gJ3/w==\"
+        >\r\n    document.addEventListener(\"DOMContentLoaded\", function () {\r\n
+        \       var ddl = document.querySelector('.js-dropdown-postback');\r\n        if
+        (ddl) {\r\n            ddl.addEventListener('change', function () {\r\n                //
+        Executa o postback padrão do Web Forms via código seguro com Nonce\r\n                if
+        (typeof __doPostBack !== 'undefined') {\r\n                    __doPostBack(ddl.name,
+        '');\r\n                }\r\n            });\r\n        }\r\n    });\r\n</script>
+        \ \r\n</div>\r\n\r\n<div class=\"aspNetHidden\">\r\n\r\n\t<input type=\"hidden\"
+        name=\"__VIEWSTATEGENERATOR\" id=\"__VIEWSTATEGENERATOR\" value=\"89590F78\"
+        />\r\n\t<input type=\"hidden\" name=\"__EVENTVALIDATION\" id=\"__EVENTVALIDATION\"
+        value=\"6xmf802mA/qoGFSI7y5gQ44J2HtsXH8EqhiLUzayt0z8Vkr5aYjYOWfcu+fj6oE9Hn0ddT42exSRy2V1yvlEXuUHLHzToKmsc2ZZVUzo474iukDmuE/pUDQeGHdQV4iCt7UZLb22GhFy2MaEhCNbr3ssYJzQY9lVcDhaqv/MwcL8rdBZvcKPDUbOMoHjbYOf+S3H/jYeV/4G1EfYAHHRRg==\"
+        />\r\n</div>\r\n\r\n<script nonce=\"+IZ5xo65Zk2rena13gJ3/w==\" type=\"text/javascript\">\r\n//<![CDATA[\r\nWebForm_AutoFocus('Button1');//]]>\r\n</script>\r\n</form>\r\n</body>\r\n</html>\r\n"
+  recorded_at: Sun, 13 Dec 2026 01:24:04 GMT
+recorded_with: VCR 6.4.0

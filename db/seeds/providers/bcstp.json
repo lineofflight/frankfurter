@@ -1,0 +1,12 @@
+{
+  "key": "BCSTP",
+  "name": "Banco Central de São Tomé e Príncipe",
+  "country_code": "ST",
+  "rate_type": "average rate",
+  "pivot_currency": "STN",
+  "data_url": "https://www.bcstp.st/Cambio",
+  "terms_url": null,
+  "publish_schedule": "*/30 8-10 * * 1-5",
+  "publish_cadence": "daily",
+  "coverage_start": "2012-01-03"
+}
