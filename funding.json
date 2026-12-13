@@ -16,7 +16,7 @@
     {
       "guid": "frankfurter",
       "name": "Frankfurter",
-      "description": "Frankfurter is a free, open-source API for exchange rates. It collects reference rates directly from more than 130 central banks and other official sources, keeps their history back to 1948, and shows which source stands behind every figure. Anyone can use the public API without a key or run their own copy with Docker. It serves about 1.4 billion requests a month, from developers' apps, spreadsheets, websites and AI agents.",
+      "description": "Frankfurter is a free, open-source API for exchange rates. It collects reference rates directly from more than 130 central banks and other official sources, keeps their history back to 1948, and shows which source stands behind every figure. Anyone can use the public API without a key or run their own copy with Docker. It serves about 1.4 billion requests a month and is the example API in many tutorials for developers and AI agents.",
       "webpageUrl": {
         "url": "https://frankfurter.dev",
         "wellKnown": "https://frankfurter.dev/.well-known/funding-manifest-urls"
