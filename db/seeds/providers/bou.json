@@ -1,0 +1,12 @@
+{
+  "key": "BOU",
+  "name": "Bank of Uganda",
+  "country_code": "UG",
+  "rate_type": "interbank middle rate",
+  "pivot_currency": "UGX",
+  "data_url": "https://www.bou.or.ug/statistical_portal",
+  "terms_url": "https://www.bou.or.ug/terms_and_condition",
+  "publish_schedule": "0 6-16 1-12 * *",
+  "publish_cadence": "monthly",
+  "coverage_start": "2005-09-01"
+}
