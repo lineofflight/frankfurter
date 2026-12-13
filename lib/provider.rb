@@ -26,6 +26,10 @@ class Provider < Sequel::Model(:providers)
   # Reviewed non-currency labels remain available in provider history without triggering unknown-currency alerts.
   NON_CURRENCY_CODES = { "NB" => ["I44", "TWI"], "RBA" => ["FXRTWI"] }.freeze
 
+  # Attempts a slice makes to take SQLite's write lock after the busy timeout expires, and the pause between them.
+  BUSY_RETRIES = 5
+  BUSY_RETRY_DELAY = 10
+
   PROVIDER_FIELDS = ["key", "name", "country_code", "terms_url"].freeze
   DATASET_FIELDS = [
     "key", "default", "blends", "rate_type", "frequency", "publish_cadence", "publish_schedule", "pivot_currency",
@@ -195,26 +199,19 @@ class Provider < Sequel::Model(:providers)
       end
       warn_revisions(records) if adapter.revises?
 
-      inserted = db.transaction(savepoint: true) do
-        counts = records.group_by { |r| r[:dataset_key] }.transform_values do |rows|
-          before = db.get(Sequel.lit("total_changes()"))
-          Rate.dataset.insert_conflict(target: [:dataset_key, :date, :base, :quote])
-            .multi_insert(rows.map { |record| RateComponents.attributes(record) })
-          db.get(Sequel.lit("total_changes()")) - before
-        end
-        # A dataset that gained nothing leaves what derives from it as it was. A provider's new dataset refetches
-        # history its other datasets already hold, and refreshing those would re-blend years for identical values.
-        fresh = records.select { |r| counts.fetch(r[:dataset_key]).positive? }
-        refresh_derived(fresh, series) if fresh.any?
-        counts.values.sum
+      # An adapter without backfill_range brings a first backfill's whole history in one batch. One transaction over it
+      # would hold the write lock through the derived refresh of decades, ten minutes and more, past the busy timeout of
+      # every other backfill. A transaction per year keeps the hold to seconds, and a crash keeps the years done. Oldest
+      # first, so each year's last observation is rescreened when the next year supplies its successor.
+      records.group_by { |r| r[:date].year }.sort.each do |_, slice|
+        inserted = retrying_when_locked { ingest(slice, series) }
+        Log.info("#{key}: inserted #{inserted} rates")
+        next if inserted.zero?
+
+        # Purge stays last: purging before the blend refresh commits would let the edge re-cache stale blends.
+        Cache.purge_debounced
+        db.run("PRAGMA optimize")
       end
-
-      Log.info("#{key}: inserted #{inserted} rates")
-      next if inserted.zero?
-
-      # Purge stays last: purging before the blend refresh commits would let the edge re-cache stale blends.
-      Cache.purge_debounced
-      db.run("PRAGMA optimize")
     end
     Log.info("#{key}: fetched no records") unless fetched
   rescue StandardError => e
@@ -222,6 +219,39 @@ class Provider < Sequel::Model(:providers)
   end
 
   private
+
+  def ingest(records, series)
+    db.transaction(savepoint: true) do
+      counts = records.group_by { |r| r[:dataset_key] }.transform_values do |rows|
+        before = db.get(Sequel.lit("total_changes()"))
+        Rate.dataset.insert_conflict(target: [:dataset_key, :date, :base, :quote])
+          .multi_insert(rows.map { |record| RateComponents.attributes(record) })
+        db.get(Sequel.lit("total_changes()")) - before
+      end
+      # A dataset that gained nothing leaves what derives from it as it was. A provider's new dataset refetches history
+      # its other datasets already hold, and refreshing those would re-blend years for identical values.
+      fresh = records.select { |r| counts.fetch(r[:dataset_key]).positive? }
+      refresh_derived(fresh, series) if fresh.any?
+      counts.values.sum
+    end
+  end
+
+  # SQLite waits SQLITE_BUSY_TIMEOUT for the write lock, then raises. Startup backfills run concurrently, so a slice can
+  # still find another's in progress; losing the backfill to that means waiting for the next cron, days for some
+  # providers. Retry the slice a few times before giving up. Its transaction rolled back, so nothing is half done.
+  def retrying_when_locked
+    attempts = 0
+    begin
+      yield
+    rescue Sequel::DatabaseError => e
+      raise unless e.wrapped_exception.is_a?(SQLite3::BusyException) && attempts < BUSY_RETRIES
+
+      attempts += 1
+      Log.warn("#{key}: database is locked, retrying in #{BUSY_RETRY_DELAY}s (#{attempts}/#{BUSY_RETRIES})")
+      sleep(BUSY_RETRY_DELAY)
+      retry
+    end
+  end
 
   # An adapter tags each record with its dataset when the provider publishes several. An untagged record belongs to the
   # provider's only one.
