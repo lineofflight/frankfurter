@@ -1,0 +1,13 @@
+{
+  "key": "MRA",
+  "name": "Mauritius Revenue Authority",
+  "country_code": "MU",
+  "rate_type": "weekly customs rate",
+  "pivot_currency": "MUR",
+  "data_url": "https://www.mra.mu/index.php/customs1/rate-of-exchange",
+  "terms_url": "https://www.mra.mu/index.php/about-us1/disclaimer",
+  "publish_schedule": "0 */6 * * *",
+  "publish_cadence": "weekly",
+  "frequency": "weekly",
+  "coverage_start": "2020-09-07"
+}

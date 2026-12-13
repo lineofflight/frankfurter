@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Mauritius Revenue Authority (MRA) as a data provider. (#858)
 - Central Bank of Iran (CBIIR) as a data provider. (#851)
 - Bank of the Lao P.D.R. (BOL) as a data provider. (#383)
 - Royal Monetary Authority of Bhutan (RMA) as a data provider. (#456)
