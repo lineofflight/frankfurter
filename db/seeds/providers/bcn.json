@@ -1,0 +1,12 @@
+{
+  "key": "BCN",
+  "name": "Banco Central de Nicaragua",
+  "country_code": "NI",
+  "rate_type": "official rate",
+  "pivot_currency": "NIO",
+  "data_url": "https://www.bcn.gob.ni/tipo-de-cambio-oficial",
+  "terms_url": "https://www.bcn.gob.ni/condiciones-de-uso",
+  "publish_schedule": "*/30 14-16 * * *",
+  "publish_cadence": "daily",
+  "coverage_start": "2012-01-01"
+}

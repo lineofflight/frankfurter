@@ -1,0 +1,152 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: http://cacerts.digicert.com/DigiCertGlobalG2TLSRSASHA2562020CA1-1.crt
+    body:
+      encoding: ASCII-8BIT
+      string: ''
+    headers:
+      Connection:
+      - close
+      Host:
+      - cacerts.digicert.com
+      User-Agent:
+      - http.rb/6.0.4
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Content-Type:
+      - application/pkix-cert
+      Content-Length:
+      - '1228'
+      Last-Modified:
+      - Wed, 31 Mar 2021 23:53:48 GMT
+      Etag:
+      - '"60650b8c-4cc"'
+      Accept-Ranges:
+      - bytes
+      Cache-Control:
+      - public, max-age=1356
+      Date:
+      - Sun, 13 Dec 2026 01:15:13 GMT
+      Connection:
+      - close
+    body:
+      encoding: ASCII-8BIT
+      string: !binary |-
+        MIIEyDCCA7CgAwIBAgIQDPW9BitWAvR6uFAsI8zwZjANBgkqhkiG9w0BAQsFADBhMQswCQYDVQQGEwJVUzEVMBMGA1UEChMMRGlnaUNlcnQgSW5jMRkwFwYDVQQLExB3d3cuZGlnaWNlcnQuY29tMSAwHgYDVQQDExdEaWdpQ2VydCBHbG9iYWwgUm9vdCBHMjAeFw0yMTAzMzAwMDAwMDBaFw0zMTAzMjkyMzU5NTlaMFkxCzAJBgNVBAYTAlVTMRUwEwYDVQQKEwxEaWdpQ2VydCBJbmMxMzAxBgNVBAMTKkRpZ2lDZXJ0IEdsb2JhbCBHMiBUTFMgUlNBIFNIQTI1NiAyMDIwIENBMTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAMz3EGJPprtjb+2QUlbFbSd7ehJWivH0+dbn4Y+9lavyYEEVcNsSAPonCrVXOFt9slGTcZUOakGUWzUb+nv6u8W+JDD+Vu/E832X4xT1FE3LpxDyFuqrIvAxIhFhaZAmunjZlx/jfWardUSVc8is/+9dCopZQ+GssjoP80j812s3wWPc3kbW20X+fSP9kOhRBx5Ro1/tSUZUfyyIxfQTnJcVPAPooTncaQwywa8WV0yUR0J8osicfebUTVSvQpmowQTCd5zWSOTOEeAqgJnwQ3DPP3Zr0UxJqyRewg2C/Uaoq2yTzGJSQnWS+Jr6Xl6ysGHlHx+5fwmY6D36g39HaaECAwEAAaOCAYIwggF+MBIGA1UdEwEB/wQIMAYBAf8CAQAwHQYDVR0OBBYEFHSFgMBmx9833s+9KTeqAx2+7c0XMB8GA1UdIwQYMBaAFE4iVCAYlebjbuYP+vq5Eu0GF485MA4GA1UdDwEB/wQEAwIBhjAdBgNVHSUEFjAUBggrBgEFBQcDAQYIKwYBBQUHAwIwdgYIKwYBBQUHAQEEajBoMCQGCCsGAQUFBzABhhhodHRwOi8vb2NzcC5kaWdpY2VydC5jb20wQAYIKwYBBQUHMAKGNGh0dHA6Ly9jYWNlcnRzLmRpZ2ljZXJ0LmNvbS9EaWdpQ2VydEdsb2JhbFJvb3RHMi5jcnQwQgYDVR0fBDswOTA3oDWgM4YxaHR0cDovL2NybDMuZGlnaWNlcnQuY29tL0RpZ2lDZXJ0R2xvYmFsUm9vdEcyLmNybDA9BgNVHSAENjA0MAsGCWCGSAGG/WwCATAHBgVngQwBATAIBgZngQwBAgEwCAYGZ4EMAQICMAgGBmeBDAECAzANBgkqhkiG9w0BAQsFAAOCAQEAkPFwyyiXaZd8dP3A+iZ7U6utzWX9upwGnIrXWkOH7U1MVl+twcW1BSAuWdH/SvWgKtiwla3JLko716f2b4gp/DA/JIS7w7d7kwcsr4drdjPtAFVSslme5LnQ89/nD/7d+MS5EHKBCQRfz5eeLjJ1js+aWNJXMX43AYGyZm0pGrFmCW3RbpD0ufovARTFXFZkAdl9h6g4U5+LXUZtXMYnhIHUfoyMo5tS58aI7Dd8KvvwVVo4chDYABPPTHPbqjc1qCmBaZx2vN4Ye5DUys/vZwP9BFohFrH/6j/f3IL16/RZkiMNJCqVJUzKoZHm1Lesh3Sz8W2jmdv51b2EQJ8HmA==
+  recorded_at: Sun, 13 Dec 2026 01:15:13 GMT
+- request:
+    method: post
+    uri: https://servicios.bcn.gob.ni/Tc_Servicio/ServicioTC.asmx
+    body:
+      encoding: UTF-8
+      string: |
+        <?xml version="1.0" encoding="utf-8"?>
+        <soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" xmlns:tns="http://servicios.bcn.gob.ni/">
+          <soap:Body>
+            <tns:RecuperaTC_Mes>
+              <tns:Ano>2023</tns:Ano>
+              <tns:Mes>12</tns:Mes>
+            </tns:RecuperaTC_Mes>
+          </soap:Body>
+        </soap:Envelope>
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Content-Type:
+      - text/xml; charset=utf-8
+      Soapaction:
+      - '"http://servicios.bcn.gob.ni/RecuperaTC_Mes"'
+      Connection:
+      - close
+      Host:
+      - servicios.bcn.gob.ni
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Cache-Control:
+      - private, max-age=0
+      Content-Type:
+      - text/xml; charset=utf-8
+      Server:
+      - ''
+      X-Aspnet-Version:
+      - ''
+      X-Powered-By:
+      - ''
+      Date:
+      - Sun, 13 Dec 2026 01:15:14 GMT
+      Connection:
+      - close
+      Content-Length:
+      - '3409'
+    body:
+      encoding: UTF-8
+      string: <?xml version="1.0" encoding="utf-8"?><soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema"><soap:Body><RecuperaTC_MesResponse
+        xmlns="http://servicios.bcn.gob.ni/"><RecuperaTC_MesResult><Detalle_TC xmlns=""><Tc><Fecha>2023-12-01</Fecha><Valor>36.5944</Valor><Ano>2023</Ano><Mes>12</Mes><Dia>1</Dia></Tc><Tc><Fecha>2023-12-02</Fecha><Valor>36.5954</Valor><Ano>2023</Ano><Mes>12</Mes><Dia>2</Dia></Tc><Tc><Fecha>2023-12-03</Fecha><Valor>36.5964</Valor><Ano>2023</Ano><Mes>12</Mes><Dia>3</Dia></Tc><Tc><Fecha>2023-12-04</Fecha><Valor>36.5974</Valor><Ano>2023</Ano><Mes>12</Mes><Dia>4</Dia></Tc><Tc><Fecha>2023-12-05</Fecha><Valor>36.5984</Valor><Ano>2023</Ano><Mes>12</Mes><Dia>5</Dia></Tc><Tc><Fecha>2023-12-06</Fecha><Valor>36.5994</Valor><Ano>2023</Ano><Mes>12</Mes><Dia>6</Dia></Tc><Tc><Fecha>2023-12-07</Fecha><Valor>36.6004</Valor><Ano>2023</Ano><Mes>12</Mes><Dia>7</Dia></Tc><Tc><Fecha>2023-12-08</Fecha><Valor>36.6014</Valor><Ano>2023</Ano><Mes>12</Mes><Dia>8</Dia></Tc><Tc><Fecha>2023-12-09</Fecha><Valor>36.6024</Valor><Ano>2023</Ano><Mes>12</Mes><Dia>9</Dia></Tc><Tc><Fecha>2023-12-10</Fecha><Valor>36.6034</Valor><Ano>2023</Ano><Mes>12</Mes><Dia>10</Dia></Tc><Tc><Fecha>2023-12-11</Fecha><Valor>36.6044</Valor><Ano>2023</Ano><Mes>12</Mes><Dia>11</Dia></Tc><Tc><Fecha>2023-12-12</Fecha><Valor>36.6054</Valor><Ano>2023</Ano><Mes>12</Mes><Dia>12</Dia></Tc><Tc><Fecha>2023-12-13</Fecha><Valor>36.6063</Valor><Ano>2023</Ano><Mes>12</Mes><Dia>13</Dia></Tc><Tc><Fecha>2023-12-14</Fecha><Valor>36.6073</Valor><Ano>2023</Ano><Mes>12</Mes><Dia>14</Dia></Tc><Tc><Fecha>2023-12-15</Fecha><Valor>36.6083</Valor><Ano>2023</Ano><Mes>12</Mes><Dia>15</Dia></Tc><Tc><Fecha>2023-12-16</Fecha><Valor>36.6093</Valor><Ano>2023</Ano><Mes>12</Mes><Dia>16</Dia></Tc><Tc><Fecha>2023-12-17</Fecha><Valor>36.6103</Valor><Ano>2023</Ano><Mes>12</Mes><Dia>17</Dia></Tc><Tc><Fecha>2023-12-18</Fecha><Valor>36.6113</Valor><Ano>2023</Ano><Mes>12</Mes><Dia>18</Dia></Tc><Tc><Fecha>2023-12-19</Fecha><Valor>36.6123</Valor><Ano>2023</Ano><Mes>12</Mes><Dia>19</Dia></Tc><Tc><Fecha>2023-12-20</Fecha><Valor>36.6133</Valor><Ano>2023</Ano><Mes>12</Mes><Dia>20</Dia></Tc><Tc><Fecha>2023-12-21</Fecha><Valor>36.6143</Valor><Ano>2023</Ano><Mes>12</Mes><Dia>21</Dia></Tc><Tc><Fecha>2023-12-22</Fecha><Valor>36.6153</Valor><Ano>2023</Ano><Mes>12</Mes><Dia>22</Dia></Tc><Tc><Fecha>2023-12-23</Fecha><Valor>36.6163</Valor><Ano>2023</Ano><Mes>12</Mes><Dia>23</Dia></Tc><Tc><Fecha>2023-12-24</Fecha><Valor>36.6173</Valor><Ano>2023</Ano><Mes>12</Mes><Dia>24</Dia></Tc><Tc><Fecha>2023-12-25</Fecha><Valor>36.6183</Valor><Ano>2023</Ano><Mes>12</Mes><Dia>25</Dia></Tc><Tc><Fecha>2023-12-26</Fecha><Valor>36.6193</Valor><Ano>2023</Ano><Mes>12</Mes><Dia>26</Dia></Tc><Tc><Fecha>2023-12-27</Fecha><Valor>36.6203</Valor><Ano>2023</Ano><Mes>12</Mes><Dia>27</Dia></Tc><Tc><Fecha>2023-12-28</Fecha><Valor>36.6213</Valor><Ano>2023</Ano><Mes>12</Mes><Dia>28</Dia></Tc><Tc><Fecha>2023-12-29</Fecha><Valor>36.6223</Valor><Ano>2023</Ano><Mes>12</Mes><Dia>29</Dia></Tc><Tc><Fecha>2023-12-30</Fecha><Valor>36.6233</Valor><Ano>2023</Ano><Mes>12</Mes><Dia>30</Dia></Tc><Tc><Fecha>2023-12-31</Fecha><Valor>36.6243</Valor><Ano>2023</Ano><Mes>12</Mes><Dia>31</Dia></Tc></Detalle_TC></RecuperaTC_MesResult></RecuperaTC_MesResponse></soap:Body></soap:Envelope>
+  recorded_at: Sun, 13 Dec 2026 01:15:14 GMT
+- request:
+    method: post
+    uri: https://servicios.bcn.gob.ni/Tc_Servicio/ServicioTC.asmx
+    body:
+      encoding: UTF-8
+      string: |
+        <?xml version="1.0" encoding="utf-8"?>
+        <soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/" xmlns:tns="http://servicios.bcn.gob.ni/">
+          <soap:Body>
+            <tns:RecuperaTC_Mes>
+              <tns:Ano>2024</tns:Ano>
+              <tns:Mes>1</tns:Mes>
+            </tns:RecuperaTC_Mes>
+          </soap:Body>
+        </soap:Envelope>
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Content-Type:
+      - text/xml; charset=utf-8
+      Soapaction:
+      - '"http://servicios.bcn.gob.ni/RecuperaTC_Mes"'
+      Connection:
+      - close
+      Host:
+      - servicios.bcn.gob.ni
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Cache-Control:
+      - private, max-age=0
+      Content-Type:
+      - text/xml; charset=utf-8
+      Server:
+      - ''
+      X-Aspnet-Version:
+      - ''
+      X-Powered-By:
+      - ''
+      Date:
+      - Sun, 13 Dec 2026 01:15:14 GMT
+      Connection:
+      - close
+      Content-Length:
+      - '3378'
+    body:
+      encoding: UTF-8
+      string: <?xml version="1.0" encoding="utf-8"?><soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema"><soap:Body><RecuperaTC_MesResponse
+        xmlns="http://servicios.bcn.gob.ni/"><RecuperaTC_MesResult><Detalle_TC xmlns=""><Tc><Fecha>2024-01-01</Fecha><Valor>36.6243</Valor><Ano>2024</Ano><Mes>1</Mes><Dia>1</Dia></Tc><Tc><Fecha>2024-01-02</Fecha><Valor>36.6243</Valor><Ano>2024</Ano><Mes>1</Mes><Dia>2</Dia></Tc><Tc><Fecha>2024-01-03</Fecha><Valor>36.6243</Valor><Ano>2024</Ano><Mes>1</Mes><Dia>3</Dia></Tc><Tc><Fecha>2024-01-04</Fecha><Valor>36.6243</Valor><Ano>2024</Ano><Mes>1</Mes><Dia>4</Dia></Tc><Tc><Fecha>2024-01-05</Fecha><Valor>36.6243</Valor><Ano>2024</Ano><Mes>1</Mes><Dia>5</Dia></Tc><Tc><Fecha>2024-01-06</Fecha><Valor>36.6243</Valor><Ano>2024</Ano><Mes>1</Mes><Dia>6</Dia></Tc><Tc><Fecha>2024-01-07</Fecha><Valor>36.6243</Valor><Ano>2024</Ano><Mes>1</Mes><Dia>7</Dia></Tc><Tc><Fecha>2024-01-08</Fecha><Valor>36.6243</Valor><Ano>2024</Ano><Mes>1</Mes><Dia>8</Dia></Tc><Tc><Fecha>2024-01-09</Fecha><Valor>36.6243</Valor><Ano>2024</Ano><Mes>1</Mes><Dia>9</Dia></Tc><Tc><Fecha>2024-01-10</Fecha><Valor>36.6243</Valor><Ano>2024</Ano><Mes>1</Mes><Dia>10</Dia></Tc><Tc><Fecha>2024-01-11</Fecha><Valor>36.6243</Valor><Ano>2024</Ano><Mes>1</Mes><Dia>11</Dia></Tc><Tc><Fecha>2024-01-12</Fecha><Valor>36.6243</Valor><Ano>2024</Ano><Mes>1</Mes><Dia>12</Dia></Tc><Tc><Fecha>2024-01-13</Fecha><Valor>36.6243</Valor><Ano>2024</Ano><Mes>1</Mes><Dia>13</Dia></Tc><Tc><Fecha>2024-01-14</Fecha><Valor>36.6243</Valor><Ano>2024</Ano><Mes>1</Mes><Dia>14</Dia></Tc><Tc><Fecha>2024-01-15</Fecha><Valor>36.6243</Valor><Ano>2024</Ano><Mes>1</Mes><Dia>15</Dia></Tc><Tc><Fecha>2024-01-16</Fecha><Valor>36.6243</Valor><Ano>2024</Ano><Mes>1</Mes><Dia>16</Dia></Tc><Tc><Fecha>2024-01-17</Fecha><Valor>36.6243</Valor><Ano>2024</Ano><Mes>1</Mes><Dia>17</Dia></Tc><Tc><Fecha>2024-01-18</Fecha><Valor>36.6243</Valor><Ano>2024</Ano><Mes>1</Mes><Dia>18</Dia></Tc><Tc><Fecha>2024-01-19</Fecha><Valor>36.6243</Valor><Ano>2024</Ano><Mes>1</Mes><Dia>19</Dia></Tc><Tc><Fecha>2024-01-20</Fecha><Valor>36.6243</Valor><Ano>2024</Ano><Mes>1</Mes><Dia>20</Dia></Tc><Tc><Fecha>2024-01-21</Fecha><Valor>36.6243</Valor><Ano>2024</Ano><Mes>1</Mes><Dia>21</Dia></Tc><Tc><Fecha>2024-01-22</Fecha><Valor>36.6243</Valor><Ano>2024</Ano><Mes>1</Mes><Dia>22</Dia></Tc><Tc><Fecha>2024-01-23</Fecha><Valor>36.6243</Valor><Ano>2024</Ano><Mes>1</Mes><Dia>23</Dia></Tc><Tc><Fecha>2024-01-24</Fecha><Valor>36.6243</Valor><Ano>2024</Ano><Mes>1</Mes><Dia>24</Dia></Tc><Tc><Fecha>2024-01-25</Fecha><Valor>36.6243</Valor><Ano>2024</Ano><Mes>1</Mes><Dia>25</Dia></Tc><Tc><Fecha>2024-01-26</Fecha><Valor>36.6243</Valor><Ano>2024</Ano><Mes>1</Mes><Dia>26</Dia></Tc><Tc><Fecha>2024-01-27</Fecha><Valor>36.6243</Valor><Ano>2024</Ano><Mes>1</Mes><Dia>27</Dia></Tc><Tc><Fecha>2024-01-28</Fecha><Valor>36.6243</Valor><Ano>2024</Ano><Mes>1</Mes><Dia>28</Dia></Tc><Tc><Fecha>2024-01-29</Fecha><Valor>36.6243</Valor><Ano>2024</Ano><Mes>1</Mes><Dia>29</Dia></Tc><Tc><Fecha>2024-01-30</Fecha><Valor>36.6243</Valor><Ano>2024</Ano><Mes>1</Mes><Dia>30</Dia></Tc><Tc><Fecha>2024-01-31</Fecha><Valor>36.6243</Valor><Ano>2024</Ano><Mes>1</Mes><Dia>31</Dia></Tc></Detalle_TC></RecuperaTC_MesResult></RecuperaTC_MesResponse></soap:Body></soap:Envelope>
+  recorded_at: Sun, 13 Dec 2026 01:15:15 GMT
+recorded_with: VCR 6.4.0
