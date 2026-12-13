@@ -35,6 +35,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Bank of Ghana (BOG) as a data provider. (#369)
 - Saudi Central Bank (SAMA) as a data provider. (#248)
 - Banco de Cabo Verde (BCVCV) as a data provider. (#401)
+- Banco Central de São Tomé e Príncipe (BCSTP) as a data provider. (#412)
 - `type` on currencies: `currency`, `metal` or `crypto`.
 - `datasets` on providers, each with its own coverage and health, such as NBP's Table A and B. (#797)
 - `providers=` takes dataset keys, such as `NBP.B`. (#797)
