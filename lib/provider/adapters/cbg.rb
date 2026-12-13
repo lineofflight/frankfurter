@@ -22,7 +22,8 @@ class Provider
     #
     # WAUA (West African Unit of Account) is published but is not ISO 4217 and is therefore not requested. Rates are
     # returned at two-decimal precision, which floors very-high-denomination currencies (GNF, VND-equivalents) to 0.01;
-    # this matches what CBG publishes via this endpoint.
+    # this matches what CBG publishes via this endpoint. Four currencies are quoted per 100 units and the CFA franc per
+    # 5000 (UNITS), and figures of 1,000 or more lose everything past the thousands separator (TRUNCATED).
     class CBG < Adapter
       BASE_URL = "https://www.cbg.gm/ajax/indicative-exchange-rates/"
       # Currencies listed on the CBG Daily Valuation Rates table, excluding the GMD pivot and the non-ISO WAUA
@@ -66,6 +67,18 @@ class Provider
       # August 2021 (the old leone, floored to two decimals), then zeros, then 4.11 on 2022-07-12.
       SUCCESSORS = { "SLL" => ["SLE", Date.new(2022, 7, 1)] }.freeze
 
+      # The valuation table quotes these per 100 units and the CFA franc per 5000, as the PDF beside it labels them
+      # ("DANISH KRONE (100)", "CFA FRANC (5000)") and the JSON omits. Each holds across the series: the implied USD
+      # cross sits at about 100 times (JPY since 2007, the krones since 2019) and 5000 times (XOF since 2005) other
+      # providers' rates on the same dates.
+      UNITS = { "JPY" => 100, "DKK" => 100, "NOK" => 100, "SEK" => 100, "XOF" => 5000 }.freeze
+
+      # The JSON casts the table's figures to numbers with the thousands separator left in, so the krone's 1,050.55
+      # arrives as 1 (DKK on most days since 2024-08). In a series quoted in the hundreds, a whole number under 100 can
+      # only be that truncation; the published figure is unrecoverable, so the day is skipped. A mistyped figure with
+      # decimals (NOK 0.05 on 2025-10-15) is the source's own and stays.
+      TRUNCATED = ["DKK", "NOK", "SEK"].freeze
+
       def fetch(after: nil, upto: nil)
         CURRENCIES.flat_map do |code|
           records = fetch_currency(code)
@@ -87,9 +100,10 @@ class Provider
 
           rate = Float(value)
           next if rate.zero?
+          next if TRUNCATED.include?(code) && rate < 100 && (rate % 1).zero?
 
           date = Time.at(Integer(epoch_ms) / 1000).utc.to_date
-          { date:, base: historical_code(code, date), quote: "GMD", rate: }
+          { date:, base: historical_code(code, date), quote: "GMD", rate: rate / UNITS.fetch(code, 1) }
         end
       end
 

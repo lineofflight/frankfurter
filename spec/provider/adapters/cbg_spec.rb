@@ -46,6 +46,34 @@ class Provider < Sequel::Model(:providers)
         _(usd[:date]).must_equal(Date.new(2026, 5, 22))
       end
 
+      it "divides quotes per 100 and per 5000 units down to one" do
+        jpy = adapter.parse([[1779408000000, 45.47]], "JPY").first
+        xof = adapter.parse([[1779408000000, 646.22]], "XOF").first
+
+        _(jpy[:rate]).must_be_close_to(0.4547, 1e-12)
+        _(xof[:rate]).must_be_close_to(0.129244, 1e-12)
+      end
+
+      it "skips krone figures the feed truncated at the thousands separator" do
+        records = adapter.parse([[1779408000000, 1], [1779321600000, 999.9], [1698019200000, 848]], "DKK")
+
+        _(records.map { |r| r[:date].to_s }).must_equal(["2026-05-21", "2023-10-23"])
+      end
+
+      it "keeps a mistyped krone figure and a whole number under 100 elsewhere" do
+        nok = adapter.parse([[1760486400000, 0.05]], "NOK").first
+        twd = adapter.parse([[1779408000000, 2]], "TWD").first
+
+        _(nok[:rate]).must_be_close_to(0.0005, 1e-12)
+        _(twd[:rate]).must_equal(2.0)
+      end
+
+      it "fetches no krone while the feed truncates it" do
+        dataset = adapter.fetch(after: Date.new(2026, 5, 19), upto: Date.new(2026, 5, 22))
+
+        _(dataset.map { |r| r[:base] }).wont_include("DKK")
+      end
+
       it "relabels the new leone published under SLL" do
         records = adapter.parse([[1630281600000, 0.01], [1657584000000, 4.11]], "SLL")
 
