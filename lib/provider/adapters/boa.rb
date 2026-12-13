@@ -1,6 +1,7 @@
 # frozen_string_literal: true
 
 require "date"
+require "nokogiri"
 require "ox"
 require "stringio"
 require "zip"
@@ -11,8 +12,11 @@ class Provider
   module Adapters
     # Bank of Algeria — daily reference rate (cours moyen) against DZD for 17 quote currencies. The full series is
     # published as a single consolidated XLSX with one sheet per quote currency. The archive is refreshed roughly once a
-    # month, so rates typically lag by up to ~3 weeks. The latest day is also published as a daily PDF (one per business
-    # day) — parsing the PDF is out of scope here.
+    # month, so it lags by up to ~3 weeks. A daily page carries the same rates for the five latest business days and
+    # bridges the gap until the next refresh. The archive wins where both have a rate.
+    #
+    # Backfill resumes from the latest stored date, so a refresh does not reach back for dates the page dropped before
+    # we caught them (an outage of a week or more). Those need a hand backfill from before the gap.
     #
     # The XLSX URL embeds the publication year and month under /stoodroa/YYYY/MM/, so the adapter scrapes the
     # donnees-historiques hub for the current link rather than hardcoding a path.
@@ -22,13 +26,18 @@ class Provider
     # quote. JPY is published per 100, normalised here.
     #
     # MRO is the legacy Mauritanian ouguiya (replaced by MRU in 2018). The Money gem already recognises it, so no patch
-    # is needed.
+    # is needed. The archive has no MRU sheet, so MRU comes from the page alone: forward-only, with a gap wherever the
+    # page dropped a date before we caught it.
+    #
+    # The page lays out one table per day, newest first, with DD-MM-YYYY headers. Only the first table carries the
+    # currency labels; the rest list their rates in the same row order. Its SDR row is skipped.
     #
     # Records are returned in BoA's native direction — foreign currency as base, DZD as quote — matching the convention
     # used by other pivot-in-quote adapters (e.g. NBG, BBK).
     class BOA < Adapter
       HUB_URL = "https://www.bank-of-algeria.dz/donnees-historiques/"
       ARCHIVE_LINK = %r{href="(https://www\.bank-of-algeria\.dz/stoodroa/\d{4}/\d{2}/[^"/]*Cotation-DZD-[^"]+\.xlsx)"}
+      DAILY_URL = "https://www.bank-of-algeria.dz/taux-de-change-journalier/"
       EXCEL_EPOCH = Date.new(1899, 12, 30)
       JPY_UNITS = 100
 
@@ -44,9 +53,32 @@ class Provider
       end
 
       def fetch(after: nil, upto: nil)
-        xlsx_url = locate_archive_url
-        xlsx_data = download(xlsx_url)
-        parse(xlsx_data, after: after, upto: upto)
+        archive = parse(download(locate_archive_url), after: after, upto: upto)
+        archived = archive.to_set { |r| [r[:date], r[:base]] }
+        daily = parse_daily(download(DAILY_URL), after: after, upto: upto)
+
+        archive + daily.reject { |r| archived.include?([r[:date], r[:base]]) }
+      end
+
+      def parse_daily(html, after: nil, upto: nil)
+        tables = Nokogiri::HTML.parse(html).css("table")
+        codes = tables.first&.css("tbody tr")&.map { |row| row.css("td").first.text.strip }
+        raise "BoA: no rate table on #{DAILY_URL}" if codes.nil? || codes.empty?
+
+        tables.flat_map do |table|
+          date = Date.strptime(table.css("thead th").last.text.strip, "%d-%m-%Y")
+          values = table.css("tbody tr").map { |row| row.css("td").last.text.strip }
+          raise "BoA: #{date} has #{values.size} rates for #{codes.size} currencies" unless values.size == codes.size
+          next [] if after && date < after
+          next [] if upto && date > upto
+
+          codes.zip(values).filter_map do |code, text|
+            next if code == "SDR"
+
+            value = Float(text)
+            { date: date, base: code, quote: "DZD", rate: code == "JPY" ? value / JPY_UNITS : value }
+          end
+        end
       end
 
       def parse(xlsx_data, after: nil, upto: nil)

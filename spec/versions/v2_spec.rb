@@ -290,15 +290,15 @@ describe Versions::V2 do
     assert_conform_schema(200)
   end
 
-  # BOA observes a daily fixing but releases a month of them at once, so its newest row can be weeks old with nothing
+  # HKMA observes a daily fixing but releases a month of them at once, so its newest row can be weeks old with nothing
   # missed. BOE publishes every day, so a row that old means the feed has stalled.
   it "carries a daily fixing published in arrears across the wait for the next batch" do
-    Rate.dataset.insert(dataset_key: "BOA", date: Date.today - 20, base: "EUR", quote: "DZD", mid: 145.0)
+    Rate.dataset.insert(dataset_key: "HKMA", date: Date.today - 20, base: "EUR", quote: "HKD", mid: 9.1)
 
-    get "/providers/boa/rates"
+    get "/providers/hkma/rates"
 
     _(last_response).must_be(:ok?)
-    row = json.find { |r| r["quote"] == "DZD" }
+    row = json.find { |r| r["quote"] == "HKD" }
 
     _(row).wont_be_nil
     _(row["date"]).must_equal((Date.today - 20).to_s)
