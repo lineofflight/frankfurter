@@ -1,0 +1,202 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: https://www.bnb.bg/Statistics/StExternalSector/StExchangeRates/StERForeignCurrencies/index.htm?downloadOper=true&group1=second&lang=EN&periodEndDays=06&periodEndMonths=07&periodEndYear=1999&periodStartDays=01&periodStartMonths=07&periodStartYear=1999&search=true&showChart=false&showChartButton=false&type=CSV
+    body:
+      encoding: ASCII-8BIT
+      string: ''
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Host:
+      - www.bnb.bg
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Sun, 13 Dec 2026 01:29:27 GMT
+      Server:
+      - Apache
+      X-Frame-Options:
+      - SAMEORIGIN
+      Strict-Transport-Security:
+      - max-age=63072000; includeSubDomains; preload
+      Content-Security-Policy:
+      - img-src * data:;
+      Set-Cookie:
+      - JSESSIONID=26159BF8147A198301FFDA3C9337C3F1; Path=/
+      - JSESSIONID=26159BF8147A198301FFDA3C9337C3F1; Path=/bnbweb/groups/jsp; Secure
+      Cache-Control:
+      - max-age=60, s-maxage=60
+      Content-Disposition:
+      - attachment; filename="Exchange_Rates.csv"
+      Content-Type:
+      - application/csv;charset=UTF-8
+      Content-Length:
+      - '5082'
+      X-Xss-Protection:
+      - 1; mode=block
+      Connection:
+      - close
+    body:
+      encoding: UTF-8
+      string: "\uFEFFForeign Exchange Rates of the Bulgarian lev and Price of Gold
+        valid from 01.07.1999 to 06.07.1999\nPeriod, Code, per,BGN, per 1 BGN\n01.07.1999,
+        ATS, n/a,n/a, n/a, AUD, 1,1275.3195, n/a, BEF, n/a,n/a, n/a, BRL, n/a,n/a,
+        n/a, CAD, 1,1300.8513, n/a, CHF, 1,1219.1174, n/a, CNY, n/a,n/a, n/a, CYP,
+        1,3384.9602, n/a, CZK, 100,5407.177, n/a, DEM, n/a,n/a, n/a, DKK, 1,263.0359,
+        n/a, EEK, 10,1250.0032, n/a, ESP, n/a,n/a, n/a, EUR, n/a,n/a, n/a, FIM, n/a,n/a,
+        n/a, FRF, n/a,n/a, n/a, GBP, 1,3008.0437, n/a, GRD, 100,601.5162, n/a, HKD,
+        n/a,n/a, n/a, HRK, n/a,n/a, n/a, HUF, 100,784.5287, n/a, IDR, n/a,n/a, n/a,
+        IEP, n/a,n/a, n/a, ILS, n/a,n/a, n/a, INR, n/a,n/a, n/a, IRP, n/a,n/a, n/a,
+        ISK, n/a,n/a, n/a, ITL, n/a,n/a, n/a, JPY, 100,1575.7573, n/a, KRW, n/a,n/a,
+        n/a, KWD, n/a,n/a, n/a, LTL, n/a,n/a, n/a, LVL, n/a,n/a, n/a, MTL, n/a,n/a,
+        n/a, MXN, n/a,n/a, n/a, MYR, n/a,n/a, n/a, NLG, n/a,n/a, n/a, NOK, 1,241.8935,
+        n/a, NZD, 1,1020.575, n/a, PHP, n/a,n/a, n/a, PLN, 1,486.005, n/a, PTE, n/a,n/a,
+        n/a, ROL, n/a,n/a, n/a, RON, n/a,n/a, n/a, RUB, n/a,n/a, n/a, SEK, 1,224.2539,
+        n/a, SGD, n/a,n/a, n/a, SIT, 100,995.4311, n/a, SKK, n/a,n/a, n/a, THB, n/a,n/a,
+        n/a, TRL, 1000,4.5186, n/a, TRY, n/a,n/a, n/a, USD, 1,1905.5242, n/a, XAG,
+        n/a,n/a, n/a, XEU, n/a,n/a, n/a, XPT, n/a,n/a, n/a, YUG, n/a,n/a, n/a, ZAR,
+        n/a,n/a, n/a, XAU, 1,496749.5267, n/a, \n02.07.1999, ATS, n/a,n/a, n/a, AUD,
+        1,1274.4054, n/a, BEF, n/a,n/a, n/a, BRL, n/a,n/a, n/a, CAD, 1,1298.1747,
+        n/a, CHF, 1,1217.8269, n/a, CNY, n/a,n/a, n/a, CYP, 1,3387.4812, n/a, CZK,
+        100,5405.2344, n/a, DEM, n/a,n/a, n/a, DKK, 1,263.0465, n/a, EEK, 10,1250.0032,
+        n/a, ESP, n/a,n/a, n/a, EUR, n/a,n/a, n/a, FIM, n/a,n/a, n/a, FRF, n/a,n/a,
+        n/a, GBP, 1,3009.8954, n/a, GRD, 100,601.8864, n/a, HKD, n/a,n/a, n/a, HRK,
+        n/a,n/a, n/a, HUF, 100,785.0955, n/a, IDR, n/a,n/a, n/a, IEP, n/a,n/a, n/a,
+        ILS, n/a,n/a, n/a, INR, n/a,n/a, n/a, IRP, n/a,n/a, n/a, ISK, n/a,n/a, n/a,
+        ITL, n/a,n/a, n/a, JPY, 100,1578.1732, n/a, KRW, n/a,n/a, n/a, KWD, n/a,n/a,
+        n/a, LTL, n/a,n/a, n/a, LVL, n/a,n/a, n/a, MTL, n/a,n/a, n/a, MXN, n/a,n/a,
+        n/a, MYR, n/a,n/a, n/a, NLG, n/a,n/a, n/a, NOK, 1,242.0282, n/a, NZD, 1,1016.438,
+        n/a, PHP, n/a,n/a, n/a, PLN, 1,487.1065, n/a, PTE, n/a,n/a, n/a, ROL, n/a,n/a,
+        n/a, RON, n/a,n/a, n/a, RUB, n/a,n/a, n/a, SEK, 1,224.7951, n/a, SGD, n/a,n/a,
+        n/a, SIT, 100,995.2072, n/a, SKK, n/a,n/a, n/a, THB, n/a,n/a, n/a, TRL, 1000,4.5282,
+        n/a, TRY, n/a,n/a, n/a, USD, 1,1909.8037, n/a, XAG, n/a,n/a, n/a, XEU, n/a,n/a,
+        n/a, XPT, n/a,n/a, n/a, YUG, n/a,n/a, n/a, ZAR, n/a,n/a, n/a, XAU, 1,502333.4214,
+        n/a, \n05.07.1999, ATS, n/a,n/a, n/a, AUD, 1,1.2725, 0.785855, BEF, n/a,n/a,
+        n/a, BRL, n/a,n/a, n/a, CAD, 1,1.30519, 0.766172, CHF, 1,1.21821, 0.820877,
+        CNY, n/a,n/a, n/a, CYP, 1,3.38748, 0.295205, CZK, 100,5.40464, 18.5026, DEM,
+        n/a,n/a, n/a, DKK, 1,0.263047, 3.8016, EEK, 10,1.25, 8, ESP, n/a,n/a, n/a,
+        EUR, n/a,n/a, n/a, FIM, n/a,n/a, n/a, FRF, n/a,n/a, n/a, GBP, 1,3.01314, 0.33188,
+        GRD, 100,0.602164, 166.068, HKD, n/a,n/a, n/a, HRK, n/a,n/a, n/a, HUF, 100,0.785222,
+        127.353, IDR, n/a,n/a, n/a, IEP, n/a,n/a, n/a, ILS, n/a,n/a, n/a, INR, n/a,n/a,
+        n/a, IRP, n/a,n/a, n/a, ISK, n/a,n/a, n/a, ITL, n/a,n/a, n/a, JPY, 100,1.56241,
+        64.0037, KRW, n/a,n/a, n/a, KWD, n/a,n/a, n/a, LTL, n/a,n/a, n/a, LVL, n/a,n/a,
+        n/a, MTL, n/a,n/a, n/a, MXN, n/a,n/a, n/a, MYR, n/a,n/a, n/a, NLG, n/a,n/a,
+        n/a, NOK, 1,0.242358, 4.12613, NZD, 1,1.01197, 0.988172, PHP, n/a,n/a, n/a,
+        PLN, 1,0.487921, 2.04951, PTE, n/a,n/a, n/a, ROL, n/a,n/a, n/a, RON, n/a,n/a,
+        n/a, RUB, n/a,n/a, n/a, SEK, 1,0.224769, 4.44901, SGD, n/a,n/a, n/a, SIT,
+        100,0.995422, 100.46, SKK, n/a,n/a, n/a, THB, n/a,n/a, n/a, TRL, 100000,0.451333,
+        221566, TRY, n/a,n/a, n/a, USD, 1,1.91148, 0.523155, XAG, n/a,n/a, n/a, XEU,
+        n/a,n/a, n/a, XPT, n/a,n/a, n/a, YUG, n/a,n/a, n/a, ZAR, n/a,n/a, n/a, XAU,
+        1,502.631, 0, \n06.07.1999, ATS, n/a,n/a, n/a, AUD, 1,1.2805, 0.780945, BEF,
+        n/a,n/a, n/a, BRL, n/a,n/a, n/a, CAD, 1,1.30528, 0.766119, CHF, 1,1.21935,
+        0.820109, CNY, n/a,n/a, n/a, CYP, 1,3.38789, 0.295169, CZK, 100,5.41077, 18.4817,
+        DEM, n/a,n/a, n/a, DKK, 1,0.26305, 3.80156, EEK, 10,1.25, 8, ESP, n/a,n/a,
+        n/a, EUR, n/a,n/a, n/a, FIM, n/a,n/a, n/a, FRF, n/a,n/a, n/a, GBP, 1,3.0025,
+        0.333056, GRD, 100,0.601146, 166.349, HKD, n/a,n/a, n/a, HRK, n/a,n/a, n/a,
+        HUF, 100,0.785569, 127.296, IDR, n/a,n/a, n/a, IEP, n/a,n/a, n/a, ILS, n/a,n/a,
+        n/a, INR, n/a,n/a, n/a, IRP, n/a,n/a, n/a, ISK, n/a,n/a, n/a, ITL, n/a,n/a,
+        n/a, JPY, 100,1.56629, 63.8451, KRW, n/a,n/a, n/a, KWD, n/a,n/a, n/a, LTL,
+        n/a,n/a, n/a, LVL, n/a,n/a, n/a, MTL, n/a,n/a, n/a, MXN, n/a,n/a, n/a, MYR,
+        n/a,n/a, n/a, NLG, n/a,n/a, n/a, NOK, 1,0.242523, 4.12332, NZD, 1,1.01633,
+        0.983932, PHP, n/a,n/a, n/a, PLN, 1,0.488201, 2.04834, PTE, n/a,n/a, n/a,
+        ROL, n/a,n/a, n/a, RON, n/a,n/a, n/a, RUB, n/a,n/a, n/a, SEK, 1,0.224769,
+        4.44901, SGD, n/a,n/a, n/a, SIT, 100,0.995267, 100.476, SKK, n/a,n/a, n/a,
+        THB, n/a,n/a, n/a, TRL, 100000,0.451554, 221457, TRY, n/a,n/a, n/a, USD, 1,1.91354,
+        0.522592, XAG, n/a,n/a, n/a, XEU, n/a,n/a, n/a, XPT, n/a,n/a, n/a, YUG, n/a,n/a,
+        n/a, ZAR, n/a,n/a, n/a, XAU, 1,500.301, 0, \n\n"
+  recorded_at: Sun, 13 Dec 2026 01:29:27 GMT
+- request:
+    method: get
+    uri: https://www.bnb.bg/Statistics/StExternalSector/StExchangeRates/StERForeignCurrencies/index.htm?downloadOper=true&group1=second&lang=EN&periodEndDays=31&periodEndMonths=12&periodEndYear=2025&periodStartDays=29&periodStartMonths=12&periodStartYear=2025&search=true&showChart=false&showChartButton=false&type=CSV
+    body:
+      encoding: ASCII-8BIT
+      string: ''
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Host:
+      - www.bnb.bg
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Sun, 13 Dec 2026 01:29:28 GMT
+      Server:
+      - Apache
+      X-Frame-Options:
+      - SAMEORIGIN
+      Strict-Transport-Security:
+      - max-age=63072000; includeSubDomains; preload
+      Content-Security-Policy:
+      - img-src * data:;
+      Set-Cookie:
+      - JSESSIONID=D09E7AAAE5A398AC2E5647F3F4F949D4; Path=/
+      - JSESSIONID=D09E7AAAE5A398AC2E5647F3F4F949D4; Path=/bnbweb/groups/jsp; Secure
+      Cache-Control:
+      - max-age=60, s-maxage=60
+      Content-Disposition:
+      - attachment; filename="Exchange_Rates.csv"
+      Content-Type:
+      - application/csv;charset=UTF-8
+      Content-Length:
+      - '2836'
+      X-Xss-Protection:
+      - 1; mode=block
+      Connection:
+      - close
+    body:
+      encoding: UTF-8
+      string: "\uFEFFForeign Exchange Rates of the Bulgarian lev and Price of Gold
+        valid from 29.12.2025 to 31.12.2025\nPeriod, Code, per,BGN, per 1 BGN\n29.12.2025,
+        ATS, n/a,n/a, n/a, AUD, 1,1.11234, 0.899006, BEF, n/a,n/a, n/a, BRL, 10,2.98395,
+        3.35126, CAD, 1,1.21435, 0.823486, CHF, 1,2.10463, 0.475143, CNY, 10,2.37249,
+        4.21498, CYP, n/a,n/a, n/a, CZK, 100,8.05498, 12.4147, DEM, n/a,n/a, n/a,
+        DKK, 10,2.61853, 3.81894, EEK, n/a,n/a, n/a, ESP, n/a,n/a, n/a, EUR, n/a,n/a,
+        n/a, FIM, n/a,n/a, n/a, FRF, n/a,n/a, n/a, GBP, 1,2.24138, 0.446154, GRD,
+        n/a,n/a, n/a, HKD, 10,2.13829, 4.67663, HRK, n/a,n/a, n/a, HUF, 1000,5.0473,
+        198.126, IDR, 100000,9.91156, 10089.2, IEP, n/a,n/a, n/a, ILS, 10,5.20098,
+        1.92271, INR, 100,1.84903, 54.0824, IRP, n/a,n/a, n/a, ISK, 100,1.32329, 75.5692,
+        ITL, n/a,n/a, n/a, JPY, 100,1.06312, 94.0628, KRW, 1000,1.15665, 864.566,
+        KWD, n/a,n/a, n/a, LTL, n/a,n/a, n/a, LVL, n/a,n/a, n/a, MTL, n/a,n/a, n/a,
+        MXN, 100,9.26947, 10.7881, MYR, 10,4.09426, 2.44244, NLG, n/a,n/a, n/a, NOK,
+        10,1.6537, 6.04705, NZD, 10,9.637, 1.03767, PHP, 100,2.8239, 35.412, PLN,
+        10,4.62426, 2.16251, PTE, n/a,n/a, n/a, ROL, n/a,n/a, n/a, RON, 10,3.83895,
+        2.60488, RUB, n/a,n/a, n/a, SEK, 10,1.80827, 5.53015, SGD, 1,1.29337, 0.773174,
+        SIT, n/a,n/a, n/a, SKK, n/a,n/a, n/a, THB, 100,5.28717, 18.9137, TRL, n/a,n/a,
+        n/a, TRY, 100,3.87156, 25.8294, USD, 1,1.66227, 0.601587, XAG, n/a,n/a, n/a,
+        XEU, n/a,n/a, n/a, XPT, n/a,n/a, n/a, YUG, n/a,n/a, n/a, ZAR, 100,9.98025,
+        10.0198, XAU, 1,7198.28, n/a, \n30.12.2025, ATS, n/a,n/a, n/a, AUD, 1,1.11488,
+        0.896958, BEF, n/a,n/a, n/a, BRL, 10,3.01226, 3.31977, CAD, 1,1.2145, 0.823384,
+        CHF, 1,2.10463, 0.475143, CNY, 10,2.37889, 4.20364, CYP, n/a,n/a, n/a, CZK,
+        100,8.06362, 12.4014, DEM, n/a,n/a, n/a, DKK, 10,2.61863, 3.81879, EEK, n/a,n/a,
+        n/a, ESP, n/a,n/a, n/a, EUR, n/a,n/a, n/a, FIM, n/a,n/a, n/a, FRF, n/a,n/a,
+        n/a, GBP, 1,2.24498, 0.445438, GRD, n/a,n/a, n/a, HKD, 10,2.13726, 4.67889,
+        HRK, n/a,n/a, n/a, HUF, 1000,5.06757, 197.333, IDR, 100000,9.92252, 10078.1,
+        IEP, n/a,n/a, n/a, ILS, 10,5.2246, 1.91402, INR, 100,1.85246, 53.9823, IRP,
+        n/a,n/a, n/a, ISK, 100,1.32869, 75.2621, ITL, n/a,n/a, n/a, JPY, 100,1.06596,
+        93.8122, KRW, 1000,1.15208, 867.995, KWD, n/a,n/a, n/a, LTL, n/a,n/a, n/a,
+        LVL, n/a,n/a, n/a, MTL, n/a,n/a, n/a, MXN, 100,9.26021, 10.7989, MYR, 10,4.11053,
+        2.43278, NLG, n/a,n/a, n/a, NOK, 10,1.65384, 6.04653, NZD, 10,9.64508, 1.0368,
+        PHP, 100,2.82773, 35.3641, PLN, 10,4.62776, 2.16087, PTE, n/a,n/a, n/a, ROL,
+        n/a,n/a, n/a, RON, 10,3.83729, 2.60601, RUB, n/a,n/a, n/a, SEK, 10,1.80794,
+        5.53116, SGD, 1,1.29568, 0.771796, SIT, n/a,n/a, n/a, SKK, n/a,n/a, n/a, THB,
+        100,5.29533, 18.8846, TRL, n/a,n/a, n/a, TRY, 100,3.87564, 25.8022, USD, 1,1.66355,
+        0.601124, XAG, n/a,n/a, n/a, XEU, n/a,n/a, n/a, XPT, n/a,n/a, n/a, YUG, n/a,n/a,
+        n/a, ZAR, 10,1.00006, 9.9994, XAU, 1,7261.27, n/a, \n\n"
+  recorded_at: Sun, 13 Dec 2026 01:29:28 GMT
+recorded_with: VCR 6.4.0
