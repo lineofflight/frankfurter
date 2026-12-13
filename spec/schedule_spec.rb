@@ -135,3 +135,48 @@ describe "Grouped blend startup" do
     _(@job.cancelled).must_equal(true)
   end
 end
+
+describe "Startup backfill" do
+  it "holds the provider's lock so a cron fire during it skips" do
+    require "rufus-scheduler"
+    provider = Provider["ECB"].dup
+    dataset = Dataset["ECB"].dup
+    timers = Hash.new { |hash, method| hash[method] = [] }
+    scheduler = Object.new
+    # The provider's cron is the last one scheduled, after the midnight re-blend.
+    [:in, :cron].each do |method|
+      scheduler.define_singleton_method(method) { |_schedule, **, &block| timers[method] << block }
+    end
+    [:every, :join].each { |method| scheduler.define_singleton_method(method) { |*| nil } }
+
+    Rufus::Scheduler.stub(:new, scheduler) do
+      Provider.stub(:all, [provider]) do
+        dataset.stub(:provider, provider) do
+          Dataset.stub(:all, [dataset]) { load File.expand_path("../bin/schedule", __dir__) }
+        end
+      end
+    end
+
+    started = Queue.new
+    release = Queue.new
+    calls = 0
+    provider.stub(:backfill, lambda { |**|
+      calls += 1
+      started << true
+      release.pop(timeout: 5)
+    },) do
+      startup = Thread.new { timers[:in].first.call }
+      started.pop
+      timers[:cron].last.call
+
+      _(calls).must_equal(1)
+
+      release << true
+      startup.join
+      release << true
+      timers[:cron].last.call
+
+      _(calls).must_equal(2)
+    end
+  end
+end

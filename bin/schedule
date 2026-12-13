@@ -51,21 +51,31 @@ unless dry_run
   end
 end
 
+# One backfill per provider at a time. Datasets of one provider can fire together (NBP's two tables on Wednesdays), and
+# a cron can fire during a first backfill that takes hours at a source's rate limit; a backfill already running for the
+# provider covers both, so the newcomer skips and the next fire catches up.
+locks = Provider.all.to_h { |provider| [provider.key, Mutex.new] }
+backfill = lambda do |provider|
+  lock = locks.fetch(provider.key)
+  next unless lock.try_lock
+
+  begin
+    provider.backfill
+  ensure
+    lock.unlock
+  end
+end
+
 # Backfill all providers on startup (staggered to avoid thundering herd)
 Provider.all.shuffle.each_with_index do |provider, index|
   if dry_run
     puts "startup: backfill[#{provider.key.downcase}]"
   else
-    scheduler.in("#{index * 2}s") do
-      provider.backfill
-    end
+    scheduler.in("#{index * 2}s") { backfill.call(provider) }
   end
 end
 
 # Each dataset's publish_schedule triggers its provider's backfill, which fetches every dataset the provider publishes.
-# Datasets of one provider can fire together (NBP's two tables on Wednesdays), so a backfill already running for that
-# provider covers the other.
-locks = Provider.all.to_h { |provider| [provider.key, Mutex.new] }
 Dataset.all.each do |dataset|
   next unless dataset.publish_schedule
 
@@ -73,16 +83,7 @@ Dataset.all.each do |dataset|
   if dry_run
     puts "cron: #{dataset.publish_schedule} backfill[#{provider.key.downcase}]"
   else
-    scheduler.cron(dataset.publish_schedule, overlap: false) do
-      lock = locks.fetch(provider.key)
-      next unless lock.try_lock
-
-      begin
-        provider.backfill
-      ensure
-        lock.unlock
-      end
-    end
+    scheduler.cron(dataset.publish_schedule, overlap: false) { backfill.call(provider) }
   end
 end
 
