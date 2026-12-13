@@ -11,6 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Banco Central de Honduras (BCH) as a data provider. (#302)
 - Central Bank of Barbados (CBB) as a data provider. (#443)
+- New Zealand Customs Service (NZCS) as a data provider. (#834)
 - Bank of Uganda (BOU) as a data provider. (#374)
 - Banco Central de la República Dominicana (BCRD) as a data provider. (#303)
 - Central Bank of Belize (CBBZ) as a data provider. (#451)

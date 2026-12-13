@@ -16,8 +16,8 @@ class Dataset < Sequel::Model(:datasets)
   many_to_one :provider, key: :provider_key
 
   # Carry-forward window per observation frequency and publish cadence (#646). A daily value goes stale in two weeks; a
-  # monthly or quarterly value stands for its whole period plus the lag before the next one lands.
-  LOOKBACK_DAYS = { "daily" => 14, "weekly" => 14, "monthly" => 45, "quarterly" => 120 }.freeze
+  # fortnightly, monthly or quarterly value stands for its whole period plus the lag before the next one lands.
+  LOOKBACK_DAYS = { "daily" => 14, "weekly" => 14, "fortnightly" => 28, "monthly" => 45, "quarterly" => 120 }.freeze
 
   class << self
     # Keys of datasets whose values stand for longer than a day. Their rows never enter the blend or the currency

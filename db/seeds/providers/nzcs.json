@@ -1,0 +1,13 @@
+{
+  "key": "NZCS",
+  "name": "New Zealand Customs Service",
+  "country_code": "NZ",
+  "rate_type": "fortnightly customs rate",
+  "pivot_currency": "NZD",
+  "data_url": "https://www.customs.govt.nz/business/import/customs-rates-of-exchange/",
+  "terms_url": "https://www.customs.govt.nz/about-us/about-this-website/copyright/",
+  "publish_schedule": "0 */6 * * *",
+  "publish_cadence": "weekly",
+  "frequency": "fortnightly",
+  "coverage_start": "1997-04-22"
+}

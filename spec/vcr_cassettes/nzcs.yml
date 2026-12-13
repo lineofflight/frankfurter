@@ -1,0 +1,735 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: https://www.customs.govt.nz/media/tybjeibz/currentexchange.xml
+    body:
+      encoding: ASCII-8BIT
+      string: ''
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Host:
+      - www.customs.govt.nz
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Sun, 13 Dec 2026 01:25:30 GMT
+      Content-Type:
+      - text/xml
+      Content-Length:
+      - '9344'
+      Connection:
+      - close
+      Etag:
+      - '"1dd883113ec0580"'
+      Last-Modified:
+      - Wed, 09 Dec 2026 23:00:26 GMT
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomainsmax-age=31536000; includeSubDomains
+      Referrer-Policy:
+      - strict-origin-when-cross-origin
+      X-Xss-Protection:
+      - 1; mode=block
+      X-Frame-Options:
+      - SameOrigin
+      X-Content-Type-Options:
+      - nosniff
+      Content-Security-Policy:
+      - 'script-src ''self'' ''unsafe-inline'' ''unsafe-eval'' https://js.monitor.azure.com
+        https://s3.amazonaws.com https://effect.us8.list-manage.com https://public.tableau.com
+        https://www.googletagmanager.com https://app-script.monsido.com https://heatmaps.monsido.com
+        https://www.google.com https://www.gstatic.com;style-src ''self'' ''unsafe-inline''
+        https://*.typekit.net;img-src ''self'' data: blob: https://www.google.co.nz
+        https://tracking.monsido.com https://*.vimeocdn.com;font-src ''self'' https://*.typekit.net;form-action
+        ''self'' https://effect.us8.list-manage.com;frame-ancestors ''self'';block-all-mixed-content'
+      X-Permitted-Cross-Domain-Policies:
+      - none
+      X-Azure-Ref:
+      - 20261213T012528Z-17559866f48t9zn8hC1FRAtcxg0000000vdg0000000039r1
+      X-Cache:
+      - CONFIG_NOCACHE
+      Accept-Ranges:
+      - bytes
+    body:
+      encoding: ASCII-8BIT
+      string: |
+        <?xml version="1.0"?>
+        <exchangeRateList>
+            <exchangeRate>
+                <countryName>Australia</countryName>
+                <currencyCode>AUD</currencyCode>
+                <dateNow>2026-12-20</dateNow>
+                <rateNow>0.81</rateNow>
+                <dateFuture>2027-01-03</dateFuture>
+                <rateFuture>0.81</rateFuture>
+                <currencyName>Australian Dollar</currencyName>
+            </exchangeRate>
+            <exchangeRate>
+                <countryName>Canada</countryName>
+                <currencyCode>CAD</currencyCode>
+                <dateNow>2026-12-20</dateNow>
+                <rateNow>0.76</rateNow>
+                <dateFuture>2027-01-03</dateFuture>
+                <rateFuture>0.76</rateFuture>
+                <currencyName>Canadian Dollar</currencyName>
+            </exchangeRate>
+            <exchangeRate>
+                <countryName>Chile</countryName>
+                <currencyCode>CLP</currencyCode>
+                <dateNow>2026-12-20</dateNow>
+                <rateNow>571.28</rateNow>
+                <dateFuture>2027-01-03</dateFuture>
+                <rateFuture>555.12</rateFuture>
+                <currencyName>Chilean Peso</currencyName>
+            </exchangeRate>
+            <exchangeRate>
+                <countryName>China, Peoples Republic of</countryName>
+                <currencyCode>CNY</currencyCode>
+                <dateNow>2026-12-20</dateNow>
+                <rateNow>3.67</rateNow>
+                <dateFuture>2027-01-03</dateFuture>
+                <rateFuture>3.62</rateFuture>
+                <currencyName>Chinese Renminbi or Yuan</currencyName>
+            </exchangeRate>
+            <exchangeRate>
+                <countryName>Denmark</countryName>
+                <currencyCode>DKK</currencyCode>
+                <dateNow>2026-12-20</dateNow>
+                <rateNow>3.64</rateNow>
+                <dateFuture>2027-01-03</dateFuture>
+                <rateFuture>3.64</rateFuture>
+                <currencyName>Danish Krone</currencyName>
+            </exchangeRate>
+            <exchangeRate>
+                <countryName>Egypt</countryName>
+                <currencyCode>EGP</currencyCode>
+                <dateNow>2026-12-20</dateNow>
+                <rateNow>30.01</rateNow>
+                <dateFuture>2027-01-03</dateFuture>
+                <rateFuture>29.3</rateFuture>
+                <currencyName>Egyptian Pound</currencyName>
+            </exchangeRate>
+            <exchangeRate>
+                <countryName>European Union</countryName>
+                <currencyCode>EUR</currencyCode>
+                <dateNow>2026-12-20</dateNow>
+                <rateNow>0.49</rateNow>
+                <dateFuture>2027-01-03</dateFuture>
+                <rateFuture>0.49</rateFuture>
+                <currencyName>Euro</currencyName>
+            </exchangeRate>
+            <exchangeRate>
+                <countryName>Fiji</countryName>
+                <currencyCode>FJD</currencyCode>
+                <dateNow>2026-12-20</dateNow>
+                <rateNow>1.22</rateNow>
+                <dateFuture>2027-01-03</dateFuture>
+                <rateFuture>1.2</rateFuture>
+                <currencyName>Fijian Dollar</currencyName>
+            </exchangeRate>
+            <exchangeRate>
+                <countryName>Hong Kong (Special Admin Reg)</countryName>
+                <currencyCode>HKD</currencyCode>
+                <dateNow>2026-12-20</dateNow>
+                <rateNow>4.22</rateNow>
+                <dateFuture>2027-01-03</dateFuture>
+                <rateFuture>4.16</rateFuture>
+                <currencyName>Hong Kong Dollar</currencyName>
+            </exchangeRate>
+            <exchangeRate>
+                <countryName>India</countryName>
+                <currencyCode>INR</currencyCode>
+                <dateNow>2026-12-20</dateNow>
+                <rateNow>49.37</rateNow>
+                <dateFuture>2027-01-03</dateFuture>
+                <rateFuture>48.88</rateFuture>
+                <currencyName>Indian Rupee</currencyName>
+            </exchangeRate>
+            <exchangeRate>
+                <countryName>Israel</countryName>
+                <currencyCode>ILS</currencyCode>
+                <dateNow>2026-12-20</dateNow>
+                <rateNow>1.84</rateNow>
+                <dateFuture>2027-01-03</dateFuture>
+                <rateFuture>1.78</rateFuture>
+                <currencyName>Israeli Shekel</currencyName>
+            </exchangeRate>
+            <exchangeRate>
+                <countryName>Japan</countryName>
+                <currencyCode>JPY</currencyCode>
+                <dateNow>2026-12-20</dateNow>
+                <rateNow>85.7</rateNow>
+                <dateFuture>2027-01-03</dateFuture>
+                <rateFuture>85.84</rateFuture>
+                <currencyName>Japanese Yen</currencyName>
+            </exchangeRate>
+            <exchangeRate>
+                <countryName>Korea, Republic of</countryName>
+                <currencyCode>KRW</currencyCode>
+                <dateNow>2026-12-20</dateNow>
+                <rateNow>737.82</rateNow>
+                <dateFuture>2027-01-03</dateFuture>
+                <rateFuture>716.52</rateFuture>
+                <currencyName>Korean Won</currencyName>
+            </exchangeRate>
+            <exchangeRate>
+                <countryName>Mexico</countryName>
+                <currencyCode>MXN</currencyCode>
+                <dateNow>2026-12-20</dateNow>
+                <rateNow>10.76</rateNow>
+                <dateFuture>2027-01-03</dateFuture>
+                <rateFuture>10.73</rateFuture>
+                <currencyName>Mexican Peso</currencyName>
+            </exchangeRate>
+            <exchangeRate>
+                <countryName>Norway</countryName>
+                <currencyCode>NOK</currencyCode>
+                <dateNow>2026-12-20</dateNow>
+                <rateNow>5.24</rateNow>
+                <dateFuture>2027-01-03</dateFuture>
+                <rateFuture>5.21</rateFuture>
+                <currencyName>Norwegian Krone</currencyName>
+            </exchangeRate>
+            <exchangeRate>
+                <countryName>Pakistan</countryName>
+                <currencyCode>PKR</currencyCode>
+                <dateNow>2026-12-20</dateNow>
+                <rateNow>147.87</rateNow>
+                <dateFuture>2027-01-03</dateFuture>
+                <rateFuture>146.0</rateFuture>
+                <currencyName>Pakistani Rupee</currencyName>
+            </exchangeRate>
+            <exchangeRate>
+                <countryName>Papua New Guinea</countryName>
+                <currencyCode>PGK</currencyCode>
+                <dateNow>2026-12-20</dateNow>
+                <rateNow>2.4</rateNow>
+                <dateFuture>2027-01-03</dateFuture>
+                <rateFuture>2.31</rateFuture>
+                <currencyName>Papua New Guinean Kina</currencyName>
+            </exchangeRate>
+            <exchangeRate>
+                <countryName>Philippines</countryName>
+                <currencyCode>PHP</currencyCode>
+                <dateNow>2026-12-20</dateNow>
+                <rateNow>34.04</rateNow>
+                <dateFuture>2027-01-03</dateFuture>
+                <rateFuture>33.87</rateFuture>
+                <currencyName>Philippine Peso</currencyName>
+            </exchangeRate>
+            <exchangeRate>
+                <countryName>Samoa</countryName>
+                <currencyCode>WST</currencyCode>
+                <dateNow>2026-12-20</dateNow>
+                <rateNow>1.46</rateNow>
+                <dateFuture>2027-01-03</dateFuture>
+                <rateFuture>1.47</rateFuture>
+                <currencyName>Samoan Tala</currencyName>
+            </exchangeRate>
+            <exchangeRate>
+                <countryName>Singapore</countryName>
+                <currencyCode>SGD</currencyCode>
+                <dateNow>2026-12-20</dateNow>
+                <rateNow>0.69</rateNow>
+                <dateFuture>2027-01-03</dateFuture>
+                <rateFuture>0.69</rateFuture>
+                <currencyName>Singaporean Dollar</currencyName>
+            </exchangeRate>
+            <exchangeRate>
+                <countryName>South Africa</countryName>
+                <currencyCode>ZAR</currencyCode>
+                <dateNow>2026-12-20</dateNow>
+                <rateNow>9.39</rateNow>
+                <dateFuture>2027-01-03</dateFuture>
+                <rateFuture>9.2</rateFuture>
+                <currencyName>South African Rand</currencyName>
+            </exchangeRate>
+            <exchangeRate>
+                <countryName>Sweden</countryName>
+                <currencyCode>SEK</currencyCode>
+                <dateNow>2026-12-20</dateNow>
+                <rateNow>5.47</rateNow>
+                <dateFuture>2027-01-03</dateFuture>
+                <rateFuture>5.47</rateFuture>
+                <currencyName>Swedish Krona</currencyName>
+            </exchangeRate>
+            <exchangeRate>
+                <countryName>Switzerland</countryName>
+                <currencyCode>CHF</currencyCode>
+                <dateNow>2026-12-20</dateNow>
+                <rateNow>0.45</rateNow>
+                <dateFuture>2027-01-03</dateFuture>
+                <rateFuture>0.45</rateFuture>
+                <currencyName>Swiss Franc</currencyName>
+            </exchangeRate>
+            <exchangeRate>
+                <countryName>Taiwan</countryName>
+                <currencyCode>TWD</currencyCode>
+                <dateNow>2026-12-20</dateNow>
+                <rateNow>18.24</rateNow>
+                <dateFuture>2027-01-03</dateFuture>
+                <rateFuture>17.93</rateFuture>
+                <currencyName>Taiwanese Dollar</currencyName>
+            </exchangeRate>
+            <exchangeRate>
+                <countryName>Thailand</countryName>
+                <currencyCode>THB</currencyCode>
+                <dateNow>2026-12-20</dateNow>
+                <rateNow>18.22</rateNow>
+                <dateFuture>2027-01-03</dateFuture>
+                <rateFuture>17.92</rateFuture>
+                <currencyName>Thai Baht</currencyName>
+            </exchangeRate>
+            <exchangeRate>
+                <countryName>Tonga</countryName>
+                <currencyCode>TOP</currencyCode>
+                <dateNow>2026-12-20</dateNow>
+                <rateNow>1.26</rateNow>
+                <dateFuture>2027-01-03</dateFuture>
+                <rateFuture>1.26</rateFuture>
+                <currencyName>Tongan Pa&apos;anga</currencyName>
+            </exchangeRate>
+            <exchangeRate>
+                <countryName>United Kingdom</countryName>
+                <currencyCode>GBP</currencyCode>
+                <dateNow>2026-12-20</dateNow>
+                <rateNow>0.41</rateNow>
+                <dateFuture>2027-01-03</dateFuture>
+                <rateFuture>0.41</rateFuture>
+                <currencyName>United Kingdom Pound</currencyName>
+            </exchangeRate>
+            <exchangeRate>
+                <countryName>United States of America</countryName>
+                <currencyCode>USD</currencyCode>
+                <dateNow>2026-12-20</dateNow>
+                <rateNow>0.54</rateNow>
+                <dateFuture>2027-01-03</dateFuture>
+                <rateFuture>0.53</rateFuture>
+                <currencyName>United States Dollar</currencyName>
+            </exchangeRate>
+        </exchangeRateList>
+  recorded_at: Sun, 13 Dec 2026 01:25:30 GMT
+- request:
+    method: get
+    uri: https://www.customs.govt.nz/media/v0pnq1nx/historicexchange.xml
+    body:
+      encoding: ASCII-8BIT
+      string: ''
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Host:
+      - www.customs.govt.nz
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Sun, 13 Dec 2026 01:25:32 GMT
+      Content-Type:
+      - text/xml
+      Content-Length:
+      - '12852'
+      Connection:
+      - close
+      Etag:
+      - '"1dd883273c90557"'
+      Last-Modified:
+      - Wed, 09 Dec 2026 23:10:16 GMT
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomainsmax-age=31536000; includeSubDomains
+      Referrer-Policy:
+      - strict-origin-when-cross-origin
+      X-Xss-Protection:
+      - 1; mode=block
+      X-Frame-Options:
+      - SameOrigin
+      X-Content-Type-Options:
+      - nosniff
+      Content-Security-Policy:
+      - 'script-src ''self'' ''unsafe-inline'' ''unsafe-eval'' https://js.monitor.azure.com
+        https://s3.amazonaws.com https://effect.us8.list-manage.com https://public.tableau.com
+        https://www.googletagmanager.com https://app-script.monsido.com https://heatmaps.monsido.com
+        https://www.google.com https://www.gstatic.com;style-src ''self'' ''unsafe-inline''
+        https://*.typekit.net;img-src ''self'' data: blob: https://www.google.co.nz
+        https://tracking.monsido.com https://*.vimeocdn.com;font-src ''self'' https://*.typekit.net;form-action
+        ''self'' https://effect.us8.list-manage.com;frame-ancestors ''self'';block-all-mixed-content'
+      X-Permitted-Cross-Domain-Policies:
+      - none
+      X-Azure-Ref:
+      - 20261213T012530Z-17559866f48t89n7hC1FRAc1yw0000000xt0000000001gay
+      X-Cache:
+      - CONFIG_NOCACHE
+      Accept-Ranges:
+      - bytes
+    body:
+      encoding: ASCII-8BIT
+      string: |
+        <?xml version="1.0"?>
+        <historicExchangeRateList>
+            <historicExchangeRate>
+                <countryName>Australia</countryName>
+                <currencyCode>AUD</currencyCode>
+                <date>2026-11-08</date>
+                <rate>0.79</rate>
+                <currencyName>Australian Dollar</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>Australia</countryName>
+                <currencyCode>AUD</currencyCode>
+                <date>2026-11-22</date>
+                <rate>0.78</rate>
+                <currencyName>Australian Dollar</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>Australia</countryName>
+                <currencyCode>AUD</currencyCode>
+                <date>2026-12-06</date>
+                <rate>0.8</rate>
+                <currencyName>Australian Dollar</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>Australia</countryName>
+                <currencyCode>AUD</currencyCode>
+                <date>2026-12-20</date>
+                <rate>0.81</rate>
+                <currencyName>Australian Dollar</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>Australia</countryName>
+                <currencyCode>AUD</currencyCode>
+                <date>2027-01-03</date>
+                <rate>0.81</rate>
+                <currencyName>Australian Dollar</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>Germany</countryName>
+                <currencyCode>DEM</currencyCode>
+                <date>1997-05-05</date>
+                <rate>1.18</rate>
+                <currencyName>German Mark</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>Germany</countryName>
+                <currencyCode>DEM</currencyCode>
+                <date>1997-05-19</date>
+                <rate>1.17</rate>
+                <currencyName>German Mark</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>Germany</countryName>
+                <currencyCode>DEM</currencyCode>
+                <date>2002-01-20</date>
+                <rate>0.91</rate>
+                <currencyName>German Mark</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>European Union</countryName>
+                <currencyCode>EUR</currencyCode>
+                <date>1999-01-24</date>
+                <rate>0.45</rate>
+                <currencyName>Euro</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>European Union</countryName>
+                <currencyCode>EUR</currencyCode>
+                <date>2026-11-08</date>
+                <rate>0.49</rate>
+                <currencyName>Euro</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>European Union</countryName>
+                <currencyCode>EUR</currencyCode>
+                <date>2026-11-22</date>
+                <rate>0.5</rate>
+                <currencyName>Euro</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>European Union</countryName>
+                <currencyCode>EUR</currencyCode>
+                <date>2026-12-06</date>
+                <rate>0.49</rate>
+                <currencyName>Euro</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>European Union</countryName>
+                <currencyCode>EUR</currencyCode>
+                <date>2026-12-20</date>
+                <rate>0.49</rate>
+                <currencyName>Euro</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>European Union</countryName>
+                <currencyCode>EUR</currencyCode>
+                <date>2027-01-03</date>
+                <rate>0.49</rate>
+                <currencyName>Euro</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>Fiji</countryName>
+                <currencyCode>FJD</currencyCode>
+                <date>2026-11-08</date>
+                <rate>1.21</rate>
+                <currencyName>Fijian Dollar</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>Fiji</countryName>
+                <currencyCode>FJD</currencyCode>
+                <date>2026-11-22</date>
+                <rate>1.22</rate>
+                <currencyName>Fijian Dollar</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>Fiji</countryName>
+                <currencyCode>FJD</currencyCode>
+                <date>2026-12-06</date>
+                <rate>1.21</rate>
+                <currencyName>Fijian Dollar</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>Fiji</countryName>
+                <currencyCode>FJD</currencyCode>
+                <date>2026-12-20</date>
+                <rate>1.22</rate>
+                <currencyName>Fijian Dollar</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>Fiji</countryName>
+                <currencyCode>FJD</currencyCode>
+                <date>2027-01-03</date>
+                <rate>1.2</rate>
+                <currencyName>Fijian Dollar</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>United Kingdom</countryName>
+                <currencyCode>GBP</currencyCode>
+                <date>1997-05-05</date>
+                <rate>0.42</rate>
+                <currencyName>United Kingdom Pound</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>United Kingdom</countryName>
+                <currencyCode>GBP</currencyCode>
+                <date>1997-05-19</date>
+                <rate>0.42</rate>
+                <currencyName>United Kingdom Pound</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>United Kingdom</countryName>
+                <currencyCode>GBP</currencyCode>
+                <date>2026-11-08</date>
+                <rate>0.42</rate>
+                <currencyName>United Kingdom Pound</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>United Kingdom</countryName>
+                <currencyCode>GBP</currencyCode>
+                <date>2026-11-22</date>
+                <rate>0.41</rate>
+                <currencyName>United Kingdom Pound</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>United Kingdom</countryName>
+                <currencyCode>GBP</currencyCode>
+                <date>2026-12-06</date>
+                <rate>0.41</rate>
+                <currencyName>United Kingdom Pound</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>United Kingdom</countryName>
+                <currencyCode>GBP</currencyCode>
+                <date>2026-12-20</date>
+                <rate>0.41</rate>
+                <currencyName>United Kingdom Pound</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>United Kingdom</countryName>
+                <currencyCode>GBP</currencyCode>
+                <date>2027-01-03</date>
+                <rate>0.41</rate>
+                <currencyName>United Kingdom Pound</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>Papua New Guinea</countryName>
+                <currencyCode>PGK</currencyCode>
+                <date>2026-11-08</date>
+                <rate>2.43</rate>
+                <currencyName>Papua New Guinean Kina</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>Papua New Guinea</countryName>
+                <currencyCode>PGK</currencyCode>
+                <date>2026-11-22</date>
+                <rate>2.37</rate>
+                <currencyName>Papua New Guinean Kina</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>Papua New Guinea</countryName>
+                <currencyCode>PGK</currencyCode>
+                <date>2026-12-06</date>
+                <rate>2.43</rate>
+                <currencyName>Papua New Guinean Kina</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>Papua New Guinea</countryName>
+                <currencyCode>PGK</currencyCode>
+                <date>2026-12-20</date>
+                <rate>2.4</rate>
+                <currencyName>Papua New Guinean Kina</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>Papua New Guinea</countryName>
+                <currencyCode>PGK</currencyCode>
+                <date>2027-01-03</date>
+                <rate>2.31</rate>
+                <currencyName>Papua New Guinean Kina</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>Tonga</countryName>
+                <currencyCode>TOP</currencyCode>
+                <date>2026-11-08</date>
+                <rate>1.27</rate>
+                <currencyName>Tongan Pa&apos;anga</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>Tonga</countryName>
+                <currencyCode>TOP</currencyCode>
+                <date>2026-11-22</date>
+                <rate>1.27</rate>
+                <currencyName>Tongan Pa&apos;anga</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>Tonga</countryName>
+                <currencyCode>TOP</currencyCode>
+                <date>2026-12-06</date>
+                <rate>1.26</rate>
+                <currencyName>Tongan Pa&apos;anga</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>Tonga</countryName>
+                <currencyCode>TOP</currencyCode>
+                <date>2026-12-20</date>
+                <rate>1.26</rate>
+                <currencyName>Tongan Pa&apos;anga</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>Tonga</countryName>
+                <currencyCode>TOP</currencyCode>
+                <date>2027-01-03</date>
+                <rate>1.26</rate>
+                <currencyName>Tongan Pa&apos;anga</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>Turkey</countryName>
+                <currencyCode>TRL</currencyCode>
+                <date>2009-06-28</date>
+                <rate>876052.0</rate>
+                <currencyName>Turkish Lira</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>United States of America</countryName>
+                <currencyCode>USD</currencyCode>
+                <date>1997-05-05</date>
+                <rate>0.68</rate>
+                <currencyName>United States Dollar</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>United States of America</countryName>
+                <currencyCode>USD</currencyCode>
+                <date>1997-05-19</date>
+                <rate>0.69</rate>
+                <currencyName>United States Dollar</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>United States of America</countryName>
+                <currencyCode>USD</currencyCode>
+                <date>1997-06-16</date>
+                <rate>0.69</rate>
+                <currencyName>United States Dollar</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>United States of America</countryName>
+                <currencyCode>USD</currencyCode>
+                <date>2026-11-08</date>
+                <rate>0.55</rate>
+                <currencyName>United States Dollar</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>United States of America</countryName>
+                <currencyCode>USD</currencyCode>
+                <date>2026-11-22</date>
+                <rate>0.55</rate>
+                <currencyName>United States Dollar</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>United States of America</countryName>
+                <currencyCode>USD</currencyCode>
+                <date>2026-12-06</date>
+                <rate>0.55</rate>
+                <currencyName>United States Dollar</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>United States of America</countryName>
+                <currencyCode>USD</currencyCode>
+                <date>2026-12-20</date>
+                <rate>0.54</rate>
+                <currencyName>United States Dollar</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>United States of America</countryName>
+                <currencyCode>USD</currencyCode>
+                <date>2027-01-03</date>
+                <rate>0.53</rate>
+                <currencyName>United States Dollar</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>Samoa</countryName>
+                <currencyCode>WST</currencyCode>
+                <date>2026-11-08</date>
+                <rate>1.45</rate>
+                <currencyName>Samoan Tala</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>Samoa</countryName>
+                <currencyCode>WST</currencyCode>
+                <date>2026-11-22</date>
+                <rate>1.46</rate>
+                <currencyName>Samoan Tala</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>Samoa</countryName>
+                <currencyCode>WST</currencyCode>
+                <date>2026-12-06</date>
+                <rate>1.46</rate>
+                <currencyName>Samoan Tala</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>Samoa</countryName>
+                <currencyCode>WST</currencyCode>
+                <date>2026-12-20</date>
+                <rate>1.46</rate>
+                <currencyName>Samoan Tala</currencyName>
+            </historicExchangeRate>
+            <historicExchangeRate>
+                <countryName>Samoa</countryName>
+                <currencyCode>WST</currencyCode>
+                <date>2027-01-03</date>
+                <rate>1.47</rate>
+                <currencyName>Samoan Tala</currencyName>
+            </historicExchangeRate>
+        </historicExchangeRateList>
+  recorded_at: Sun, 13 Dec 2026 01:25:34 GMT
+recorded_with: VCR 6.4.0
