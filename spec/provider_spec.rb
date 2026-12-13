@@ -736,8 +736,8 @@ describe Provider do
       _(Rate.where(dataset_key: provider.key, date: import_date).count).must_equal(0)
     end
 
-    describe "with a batch spanning several years" do
-      let(:dates) { [Date.new(2023, 6, 1), Date.new(2024, 6, 3), Date.new(2025, 6, 2)] }
+    describe "with a batch spanning several quarters" do
+      let(:dates) { [Date.new(2024, 2, 1), Date.new(2024, 5, 1), Date.new(2024, 8, 1)] }
       let(:adapter) do
         d = dates
         Class.new(Provider::Adapters::Adapter) do
@@ -745,7 +745,7 @@ describe Provider do
         end
       end
 
-      it "inserts and refreshes a year at a time, oldest first" do
+      it "inserts and refreshes a quarter at a time, oldest first" do
         windows = []
         BlendedRate.stub(:refresh, ->(window) { windows << window }) do
           provider.stub(:adapter, adapter) { provider.backfill(after: dates.first - 1) }
@@ -754,9 +754,9 @@ describe Provider do
         _(windows).must_equal(dates.map { |date| date..(date + CarryForward::LOOKBACK_DAYS) })
       end
 
-      it "keeps the years committed before a refresh fails" do
+      it "keeps the quarters committed before a refresh fails" do
         logged = nil
-        failing = ->(window) { raise "boom" if window.begin.year == 2024 }
+        failing = ->(window) { raise "boom" if window.begin.month == 5 }
         Log.stub(:error, ->(message) { logged = message }) do
           BlendedRate.stub(:refresh, failing) do
             provider.stub(:adapter, adapter) { provider.backfill(after: dates.first - 1) }
@@ -767,7 +767,7 @@ describe Provider do
         _(Rate.where(dataset_key: provider.key).select_map(:date)).must_equal([dates.first])
       end
 
-      it "rescreens a year's last observation once the next year supplies its successor" do
+      it "rescreens a quarter's last observation once the next quarter supplies its successor" do
         spike = Date.new(2024, 12, 30)
         series = { Date.new(2024, 12, 27) => 1.1, spike => 11.0, Date.new(2025, 1, 2) => 1.1 }
         spiking = Class.new(Provider::Adapters::Adapter) do

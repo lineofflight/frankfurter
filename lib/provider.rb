@@ -26,6 +26,10 @@ class Provider < Sequel::Model(:providers)
   # Reviewed non-currency labels remain available in provider history without triggering unknown-currency alerts.
   NON_CURRENCY_CODES = { "NB" => ["I44", "TWI"], "RBA" => ["FXRTWI"] }.freeze
 
+  # A fetched batch is ingested a slice at a time, each in its own transaction. A quarter of a provider's daily history
+  # refreshes one blend chunk and holds the write lock well under the busy timeout; a year held it for minutes.
+  SLICE_MONTHS = 3
+
   # Attempts a slice makes to take SQLite's write lock after the busy timeout expires, and the pause between them.
   BUSY_RETRIES = 5
   BUSY_RETRY_DELAY = 10
@@ -200,10 +204,10 @@ class Provider < Sequel::Model(:providers)
       warn_revisions(records) if adapter.revises?
 
       # An adapter without backfill_range brings a first backfill's whole history in one batch. One transaction over it
-      # would hold the write lock through the derived refresh of decades, ten minutes and more, past the busy timeout of
-      # every other backfill. A transaction per year keeps the hold to seconds, and a crash keeps the years done. Oldest
-      # first, so each year's last observation is rescreened when the next year supplies its successor.
-      records.group_by { |r| r[:date].year }.sort.each do |_, slice|
+      # would hold the write lock through the derived refresh of decades, twenty minutes for CNB, past the busy timeout
+      # of every other backfill. A transaction per slice keeps the hold to seconds, and a crash keeps the slices done.
+      # Oldest first, so each slice's last observation is rescreened when the next slice supplies its successor.
+      records.group_by { |r| [r[:date].year, (r[:date].month - 1) / SLICE_MONTHS] }.sort.each do |_, slice|
         inserted = retrying_when_locked { ingest(slice, series) }
         Log.info("#{key}: inserted #{inserted} rates")
         next if inserted.zero?

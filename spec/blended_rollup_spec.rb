@@ -256,14 +256,16 @@ describe "Grouped blend ingestion" do
     _(called).must_equal(false)
   end
 
-  it "rolls back a year's grouped batches and source inserts when one of its batches fails" do
+  it "rolls back a quarter's grouped batches and source inserts when one of its batches fails" do
     models = [BlendedWeeklyRate, BlendedMonthlyRate]
     before = models.map { |model| model.dataset.order(:bucket_date, :quote).all.map(&:values) }
     records = Array.new(101) do |i|
       { date: Fixtures.latest_date - (i * 7), base: "EUR", quote: "USD", rate: 1.3 }
     end
-    # Backfill ingests a year per transaction, so the second batch is the second year's first.
-    failed_from = Date.new(records.map { |r| r[:date].year }.uniq.sort[1], 1, 1)
+    # Backfill ingests a quarter per transaction, so the second batch is the second quarter's first.
+    first = records.last[:date]
+    slice_start = Date.new(first.year, first.month - ((first.month - 1) % Provider::SLICE_MONTHS), 1)
+    failed_from = slice_start >> Provider::SLICE_MONTHS
     adapter = Class.new(Provider::Adapters::Adapter) do
       define_method(:fetch) { |**| records }
     end
