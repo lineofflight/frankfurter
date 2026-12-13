@@ -46,6 +46,12 @@
         "guid": "bank",
         "type": "bank",
         "description": "Bank transfer to Line of Flight B.V. Account details on request."
+      },
+      {
+        "guid": "github-sponsors",
+        "type": "payment-provider",
+        "address": "https://github.com/sponsors/lineofflight",
+        "description": "Monthly or one-time sponsorship through GitHub Sponsors."
       }
     ],
     "plans": [
@@ -59,6 +65,18 @@
         "frequency": "yearly",
         "channels": [
           "bank"
+        ]
+      },
+      {
+        "guid": "sponsorship",
+        "status": "active",
+        "name": "Sponsorship",
+        "description": "Any amount, monthly or one-time, through GitHub Sponsors.",
+        "amount": 0,
+        "currency": "USD",
+        "frequency": "monthly",
+        "channels": [
+          "github-sponsors"
         ]
       }
     ]
