@@ -38,4 +38,12 @@ describe Peg do
 
     _(ang.rate).must_equal(1.79)
   end
+
+  it "starts the STN peg at the redenomination, not the 2010 STD peg" do
+    stn = Peg.find("STN")
+
+    _(stn.base).must_equal("EUR")
+    _(stn.rate).must_equal(24.5)
+    _(stn.since).must_equal(Date.new(2018, 1, 1))
+  end
 end
