@@ -1,6 +1,5 @@
 *.sqlite3*
 .bundle
 .worktrees
-docs
 pkg
 tmp
