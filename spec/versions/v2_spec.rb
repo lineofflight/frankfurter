@@ -1159,9 +1159,13 @@ describe Versions::V2 do
     def assert_alias(path, query = "", env = {})
       headers = ["Content-Type", "Content-Disposition", "cache-control", "ETag", "Vary"]
       sep = query.empty? ? "" : "&"
-      get("/#{path}?providers=ecb#{sep}#{query}", {}, env)
-      canonical = last_response
-      get(query.empty? ? "/providers/ecb/#{path}" : "/providers/ecb/#{path}?#{query}", {}, env)
+      # Freeze the clock so max-age can't tick over between the two requests
+      canonical = nil
+      Time.stub(:now, Time.now) do
+        get("/#{path}?providers=ecb#{sep}#{query}", {}, env)
+        canonical = last_response
+        get(query.empty? ? "/providers/ecb/#{path}" : "/providers/ecb/#{path}?#{query}", {}, env)
+      end
 
       _(last_response.status).must_equal(canonical.status)
       _(last_response.body).must_equal(canonical.body)
