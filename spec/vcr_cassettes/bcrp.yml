@@ -1,0 +1,109 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PD04639PD-PD04640PD/json/2026-12-04/2026-12-11/ing
+    body:
+      encoding: ASCII-8BIT
+      string: ''
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://frankfurter.dev)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Host:
+      - estadisticas.bcrp.gob.pe
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Sun, 13 Dec 2026 01:14:03 GMT
+      Content-Type:
+      - text/html; charset=UTF-8
+      Expires:
+      - Thu, 19 Nov 1981 08:52:00 GMT
+      Cache-Control:
+      - no-store, no-cache, must-revalidate
+      - max-age=0, no-store
+      Pragma:
+      - no-cache
+      - no-cache
+      X-Xss-Protection:
+      - 1; mode=block
+      X-Content-Type-Options:
+      - nosniff
+      X-Webkit-Csp:
+      - frame-ancestors 'self';
+      X-Permitted-Cross-Domain-Policies:
+      - master-only
+      Content-Security-Policy:
+      - frame-ancestors 'self';
+      X-Content-Security-Policy:
+      - frame-ancestors 'self';
+      Access-Control-Allow-Methods:
+      - GET,POST
+      - GET,POST
+      Access-Control-Allow-Headers:
+      - Content-Type
+      - Content-Type
+      Strict-Transport-Security:
+      - max-age=31536000; includeSubDomains
+      X-Cdn:
+      - Imperva
+      Server:
+      - srv
+      X-Iinfo:
+      - 5-3451506-3451509 NNNN CT(223 229 0) RT(1797124015529 28) q(0 1 5 -1) r(8
+        8) U12
+    body:
+      encoding: UTF-8
+      string: |-
+        {
+        "config":
+        {
+        "title":"Tipo de cambio",
+        "series":
+        [
+        {
+        "name":"Tipo de cambio - TC Sistema bancario SBS (S/ por US$) - Compra",
+        "dec":"3"
+        },
+        {
+        "name":"Tipo de cambio - TC Sistema bancario SBS (S/ por US$) - Venta",
+        "dec":"3"
+        }]
+        },
+        "periods":
+        [
+        {
+        "name":"04.Dec.26",
+        "values":["3.474","3.478"]
+        },
+        {
+        "name":"07.Dec.26",
+        "values":["3.467","3.472"]
+        },
+        {
+        "name":"08.Dec.26",
+        "values":["n.d.","n.d."]
+        },
+        {
+        "name":"09.Dec.26",
+        "values":["n.d.","n.d."]
+        },
+        {
+        "name":"10.Dec.26",
+        "values":["3.469","3.477"]
+        },
+        {
+        "name":"11.Dec.26",
+        "values":["n.d.","n.d."]
+        }
+        ]
+        }
+  recorded_at: Sun, 13 Dec 2026 01:14:03 GMT
+recorded_with: VCR 6.4.0
