@@ -1,0 +1,30 @@
+{
+  "key": "BOL",
+  "name": "Bank of the Lao P.D.R.",
+  "country_code": "LA",
+  "terms_url": null,
+  "datasets": [
+    {
+      "key": "BOL.EXCHANGE",
+      "default": true,
+      "blends": false,
+      "rate_type": "indicative rate",
+      "pivot_currency": "LAK",
+      "data_url": "https://www.bol.gov.la/en/ExchangRate",
+      "publish_schedule": "*/30 1-10 * * 1-5",
+      "publish_cadence": "daily",
+      "coverage_start": "2018-12-04"
+    },
+    {
+      "key": "BOL.REFERENCE",
+      "default": false,
+      "blends": true,
+      "rate_type": "reference rate",
+      "pivot_currency": "LAK",
+      "data_url": "https://www.bol.gov.la/en/referencerate",
+      "publish_schedule": "*/30 1-10 * * 1-5",
+      "publish_cadence": "daily",
+      "coverage_start": "2018-01-02"
+    }
+  ]
+}
