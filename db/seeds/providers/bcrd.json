@@ -1,0 +1,12 @@
+{
+  "key": "BCRD",
+  "name": "Banco Central de la República Dominicana",
+  "country_code": "DO",
+  "rate_type": "reference rate",
+  "pivot_currency": "DOP",
+  "data_url": "https://www.bancentral.gov.do/a/d/2538-mercado-cambiario",
+  "terms_url": "https://www.bancentral.gov.do/a/d/3894",
+  "publish_schedule": "*/30 21-23 * * 1-5",
+  "publish_cadence": "daily",
+  "coverage_start": "1991-01-02"
+}
