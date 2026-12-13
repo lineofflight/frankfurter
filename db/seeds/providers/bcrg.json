@@ -1,0 +1,12 @@
+{
+  "key": "BCRG",
+  "name": "Banque Centrale de la République de Guinée",
+  "country_code": "GN",
+  "rate_type": "reference rate",
+  "pivot_currency": "GNF",
+  "data_url": "https://www.bcrg-guinee.org/wp-json/wp/v2/cours_des_devises",
+  "terms_url": "https://www.bcrg-guinee.org/mentions-legales/",
+  "publish_schedule": "0 11,13,16 * * 1-5",
+  "publish_cadence": "daily",
+  "coverage_start": "2025-02-07"
+}
