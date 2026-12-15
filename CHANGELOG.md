@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ## [Unreleased]
 
+## [2.7.0] - 2026-12-15
+
 ### Added
 
 - Central banks of Albania (BSH), Bangladesh (BB), Barbados (CBB), Belize (CBBZ), Bhutan (RMA), Bulgaria (BNB), Cabo Verde (BCVCV), the Dominican Republic (BCRD), Ghana (BOG), Guinea (BCRG), Honduras (BCH), Iran (CBIIR), Laos (BOL), Libya (CBL), Nicaragua (BCN), Peru (BCRP), São Tomé and Príncipe (BCSTP), Saudi Arabia (SAMA), Serbia (NBS), the UAE (CBUAE) and Uganda (BOU) as data providers.
@@ -13,16 +15,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - Coin Metrics (CM) and the Japan Virtual and Crypto assets Exchange Association (JVCEA) as data providers, adding crypto assets with CME futures or a CME CF Reference Rate, plus USDT and USDC. (#785)
 - Barbadian dollar, Belize dollar and São Tomé and Príncipe dobra pegs.
 - Cash and banknote rates as datasets `TCMB.BANKNOTE`, `DAB.CASH` and `BCT.BUREAU`. (#803)
-- Provider datasets, such as NBP's Table A and B, selectable by key in `providers=` and provider rate routes. (#797)
+- Provider datasets, such as NBP's Table A and B, in `providers=` and provider rate routes. (#797)
 - `type` on currencies: `currency`, `metal` or `crypto`.
 
 ### Changed
 
 - Bank of Algeria (BOA) rates and Central Bank of the Republic of China (CBC) TWD rates are daily. (#844, #845)
-- `format=csv` returns 422 with a pointer to the `.csv` suffix.
+- `format=csv` returns 422; use the `.csv` suffix. (#860)
 - Rates under 0.0001 come as plain decimals rather than in exponent notation.
 - A base the selected providers never quote returns 422 rather than an empty list.
-- The first boot after upgrading a self-hosted install from before 2.6.1 rebuilds coverage, rollups and blends. (#797)
+- First boot upgrading a self-hosted install from before 2.6.1 rebuilds coverage, rollups and blends. (#797)
 
 ### Fixed
 
@@ -340,7 +342,8 @@ New multi-provider API at `/v2/`. The v1 API is unchanged and remains available 
 - Migrated database storage from PostgreSQL to SQLite.
 - Moved domain to <https://api.frankfurter.dev>.
 
-[Unreleased]: https://github.com/lineofflight/frankfurter/compare/v2.6.1...HEAD
+[Unreleased]: https://github.com/lineofflight/frankfurter/compare/v2.7.0...HEAD
+[2.7.0]: https://github.com/lineofflight/frankfurter/compare/v2.6.1...v2.7.0
 [2.6.1]: https://github.com/lineofflight/frankfurter/compare/v2.6.0...v2.6.1
 [2.6.0]: https://github.com/lineofflight/frankfurter/compare/v2.5.1...v2.6.0
 [2.5.1]: https://github.com/lineofflight/frankfurter/compare/v2.5.0...v2.5.1
