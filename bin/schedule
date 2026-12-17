@@ -22,11 +22,11 @@ scheduler.every("60s") { Cache.purge_pending } unless dry_run
 # Re-blend the trailing window at UTC midnight: a forward-dated observation blended earlier froze that day's decay
 # weights (WeightedAverage caps its reference date at today), so each new date needs a recompute. Ingest accepts value
 # dates up to two days ahead, hence through tomorrow (#570). Purge after, so edges do not revalidate stale blends into a
-# fresh day.
+# fresh day. Blends are v2 only.
 unless dry_run
   scheduler.cron("0 0 * * *") do
     BlendedRate.refresh((Date.today - 1)..(Date.today + 1))
-    Cache.purge_debounced
+    Cache.purge_debounced("v2")
   end
 end
 
@@ -41,11 +41,11 @@ unless dry_run
         BlendedRate.rebuild
       ensure
         # A late failure can leave committed materialization ready, causing the retry to skip this rebuild.
-        Cache.purge_debounced
+        Cache.purge_debounced("v2")
       end
     end
     [BlendedWeeklyRate, BlendedMonthlyRate].each do |model|
-      Cache.purge_debounced if model.populate.positive?
+      Cache.purge_debounced("v2") if model.populate.positive?
     end
     job.unschedule
   end

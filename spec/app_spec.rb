@@ -206,19 +206,63 @@ describe App do
     _(last_response.headers["retry-after"]).must_equal("30")
   end
 
-  describe "error responses are not cached" do
+  describe "error responses" do
     [
-      ["root 404", "/nonexistent", 404],
-      ["v1 404", "/v1/1000-01-01", 404],
-      ["v2 422", "/v2/rates?date=not-a-date", 422],
-      ["v2 404", "/v2/currency/xyz", 404],
-      ["v2 406", "/v2/currencies.csv", 406],
-    ].each do |label, path, status|
-      it "sets Cache-Control: no-store on #{label}" do
+      ["root 404", "/nonexistent", 404, nil],
+      ["v1 404", "/v1/1000-01-01", 404, "v1"],
+      ["v2 422", "/v2/rates?date=not-a-date", 422, "v2"],
+      ["v2 404", "/v2/currency/xyz", 404, "v2"],
+      ["v2 406", "/v2/currencies.csv", 406, "v2"],
+    ].each do |label, path, status, tag|
+      it "caches #{label} for an hour" do
         get path
 
         _(last_response.status).must_equal(status)
-        _(last_response.headers["cache-control"]).must_equal("no-store")
+        _(headers["cache-control"]).must_equal("public, max-age=3600")
+        _(headers["cache-tag"].to_s).must_equal(tag.to_s)
+      end
+    end
+
+    it "does not cache a 500" do
+      bad_query = Object.new
+      def bad_query.range? = true
+      def bad_query.date_relative? = false
+      def bad_query.cache_key = "x"
+      def bad_query.validate_base_quoted! = nil
+
+      def bad_query.each
+        return to_enum(:each) unless block_given?
+
+        raise "boom"
+      end
+
+      Versions::V2::RateQuery.stub(:new, bad_query) do
+        get "/v2/rates?from=2024-01-01&to=2024-02-01"
+      end
+
+      _(last_response.status).must_equal(500)
+      _(headers["cache-control"]).must_equal("no-store")
+      _(headers["cache-tag"]).must_equal("v2")
+    end
+  end
+
+  describe "cache tags" do
+    [
+      ["/v1", "v1"],
+      ["/v1/latest", "v1"],
+      ["/v1/currencies", "v1"],
+      ["/v1/openapi.json", "v1"],
+      ["/v2", "v2"],
+      ["/v2/rates", "v2"],
+      ["/v2/openapi.json", "v2"],
+      ["/", nil],
+      ["/robots.txt", nil],
+    ].each do |path, tag|
+      it "tags #{path} with #{tag.inspect}" do
+        get path
+
+        _(last_response).must_be(:ok?)
+        _(headers["cache-tag"].to_s).must_equal(tag.to_s)
       end
     end
   end

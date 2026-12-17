@@ -3,7 +3,7 @@
 require "rack/cors"
 require "roda"
 
-require "no_store_on_error"
+require "cache_headers"
 require "noindex"
 require "request_timeout"
 require "versions/v1"
@@ -13,7 +13,7 @@ require "web_bot_auth"
 class App < Roda
   use Versions::V1::Deprecation
   use RequestTimeout
-  use NoStoreOnError
+  use CacheHeaders
   use Noindex
   use Rack::Cors do
     allow do

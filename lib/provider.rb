@@ -165,6 +165,11 @@ class Provider < Sequel::Model(:providers)
     Adapters.const_get(key)
   end
 
+  # Cache tags of the API versions that serve this provider's rates. V1 serves ECB alone.
+  def cache_tags
+    key == "ECB" ? ["v1", "v2"] : ["v2"]
+  end
+
   def start_date
     (currency_coverages + currency_exclusions).map { |c| c.start_date.to_s }.min
   end
@@ -220,7 +225,7 @@ class Provider < Sequel::Model(:providers)
         next if inserted.zero?
 
         # Purge stays last: purging before the blend refresh commits would let the edge re-cache stale blends.
-        Cache.purge_debounced
+        Cache.purge_debounced(*cache_tags)
         db.run("PRAGMA optimize")
       end
     end

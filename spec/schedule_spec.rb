@@ -114,7 +114,7 @@ describe "Grouped blend startup" do
     timer = population_timer
     ready = false
     purges = 0
-    Cache.stub(:purge_debounced, -> { purges += 1 }) do
+    Cache.stub(:purge_debounced, ->(*) { purges += 1 }) do
       BlendedRate.stub(:ready?, -> { ready }) do
         BlendedRate.stub(:rebuild, lambda {
           ready = true
