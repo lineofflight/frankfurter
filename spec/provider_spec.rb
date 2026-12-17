@@ -36,6 +36,16 @@ describe Provider do
     end
   end
 
+  describe "#cache_tags" do
+    it "tags both versions for ECB, which v1 serves" do
+      _(Provider["ECB"].cache_tags).must_equal(["v1", "v2"])
+    end
+
+    it "tags v2 alone for any other provider" do
+      _(Provider["BCB"].cache_tags).must_equal(["v2"])
+    end
+  end
+
   describe "#adapter" do
     it "finds adapter by key" do
       stub_adapter = Class.new(Provider::Adapters::Adapter)
@@ -567,21 +577,21 @@ describe Provider do
       _(Rate.where(dataset_key: provider.key, quote: "XDR").count).must_equal(1)
     end
 
-    it "requests a debounced cache purge when new rates are inserted" do
-      cache_purged = false
-      Cache.stub(:purge_debounced, -> { cache_purged = true }) do
+    it "requests a debounced cache purge of its tags when new rates are inserted" do
+      purged = nil
+      Cache.stub(:purge_debounced, ->(*tags) { purged = tags }) do
         provider.stub(:adapter, adapter) do
           provider.backfill
         end
       end
 
-      _(cache_purged).must_equal(true)
+      _(purged).must_equal(["v2"])
     end
 
     it "refreshes the materialized blend over the inserted window before purging" do
       calls = []
       windows = []
-      Cache.stub(:purge_debounced, -> { calls << :purge }) do
+      Cache.stub(:purge_debounced, ->(*) { calls << :purge }) do
         BlendedRate.stub(:refresh, lambda { |window|
           calls << :refresh
           windows << window
@@ -614,7 +624,7 @@ describe Provider do
           refreshed = []
           purged = false
           BlendedRate.stub(:refresh, ->(window) { refreshed << window }) do
-            Cache.stub(:purge_debounced, -> { purged = true }) do
+            Cache.stub(:purge_debounced, ->(*) { purged = true }) do
               provider.stub(:adapter, adapter) { provider.backfill }
             end
           end
@@ -641,7 +651,7 @@ describe Provider do
       end
 
       cache_purged = false
-      Cache.stub(:purge_debounced, -> { cache_purged = true }) do
+      Cache.stub(:purge_debounced, ->(*) { cache_purged = true }) do
         provider.stub(:adapter, adapter) do
           provider.backfill(after: import_date - 1)
         end

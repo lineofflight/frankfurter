@@ -188,7 +188,7 @@ describe "Grouped blend ingestion" do
       model.dataset.exclude(bucket_date: bucket).order(:bucket_date, :quote).all.map(&:values)
     end
     purged = false
-    Cache.stub(:purge_debounced, lambda {
+    Cache.stub(:purge_debounced, lambda { |*|
       models.zip(buckets).each do |model, bucket|
         stored = model.where(bucket_date: bucket, quote: "EUR").get(:rate)
         # The new provider changes the EUR blend in the bucket; compare to a fresh full-source rebuild.
@@ -220,7 +220,7 @@ describe "Grouped blend ingestion" do
     models = [BlendedWeeklyRate, BlendedMonthlyRate]
     before = models.map { |model| model.dataset.order(:bucket_date, :quote).all.map(&:values) }
     purged = false
-    Cache.stub(:purge_debounced, -> { purged = true }) do
+    Cache.stub(:purge_debounced, ->(*) { purged = true }) do
       BlendedMonthlyRate.stub(:refresh, ->(*) { raise "failed grouped refresh" }) do
         # Backfill logs and absorbs provider errors, but its transaction must still roll back.
         Log.stub(:error, nil) do
@@ -272,7 +272,7 @@ describe "Grouped blend ingestion" do
     batches = 0
     refresh = BlendedWeeklyRate.method(:refresh_batch)
     purged = false
-    Cache.stub(:purge_debounced, -> { purged = true }) do
+    Cache.stub(:purge_debounced, ->(*) { purged = true }) do
       BlendedWeeklyRate.stub(:refresh_batch, lambda { |dates|
         batches += 1
         raise "failed second batch" if batches == 2
