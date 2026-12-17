@@ -4,6 +4,9 @@ require_relative "helper"
 require "cache"
 
 describe Cache do
+  # Request history outlives each test, so an identical purge from an earlier test would count toward assert_requested.
+  before { WebMock.reset_executed_requests! }
+
   it "does nothing when not configured" do
     cache = Cache.new(zone_id: nil, api_token: nil, env: "production")
 
