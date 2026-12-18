@@ -4,7 +4,7 @@
   "country_code": "KE",
   "rate_type": "indicative rate",
   "pivot_currency": "KES",
-  "data_url": "https://www.centralbank.go.ke/forex/",
+  "data_url": "https://www.centralbank.go.ke/exchange-rates/",
   "terms_url": null,
   "publish_schedule": "*/30 8-10 * * 1-5",
   "publish_cadence": "daily",
