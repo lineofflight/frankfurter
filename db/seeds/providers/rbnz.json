@@ -1,0 +1,12 @@
+{
+  "key": "RBNZ",
+  "name": "Reserve Bank of New Zealand",
+  "country_code": "NZ",
+  "rate_type": "reference rate",
+  "pivot_currency": "NZD",
+  "data_url": "https://www.rbnz.govt.nz/statistics/series/exchange-and-interest-rates/exchange-rates-and-the-trade-weighted-index",
+  "terms_url": "https://www.rbnz.govt.nz/about-our-site/terms-of-use",
+  "publish_schedule": "*/30 3-5 * * 1-5",
+  "publish_cadence": "daily",
+  "coverage_start": "1973-06-01"
+}
