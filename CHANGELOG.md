@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 ## [Unreleased]
 
+### Added
+
+- Reserve Bank of New Zealand (RBNZ) as a data provider. (#236)
+
 ### Changed
 
 - Client errors (4xx) are cached for an hour.
