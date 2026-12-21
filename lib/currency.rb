@@ -13,7 +13,7 @@ class Currency < Sequel::Model(:currencies)
   CRYPTO = [
     "AAVE", "ADA", "ALGO", "APT", "ARB", "ATOM", "AVAX", "AXS", "BCH", "BTC", "CHZ", "CRV",
     "DOT", "ENA", "ETC", "ETH", "FIL", "HBAR", "ICP", "LINK", "LTC", "MANA", "NEAR", "ONDO",
-    "POL", "SNX", "SOL", "SUI", "UNI", "USDC", "USDT", "XLM", "XRP", "XTZ", "ZEC",
+    "POL", "SNX", "SOL", "SUI", "UNI", "USDC", "USDT", "XLM", "XNO", "XRP", "XTZ", "ZEC",
   ].freeze
 
   unrestrict_primary_key

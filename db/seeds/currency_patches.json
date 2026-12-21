@@ -65,6 +65,7 @@
   { "iso_code": "UNI", "name": "Uniswap", "symbol": "UNI", "subunit_to_unit": 1000000000000000000 },
   { "iso_code": "USDT", "name": "Tether", "symbol": "USDT", "subunit_to_unit": 1000000 },
   { "iso_code": "XLM", "name": "Stellar", "symbol": "XLM", "subunit_to_unit": 10000000 },
+  { "iso_code": "XNO", "name": "Nano", "symbol": "Ӿ", "subunit_to_unit": 1000000000000000000000000000000 },
   { "iso_code": "XRP", "name": "XRP", "symbol": "XRP", "subunit_to_unit": 1000000 },
   { "iso_code": "XTZ", "name": "Tezos", "symbol": "ꜩ", "subunit_to_unit": 1000000 },
   { "iso_code": "ZEC", "name": "Zcash", "symbol": "ⓩ", "subunit_to_unit": 100000000 },

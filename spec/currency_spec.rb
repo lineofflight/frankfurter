@@ -105,7 +105,8 @@ describe Currency do
     require "provider/adapters/cm"
     require "provider/adapters/jvcea"
 
-    coins = Provider::Adapters::CM::ASSETS.map(&:upcase) | Provider::Adapters::JVCEA::PAIRS
+    cm_coins = Provider::Adapters::CM::ASSETS.map { |asset| Provider::Adapters::CM::CODES.fetch(asset, asset.upcase) }
+    coins = cm_coins | Provider::Adapters::JVCEA::PAIRS
 
     _(coins - Currency::CRYPTO).must_be_empty
   end

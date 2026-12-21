@@ -14,9 +14,11 @@ class Provider
       API_URL = "https://community-api.coinmetrics.io/v4/timeseries/asset-metrics"
       ASSETS = [
         "aave", "ada", "algo", "apt", "arb", "atom", "avax", "axs", "bch", "btc", "chz", "crv",
-        "dot", "ena", "etc", "eth", "fil", "hbar", "icp", "link", "ltc", "mana", "near", "ondo",
-        "pol", "snx", "sol", "sui", "uni", "usdc", "usdt", "xlm", "xrp", "xtz", "zec",
+        "dot", "ena", "etc", "eth", "fil", "hbar", "icp", "link", "ltc", "mana", "nano", "near",
+        "ondo", "pol", "snx", "sol", "sui", "uni", "usdc", "usdt", "xlm", "xrp", "xtz", "zec",
       ].freeze
+      # Coin Metrics asset IDs that differ from the currency code: Nano's ticker is XNO.
+      CODES = { "nano" => "XNO" }.freeze
       COVERAGE_START = Date.new(2010, 7, 18)
 
       class << self
@@ -44,7 +46,8 @@ class Provider
           next unless rate&.positive?
 
           date = Date.iso8601(entry.fetch("time")[0, 10])
-          base = entry.fetch("asset").upcase
+          asset = entry.fetch("asset")
+          base = CODES.fetch(asset, asset.upcase)
           { date:, base:, quote: "USD", rate: }
         end
       end

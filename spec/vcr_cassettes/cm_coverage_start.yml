@@ -2,7 +2,7 @@
 http_interactions:
 - request:
     method: get
-    uri: https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=aave,ada,algo,apt,arb,atom,avax,axs,bch,btc,chz,crv,dot,ena,etc,eth,fil,hbar,icp,link,ltc,mana,near,ondo,pol,snx,sol,sui,uni,usdc,usdt,xlm,xrp,xtz,zec&end_time=2010-07-20&metrics=PriceUSD&page_size=10000&paging_from=start&start_time=2010-07-18
+    uri: https://community-api.coinmetrics.io/v4/timeseries/asset-metrics?assets=aave,ada,algo,apt,arb,atom,avax,axs,bch,btc,chz,crv,dot,ena,etc,eth,fil,hbar,icp,link,ltc,mana,nano,near,ondo,pol,snx,sol,sui,uni,usdc,usdt,xlm,xrp,xtz,zec&end_time=2010-07-20&metrics=PriceUSD&page_size=10000&paging_from=start&start_time=2010-07-18
     body:
       encoding: ASCII-8BIT
       string: ''
@@ -21,7 +21,7 @@ http_interactions:
       message: OK
     headers:
       Date:
-      - Fri, 06 Nov 2026 19:59:26 GMT
+      - Mon, 21 Dec 2026 20:22:47 GMT
       Content-Type:
       - application/json
       Transfer-Encoding:
@@ -55,11 +55,11 @@ http_interactions:
       Cf-Cache-Status:
       - DYNAMIC
       Cf-Ray:
-      - a566adbd7b691cb0-AMS
+      - a6d999ccc82dc951-MCT
       Alt-Svc:
       - h3=":443"; ma=86400
     body:
       encoding: UTF-8
       string: '{"data":[{"asset":"btc","time":"2010-07-18T00:00:00.000000000Z","PriceUSD":"0.08584"},{"asset":"btc","time":"2010-07-19T00:00:00.000000000Z","PriceUSD":"0.0808"},{"asset":"btc","time":"2010-07-20T00:00:00.000000000Z","PriceUSD":"0.0747357288135593"}]}'
-  recorded_at: Fri, 06 Nov 2026 19:59:26 GMT
+  recorded_at: Mon, 21 Dec 2026 20:22:47 GMT
 recorded_with: VCR 6.4.0

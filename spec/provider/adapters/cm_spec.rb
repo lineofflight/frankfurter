@@ -20,7 +20,7 @@ class Provider < Sequel::Model(:providers)
         bases = dataset.map { |r| r[:base] }.uniq.sort
 
         _(dates).must_equal((Date.new(2026, 10, 20)..Date.new(2026, 10, 22)).to_a)
-        _(bases).must_equal(CM::ASSETS.map(&:upcase).sort)
+        _(bases).must_equal(CM::ASSETS.map { |asset| CM::CODES.fetch(asset, asset.upcase) }.sort)
         _(dataset.map { |r| r[:quote] }.uniq).must_equal(["USD"])
       end
 
@@ -51,6 +51,14 @@ class Provider < Sequel::Model(:providers)
 
         _(adapter.parse(json)).must_equal([
           { date: Date.new(2010, 7, 18), base: "BTC", quote: "USD", rate: 0.08584 },
+        ])
+      end
+
+      it "reports Nano under its ticker XNO" do
+        json = '{"data":[{"asset":"nano","time":"2026-12-20T00:00:00.000000000Z","PriceUSD":"0.21995"}]}'
+
+        _(adapter.parse(json)).must_equal([
+          { date: Date.new(2026, 12, 20), base: "XNO", quote: "USD", rate: 0.21995 },
         ])
       end
 
