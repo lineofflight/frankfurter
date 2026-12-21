@@ -71,8 +71,20 @@
         "guid": "support",
         "status": "active",
         "name": "Frankfurter Support",
-        "description": "Email support with a reply within two business days, advance notice of breaking changes and provider removals, and a signed letter confirming commercial use. No uptime guarantee. See https://frankfurter.dev/support/.",
+        "description": "Answers by email about the API and self-hosting within two business days, notice of breaking changes and provider removals, and a signed letter confirming commercial use. No uptime guarantee. See https://frankfurter.dev/support/.",
         "amount": 1200,
+        "currency": "EUR",
+        "frequency": "yearly",
+        "channels": [
+          "bank"
+        ]
+      },
+      {
+        "guid": "support-plus",
+        "status": "active",
+        "name": "Frankfurter Support Plus",
+        "description": "Everything in Support with replies within one business day, up to 12 hours a year of hands-on work on self-hosting, integration and small custom changes, and a quarterly call. No uptime guarantee. See https://frankfurter.dev/support/.",
+        "amount": 4800,
         "currency": "EUR",
         "frequency": "yearly",
         "channels": [
