@@ -80,18 +80,6 @@
         ]
       },
       {
-        "guid": "support-plus",
-        "status": "active",
-        "name": "Frankfurter Support Plus",
-        "description": "Everything in Support with replies within one business day, up to 12 hours a year of hands-on work on self-hosting, integration and small custom changes, and a quarterly call. No uptime guarantee. See https://frankfurter.dev/support/.",
-        "amount": 4800,
-        "currency": "EUR",
-        "frequency": "yearly",
-        "channels": [
-          "bank"
-        ]
-      },
-      {
         "guid": "sponsorship",
         "status": "active",
         "name": "Sponsorship",
