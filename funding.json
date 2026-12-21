@@ -68,6 +68,18 @@
         ]
       },
       {
+        "guid": "support",
+        "status": "active",
+        "name": "Frankfurter Support",
+        "description": "Email support with a reply within two business days, advance notice of breaking changes and provider removals, and a signed letter confirming commercial use. No uptime guarantee. Also offered as a $100-a-month tier on GitHub Sponsors. See https://frankfurter.dev/support/.",
+        "amount": 1200,
+        "currency": "EUR",
+        "frequency": "yearly",
+        "channels": [
+          "bank"
+        ]
+      },
+      {
         "guid": "sponsorship",
         "status": "active",
         "name": "Sponsorship",
