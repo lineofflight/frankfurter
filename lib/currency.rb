@@ -115,6 +115,7 @@ class Currency < Sequel::Model(:currencies)
       iso_numeric: iso_numeric,
       name: metadata&.name || iso_code,
       symbol: metadata&.symbol,
+      subunit_to_unit: metadata&.subunit_to_unit,
       type:,
       start_date: start_date.to_s,
       end_date: end_date.to_s,

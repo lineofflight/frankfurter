@@ -638,6 +638,7 @@ describe Versions::V2 do
     _(usd["name"]).must_equal("United States Dollar")
     _(usd["symbol"]).must_equal("$")
     _(usd["iso_numeric"]).must_equal("840")
+    _(usd["subunit_to_unit"]).must_equal(100)
     _(usd["type"]).must_equal("currency")
   end
 
