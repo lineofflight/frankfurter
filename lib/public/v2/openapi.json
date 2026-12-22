@@ -296,7 +296,7 @@
             "content": {
               "application/json": {
                 "schema": { "$ref": "#/components/schemas/CurrencyDetail" },
-                "example": { "iso_code": "USD", "iso_numeric": "840", "name": "United States Dollar", "symbol": "$", "type": "currency", "providers": ["ECB", "BOC", "FED"] }
+                "example": { "iso_code": "USD", "iso_numeric": "840", "name": "United States Dollar", "symbol": "$", "subunit_to_unit": 100, "type": "currency", "providers": ["ECB", "BOC", "FED"] }
               }
             }
           },
@@ -329,8 +329,8 @@
                   "items": { "$ref": "#/components/schemas/Currency" }
                 },
                 "example": [
-                  { "iso_code": "EUR", "iso_numeric": "978", "name": "Euro", "symbol": "\u20ac", "type": "currency", "start_date": "1999-01-04", "end_date": "2026-03-17" },
-                  { "iso_code": "USD", "iso_numeric": "840", "name": "United States Dollar", "symbol": "$", "type": "currency", "start_date": "1999-01-04", "end_date": "2026-03-17" }
+                  { "iso_code": "EUR", "iso_numeric": "978", "name": "Euro", "symbol": "\u20ac", "subunit_to_unit": 100, "type": "currency", "start_date": "1999-01-04", "end_date": "2026-03-17" },
+                  { "iso_code": "USD", "iso_numeric": "840", "name": "United States Dollar", "symbol": "$", "subunit_to_unit": 100, "type": "currency", "start_date": "1999-01-04", "end_date": "2026-03-17" }
                 ]
               }
             }
@@ -509,6 +509,7 @@
           "iso_numeric": { "type": ["string", "null"], "description": "ISO 4217 numeric code" },
           "name": { "type": "string", "description": "Full currency name" },
           "symbol": { "type": ["string", "null"], "description": "Currency symbol" },
+          "subunit_to_unit": { "type": ["integer", "null"], "description": "Minor units in one major unit, e.g. 100 for USD, 1 for JPY, 1000 for KWD" },
           "type": { "type": "string", "enum": ["currency", "metal", "crypto"], "description": "Asset class: a currency or accounting unit, a precious metal, or a crypto asset" },
           "start_date": { "type": ["string", "null"], "format": "date", "description": "Earliest publication coverage date; use /coverage for queryable pairs" },
           "end_date": { "type": ["string", "null"], "format": "date", "description": "Latest publication coverage date; use /coverage for queryable pairs" }
@@ -522,6 +523,7 @@
           "iso_numeric": { "type": ["string", "null"], "description": "ISO 4217 numeric code" },
           "name": { "type": "string", "description": "Full currency name" },
           "symbol": { "type": ["string", "null"], "description": "Currency symbol" },
+          "subunit_to_unit": { "type": ["integer", "null"], "description": "Minor units in one major unit, e.g. 100 for USD, 1 for JPY, 1000 for KWD" },
           "type": { "type": "string", "enum": ["currency", "metal", "crypto"], "description": "Asset class: a currency or accounting unit, a precious metal, or a crypto asset" },
           "providers": {
             "type": "array",

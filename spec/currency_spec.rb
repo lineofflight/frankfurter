@@ -82,6 +82,12 @@ describe Currency do
     _(usd.to_h[:name]).must_equal("United States Dollar")
     _(usd.to_h[:symbol]).must_equal("$")
     _(usd.to_h[:iso_numeric]).must_equal("840")
+    _(usd.to_h[:subunit_to_unit]).must_equal(100)
+  end
+
+  it "reports the minor-unit ratio" do
+    _(Currency.new(iso_code: "JPY").to_h[:subunit_to_unit]).must_equal(1)
+    _(Currency.new(iso_code: "KWD").to_h[:subunit_to_unit]).must_equal(1000)
   end
 
   it "returns nil for a currency without an ISO numeric code" do
