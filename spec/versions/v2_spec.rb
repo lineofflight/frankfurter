@@ -615,9 +615,25 @@ describe Versions::V2 do
   end
 
   it "returns 406 for CSV on unsupported endpoints" do
-    get "/currencies.csv"
+    ["/currencies.csv", "/currency/USD.csv", "/providers/ecb/unknown.csv"].each do |path|
+      get path
 
-    _(last_response.status).must_equal(406)
+      _(last_response.status).must_equal(406)
+    end
+  end
+
+  it "does not negotiate on endpoints without CSV" do
+    accepts = [nil, "application/json", "text/csv"]
+
+    { "/currencies" => 200, "/currency/USD" => 200, "/providers/ecb/unknown" => 404 }.each do |path, status|
+      accepts.each do |accept|
+        get path, {}, { "HTTP_ACCEPT" => accept }.compact
+
+        _(last_response.status).must_equal(status)
+        _(last_response.content_type).must_include("application/json")
+        _(last_response.headers["Vary"]).must_be_nil
+      end
+    end
   end
 
   it "returns empty array for dates before dataset" do
@@ -897,24 +913,37 @@ describe Versions::V2 do
     end
   end
 
-  it "revalidates JSON and NDJSON rates only against their own ETag" do
-    json_headers = { "HTTP_ACCEPT" => "application/json" }
-    ndjson_headers = { "HTTP_ACCEPT" => "application/x-ndjson" }
+  it "revalidates each rates format only against its own ETag" do
+    formats = ["application/json", "application/x-ndjson", "text/csv"]
 
-    [[json_headers, ndjson_headers], [ndjson_headers, json_headers]].each do |own, other|
-      get "/rates", {}, own
+    formats.permutation(2) do |own, other|
+      get "/rates", {}, { "HTTP_ACCEPT" => own }
       validator = { "HTTP_IF_NONE_MATCH" => last_response.headers["ETag"] }
 
-      get "/rates", {}, own.merge(validator)
+      get "/rates", {}, { "HTTP_ACCEPT" => own, **validator }
 
       _(last_response.status).must_equal(304)
       _(last_response.headers["Vary"]).must_equal("Accept")
 
-      get "/rates", {}, other.merge(validator)
+      get "/rates", {}, { "HTTP_ACCEPT" => other, **validator }
 
       _(last_response.status).must_equal(200)
-      _(last_response.body).wont_be_empty
+      _(last_response.content_type).must_include(other)
     end
+  end
+
+  it "gives the CSV extension its own ETag" do
+    get "/rates"
+    json_etag = last_response.headers["ETag"]
+    get "/rates.csv"
+    csv_etag = last_response.headers["ETag"]
+
+    _(csv_etag).wont_equal(json_etag)
+
+    get "/rates.csv", {}, { "HTTP_IF_NONE_MATCH" => csv_etag }
+
+    _(last_response.status).must_equal(304)
+    _(last_response.headers["Vary"]).must_be_nil
   end
 
   it "keeps the CSV ETag when Accept asks for NDJSON" do

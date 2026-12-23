@@ -109,11 +109,12 @@ module Versions
             r.get { rate_response(params, base_currency, quote_currency) }
           end
 
-          r.csv { r.halt(406) }
+          r.halt(406) if csv_extension?
         end
       end
 
-      r.csv { r.halt(406) }
+      # Only the extension: reading Accept here would let one client's 406 be cached for every JSON client on the URL.
+      r.halt(406) if csv_extension?
 
       r.is("currency", String) do |code|
         r.get do
@@ -138,9 +139,11 @@ module Versions
       query.validate_base_quoted!
       response["cache-control"] = cache_control_for(query)
       # Resolve the type before setting Vary: type_routing appends its own Accept when the header picks the type.
-      ndjson = request.requested_type != :csv && ndjson?(request)
-      response["Vary"] = "Accept" unless request.path.end_with?(".csv")
-      request.etag(ndjson ? "#{query.cache_key}-ndjson" : query.cache_key)
+      format = if request.requested_type == :csv then "csv"
+               elsif ndjson?(request) then "ndjson"
+               end
+      response["Vary"] = "Accept" unless csv_extension?
+      request.etag([query.cache_key, format].compact.join("-"))
 
       request.csv do
         # Browsers ignore <a download> on cross-origin links, so the header is what makes a linked CSV download.
@@ -163,7 +166,7 @@ module Versions
         end
       end
 
-      if ndjson
+      if format == "ndjson"
         first, rest = eager_split(query)
         response["Content-Type"] = "application/x-ndjson"
         stream_query(query) do |out|
@@ -240,6 +243,10 @@ module Versions
     # on every exit (drained, raised, or closed by the server), and the callback returns the slot there (#650).
     def stream_query(query, &)
       stream(callback: -> { query.release_slot }, &)
+    end
+
+    def csv_extension?
+      request.path.end_with?(".csv")
     end
 
     def ndjson?(request)
