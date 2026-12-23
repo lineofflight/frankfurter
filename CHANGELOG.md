@@ -15,6 +15,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 - Client errors (4xx) are cached for an hour.
 
+### Fixed
+
+- JSON and NDJSON responses no longer share a cache entry. (#877)
+
 ## [2.7.0] - 2026-12-15
 
 ### Added

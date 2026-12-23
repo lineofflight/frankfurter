@@ -137,7 +137,10 @@ module Versions
       query = RateQuery.new(params)
       query.validate_base_quoted!
       response["cache-control"] = cache_control_for(query)
-      request.etag(query.cache_key)
+      # Resolve the type before setting Vary: type_routing appends its own Accept when the header picks the type.
+      ndjson = request.requested_type != :csv && ndjson?(request)
+      response["Vary"] = "Accept" unless request.path.end_with?(".csv")
+      request.etag(ndjson ? "#{query.cache_key}-ndjson" : query.cache_key)
 
       request.csv do
         # Browsers ignore <a download> on cross-origin links, so the header is what makes a linked CSV download.
@@ -160,9 +163,8 @@ module Versions
         end
       end
 
-      if ndjson?(request)
+      if ndjson
         first, rest = eager_split(query)
-        response["Vary"] = "Accept"
         response["Content-Type"] = "application/x-ndjson"
         stream_query(query) do |out|
           if first

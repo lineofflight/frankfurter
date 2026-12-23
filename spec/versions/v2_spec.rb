@@ -870,11 +870,59 @@ describe Versions::V2 do
     _(last_response.status).must_equal(422)
   end
 
-  it "sets Vary header on NDJSON responses" do
-    get "/rates", {}, { "HTTP_ACCEPT" => "application/x-ndjson" }
+  it "varies JSON and NDJSON rates on Accept" do
+    [nil, "*/*", "application/json", "text/html", "application/x-ndjson"].each do |accept|
+      ["/rates", "/rates?from=#{range_start}&to=#{range_end}", "/providers/ecb/rates"].each do |path|
+        get path, {}, { "HTTP_ACCEPT" => accept }.compact
 
-    _(last_response).must_be(:ok?)
+        _(last_response).must_be(:ok?)
+        _(last_response.headers["Vary"]).must_equal("Accept")
+      end
+    end
+  end
+
+  it "varies on Accept when Accept selects CSV" do
+    get "/rates", {}, { "HTTP_ACCEPT" => "text/csv" }
+
+    _(last_response.content_type).must_include("text/csv")
     _(last_response.headers["Vary"]).must_equal("Accept")
+  end
+
+  it "does not vary the CSV extension on Accept" do
+    [nil, "application/json", "application/x-ndjson"].each do |accept|
+      get "/rates.csv", {}, { "HTTP_ACCEPT" => accept }.compact
+
+      _(last_response).must_be(:ok?)
+      _(last_response.headers["Vary"]).must_be_nil
+    end
+  end
+
+  it "revalidates JSON and NDJSON rates only against their own ETag" do
+    json_headers = { "HTTP_ACCEPT" => "application/json" }
+    ndjson_headers = { "HTTP_ACCEPT" => "application/x-ndjson" }
+
+    [[json_headers, ndjson_headers], [ndjson_headers, json_headers]].each do |own, other|
+      get "/rates", {}, own
+      validator = { "HTTP_IF_NONE_MATCH" => last_response.headers["ETag"] }
+
+      get "/rates", {}, own.merge(validator)
+
+      _(last_response.status).must_equal(304)
+      _(last_response.headers["Vary"]).must_equal("Accept")
+
+      get "/rates", {}, other.merge(validator)
+
+      _(last_response.status).must_equal(200)
+      _(last_response.body).wont_be_empty
+    end
+  end
+
+  it "keeps the CSV ETag when Accept asks for NDJSON" do
+    get "/rates.csv"
+    etag = last_response.headers["ETag"]
+    get "/rates.csv", {}, { "HTTP_ACCEPT" => "application/x-ndjson" }
+
+    _(last_response.headers["ETag"]).must_equal(etag)
   end
 
   it "prefers CSV extension over NDJSON accept header" do
