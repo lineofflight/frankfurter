@@ -121,6 +121,57 @@ describe App do
     end
   end
 
+  describe "v1 methods" do
+    paths = [
+      "/v1",
+      "/v1/latest",
+      "/v1/current",
+      "/v1/#{Fixtures.business_day(30)}",
+      "/v1/#{Fixtures.business_day(30)}..",
+      "/v1/#{Fixtures.business_day(30)}..#{Fixtures.latest_date}",
+      "/v1/currencies",
+    ]
+    rejected = ["POST", "PUT", "PATCH", "DELETE"]
+    allowed = ["GET", "HEAD", "OPTIONS"]
+
+    paths.each do |path|
+      rejected.each do |verb|
+        it "rejects #{verb} #{path} without querying" do
+          queried = ->(*) { flunk("queried") }
+          Versions::V1::Query.stub(:build, queried) do
+            Versions::V1::CurrencyNames.stub(:new, queried) do
+              custom_request verb, path
+            end
+          end
+
+          _(last_response.status).must_equal(405)
+          _(headers["Allow"]).must_equal("GET, HEAD, OPTIONS")
+          _(headers["Content-Type"]).must_equal("application/json; charset=utf-8")
+          _(Oj.load(last_response.body)).must_equal({ "message" => "method not allowed" })
+        end
+      end
+
+      allowed.each do |verb|
+        it "answers #{verb} #{path}" do
+          custom_request verb, path
+
+          _(last_response.status).must_equal(200)
+          _(headers["Cache-Control"]).must_equal("public, max-age=86400")
+          _(headers["Allow"]).must_be_nil
+        end
+      end
+
+      it "answers CORS preflight for #{path}" do
+        options path, {}, "HTTP_ORIGIN" => "https://example.com", "HTTP_ACCESS_CONTROL_REQUEST_METHOD" => "GET"
+
+        _(last_response.status).must_equal(200)
+        _(headers["Access-Control-Allow-Origin"]).must_equal("*")
+        _(headers["Access-Control-Allow-Methods"]).must_equal("GET, OPTIONS")
+        _(last_response.body).must_be_empty
+      end
+    end
+  end
+
   it "serves v2 root" do
     get "/v2"
 
