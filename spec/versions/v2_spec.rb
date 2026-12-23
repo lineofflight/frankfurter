@@ -615,9 +615,25 @@ describe Versions::V2 do
   end
 
   it "returns 406 for CSV on unsupported endpoints" do
-    get "/currencies.csv"
+    ["/currencies.csv", "/currency/USD.csv", "/providers/ecb/unknown.csv"].each do |path|
+      get path
 
-    _(last_response.status).must_equal(406)
+      _(last_response.status).must_equal(406)
+    end
+  end
+
+  it "does not negotiate on endpoints without CSV" do
+    accepts = [nil, "application/json", "text/csv"]
+
+    { "/currencies" => 200, "/currency/USD" => 200, "/providers/ecb/unknown" => 404 }.each do |path, status|
+      accepts.each do |accept|
+        get path, {}, { "HTTP_ACCEPT" => accept }.compact
+
+        _(last_response.status).must_equal(status)
+        _(last_response.content_type).must_include("application/json")
+        _(last_response.headers["Vary"]).must_be_nil
+      end
+    end
   end
 
   it "returns empty array for dates before dataset" do
@@ -870,11 +886,72 @@ describe Versions::V2 do
     _(last_response.status).must_equal(422)
   end
 
-  it "sets Vary header on NDJSON responses" do
-    get "/rates", {}, { "HTTP_ACCEPT" => "application/x-ndjson" }
+  it "varies JSON and NDJSON rates on Accept" do
+    [nil, "*/*", "application/json", "text/html", "application/x-ndjson"].each do |accept|
+      ["/rates", "/rates?from=#{range_start}&to=#{range_end}", "/providers/ecb/rates"].each do |path|
+        get path, {}, { "HTTP_ACCEPT" => accept }.compact
 
-    _(last_response).must_be(:ok?)
+        _(last_response).must_be(:ok?)
+        _(last_response.headers["Vary"]).must_equal("Accept")
+      end
+    end
+  end
+
+  it "varies on Accept when Accept selects CSV" do
+    get "/rates", {}, { "HTTP_ACCEPT" => "text/csv" }
+
+    _(last_response.content_type).must_include("text/csv")
     _(last_response.headers["Vary"]).must_equal("Accept")
+  end
+
+  it "does not vary the CSV extension on Accept" do
+    [nil, "application/json", "application/x-ndjson"].each do |accept|
+      get "/rates.csv", {}, { "HTTP_ACCEPT" => accept }.compact
+
+      _(last_response).must_be(:ok?)
+      _(last_response.headers["Vary"]).must_be_nil
+    end
+  end
+
+  it "revalidates each rates format only against its own ETag" do
+    formats = ["application/json", "application/x-ndjson", "text/csv"]
+
+    formats.permutation(2) do |own, other|
+      get "/rates", {}, { "HTTP_ACCEPT" => own }
+      validator = { "HTTP_IF_NONE_MATCH" => last_response.headers["ETag"] }
+
+      get "/rates", {}, { "HTTP_ACCEPT" => own, **validator }
+
+      _(last_response.status).must_equal(304)
+      _(last_response.headers["Vary"]).must_equal("Accept")
+
+      get "/rates", {}, { "HTTP_ACCEPT" => other, **validator }
+
+      _(last_response.status).must_equal(200)
+      _(last_response.content_type).must_include(other)
+    end
+  end
+
+  it "gives the CSV extension its own ETag" do
+    get "/rates"
+    json_etag = last_response.headers["ETag"]
+    get "/rates.csv"
+    csv_etag = last_response.headers["ETag"]
+
+    _(csv_etag).wont_equal(json_etag)
+
+    get "/rates.csv", {}, { "HTTP_IF_NONE_MATCH" => csv_etag }
+
+    _(last_response.status).must_equal(304)
+    _(last_response.headers["Vary"]).must_be_nil
+  end
+
+  it "keeps the CSV ETag when Accept asks for NDJSON" do
+    get "/rates.csv"
+    etag = last_response.headers["ETag"]
+    get "/rates.csv", {}, { "HTTP_ACCEPT" => "application/x-ndjson" }
+
+    _(last_response.headers["ETag"]).must_equal(etag)
   end
 
   it "prefers CSV extension over NDJSON accept header" do
