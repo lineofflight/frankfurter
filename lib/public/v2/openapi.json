@@ -78,6 +78,13 @@
                   "description": "NDJSON stream of Rate objects, one JSON object per line"
                 },
                 "example": "{ \"date\": \"2024-01-15\", \"base\": \"EUR\", \"quote\": \"USD\", \"rate\": 1.089 }\n{ \"date\": \"2024-01-15\", \"base\": \"EUR\", \"quote\": \"GBP\", \"rate\": 0.8623 }\n"
+              },
+              "text/csv": {
+                "schema": {
+                  "type": "string",
+                  "description": "CSV with a header row. Also served from `/rates.csv`, whatever the Accept header"
+                },
+                "example": "date,base,quote,rate\n2024-01-15,EUR,USD,1.089\n2024-01-15,EUR,GBP,0.8623\n"
               }
             }
           },
@@ -211,6 +218,13 @@
                   "description": "NDJSON stream of Rate objects, one JSON object per line"
                 },
                 "example": "{ \"date\": \"2024-01-15\", \"base\": \"EUR\", \"quote\": \"USD\", \"rate\": 1.089 }\n{ \"date\": \"2024-01-15\", \"base\": \"EUR\", \"quote\": \"GBP\", \"rate\": 0.8623 }\n"
+              },
+              "text/csv": {
+                "schema": {
+                  "type": "string",
+                  "description": "CSV with a header row. Also served from `/providers/{provider}/rates.csv`, whatever the Accept header"
+                },
+                "example": "date,base,quote,rate\n2024-01-15,EUR,USD,1.089\n2024-01-15,EUR,GBP,0.8623\n"
               }
             }
           },
