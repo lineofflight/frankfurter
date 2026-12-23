@@ -17,6 +17,8 @@ module Versions
       docs: "https://frankfurter.dev/v1/",
     }.freeze
 
+    ALLOWED_METHODS = ["GET", "HEAD", "OPTIONS"].freeze
+
     # Wrap the full app so static files, preflight requests, and errors also carry the headers.
     class Deprecation
       def initialize(app)
@@ -58,6 +60,11 @@ module Versions
     end
 
     route do |r|
+      unless ALLOWED_METHODS.include?(r.request_method)
+        response["allow"] = ALLOWED_METHODS.join(", ")
+        r.halt(405, { message: "method not allowed" })
+      end
+
       response.cache_control(public: true, max_age: 86400)
 
       r.is { ROOT_PAYLOAD }
