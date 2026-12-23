@@ -639,6 +639,158 @@ module Versions
       end
     end
 
+    # quotes= stays a row filter on the response (#570). Reading fewer stored rows must not change a byte of it, so a
+    # narrowed request is held to the rows an unfiltered one returns for the same quotes.
+    describe "quotes narrowing on stored blends" do
+      let(:to) { Fixtures.latest_date }
+      let(:from) { to - 400 }
+      let(:scopes) do
+        [{ from: from.to_s, to: to.to_s }, { from: from.to_s, to: to.to_s, group: "week" },
+         { from: from.to_s, to: to.to_s, group: "month" }, { date: Fixtures.recent_sunday.to_s }, {},]
+      end
+
+      def rebuild_blends
+        [BlendedRate, BlendedWeeklyRate, BlendedMonthlyRate].each(&:rebuild)
+      end
+
+      def assert_narrowing_is_invisible(scopes, bases, quote_lists)
+        scopes.product(bases) do |scope, base|
+          shape = scope.merge(base:).compact
+          unfiltered = V2::RateQuery.new(shape).to_a
+          quote_lists.each do |quotes|
+            next if quotes.split(",").include?(base || "EUR")
+
+            expected = unfiltered.select { |r| quotes.split(",").include?(r[:quote]) }
+
+            _(V2::RateQuery.new(shape.merge(quotes:)).to_a).must_equal(expected, shape.merge(quotes:).inspect)
+          end
+        end
+      end
+
+      # Runs the block and returns the quotes of the stored rows it read, as seen by the method the rows pass through.
+      def quotes_read(receiver, method, rows_from:, &)
+        read = []
+        original = receiver.method(method)
+        spy = lambda do |*args, **opts, &block|
+          result = original.call(*args, **opts, &block)
+          read.concat((rows_from == :result ? result : args.first).map { |r| r[:quote] })
+          result
+        end
+        receiver.stub(method, spy, &)
+        read.uniq.sort
+      end
+
+      it "reads only the requested quotes and the base for a daily range" do
+        rebuild_blends
+        read = quotes_read(CarryForward, :each_snapshot, rows_from: :args) do
+          V2::RateQuery.new(base: "CHF", quotes: "GBP,JPY", from: from.to_s, to: to.to_s).to_a
+        end
+
+        _(read).must_equal(["CHF", "GBP", "JPY"])
+      end
+
+      it "reads only the requested quotes and the base for latest and single dates" do
+        rebuild_blends
+        [{}, { date: Fixtures.recent_sunday.to_s }].each do |scope|
+          read = quotes_read(CarryForward, :apply, rows_from: :args) do
+            V2::RateQuery.new(scope.merge(base: "CHF", quotes: "GBP,JPY")).to_a
+          end
+
+          _(read).must_equal(["CHF", "GBP", "JPY"])
+        end
+      end
+
+      it "reads only the requested quotes and the base for weekly and monthly ranges" do
+        rebuild_blends
+        [["week", BlendedWeeklyRate], ["month", BlendedMonthlyRate]].each do |group, model|
+          read = quotes_read(model, :read, rows_from: :result) do
+            V2::RateQuery.new(base: "CHF", quotes: "GBP,JPY", from: from.to_s, to: to.to_s, group:).to_a
+          end
+
+          _(read).must_equal(["CHF", "GBP", "JPY"])
+        end
+      end
+
+      it "reads only the requested quotes when the base is the pivot" do
+        rebuild_blends
+        read = quotes_read(CarryForward, :each_snapshot, rows_from: :args) do
+          V2::RateQuery.new(base: "USD", quotes: "GBP", from: from.to_s, to: to.to_s).to_a
+        end
+
+        _(read).must_equal(["GBP"])
+      end
+
+      it "returns the rows an unfiltered request returns for the same quotes" do
+        rebuild_blends
+
+        assert_narrowing_is_invisible(
+          scopes, [nil, "USD", "CHF", "AED", "ZAR"], ["USD", "GBP,JPY", "USD,EUR", "ZAR", "AED,GBP", "jpy,JPY", ""],
+        )
+      end
+
+      # Quotes that publish on different days, a base that falls silent for longer than the carry-forward window, and a
+      # range that crosses several chunks and starts on a silent day: where the anchors a narrowed read sees differ most
+      # from the ones the full table gives.
+      it "returns the same rows when the requested quotes and the base are sparse" do
+        start = to - 200
+        published = {
+          "EUR" => ->(i) { i % 40 < 12 }, "GBP" => ->(i) { (i % 5).zero? }, "JPY" => ->(_) { true },
+          "CHF" => ->(i) { (i % 23).zero? }, "SEK" => ->(i) { i % 50 < 3 }, "NOK" => ->(i) { i % 17 == 16 },
+        }
+        rows = published.flat_map do |quote, on|
+          (0..200).select(&on).map { |i| { date: start + i, quote:, rate: 1.5 + (i * quote.sum / 10_000.0) } }
+        end
+        BlendedRate.dataset.delete
+        BlendedRate.dataset.multi_insert(rows << { date: Date.parse(Rate.blendable.min(:date)), quote: "JPY", rate: 1 })
+
+        _(BlendedRate.ready?).must_equal(true)
+        sparse_scopes = [
+          { from: (start + 1).to_s, to: to.to_s }, { from: (start + 30).to_s, to: (to - 20).to_s },
+          { from: (start + 13).to_s, to: (start + 14).to_s }, { date: (start + 27).to_s }, { date: (start + 44).to_s },
+        ]
+
+        assert_narrowing_is_invisible(
+          sparse_scopes, ["USD", "EUR", "GBP", "CHF", "NOK"],
+          ["GBP", "JPY", "CHF,SEK", "USD", "USD,JPY", "EUR,NOK", "NOK,CHF,GBP"],
+        )
+      end
+
+      it "returns the same grouped rows when stored buckets lack the requested quotes or the base" do
+        rebuild_blends
+        [BlendedWeeklyRate, BlendedMonthlyRate].product([["EUR", 4], ["GBP", 3], ["CHF", 2]]) do |model, (quote, step)|
+          buckets = model.select_map(:bucket_date).uniq.sort
+          model.where(quote:, bucket_date: buckets.each_slice(step).map(&:first)).delete
+        end
+
+        assert_narrowing_is_invisible(
+          scopes[1, 2], [nil, "USD", "GBP", "CHF"], ["GBP", "JPY", "CHF,SEK", "USD", "USD,EUR", "EUR,GBP"],
+        )
+      end
+
+      # The identity row takes its date from the newest row of the whole batch when the filter leaves nothing else to
+      # anchor it on (#538), so a request that names its own base still reads every quote.
+      it "dates the base's identity row from rows the filter hides" do
+        day = to - 30
+        BlendedRate.dataset.delete
+        BlendedRate.dataset.multi_insert([
+          { date: Date.parse(Rate.blendable.min(:date)), quote: "JPY", rate: 150.0 },
+          { date: day, quote: "EUR", rate: 0.9 }, { date: day, quote: "GBP", rate: 0.8 },
+          { date: day + 1, quote: "JPY", rate: 151.0 }, { date: day + 2, quote: "JPY", rate: 152.0 },
+        ])
+        range = { from: day.to_s, to: (day + 2).to_s }
+        identity = ->(base, date) { { date: date.to_s, base:, quote: base, rate: 1.0 } }
+
+        _(V2::RateQuery.new(range.merge(base: "EUR", quotes: "EUR")).to_a)
+          .must_equal([day, day + 1, day + 2].map { |date| identity.call("EUR", date) })
+        _(V2::RateQuery.new(range.merge(base: "USD", quotes: "USD")).to_a)
+          .must_equal([day, day + 1, day + 2].map { |date| identity.call("USD", date) })
+        _(V2::RateQuery.new(base: "EUR", quotes: "EUR", date: (day + 2).to_s).to_a)
+          .must_equal([identity.call("EUR", day + 2)])
+        _(V2::RateQuery.new(range.merge(base: "EUR", quotes: "EUR,GBP")).to_a.map { |r| r.values_at(:date, :quote) })
+          .must_equal([[day.to_s, "EUR"], [day.to_s, "GBP"]])
+      end
+    end
+
     describe "pivot-frame canonicalization" do
       # Latest used to blend a single-frame batch directly in the requested base (the fast path) while the same shape as
       # a range blended through the pivot, so the two disagreed about the same data. One frame everywhere (#573).

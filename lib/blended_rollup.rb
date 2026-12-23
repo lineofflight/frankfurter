@@ -48,19 +48,33 @@ module BlendedRollup
 
     # Source dates decide snap-back, including buckets that produce no USD blend. Read coverage and values from one
     # snapshot so ingestion/rebuild cannot leave a request with a mixture of old dates and new rows. A partial build may
-    # serve complete chunks immediately; every incomplete chunk stays live.
-    def read(range)
+    # serve complete chunks immediately; every incomplete chunk stays live. Coverage counts every quote, so a read
+    # narrowed to some of them serves the same chunks.
+    def read(range, quotes: nil)
       db.transaction do
-        dates = source.blendable.between(range).select(:bucket_date).distinct.order(:bucket_date)
-          .select_map(:bucket_date)
-        records = dataset.where(bucket_date: dates).order(:bucket_date, :quote).naked.all
-        next unless (dates - records.map { |row| row[:bucket_date] }.uniq).empty?
+        dates = source_dates(range)
+        stored = dataset.where(bucket_date: dates)
+        next unless (dates - stored.distinct.select_map(:bucket_date)).empty?
 
-        records.each do |row|
+        stored = stored.where(quote: quotes) if quotes
+        stored.order(:bucket_date, :quote).naked.all.each do |row|
           row[:date] = row.delete(:bucket_date)
           row[:base] = PIVOT
         end
       end
+    end
+
+    # The buckets the live path blends for a range, snap-back included. Each bucket is asked whether it holds a
+    # blendable row, which its first row usually answers. Listing the range's blendable rows to take their dates ran the
+    # whole eligibility test on every row instead, most of a grouped request's time.
+    def source_dates(range)
+      blendable = source.blendable
+      first = blendable.between(range).unordered.order(:bucket_date).get(:bucket_date)
+      return [] unless first
+
+      buckets = source.where(bucket_date: first..range.end).select(:bucket_date).distinct.from_self(alias: :buckets)
+      buckets.where(blendable.where(bucket_date: Sequel[:buckets][:bucket_date]).exists)
+        .order(:bucket_date).select_map(:bucket_date)
     end
 
     private

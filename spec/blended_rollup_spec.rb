@@ -79,6 +79,35 @@ end
       _(@model.read(empty..empty)).must_be_nil
     end
 
+    it "lists the source buckets a range blends, snapping back past buckets with nothing to blend" do
+      pair = { dataset_key: "ECB", base: "EUR", quote: "USD", rate: 2.0 }
+      source.dataset.multi_insert([
+        pair.merge(bucket_date: @date - 70), pair.merge(bucket_date: @date - 35, quote: "ZZZ"),
+        pair.merge(bucket_date: @date + 35, quote: "ZZZ"), pair.merge(bucket_date: @date + 70),
+      ])
+      rows = ->(range) { source.blendable.between(range).select_map(:bucket_date).uniq.sort }
+
+      _(@model.source_dates((@date - 20)..(@date + 100))).must_equal([@date - 70, @date, @date + 70])
+      [(@date - 20)..(@date + 100), (@date - 70)..(@date - 1), (@date + 1)..(@date + 69), (@date - 200)..(@date - 71),
+       (@date - 200)..(@date + 200), (@date + 35)..(@date + 35), (@date + 71)..(@date + 200),
+       (Date.today + 1)..(Date.today + 30),].each do |range|
+        _(@model.source_dates(range)).must_equal(rows.call(range), range.inspect)
+      end
+    end
+
+    it "serves the stored rows of the quotes asked for and judges coverage on every quote" do
+      other = @date + 40
+      source.dataset.insert(bucket_date: other, dataset_key: "ECB", base: "USD", quote: "EUR", rate: 0.75)
+      @model.rebuild
+
+      _(@model.read(@date..other, quotes: ["CHF"]).map { |row| row.values_at(:date, :quote) })
+        .must_equal([[@date, "CHF"]])
+      _(@model.read(@date..other, quotes: ["JPY"])).must_equal([])
+      @model.where(bucket_date: other).delete
+
+      _(@model.read(@date..other, quotes: ["CHF"])).must_be_nil
+    end
+
     it "populates missing buckets without rebuilding existing history" do
       _(@model.respond_to?(:populate)).must_equal(true)
       @model.rebuild
