@@ -164,7 +164,7 @@ module Versions
       def each_rollup_range(&)
         each_chunk(date_scope) do |chunk_range|
           unless @force_live || providers || expand_providers?
-            stored = blended_rollup_model.read(chunk_range)
+            stored = blended_rollup_model.read(chunk_range, quotes: stored_quotes)
             if stored
               @rollup_coverage[stored.empty? ? :empty : :materialized] += 1
               stored.group_by { |row| row[:date] }.each_value do |rows|
@@ -203,8 +203,7 @@ module Versions
         seen = Set.new
         each_chunk(date_scope) do |chunk_range|
           lookback_start = chunk_range.begin - CarryForward::LOOKBACK_DAYS
-          rows = BlendedRate.dataset.where(date: lookback_start..chunk_range.end).naked.all
-          rows.each { |r| r[:base] = PIVOT }
+          rows = stored_rows(lookback_start..chunk_range.end)
           all_dates = rows.map { |r| r[:date] }.uniq
           anchors = all_dates.select { |d| chunk_range.cover?(d) }.sort
           anchors.unshift(chunk_range.begin) unless all_dates.include?(chunk_range.begin)
@@ -232,9 +231,8 @@ module Versions
       # range instead of re-decaying against the asking day (#573). Derive, the quotes filter, the identity row, and
       # rounding still happen in emit.
       def each_snapshot(date, stored:, &)
-        dataset = stored ? BlendedRate.dataset : raw_dataset
-        rows = dataset.where(date: (date - lookback)..date).naked.all
-        rows.each { |r| r[:base] = PIVOT } if stored
+        window = (date - lookback)..date
+        rows = stored ? stored_rows(window) : raw_dataset.where(date: window).naked.all
         snapshot = CarryForward.apply(rows, date:, lookback:)
         if stored
           blended = base == PIVOT ? snapshot : derive(snapshot, target: base)
@@ -245,6 +243,24 @@ module Versions
 
         # See each_blended_range: a rebuild that started mid-request wiped the table under our read.
         raise "materialized blend rebuilt mid-request" if stored && !BlendedRate.ready?
+      end
+
+      def stored_rows(dates)
+        dataset = BlendedRate.dataset.where(date: dates)
+        dataset = dataset.where(quote: stored_quotes) if stored_quotes
+        dataset.naked.all.each { |r| r[:base] = PIVOT }
+      end
+
+      # The stored quotes a filtered request can show: the ones it names and the base derive divides them by. A stored
+      # row is one quote's finished blend, so leaving the others unread changes no value and saves loading every
+      # currency to drop most of them in emit_records; the raw fetch is different, see apply_filters. Rows reach the
+      # response on the same anchors either way, since a quote and the base only change on their own dates. Nil reads
+      # everything: no filter, or one that names the base, whose identity row can take its date from a row the filter
+      # hides.
+      def stored_quotes
+        return if quotes.nil? || quotes.include?(base)
+
+        quotes | [base]
       end
 
       # When the range start is silent, anchor CF on it as well so the response surfaces the most recent prior data —
@@ -294,10 +310,11 @@ module Versions
         end
       end
 
-      # quotes= is a post-blend row filter (applied in emit_records), never a fetch filter: narrowing the fetch changed
-      # blended values whenever a contributor row failed the seeded-pivot test (LB's post-euro rows, BCBO's USD-quoted
-      # metals), so a filtered request disagreed with an unfiltered one about the same pair. The blend is computed from
-      # the full row set everywhere (#570).
+      # quotes= is a post-blend row filter (applied in emit_records), never a filter on the raw fetch: narrowing that
+      # changed blended values whenever a contributor row failed the seeded-pivot test (LB's post-euro rows, BCBO's
+      # USD-quoted metals), so a filtered request disagreed with an unfiltered one about the same pair. The blend is
+      # computed from the full row set everywhere (#570). Stored blends are already computed, so reads of those do
+      # narrow (stored_quotes).
       def apply_filters(dataset)
         return dataset.blendable unless providers
 
