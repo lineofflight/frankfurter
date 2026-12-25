@@ -2,7 +2,7 @@
 
 source "https://rubygems.org"
 
-ruby file: "mise.toml"
+ruby "4.0.10"
 
 gem "cgi"
 gem "csv"
