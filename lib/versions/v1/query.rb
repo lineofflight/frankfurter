@@ -5,6 +5,8 @@ require "roda"
 module Versions
   class V1 < Roda
     class Query
+      PARAMS = [:amount, :from, :base, :to, :symbols, :date, :start_date, :end_date].freeze
+
       class << self
         def build(params)
           query = new(params).to_h
@@ -15,6 +17,8 @@ module Versions
       end
 
       def initialize(params = {})
+        raise ArgumentError, "invalid parameter" unless params.values_at(*PARAMS).compact.all?(String)
+
         @params = params
       end
 

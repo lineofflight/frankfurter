@@ -39,7 +39,7 @@ module Versions
 
     plugin :error_handler do |error|
       status = case error
-               when RateQuery::ValidationError then 422
+               when RateQuery::ValidationError, Rack::BadRequest then 422
                when RequestTimeout::Error then 503
                when HeavySlots::Busy
                  response["retry-after"] = HeavySlots::RETRY_AFTER_SECONDS.to_s
@@ -286,6 +286,8 @@ module Versions
       if params.key?("scope") && params["scope"] != "all"
         raise RateQuery::ValidationError, "invalid scope"
       end
+
+      RateQuery.validate_param!("providers", params["providers"])
 
       provider_keys = params["providers"]&.upcase&.split(",")
       records = if provider_keys

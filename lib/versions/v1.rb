@@ -57,8 +57,10 @@ module Versions
     plugin :params_capturing
     plugin :halt
     plugin :error_handler do |error|
-      # Includes Date::Error
-      request.halt(422, { message: error.message }) if error.is_a?(ArgumentError)
+      # ArgumentError includes Date::Error; Rack::BadRequest marks a query string Rack can't parse.
+      if error.is_a?(ArgumentError) || error.is_a?(Rack::BadRequest)
+        request.halt(422, { message: error.message })
+      end
 
       ErrorReporter.report(error, source: "v1", method: request.request_method, path: request.fullpath)
       request.halt(500, { message: error.message })

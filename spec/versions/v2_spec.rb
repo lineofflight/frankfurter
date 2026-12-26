@@ -561,6 +561,36 @@ describe Versions::V2 do
     _(context).must_equal({ source: "v2", method: "GET", path: })
   end
 
+  it "returns 422 for malformed params without reporting them" do
+    {
+      "/rates?base[]=USD" => "base",
+      "/rates?date[a]=b" => "date",
+      "/rates?quotes=%ff" => "quotes",
+      "/rates?providers=%00" => "providers",
+      "/rate/EUR/USD?date[]=2024-01-01" => "date",
+      "/currencies?providers[]=ECB" => "providers",
+    }.each do |path, key|
+      reports = capture_reports { get path }
+
+      _(last_response.status).must_equal(422)
+      _(Oj.load(last_response.body)["message"]).must_equal("invalid parameter: #{key}")
+      _(reports).must_be_empty
+    end
+  end
+
+  it "returns 422 for a query string it cannot parse without reporting it" do
+    reports = capture_reports { get "/rates?a=1&a[b]=2" }
+
+    _(last_response.status).must_equal(422)
+    _(reports).must_be_empty
+  end
+
+  it "ignores params without a value" do
+    get "/rates?base&date"
+
+    _(last_response).must_be(:ok?)
+  end
+
   it "does not report validation errors" do
     reports = capture_reports { get "/rates?date=not-a-date" }
 

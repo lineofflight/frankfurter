@@ -120,12 +120,28 @@ describe Versions::V1 do
   end
 
   it "returns 422 for bad input without reporting it" do
-    ["/latest?amount=invalid", "/2024-13-45"].each do |path|
+    ["/latest?amount=invalid", "/2024-13-45", "/latest?a=1&a[b]=2"].each do |path|
       reports = capture_reports { get path }
 
       _(last_response.status).must_equal(422)
       _(reports).must_be_empty
     end
+  end
+
+  it "returns 422 for array and hash params without reporting them" do
+    ["/latest?from[]=USD", "/latest?base[a]=b", "/latest?to[]=USD", "/latest?amount[]=1"].each do |path|
+      reports = capture_reports { get path }
+
+      _(last_response.status).must_equal(422)
+      _(json).must_equal({ "message" => "invalid parameter" })
+      _(reports).must_be_empty
+    end
+  end
+
+  it "ignores params without a value" do
+    get "/latest?from&amount"
+
+    _(last_response).must_be(:ok?)
   end
 
   it "reports unexpected errors and returns 500" do
