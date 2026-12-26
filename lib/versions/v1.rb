@@ -1,5 +1,6 @@
 # frozen_string_literal: true
 
+require "error_reporter"
 require "plain_decimal"
 require "roda"
 
@@ -56,7 +57,13 @@ module Versions
     plugin :params_capturing
     plugin :halt
     plugin :error_handler do |error|
-      request.halt(422, { message: error.message })
+      # ArgumentError includes Date::Error; Rack::BadRequest marks a query string Rack can't parse.
+      if error.is_a?(ArgumentError) || error.is_a?(Rack::BadRequest)
+        request.halt(422, { message: error.message })
+      end
+
+      ErrorReporter.report(error, source: "v1", method: request.request_method, path: request.fullpath)
+      request.halt(500, { message: error.message })
     end
 
     route do |r|

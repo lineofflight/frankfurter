@@ -4,6 +4,7 @@ require "rack/cors"
 require "roda"
 
 require "cache_headers"
+require "error_reporter"
 require "noindex"
 require "request_timeout"
 require "versions/v1"
@@ -37,6 +38,11 @@ class App < Roda
   plugin :caching
   plugin :not_found do
     { status: 404, message: "not found" }
+  end
+  plugin :halt
+  plugin :error_handler do |error|
+    ErrorReporter.report(error, source: "app", method: request.request_method, path: request.fullpath)
+    request.halt(500, { status: 500, message: error.message })
   end
 
   route do |r|

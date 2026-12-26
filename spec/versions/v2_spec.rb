@@ -466,10 +466,13 @@ describe Versions::V2 do
       raise RequestTimeout::Error, "request exceeded 90s timeout"
     end
 
-    Versions::V2::RateQuery.stub(:new, slow_query) do
-      get "/rates?from=#{range_start}&to=#{range_end}"
+    reports = capture_reports do
+      Versions::V2::RateQuery.stub(:new, slow_query) do
+        get "/rates?from=#{range_start}&to=#{range_end}"
+      end
     end
 
+    _(reports).must_be_empty
     _(last_response.status).must_equal(503)
     assert_conform_schema(503)
     _(json["message"]).must_include("timeout")
@@ -481,10 +484,13 @@ describe Versions::V2 do
 
     it "returns 503 with Retry-After when every slot is held" do
       slots.try_acquire
-      Versions::V2::RateQuery.stub(:heavy_slots, slots) do
-        get heavy_path
+      reports = capture_reports do
+        Versions::V2::RateQuery.stub(:heavy_slots, slots) do
+          get heavy_path
+        end
       end
 
+      _(reports).must_be_empty
       _(last_response.status).must_equal(503)
       assert_conform_schema(503)
       _(last_response.headers["Retry-After"]).must_equal("30")
@@ -532,7 +538,9 @@ describe Versions::V2 do
   it "routes deterministic errors in range queries through error_handler" do
     bad_query = Object.new
     def bad_query.range? = true
+    def bad_query.date_relative? = false
     def bad_query.cache_key = "x"
+    def bad_query.validate_base_quoted! = nil
 
     def bad_query.each
       return to_enum(:each) unless block_given?
@@ -540,11 +548,54 @@ describe Versions::V2 do
       raise "boom"
     end
 
-    Versions::V2::RateQuery.stub(:new, bad_query) do
-      get "/rates?from=#{range_start}&to=#{range_end}"
+    path = "/rates?from=#{range_start}&to=#{range_end}"
+    reports = capture_reports do
+      Versions::V2::RateQuery.stub(:new, bad_query) { get path }
     end
 
     _(last_response.status).must_equal(500)
+    _(reports.size).must_equal(1)
+    error, context = reports.first
+
+    _(error.message).must_equal("boom")
+    _(context).must_equal({ source: "v2", method: "GET", path: })
+  end
+
+  it "returns 422 for malformed params without reporting them" do
+    {
+      "/rates?base[]=USD" => "base",
+      "/rates?date[a]=b" => "date",
+      "/rates?quotes=%ff" => "quotes",
+      "/rates?providers=%00" => "providers",
+      "/rate/EUR/USD?date[]=2024-01-01" => "date",
+      "/currencies?providers[]=ECB" => "providers",
+    }.each do |path, key|
+      reports = capture_reports { get path }
+
+      _(last_response.status).must_equal(422)
+      _(Oj.load(last_response.body)["message"]).must_equal("invalid parameter: #{key}")
+      _(reports).must_be_empty
+    end
+  end
+
+  it "returns 422 for a query string it cannot parse without reporting it" do
+    reports = capture_reports { get "/rates?a=1&a[b]=2" }
+
+    _(last_response.status).must_equal(422)
+    _(reports).must_be_empty
+  end
+
+  it "ignores params without a value" do
+    get "/rates?base&date"
+
+    _(last_response).must_be(:ok?)
+  end
+
+  it "does not report validation errors" do
+    reports = capture_reports { get "/rates?date=not-a-date" }
+
+    _(last_response.status).must_equal(422)
+    _(reports).must_be_empty
   end
 
   it "returns rates as CSV" do

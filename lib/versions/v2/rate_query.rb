@@ -47,6 +47,14 @@ module Versions
         # One counter per process so every request a Puma worker serves draws on the same cap; tests swap in a smaller
         # one.
         def heavy_slots = HEAVY_SLOTS
+
+        # Arrays, hashes, broken UTF-8 and null bytes would otherwise blow up further down as a 500. A param without a
+        # value (?base) counts as absent.
+        def validate_param!(key, value)
+          return if value.nil? || (value.is_a?(String) && value.valid_encoding? && !value.include?("\0"))
+
+          raise ValidationError, "invalid parameter: #{key}"
+        end
       end
 
       # Parity harness only: forces the live compute path so the materialized table can be compared against it byte for
@@ -430,11 +438,13 @@ module Versions
 
       def validate_params!
         unknown = @params.keys.map(&:to_s) - ALLOWED_PARAMS
-        return if unknown.empty?
+        if unknown.any?
+          message = "unknown parameter: #{unknown.join(", ")}"
+          message += ". For CSV, add .csv to the path (/v2/rates.csv)" if unknown.include?("format")
+          raise ValidationError, message
+        end
 
-        message = "unknown parameter: #{unknown.join(", ")}"
-        message += ". For CSV, add .csv to the path (/v2/rates.csv)" if unknown.include?("format")
-        raise ValidationError, message
+        @params.each { |key, value| self.class.validate_param!(key, value) }
       end
 
       def validate_dates!

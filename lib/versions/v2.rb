@@ -4,6 +4,7 @@ require "csv"
 require "currency"
 require "currency_coverage"
 require "currency_exclusion"
+require "error_reporter"
 require "heavy_slots"
 require "plain_decimal"
 require "provider"
@@ -38,12 +39,14 @@ module Versions
 
     plugin :error_handler do |error|
       status = case error
-               when RateQuery::ValidationError then 422
+               when RateQuery::ValidationError, Rack::BadRequest then 422
                when RequestTimeout::Error then 503
                when HeavySlots::Busy
                  response["retry-after"] = HeavySlots::RETRY_AFTER_SECONDS.to_s
                  503
-               else 500
+               else
+                 ErrorReporter.report(error, source: "v2", method: request.request_method, path: request.fullpath)
+                 500
                end
       request.halt(status, { status:, message: error.message })
     end
@@ -283,6 +286,8 @@ module Versions
       if params.key?("scope") && params["scope"] != "all"
         raise RateQuery::ValidationError, "invalid scope"
       end
+
+      RateQuery.validate_param!("providers", params["providers"])
 
       provider_keys = params["providers"]&.upcase&.split(",")
       records = if provider_keys
