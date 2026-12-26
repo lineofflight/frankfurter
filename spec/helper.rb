@@ -2,6 +2,7 @@
 
 require_relative "../boot"
 require_relative "fixtures"
+require "error_reporter"
 require "web_bot_auth"
 
 Fixtures.seed!
@@ -43,6 +44,16 @@ module Minitest
       signature = headers.fetch("Signature")[/\A#{label}=:([^:]+):\z/, 1]
 
       assert OpenSSL::PKey.read(key.public_to_pem).verify(nil, signature.unpack1("m0"), base), "signature"
+    end
+
+    # Errors reported while the block runs, as [error, context] pairs. Keeps their log lines out of the test output.
+    def capture_reports(&)
+      reports = []
+      subscriber = ErrorReporter.subscribe { |error, context| reports << [error, context] }
+      Log.stub(:error, nil, &)
+      reports
+    ensure
+      ErrorReporter.unsubscribe(subscriber)
     end
 
     around do |test|

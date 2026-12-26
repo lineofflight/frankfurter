@@ -4,6 +4,7 @@ require "csv"
 require "currency"
 require "currency_coverage"
 require "currency_exclusion"
+require "error_reporter"
 require "heavy_slots"
 require "plain_decimal"
 require "provider"
@@ -43,7 +44,9 @@ module Versions
                when HeavySlots::Busy
                  response["retry-after"] = HeavySlots::RETRY_AFTER_SECONDS.to_s
                  503
-               else 500
+               else
+                 ErrorReporter.report(error, source: "v2", method: request.request_method, path: request.fullpath)
+                 500
                end
       request.halt(status, { status:, message: error.message })
     end

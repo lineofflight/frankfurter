@@ -9,12 +9,20 @@ require "blended_rate"
 require "blended_weekly_rate"
 require "blended_monthly_rate"
 require "cache"
+require "error_reporter"
 require "provider"
 require "provider/adapters"
 
 dry_run = ARGV.include?("--dry-run")
 
 scheduler = Rufus::Scheduler.new(max_work_threads: DB.pool.max_size) unless dry_run
+
+unless dry_run
+  # Rufus passes no job when the error came from the scheduler itself.
+  def scheduler.on_error(job, error)
+    ErrorReporter.report(error, source: "scheduler", job: job&.original)
+  end
+end
 
 # Trailing edge of the purge debounce: flush a purge the backfills coalesced once its window expires.
 scheduler.every("60s") { Cache.purge_pending } unless dry_run
@@ -32,7 +40,7 @@ end
 
 # Materialize the blend on installs that have never built it (first deploy of this feature, or a self-hosted upgrade).
 # Until it completes, plain ranges fall back to capped live compute; the purge afterwards drops any responses cached off
-# that fallback. Retry after transient failures; Rufus logs the exception and keeps the recurring job scheduled.
+# that fallback. Retry after transient failures; Rufus reports the exception and keeps the recurring job scheduled.
 # Unschedule on successful population, including legitimately empty grouped buckets that cannot produce a USD blend.
 unless dry_run
   scheduler.every("5m", first_in: "30s", overlap: false) do |job|

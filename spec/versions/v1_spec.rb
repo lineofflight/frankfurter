@@ -118,4 +118,27 @@ describe Versions::V1 do
 
     _(last_response.headers["content-type"]).must_be(:end_with?, "charset=utf-8")
   end
+
+  it "returns 422 for bad input without reporting it" do
+    ["/latest?amount=invalid", "/2024-13-45"].each do |path|
+      reports = capture_reports { get path }
+
+      _(last_response.status).must_equal(422)
+      _(reports).must_be_empty
+    end
+  end
+
+  it "reports unexpected errors and returns 500" do
+    reports = capture_reports do
+      Versions::V1::Query.stub(:build, ->(*) { raise "boom" }) { get "/latest?from=USD" }
+    end
+
+    _(last_response.status).must_equal(500)
+    _(json).must_equal({ "message" => "boom" })
+    _(reports.size).must_equal(1)
+    error, context = reports.first
+
+    _(error.message).must_equal("boom")
+    _(context).must_equal({ source: "v1", method: "GET", path: "/latest?from=USD" })
+  end
 end

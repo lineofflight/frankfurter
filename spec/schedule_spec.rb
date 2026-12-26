@@ -180,3 +180,23 @@ describe "Startup backfill" do
     end
   end
 end
+
+describe "Scheduler errors" do
+  it "reports them, whether or not they came from a job" do
+    require "rufus-scheduler"
+    scheduler = Object.new
+    [:in, :cron, :every, :join].each { |method| scheduler.define_singleton_method(method) { |*, **| nil } }
+    Rufus::Scheduler.stub(:new, scheduler) { load File.expand_path("../bin/schedule", __dir__) }
+
+    error = RuntimeError.new("boom")
+    reports = capture_reports do
+      scheduler.on_error(Struct.new(:original).new("0 0 * * *"), error)
+      scheduler.on_error(nil, error)
+    end
+
+    _(reports).must_equal([
+      [error, { source: "scheduler", job: "0 0 * * *" }],
+      [error, { source: "scheduler", job: nil }],
+    ])
+  end
+end

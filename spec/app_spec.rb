@@ -287,13 +287,35 @@ describe App do
         raise "boom"
       end
 
-      Versions::V2::RateQuery.stub(:new, bad_query) do
-        get "/v2/rates?from=2024-01-01&to=2024-02-01"
+      reports = capture_reports do
+        Versions::V2::RateQuery.stub(:new, bad_query) do
+          get "/v2/rates?from=2024-01-01&to=2024-02-01"
+        end
       end
 
       _(last_response.status).must_equal(500)
       _(headers["cache-control"]).must_equal("no-store")
       _(headers["cache-tag"]).must_equal("v2")
+      _(reports.map { |_, context| context[:source] }).must_equal(["v2"])
+    end
+
+    it "reports errors raised outside the versioned apps and returns 500" do
+      reports = capture_reports do
+        WebBotAuth.stub(:configured?, -> { raise "boom" }) do
+          get "/.well-known/http-message-signatures-directory?a=1"
+        end
+      end
+
+      _(last_response.status).must_equal(500)
+      _(headers["cache-control"]).must_equal("no-store")
+      _(Oj.load(last_response.body)).must_equal({ "status" => 500, "message" => "boom" })
+      _(reports.size).must_equal(1)
+      error, context = reports.first
+
+      _(error.message).must_equal("boom")
+      _(context).must_equal(
+        { source: "app", method: "GET", path: "/.well-known/http-message-signatures-directory?a=1" },
+      )
     end
   end
 
