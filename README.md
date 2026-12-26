@@ -57,6 +57,23 @@ Some data providers require API keys. All are free and optional:
 - `FRED_API_KEY` — Federal Reserve. Register at [fred.stlouisfed.org](https://fred.stlouisfed.org/docs/api/api_key.html).
 - `TCMB_API_KEY` — Turkish Central Bank. Register at [evds3.tcmb.gov.tr](https://evds3.tcmb.gov.tr).
 
+### Error reporting
+
+Unexpected API and scheduler errors log their backtraces to stdout. To also forward them to an error tracker, subscribe to `ErrorReporter` in a small Ruby file:
+
+```ruby
+require "/app/lib/error_reporter"
+ErrorReporter.subscribe do |error, context|
+  # Send error and context to your tracker
+end
+```
+
+Mount the file and load it with `RUBYOPT` by adding these options to `docker run`:
+
+```bash
+-v ./error_reporting.rb:/app/error_reporting.rb -e RUBYOPT=-r/app/error_reporting.rb
+```
+
 ## Contributing
 
 ### Restoring provider history
