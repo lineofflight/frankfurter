@@ -112,7 +112,10 @@ module Versions
 
     private
 
+    # The path decides the dates, so drop query string params that would override them.
     def quote_end_of_day(request)
+      request.params.delete("start_date")
+      request.params.delete("end_date")
       query = Query.build(request.params)
       quote = Quote::EndOfDay.new(**query)
       quote.perform
@@ -122,6 +125,7 @@ module Versions
     end
 
     def quote_interval(request)
+      request.params.delete("date")
       query = Query.build(request.params)
       quote = Quote::Interval.new(**query)
       quote.perform
