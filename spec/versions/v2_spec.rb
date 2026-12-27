@@ -578,6 +578,31 @@ describe Versions::V2 do
     end
   end
 
+  # Puma hands PATH_INFO over undecoded and binary, so bad bytes arrive raw, not percent-encoded.
+  it "rejects NUL and non-UTF-8 bytes in path segments without reporting them" do
+    statuses = {
+      "/providers/ecb%s" => 404,
+      "/providers/ecb%s/rates" => 404,
+      "/currency/usd%s" => 404,
+      "/rate/EUR%s/USD" => 422,
+      "/rate/EUR/USD%s" => 422,
+      "/providers/ecb/rate/EUR%s/USD" => 422,
+    }
+
+    ["\0", "\xff"].each do |bad|
+      statuses.each do |template, expected|
+        path = format(template, bad).b
+        status = nil
+        reports = capture_reports do
+          status, = app.call(Rack::MockRequest.env_for("/").merge("PATH_INFO" => path))
+        end
+
+        assert_equal expected, status, path.inspect
+        _(reports).must_be_empty
+      end
+    end
+  end
+
   it "returns 422 for a query string it cannot parse without reporting it" do
     reports = capture_reports { get "/rates?a=1&a[b]=2" }
 

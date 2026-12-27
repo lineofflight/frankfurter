@@ -138,6 +138,16 @@ describe Versions::V1 do
     end
   end
 
+  it "returns 422 for NUL bytes and broken UTF-8 without reporting them" do
+    ["/latest?from=USD%00&to=BRL", "/latest?from=%ff", "/latest?to=%00", "/latest?amount=1%00"].each do |path|
+      reports = capture_reports { get path }
+
+      _(last_response.status).must_equal(422)
+      _(json).must_equal({ "message" => "invalid parameter" })
+      _(reports).must_be_empty
+    end
+  end
+
   it "ignores params without a value" do
     get "/latest?from&amount"
 

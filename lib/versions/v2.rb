@@ -87,6 +87,8 @@ module Versions
         # (#643): one code path, so single-provider behaviour cannot drift between the two URLs. The rate routes take a
         # dataset key as providers= does (NBP.B); details stay per provider.
         r.on(String) do |key|
+          key = utf8(key)
+          r.halt(404) unless key.valid_encoding? && !key.include?("\0")
           key = key.upcase
           provider = Provider[key]
           r.halt(404) unless provider || Dataset[key]
@@ -121,6 +123,8 @@ module Versions
 
       r.is("currency", String) do |code|
         r.get do
+          code = utf8(code)
+          r.halt(404) unless code.valid_encoding? && !code.include?("\0")
           response.cache_control(public: true, max_age: 3600)
           found = Currency.find(code)
           found ? found.to_h_with_providers : request.halt(404)
@@ -201,7 +205,16 @@ module Versions
       end
     end
 
+    # Puma leaves the path binary, where valid_encoding? always passes and high bytes break the SQL encode.
+    def utf8(segment)
+      segment.dup.force_encoding(Encoding::UTF_8)
+    end
+
     def rate_response(params, base_currency, quote_currency)
+      base_currency = utf8(base_currency)
+      quote_currency = utf8(quote_currency)
+      RateQuery.validate_param!("base", base_currency)
+      RateQuery.validate_param!("quotes", quote_currency)
       params = params.merge("base" => base_currency.upcase, "quotes" => quote_currency.upcase)
       query = RateQuery.new(params)
       query.validate_base_quoted!
