@@ -99,6 +99,27 @@ describe Versions::V1 do
     _(json["rates"]).wont_be(:empty?)
   end
 
+  it "ignores a date param on a period" do
+    get "/#{range_start}..#{range_end}"
+    expected = Oj.load(last_response.body)
+
+    [historical_date, "not-a-date"].each do |date|
+      reports = capture_reports { get "/#{range_start}..#{range_end}?date=#{date}" }
+
+      _(last_response).must_be(:ok?)
+      _(json).must_equal(expected)
+      _(reports).must_be_empty
+    end
+  end
+
+  it "ignores period params on a single date" do
+    reports = capture_reports { get "/latest?start_date=not-a-date&end_date[]=bad" }
+
+    _(last_response).must_be(:ok?)
+    _(json["rates"]).wont_be(:empty?)
+    _(reports).must_be_empty
+  end
+
   it "returns currencies" do
     get "/currencies"
 
