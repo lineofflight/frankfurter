@@ -17,7 +17,8 @@ module Versions
       end
 
       def initialize(params = {})
-        raise ArgumentError, "invalid parameter" unless params.values_at(*PARAMS).compact.all?(String)
+        valid = params.values_at(*PARAMS).compact.all? { |v| v.is_a?(String) && v.valid_encoding? && !v.include?("\0") }
+        raise ArgumentError, "invalid parameter" unless valid
 
         @params = params
       end
