@@ -56,6 +56,18 @@ describe PegAnchor do
 
       _(aed[:rate]).must_be_close_to(1.10 * 3.6725, 0.0001)
     end
+
+    it "chains a rand peg through ZAR on the USD pivot" do
+      blended = [
+        { date:, base: "USD", quote: "ZAR", rate: 18.75, providers: [{ key: "ECB", rate: 18.75 }] },
+        { date:, base: "USD", quote: "NAD", rate: 18.9, providers: [{ key: "BNA", rate: 18.9 }] },
+      ]
+
+      result = PegAnchor.apply(blended, base: "USD")
+      rates = result.to_h { |r| [r[:quote], r[:rate]] }
+
+      _(rates.values_at("NAD", "LSL", "SZL")).must_equal([18.75, 18.75, 18.75])
+    end
   end
 
   describe "synthesis of peg-only currencies" do
