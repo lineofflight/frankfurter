@@ -46,4 +46,21 @@ describe Peg do
     _(stn.rate).must_equal(24.5)
     _(stn.since).must_equal(Date.new(2018, 1, 1))
   end
+
+  it "pegs the Common Monetary Area currencies at par to the rand" do
+    ["LSL", "NAD", "SZL"].each do |quote|
+      peg = Peg.find(quote)
+
+      _(peg.base).must_equal("ZAR")
+      _(peg.rate).must_equal(1.0)
+    end
+  end
+
+  it "starts the KMF peg at the euro, not the 1994 franc parity" do
+    kmf = Peg.find("KMF")
+
+    _(kmf.base).must_equal("EUR")
+    _(kmf.rate).must_equal(491.96775)
+    _(kmf.since).must_equal(Date.new(1999, 1, 1))
+  end
 end
