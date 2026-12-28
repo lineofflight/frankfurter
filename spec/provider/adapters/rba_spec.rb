@@ -67,7 +67,7 @@ class Provider < Sequel::Model(:providers)
         _(records.first[:base]).must_equal("AUD")
         _(records.first[:quote]).must_equal("USD")
         _(records.first[:rate]).must_equal(0.6828)
-        _(records[1]).must_equal(date: Date.new(2023, 1, 3), base: "AUD", quote: "FXRTWI", rate: 61.4)
+        _(records[1]).must_equal({ date: Date.new(2023, 1, 3), base: "AUD", quote: "FXRTWI", rate: 61.4 })
         _(records.last[:quote]).must_equal("JPY")
         _(records.last[:rate]).must_equal(88.48)
       end

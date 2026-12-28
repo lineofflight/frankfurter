@@ -806,9 +806,11 @@ describe Versions::V2 do
     _(json["iso_numeric"]).must_be_nil
     _(json["providers"]).must_equal(["RBM"])
     _(json["peg"]).must_equal(
-      "base" => "USD",
-      "rate" => 1.0,
-      "authority" => "Common Market for Eastern and Southern Africa",
+      {
+        "base" => "USD",
+        "rate" => 1.0,
+        "authority" => "Common Market for Eastern and Southern Africa",
+      },
     )
   end
 
@@ -817,7 +819,7 @@ describe Versions::V2 do
       get "/currencies", params.merge(scope:)
 
       assert_equal 422, last_response.status, "scope=#{scope.inspect}, params=#{params.inspect}"
-      _(Oj.load(last_response.body)).must_equal("status" => 422, "message" => "invalid scope")
+      _(Oj.load(last_response.body)).must_equal({ "status" => 422, "message" => "invalid scope" })
       assert_conform_response_schema(422)
     end
   end
@@ -1443,7 +1445,7 @@ describe Versions::V2 do
           get extra
 
           _(last_response.status).must_equal(404)
-          _(json).must_equal("status" => 404, "message" => "not found")
+          _(json).must_equal({ "status" => 404, "message" => "not found" })
         end
       end
     end

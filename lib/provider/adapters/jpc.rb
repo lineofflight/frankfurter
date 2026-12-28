@@ -46,7 +46,7 @@ class Provider
 
       def parse(pdf_data, date:)
         reader = PDF::Reader.new(StringIO.new(pdf_data))
-        parse_runs(reader.pages.map(&:runs), date:)
+        parse_runs(reader.pages.map { |page| text_runs(page) }, date:)
       end
 
       def parse_runs(pages, date:)
@@ -91,6 +91,15 @@ class Provider
       end
 
       private
+
+      # Long country names run underneath the code column in older PDFs, which makes the reader split the codes they
+      # touch. Merge each baseline on its own instead. Spaces are dropped so they don't widen a number's right edge.
+      def text_runs(page)
+        glyphs = page.runs(merge: false).reject { |glyph| glyph.text.strip.empty? }
+        glyphs.group_by { |glyph| [glyph.y.round(1), glyph.font_size] }.values.flat_map do |line|
+          line.sort_by(&:x).slice_when { |left, right| !left.mergable?(right) }.map { |first, *rest| rest.sum(first) }
+        end
+      end
 
       def listing(url)
         links = http.get(url).to_s.scan(PDF_HREF)

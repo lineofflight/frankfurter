@@ -66,7 +66,9 @@ class Provider < Sequel::Model(:providers)
         records = adapter.parse(page(*rows))
 
         _(records.to_h { |r| [r[:base], r[:rate]] }).must_equal(
-          "JPY" => 0.0404, "DZD" => 0.0469, "RUB" => 0.0794, "SAR" => 1.7303, "GBP" => 8.4684,
+          {
+            "JPY" => 0.0404, "DZD" => 0.0469, "RUB" => 0.0794, "SAR" => 1.7303, "GBP" => 8.4684,
+          },
         )
       end
 
@@ -95,8 +97,8 @@ class Provider < Sequel::Model(:providers)
         before = adapter.parse(page(["2017-12-31", name, "100 Ouguiya", "0.3856", "0.3866", "0.3846"]))
         after = adapter.parse(page(["2026-12-10", name, "100 Ouguiya", "1.59", "1.59", "1.59"]))
 
-        _(before.first.slice(:base, :rate)).must_equal(base: "MRO", rate: 0.003856)
-        _(after.first.slice(:base, :rate)).must_equal(base: "MRU", rate: 0.159)
+        _(before.first.slice(:base, :rate)).must_equal({ base: "MRO", rate: 0.003856 })
+        _(after.first.slice(:base, :rate)).must_equal({ base: "MRU", rate: 0.159 })
       end
 
       it "takes the Arabic dollar label as USD only from 2021" do

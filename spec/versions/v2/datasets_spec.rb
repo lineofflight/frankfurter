@@ -45,18 +45,24 @@ describe "Provider datasets" do
       assert_conform_schema(200)
       _(json.keys.last).must_equal("datasets")
       _(json.slice("start_date", "end_date", "publish_cadence", "frequency", "currencies")).must_equal(
-        "start_date" => "2025-02-26", "end_date" => "2025-03-04", "publish_cadence" => "daily",
-        "frequency" => "daily", "currencies" => ["AED", "PLN", "USD"],
+        {
+          "start_date" => "2025-02-26", "end_date" => "2025-03-04", "publish_cadence" => "daily",
+          "frequency" => "daily", "currencies" => ["AED", "PLN", "USD"],
+        },
       )
       a, b = json["datasets"]
 
       _(a.slice("key", "default", "start_date", "end_date", "publish_cadence", "frequency", "currencies")).must_equal(
-        "key" => "NBP.A", "default" => true, "start_date" => "2025-03-03", "end_date" => "2025-03-04",
-        "publish_cadence" => "daily", "frequency" => "daily", "currencies" => ["PLN", "USD"],
+        {
+          "key" => "NBP.A", "default" => true, "start_date" => "2025-03-03", "end_date" => "2025-03-04",
+          "publish_cadence" => "daily", "frequency" => "daily", "currencies" => ["PLN", "USD"],
+        },
       )
       _(b.slice("key", "default", "start_date", "end_date", "publish_cadence", "frequency", "currencies")).must_equal(
-        "key" => "NBP.B", "default" => true, "start_date" => "2025-02-26", "end_date" => "2025-02-26",
-        "publish_cadence" => "weekly", "frequency" => "weekly", "currencies" => ["AED", "PLN"],
+        {
+          "key" => "NBP.B", "default" => true, "start_date" => "2025-02-26", "end_date" => "2025-02-26",
+          "publish_cadence" => "weekly", "frequency" => "weekly", "currencies" => ["AED", "PLN"],
+        },
       )
       _(b["publishes_missed"]).must_equal(Dataset["NBP.B"].publishes_missed(last_date: "2025-02-26"))
       _(json["publishes_missed"]).must_equal(Dataset["NBP.A"].publishes_missed(last_date: "2025-03-04"))

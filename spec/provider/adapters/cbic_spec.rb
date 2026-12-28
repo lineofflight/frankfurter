@@ -27,7 +27,7 @@ class Provider < Sequel::Model(:providers)
         usd = dataset.select { |r| r[:base] == "USD" }.to_h { |r| [r[:dataset], r[:rate]] }
 
         _(dataset.map { |r| r[:date] }.uniq).must_equal([Date.new(2026, 10, 16)])
-        _(usd).must_equal("CBIC.IMPORT" => 95.9, "CBIC.EXPORT" => 94.2)
+        _(usd).must_equal({ "CBIC.IMPORT" => 95.9, "CBIC.EXPORT" => 94.2 })
       end
 
       it "reads after as exclusive" do

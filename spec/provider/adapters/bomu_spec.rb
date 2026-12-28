@@ -71,8 +71,12 @@ class Provider
       it "uses transfer buy and sell prices without float noise" do
         record = adapter.parse(page(row)).first
 
-        _(record).must_equal(date: Date.new(2001, 7, 3), base: "USD", quote: "MUR", rate: 29.15325,
-                             bid: 28.9431, ask: 29.3634, mid: nil,)
+        _(record).must_equal(
+          {
+            date: Date.new(2001, 7, 3), base: "USD", quote: "MUR", rate: 29.15325,
+            bid: 28.9431, ask: 29.3634, mid: nil,
+          },
+        )
       end
 
       it "normalizes per 100 yen including source components" do

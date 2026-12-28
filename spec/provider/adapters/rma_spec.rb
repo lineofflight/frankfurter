@@ -85,8 +85,10 @@ class Provider
         rates = adapter.parse(page(slipped), date: Date.new(2025, 3, 1)).to_h { |r| [r[:base], r[:rate]] }
 
         _(rates).must_equal(
-          "AUD" => 55.025, "CAD" => 60.94, "DKK" => 12.275, "EUR" => 91.535, "HKD" => 11.23, "JPY" => 0.58235,
-          "NOK" => 7.82, "GBP" => 110.7, "SGD" => 65.12, "SEK" => 8.19, "CHF" => 97.26, "USD" => 87.315,
+          {
+            "AUD" => 55.025, "CAD" => 60.94, "DKK" => 12.275, "EUR" => 91.535, "HKD" => 11.23, "JPY" => 0.58235,
+            "NOK" => 7.82, "GBP" => 110.7, "SGD" => 65.12, "SEK" => 8.19, "CHF" => 97.26, "USD" => 87.315,
+          },
         )
       end
 

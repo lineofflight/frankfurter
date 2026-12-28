@@ -38,7 +38,7 @@ class Provider < Sequel::Model(:providers)
         dataset = adapter.fetch(after: Date.new(2026, 11, 30), upto: Date.new(2026, 12, 1))
         usd = dataset.select { |r| r[:base] == "USD" }.to_h { |r| [r[:dataset], r[:rate]] }
 
-        _(usd).must_equal("URA.INCOME" => 4314.29, "URA.IMPORT" => 4198.4545, "URA.EXPORT" => 4158.4545)
+        _(usd).must_equal({ "URA.INCOME" => 4314.29, "URA.IMPORT" => 4198.4545, "URA.EXPORT" => 4158.4545 })
       end
 
       it "starts each series where the source does" do
