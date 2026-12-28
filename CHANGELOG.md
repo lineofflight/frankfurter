@@ -10,7 +10,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 - Reserve Bank of New Zealand (RBNZ) as a data provider. (#236)
 - `subunit_to_unit` on currencies. (#865)
-- Bahamian dollar, Comorian franc, Djiboutian franc, East Caribbean dollar, Lesotho loti, Namibian dollar and Swazi lilangeni pegs.
+- Bahamian dollar, Comorian franc, Djiboutian franc, East Caribbean dollar, Lesotho loti, Namibian dollar and Swazi lilangeni pegs. (#892)
 
 ### Changed
 
