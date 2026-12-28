@@ -102,8 +102,10 @@ describe Currency do
     end
 
     _(types).must_equal(
-      "XAU" => "metal", "XPD" => "metal", "BTC" => "crypto", "ETH" => "crypto", "USD" => "currency",
-      "XDR" => "currency", "CNH" => "currency", "GGP" => "currency", "CMD" => "currency",
+      {
+        "XAU" => "metal", "XPD" => "metal", "BTC" => "crypto", "ETH" => "crypto", "USD" => "currency",
+        "XDR" => "currency", "CNH" => "currency", "GGP" => "currency", "CMD" => "currency",
+      },
     )
   end
 

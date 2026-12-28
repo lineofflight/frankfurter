@@ -64,15 +64,15 @@ class Provider
       # not a code).
       def parse_runs(runs, date:)
         records = runs.filter_map do |value|
-          next unless value.text.match?(NUMBER)
+          next unless value.text.strip.match?(NUMBER)
 
           row = runs.select { |run| (run.y - value.y).abs < 3 && run.x < value.x }.sort_by(&:x)
-          code, label = row.reverse
-          raise "MRA: no code for #{value.text} on #{date}" unless code&.text&.match?(CODE)
+          code, label = row.reverse.map { |run| run.text.strip }
+          raise "MRA: no code for #{value.text} on #{date}" unless code&.match?(CODE)
 
           # Currencies quoted per 100 say so in their name, such as "100 Yen".
-          unit = label&.text&.[](UNIT, 1) || 1
-          { date:, base: code.text, quote: "MUR", rate: BigDecimal(value.text) / BigDecimal(unit) }
+          unit = label&.[](UNIT, 1) || 1
+          { date:, base: code, quote: "MUR", rate: BigDecimal(value.text.strip) / BigDecimal(unit) }
         end
         raise "MRA: no rates on #{date}" if records.empty?
 

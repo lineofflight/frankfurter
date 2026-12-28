@@ -71,7 +71,7 @@ class Provider < Sequel::Model(:providers)
 
         _(tjr.keys).must_equal([Date.new(2000, 10, 30)])
         _(tjr.values.first).must_be_close_to(0.2671, 1e-9)
-        _(rates(dataset, "TJS")).must_equal(Date.new(2000, 11, 1) => 250.74)
+        _(rates(dataset, "TJS")).must_equal({ Date.new(2000, 11, 1) => 250.74 })
       end
 
       it "reads the tenge per 10 before CBA corrected its amount" do
@@ -110,13 +110,13 @@ class Provider < Sequel::Model(:providers)
       it "takes the leu from the day CBA gets it right" do
         dataset = adapter.fetch(after: Date.new(2005, 10, 11), upto: Date.new(2005, 10, 12))
 
-        _(rates(dataset, "RON")).must_equal(Date.new(2005, 10, 12) => 149.75)
+        _(rates(dataset, "RON")).must_equal({ Date.new(2005, 10, 12) => 149.75 })
       end
 
       it "takes the manat from the day CBA gets it right" do
         dataset = adapter.fetch(after: Date.new(2010, 4, 1), upto: Date.new(2010, 4, 2))
 
-        _(rates(dataset, "TMT")).must_equal(Date.new(2010, 4, 2) => 141.09)
+        _(rates(dataset, "TMT")).must_equal({ Date.new(2010, 4, 2) => 141.09 })
       end
 
       it "collapses the SDR and XDR duplicates" do

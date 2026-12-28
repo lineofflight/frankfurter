@@ -105,8 +105,10 @@ describe Provider do
       _(providers).must_equal([{ key: "TST", name: "Test", country_code: nil, terms_url: nil }])
       _(datasets.size).must_equal(1)
       _(datasets.first).must_equal(
-        key: "TST", provider_key: "TST", is_default: true, blends: nil, rate_type: nil, frequency: "daily",
-        publish_cadence: "daily", publish_schedule: nil, pivot_currency: "EUR", data_url: nil, coverage_start: nil,
+        {
+          key: "TST", provider_key: "TST", is_default: true, blends: nil, rate_type: nil, frequency: "daily",
+          publish_cadence: "daily", publish_schedule: nil, pivot_currency: "EUR", data_url: nil, coverage_start: nil,
+        },
       )
     end
 
