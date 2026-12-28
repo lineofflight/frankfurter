@@ -1,0 +1,12 @@
+{
+  "key": "QCB",
+  "name": "Qatar Central Bank",
+  "country_code": "QA",
+  "rate_type": "official rate",
+  "pivot_currency": "QAR",
+  "data_url": "https://www.qcb.gov.qa/en/Pages/ExchangeRates.aspx",
+  "terms_url": "https://www.qcb.gov.qa/en/Pages/Disclaimer.aspx",
+  "publish_schedule": "*/30 7-9 * * *",
+  "publish_cadence": "daily",
+  "coverage_start": "2024-01-23"
+}
