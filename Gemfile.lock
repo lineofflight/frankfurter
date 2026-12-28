@@ -259,7 +259,7 @@ DEPENDENCIES
   webmock
 
 RUBY VERSION
-  ruby 4.0.10
+  ruby 4.1.0
 
 BUNDLED WITH
   4.0.16
