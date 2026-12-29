@@ -1,0 +1,394 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: https://www.zoll.de/SiteGlobals/Functions/Kurse/KursExport.csv?enddatum_jahr2=2004&enddatum_monat2=01&enddatum_tag2=31&kursart=1&sort=asc&spalte=gueltigkeit&startdatum_jahr2=2004&startdatum_monat2=01&startdatum_tag2=21&view=csvexportkursesearchresultzoll
+    body:
+      encoding: ASCII-8BIT
+      string: ''
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Host:
+      - www.zoll.de
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Tue, 29 Dec 2026 20:50:10 GMT
+      Server:
+      - Apache
+      Set-Cookie:
+      - AL_BALANCE-S=$xc/gBQHVNH_wIqujiNv0g3AJAzRjj4Cy_!D1FIuVkyUj6hVPADr; Path=/;
+        Secure; HttpOnly; SameSite=None
+      Cache-Control:
+      - max-age=0, no-cache, must-revalidate, proxy-revalidate
+      X-Server-Generated:
+      - Tue, 29 Dec 2026 20:50:10 GMT
+      X-Frame-Options:
+      - SAMEORIGIN https://zollweb-editor.preview.zoll.intranet.bund.de
+      X-Ua-Compatible:
+      - IE=edge
+      Access-Control-Allow-Origin:
+      - https://zollweb-editor.preview.zoll.intranet.bund.de
+      Content-Security-Policy:
+      - 'default-src ''self'' ''unsafe-inline'' zollweb.preview.zoll.intranet.bund.de
+        *.zoll.de zoll.de *.itzbund.de itzbund.de *.zoll.de *.talent-im-einsatz.de
+        zoll.de *.geodatenzentrum.de *.openstreetmap.de *.bundesfinanzministerium.de
+        *.youtube.com https://medien.zoll.bund.de *.stage.bio; img-src ''self'' zollweb.preview.zoll.intranet.bund.de
+        *.zoll.de zoll.de *.itzbund.de *.geodatenzentrum.de *.bundesfinanzministerium.de
+        *.openstreetmap.de data: *.stage.bio; script-src ''self'' ''unsafe-inline''
+        ''unsafe-eval'' zollweb.preview.zoll.intranet.bund.de *.zoll.de zoll.de *.itzbund.de
+        itzbund.de *.zoll.de zoll.de *.geodatenzentrum.de *.openstreetmap.de *.youtube.com
+        *.stage.bio'
+      X-Content-Security-Policy:
+      - 'default-src ''self'' ''unsafe-inline'' zollweb.preview.zoll.intranet.bund.de
+        *.zoll.de zoll.de *.itzbund.de itzbund.de *.zoll.de *.talent-im-einsatz.de
+        zoll.de *.geodatenzentrum.de *.openstreetmap.de *.bundesfinanzministerium.de
+        *.youtube.com https://medien.zoll.bund.de *.stage.bio; img-src ''self'' zollweb.preview.zoll.intranet.bund.de
+        *.zoll.de zoll.de *.itzbund.de *.geodatenzentrum.de *.bundesfinanzministerium.de
+        *.openstreetmap.de data: *.stage.bio; script-src ''self'' ''unsafe-inline''
+        ''unsafe-eval'' zollweb.preview.zoll.intranet.bund.de *.zoll.de zoll.de *.itzbund.de
+        itzbund.de *.zoll.de zoll.de *.geodatenzentrum.de *.openstreetmap.de *.youtube.com
+        *.stage.bio'
+      X-Permitted-Cross-Domain-Policies:
+      - master-only
+      X-Xss-Protection:
+      - 1;mode=block
+      X-Webkit-Csp:
+      - 'default-src ''self'' ''unsafe-inline'' zollweb.preview.zoll.intranet.bund.de
+        *.zoll.de zoll.de *.itzbund.de itzbund.de *.zoll.de *.talent-im-einsatz.de
+        zoll.de *.geodatenzentrum.de *.openstreetmap.de *.bundesfinanzministerium.de
+        *.youtube.com https://medien.zoll.bund.de *.stage.bio; img-src ''self'' zollweb.preview.zoll.intranet.bund.de
+        *.zoll.de zoll.de *.itzbund.de *.geodatenzentrum.de *.bundesfinanzministerium.de
+        *.openstreetmap.de data: *.stage.bio; script-src ''self'' ''unsafe-inline''
+        ''unsafe-eval'' zollweb.preview.zoll.intranet.bund.de *.zoll.de zoll.de *.itzbund.de
+        itzbund.de *.zoll.de zoll.de *.geodatenzentrum.de *.openstreetmap.de *.youtube.com
+        *.stage.bio'
+      Expires:
+      - '0'
+      Pragma:
+      - public
+      Content-Language:
+      - de-DE
+      Strict-Transport-Security:
+      - max-age=31536000
+      X-Content-Type-Options:
+      - nosniff
+      Referrer-Policy:
+      - same-origin
+      Connection:
+      - close
+      Transfer-Encoding:
+      - chunked
+      Content-Type:
+      - text/csv;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: "\uFEFFSüdafrika;ZA;9,0622;ZAR;21.01.2004;31.01.2004;;\r\nTürkei;TR;1677660;TRL;28.01.2004;31.01.2004;;\r\n"
+  recorded_at: Tue, 29 Dec 2026 20:50:10 GMT
+- request:
+    method: get
+    uri: https://www.zoll.de/SiteGlobals/Functions/Kurse/KursExport.csv?enddatum_jahr2=2004&enddatum_monat2=01&enddatum_tag2=31&kursart=2&sort=asc&spalte=gueltigkeit&startdatum_jahr2=2004&startdatum_monat2=01&startdatum_tag2=21&view=csvexportkursesearchresultzoll
+    body:
+      encoding: ASCII-8BIT
+      string: ''
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Host:
+      - www.zoll.de
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Tue, 29 Dec 2026 20:50:10 GMT
+      Server:
+      - Apache
+      Set-Cookie:
+      - AL_BALANCE-S=$xc/HfXuiR6i9CyRMSVPV5es5m4pgaXvwOspgzyBsEopkHQX1baG; Path=/;
+        Secure; HttpOnly; SameSite=None
+      Cache-Control:
+      - max-age=0, no-cache, must-revalidate, proxy-revalidate
+      X-Server-Generated:
+      - Tue, 29 Dec 2026 20:50:10 GMT
+      X-Frame-Options:
+      - SAMEORIGIN https://zollweb-editor.preview.zoll.intranet.bund.de
+      X-Ua-Compatible:
+      - IE=edge
+      Access-Control-Allow-Origin:
+      - https://zollweb-editor.preview.zoll.intranet.bund.de
+      Content-Security-Policy:
+      - 'default-src ''self'' ''unsafe-inline'' zollweb.preview.zoll.intranet.bund.de
+        *.zoll.de zoll.de *.itzbund.de itzbund.de *.zoll.de *.talent-im-einsatz.de
+        zoll.de *.geodatenzentrum.de *.openstreetmap.de *.bundesfinanzministerium.de
+        *.youtube.com https://medien.zoll.bund.de *.stage.bio; img-src ''self'' zollweb.preview.zoll.intranet.bund.de
+        *.zoll.de zoll.de *.itzbund.de *.geodatenzentrum.de *.bundesfinanzministerium.de
+        *.openstreetmap.de data: *.stage.bio; script-src ''self'' ''unsafe-inline''
+        ''unsafe-eval'' zollweb.preview.zoll.intranet.bund.de *.zoll.de zoll.de *.itzbund.de
+        itzbund.de *.zoll.de zoll.de *.geodatenzentrum.de *.openstreetmap.de *.youtube.com
+        *.stage.bio'
+      X-Content-Security-Policy:
+      - 'default-src ''self'' ''unsafe-inline'' zollweb.preview.zoll.intranet.bund.de
+        *.zoll.de zoll.de *.itzbund.de itzbund.de *.zoll.de *.talent-im-einsatz.de
+        zoll.de *.geodatenzentrum.de *.openstreetmap.de *.bundesfinanzministerium.de
+        *.youtube.com https://medien.zoll.bund.de *.stage.bio; img-src ''self'' zollweb.preview.zoll.intranet.bund.de
+        *.zoll.de zoll.de *.itzbund.de *.geodatenzentrum.de *.bundesfinanzministerium.de
+        *.openstreetmap.de data: *.stage.bio; script-src ''self'' ''unsafe-inline''
+        ''unsafe-eval'' zollweb.preview.zoll.intranet.bund.de *.zoll.de zoll.de *.itzbund.de
+        itzbund.de *.zoll.de zoll.de *.geodatenzentrum.de *.openstreetmap.de *.youtube.com
+        *.stage.bio'
+      X-Permitted-Cross-Domain-Policies:
+      - master-only
+      X-Xss-Protection:
+      - 1;mode=block
+      X-Webkit-Csp:
+      - 'default-src ''self'' ''unsafe-inline'' zollweb.preview.zoll.intranet.bund.de
+        *.zoll.de zoll.de *.itzbund.de itzbund.de *.zoll.de *.talent-im-einsatz.de
+        zoll.de *.geodatenzentrum.de *.openstreetmap.de *.bundesfinanzministerium.de
+        *.youtube.com https://medien.zoll.bund.de *.stage.bio; img-src ''self'' zollweb.preview.zoll.intranet.bund.de
+        *.zoll.de zoll.de *.itzbund.de *.geodatenzentrum.de *.bundesfinanzministerium.de
+        *.openstreetmap.de data: *.stage.bio; script-src ''self'' ''unsafe-inline''
+        ''unsafe-eval'' zollweb.preview.zoll.intranet.bund.de *.zoll.de zoll.de *.itzbund.de
+        itzbund.de *.zoll.de zoll.de *.geodatenzentrum.de *.openstreetmap.de *.youtube.com
+        *.stage.bio'
+      Expires:
+      - '0'
+      Pragma:
+      - public
+      Content-Language:
+      - de-DE
+      Strict-Transport-Security:
+      - max-age=31536000
+      X-Content-Type-Options:
+      - nosniff
+      Referrer-Policy:
+      - same-origin
+      Connection:
+      - close
+      Transfer-Encoding:
+      - chunked
+      Content-Type:
+      - text/csv;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: "\uFEFF"
+  recorded_at: Tue, 29 Dec 2026 20:50:10 GMT
+- request:
+    method: get
+    uri: https://www.zoll.de/SiteGlobals/Functions/Kurse/KursExport.csv?enddatum_jahr2=2026&enddatum_monat2=12&enddatum_tag2=31&kursart=1&sort=asc&spalte=gueltigkeit&startdatum_jahr2=2026&startdatum_monat2=12&startdatum_tag2=01&view=csvexportkursesearchresultzoll
+    body:
+      encoding: ASCII-8BIT
+      string: ''
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Host:
+      - www.zoll.de
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Tue, 29 Dec 2026 20:50:10 GMT
+      Server:
+      - Apache
+      Set-Cookie:
+      - AL_BALANCE-S=$xc/gBQHVNH_wIqujiNv0g3AJAzRjj4Cy_!D1FIuVkyUj6hVPADr; Path=/;
+        Secure; HttpOnly; SameSite=None
+      Cache-Control:
+      - max-age=0, no-cache, must-revalidate, proxy-revalidate
+      X-Server-Generated:
+      - Tue, 29 Dec 2026 20:50:10 GMT
+      X-Frame-Options:
+      - SAMEORIGIN https://zollweb-editor.preview.zoll.intranet.bund.de
+      X-Ua-Compatible:
+      - IE=edge
+      Access-Control-Allow-Origin:
+      - https://zollweb-editor.preview.zoll.intranet.bund.de
+      Content-Security-Policy:
+      - 'default-src ''self'' ''unsafe-inline'' zollweb.preview.zoll.intranet.bund.de
+        *.zoll.de zoll.de *.itzbund.de itzbund.de *.zoll.de *.talent-im-einsatz.de
+        zoll.de *.geodatenzentrum.de *.openstreetmap.de *.bundesfinanzministerium.de
+        *.youtube.com https://medien.zoll.bund.de *.stage.bio; img-src ''self'' zollweb.preview.zoll.intranet.bund.de
+        *.zoll.de zoll.de *.itzbund.de *.geodatenzentrum.de *.bundesfinanzministerium.de
+        *.openstreetmap.de data: *.stage.bio; script-src ''self'' ''unsafe-inline''
+        ''unsafe-eval'' zollweb.preview.zoll.intranet.bund.de *.zoll.de zoll.de *.itzbund.de
+        itzbund.de *.zoll.de zoll.de *.geodatenzentrum.de *.openstreetmap.de *.youtube.com
+        *.stage.bio'
+      X-Content-Security-Policy:
+      - 'default-src ''self'' ''unsafe-inline'' zollweb.preview.zoll.intranet.bund.de
+        *.zoll.de zoll.de *.itzbund.de itzbund.de *.zoll.de *.talent-im-einsatz.de
+        zoll.de *.geodatenzentrum.de *.openstreetmap.de *.bundesfinanzministerium.de
+        *.youtube.com https://medien.zoll.bund.de *.stage.bio; img-src ''self'' zollweb.preview.zoll.intranet.bund.de
+        *.zoll.de zoll.de *.itzbund.de *.geodatenzentrum.de *.bundesfinanzministerium.de
+        *.openstreetmap.de data: *.stage.bio; script-src ''self'' ''unsafe-inline''
+        ''unsafe-eval'' zollweb.preview.zoll.intranet.bund.de *.zoll.de zoll.de *.itzbund.de
+        itzbund.de *.zoll.de zoll.de *.geodatenzentrum.de *.openstreetmap.de *.youtube.com
+        *.stage.bio'
+      X-Permitted-Cross-Domain-Policies:
+      - master-only
+      X-Xss-Protection:
+      - 1;mode=block
+      X-Webkit-Csp:
+      - 'default-src ''self'' ''unsafe-inline'' zollweb.preview.zoll.intranet.bund.de
+        *.zoll.de zoll.de *.itzbund.de itzbund.de *.zoll.de *.talent-im-einsatz.de
+        zoll.de *.geodatenzentrum.de *.openstreetmap.de *.bundesfinanzministerium.de
+        *.youtube.com https://medien.zoll.bund.de *.stage.bio; img-src ''self'' zollweb.preview.zoll.intranet.bund.de
+        *.zoll.de zoll.de *.itzbund.de *.geodatenzentrum.de *.bundesfinanzministerium.de
+        *.openstreetmap.de data: *.stage.bio; script-src ''self'' ''unsafe-inline''
+        ''unsafe-eval'' zollweb.preview.zoll.intranet.bund.de *.zoll.de zoll.de *.itzbund.de
+        itzbund.de *.zoll.de zoll.de *.geodatenzentrum.de *.openstreetmap.de *.youtube.com
+        *.stage.bio'
+      Expires:
+      - '0'
+      Pragma:
+      - public
+      Content-Language:
+      - de-DE
+      Strict-Transport-Security:
+      - max-age=31536000
+      X-Content-Type-Options:
+      - nosniff
+      Referrer-Policy:
+      - same-origin
+      Connection:
+      - close
+      Transfer-Encoding:
+      - chunked
+      Content-Type:
+      - text/csv;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: "\uFEFFAustralien;AU;1,6294;AUD;01.12.2026;31.12.2026;;\r\nBrasilien;BR;6,3818;BRL;01.12.2026;31.12.2026;;\r\nKanada;CA;1,569;CAD;01.12.2026;31.12.2026;;\r\nSchweiz;CH;0,9243;CHF;01.12.2026;31.12.2026;;\r\nChina;CN;7,3126;CNY;01.12.2026;31.12.2026;;\r\nTschechische
+        Republik;CZ;24,386;CZK;01.12.2026;31.12.2026;;\r\nDänemark;DK;7,4744;DKK;01.12.2026;31.12.2026;;\r\nVereinigtes
+        Königreich;GB;0,8329;GBP;01.12.2026;31.12.2026;;\r\nHongkong;HK;8,6063;HKD;01.12.2026;31.12.2026;;\r\nUngarn;HU;368,4;HUF;01.12.2026;31.12.2026;;\r\nIndonesien;ID;20020,71;IDR;01.12.2026;31.12.2026;;\r\nIsrael;IL;3,5798;ILS;01.12.2026;31.12.2026;;\r\nIndien;IN;102,4905;INR;01.12.2026;31.12.2026;;\r\nIsland;IS;137;ISK;01.12.2026;31.12.2026;;\r\nJapan;JP;174,85;JPY;01.12.2026;31.12.2026;;\r\nRepublik
+        Korea (Südkorea);KR;1461,3;KRW;01.12.2026;31.12.2026;;\r\nMexiko;MX;20,3738;MXN;01.12.2026;31.12.2026;;\r\nMalaysia;MY;4,5144;MYR;01.12.2026;31.12.2026;;\r\nNorwegen;NO;10,6045;NOK;01.12.2026;31.12.2026;;\r\nNeuseeland;NZ;1,9951;NZD;01.12.2026;31.12.2026;;\r\nPhilippinen;PH;69,832;PHP;01.12.2026;31.12.2026;;\r\nPolen;PL;4,4118;PLN;01.12.2026;31.12.2026;;\r\nRumänien;RO;5,3467;RON;01.12.2026;31.12.2026;;\r\nRussland;RU;;RUB;01.12.2026;31.12.2026;1)
+        Die EZB setzt die Veröffentlichung des Euro-Referenzkurses zum Rubel mit Wirkung
+        vom 02. März 2022 bis auf Weiteres aus. Ein Wechselkurs kann per E-Mail an;\r\nSchweden;SE;11,143;SEK;01.12.2026;31.12.2026;;\r\nSingapur;SG;1,4144;SGD;01.12.2026;31.12.2026;;\r\nThailand;TH;37,264;THB;01.12.2026;31.12.2026;;\r\nTürkei;TR;55,3197;TRY;01.12.2026;31.12.2026;;\r\nVereinigte
+        Staaten;US;1,0968;USD;01.12.2026;31.12.2026;;\r\nSüdafrika;ZA;18,8897;ZAR;01.12.2026;31.12.2026;;\r\n"
+  recorded_at: Tue, 29 Dec 2026 20:50:10 GMT
+- request:
+    method: get
+    uri: https://www.zoll.de/SiteGlobals/Functions/Kurse/KursExport.csv?enddatum_jahr2=2026&enddatum_monat2=12&enddatum_tag2=31&kursart=2&sort=asc&spalte=gueltigkeit&startdatum_jahr2=2026&startdatum_monat2=12&startdatum_tag2=01&view=csvexportkursesearchresultzoll
+    body:
+      encoding: ASCII-8BIT
+      string: ''
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Host:
+      - www.zoll.de
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Tue, 29 Dec 2026 20:50:10 GMT
+      Server:
+      - Apache
+      Set-Cookie:
+      - AL_BALANCE-S=$xc/HfXuiR6i9CyRMSVPV5es5m4pgaXvwOspgzyBsEopkHQX1baG; Path=/;
+        Secure; HttpOnly; SameSite=None
+      Cache-Control:
+      - max-age=0, no-cache, must-revalidate, proxy-revalidate
+      X-Server-Generated:
+      - Tue, 29 Dec 2026 20:50:10 GMT
+      X-Frame-Options:
+      - SAMEORIGIN https://zollweb-editor.preview.zoll.intranet.bund.de
+      X-Ua-Compatible:
+      - IE=edge
+      Access-Control-Allow-Origin:
+      - https://zollweb-editor.preview.zoll.intranet.bund.de
+      Content-Security-Policy:
+      - 'default-src ''self'' ''unsafe-inline'' zollweb.preview.zoll.intranet.bund.de
+        *.zoll.de zoll.de *.itzbund.de itzbund.de *.zoll.de *.talent-im-einsatz.de
+        zoll.de *.geodatenzentrum.de *.openstreetmap.de *.bundesfinanzministerium.de
+        *.youtube.com https://medien.zoll.bund.de *.stage.bio; img-src ''self'' zollweb.preview.zoll.intranet.bund.de
+        *.zoll.de zoll.de *.itzbund.de *.geodatenzentrum.de *.bundesfinanzministerium.de
+        *.openstreetmap.de data: *.stage.bio; script-src ''self'' ''unsafe-inline''
+        ''unsafe-eval'' zollweb.preview.zoll.intranet.bund.de *.zoll.de zoll.de *.itzbund.de
+        itzbund.de *.zoll.de zoll.de *.geodatenzentrum.de *.openstreetmap.de *.youtube.com
+        *.stage.bio'
+      X-Content-Security-Policy:
+      - 'default-src ''self'' ''unsafe-inline'' zollweb.preview.zoll.intranet.bund.de
+        *.zoll.de zoll.de *.itzbund.de itzbund.de *.zoll.de *.talent-im-einsatz.de
+        zoll.de *.geodatenzentrum.de *.openstreetmap.de *.bundesfinanzministerium.de
+        *.youtube.com https://medien.zoll.bund.de *.stage.bio; img-src ''self'' zollweb.preview.zoll.intranet.bund.de
+        *.zoll.de zoll.de *.itzbund.de *.geodatenzentrum.de *.bundesfinanzministerium.de
+        *.openstreetmap.de data: *.stage.bio; script-src ''self'' ''unsafe-inline''
+        ''unsafe-eval'' zollweb.preview.zoll.intranet.bund.de *.zoll.de zoll.de *.itzbund.de
+        itzbund.de *.zoll.de zoll.de *.geodatenzentrum.de *.openstreetmap.de *.youtube.com
+        *.stage.bio'
+      X-Permitted-Cross-Domain-Policies:
+      - master-only
+      X-Xss-Protection:
+      - 1;mode=block
+      X-Webkit-Csp:
+      - 'default-src ''self'' ''unsafe-inline'' zollweb.preview.zoll.intranet.bund.de
+        *.zoll.de zoll.de *.itzbund.de itzbund.de *.zoll.de *.talent-im-einsatz.de
+        zoll.de *.geodatenzentrum.de *.openstreetmap.de *.bundesfinanzministerium.de
+        *.youtube.com https://medien.zoll.bund.de *.stage.bio; img-src ''self'' zollweb.preview.zoll.intranet.bund.de
+        *.zoll.de zoll.de *.itzbund.de *.geodatenzentrum.de *.bundesfinanzministerium.de
+        *.openstreetmap.de data: *.stage.bio; script-src ''self'' ''unsafe-inline''
+        ''unsafe-eval'' zollweb.preview.zoll.intranet.bund.de *.zoll.de zoll.de *.itzbund.de
+        itzbund.de *.zoll.de zoll.de *.geodatenzentrum.de *.openstreetmap.de *.youtube.com
+        *.stage.bio'
+      Expires:
+      - '0'
+      Pragma:
+      - public
+      Content-Language:
+      - de-DE
+      Strict-Transport-Security:
+      - max-age=31536000
+      X-Content-Type-Options:
+      - nosniff
+      Referrer-Policy:
+      - same-origin
+      Connection:
+      - close
+      Transfer-Encoding:
+      - chunked
+      Content-Type:
+      - text/csv;charset=UTF-8
+    body:
+      encoding: UTF-8
+      string: "\uFEFFAfghanistan;AF;72,4125;AFN;01.12.2026;31.12.2026;;\r\nÄgypten;EG;62,6277;EGP;01.12.2026;31.12.2026;;\r\nAlbanien;AL;90,9;ALL;01.12.2026;31.12.2026;;\r\nAlgerien;DZ;151,82165;DZD;01.12.2026;31.12.2026;;\r\nAngola;AO;1046,008;AOA;01.12.2026;31.12.2026;;\r\nAnguilla;AI;3,0193;XCD;01.12.2026;31.12.2026;;\r\nAntigua
+        und Barbuda;AG;3,0193;XCD;01.12.2026;31.12.2026;;\r\nÄquatorialguinea;GQ;655,957;XAF;01.12.2026;31.12.2026;;\r\nArgentinien;AR;1707,46295;ARS;01.12.2026;31.12.2026;;\r\nArmenien;AM;403,36;AMD;01.12.2026;31.12.2026;;\r\nAruba;AW;2,0038;AWG;01.12.2026;31.12.2026;;\r\nAserbaidschan;AZ;1,9019;AZN;01.12.2026;31.12.2026;;\r\nÄthiopien;ET;179,9767;ETB;01.12.2026;31.12.2026;;\r\nBahrain;BH;0,41894;BHD;01.12.2026;31.12.2026;;\r\nBangladesch;BD;137,8937;BDT;01.12.2026;31.12.2026;;\r\nBarbados;BB;2,24355;BBD;01.12.2026;31.12.2026;;\r\nBelize;BZ;2,2302;BZD;01.12.2026;31.12.2026;;\r\nBenin;BJ;655,957;XOF;01.12.2026;31.12.2026;;\r\nBermuda;BM;1,11735;BMD;01.12.2026;31.12.2026;;\r\nBolivien;BO;13,58515;BOB;01.12.2026;31.12.2026;;\r\nBosnien
+        und Herzegowina;BA;1,95583;BAM;01.12.2026;31.12.2026;;\r\nBurkina Faso;BF;655,957;XOF;01.12.2026;31.12.2026;;\r\nBurundi;BI;3369,4115;BIF;01.12.2026;31.12.2026;;\r\nChile;CL;1109,37;CLP;01.12.2026;31.12.2026;;\r\nCosta
+        Rica;CR;505,94635;CRC;01.12.2026;31.12.2026;;\r\nCote d'Ivoire;CI;655,957;XOF;01.12.2026;31.12.2026;;\r\nDominica;DM;3,0193;XCD;01.12.2026;31.12.2026;;\r\nDominikanische
+        Republik;DO;68,45705;DOP;01.12.2026;31.12.2026;;\r\nDschibuti;DJ;198,55;DJF;01.12.2026;31.12.2026;;\r\nEswatini
+        (ehemals Swasiland);SZ;18,59935;SZL;01.12.2026;31.12.2026;;\r\nFidschi;FJ;2,52398;FJD;01.12.2026;31.12.2026;;\r\nFranzösisch-Polynesien;PF;119,33174;XPF;01.12.2026;31.12.2026;;\r\nGabun;GA;655,957;XAF;01.12.2026;31.12.2026;;\r\nGambia;GM;84,72;GMD;01.12.2026;31.12.2026;;\r\nGeorgien;GE;2,8934;GEL;01.12.2026;31.12.2026;;\r\nGhana;GH;12,96185;GHS;01.12.2026;31.12.2026;;\r\nGibraltar;GI;0,8338;GIP;01.12.2026;31.12.2026;;\r\nGrenada;GD;3,0193;XCD;01.12.2026;31.12.2026;;\r\nGuatemala;GT;8,5375;GTQ;01.12.2026;31.12.2026;;\r\nGuinea;GN;9819,6257;GNF;01.12.2026;31.12.2026;;\r\nGuinea-Bissau;GW;655,957;XOF;01.12.2026;31.12.2026;;\r\nGuyana;GY;234,18;GYD;01.12.2026;31.12.2026;;\r\nHonduras;HN;30,1398;HNL;01.12.2026;31.12.2026;;\r\nIrak;IQ;1675,065;IQD;01.12.2026;31.12.2026;;\r\nIran;IR;2089186;IRR;01.12.2026;31.12.2026;;\r\nJamaika;JM;177,015;JMD;01.12.2026;31.12.2026;;\r\nJordan;JO;0,79;JOD;01.12.2026;31.12.2026;;\r\nKambodscha;KH;4560;KHR;01.12.2026;31.12.2026;;\r\nKamerun;CM;655,957;XAF;01.12.2026;31.12.2026;;\r\nKape
+        Verde;CV;110,265;CVE;01.12.2026;31.12.2026;;\r\nKasachstan;KZ;508,33;KZT;01.12.2026;31.12.2026;;\r\nKatar;QA;4,06661;QAR;01.12.2026;31.12.2026;;\r\nKenia;KE;144,74;KES;01.12.2026;31.12.2026;;\r\nKirgisistan;KG;97,8944;KGS;01.12.2026;31.12.2026;;\r\nKolumbien;CO;3538,072;COP;01.12.2026;31.12.2026;;\r\nKongo
+        Demokratische Republik;CD;2519,34;CDF;01.12.2026;31.12.2026;;\r\nKongo;CG;655,957;XAF;01.12.2026;31.12.2026;;\r\nKuwait;KW;0,34399;KWD;01.12.2026;31.12.2026;;\r\nLaos;LA;25145;LAK;01.12.2026;31.12.2026;;\r\nLibanon;LB;100204,2;LBP;01.12.2026;31.12.2026;;\r\nLibyen;LY;7,1609;LYD;01.12.2026;31.12.2026;;\r\nMacao;MO;9,0458;MOP;01.12.2026;31.12.2026;;\r\nMadagaskar;MG;5024,27;MGA;01.12.2026;31.12.2026;;\r\nMalawi;MW;1997,677;MWK;01.12.2026;31.12.2026;;\r\nMalediven;MV;17,22722;MVR;01.12.2026;31.12.2026;;\r\nMali;ML;655,957;XOF;01.12.2026;31.12.2026;;\r\nMarokko;MA;10,9836;MAD;01.12.2026;31.12.2026;;\r\nMauritius;MU;52,91085;MUR;01.12.2026;31.12.2026;;\r\nMoldawien;MD;20,0954;MDL;01.12.2026;31.12.2026;;\r\nMongolei;MN;4027,77;MNT;01.12.2026;31.12.2026;;\r\nMontserrat;MS;3,0193;XCD;01.12.2026;31.12.2026;;\r\nMosambik;MZ;71,595;MZN;01.12.2026;31.12.2026;;\r\nNamibia;NA;18,5947;NAD;01.12.2026;31.12.2026;;\r\nNepal;NP;169,755;NPR;01.12.2026;31.12.2026;;\r\nNeukaledonien;NC;119,33174;XPF;01.12.2026;31.12.2026;;\r\nNiger;NE;655,957;XOF;01.12.2026;31.12.2026;;\r\nNigeria;NG;1502,6717;NGN;01.12.2026;31.12.2026;;\r\nNordmazedonien;MK;61,4973;MKD;01.12.2026;31.12.2026;;\r\nOman;OM;0,42843;OMR;01.12.2026;31.12.2026;;\r\nPakistan;PK;309,89;PKR;01.12.2026;31.12.2026;;\r\nParaguay;PY;6613,475;PYG;01.12.2026;31.12.2026;;\r\nPeru;PE;3,846;PEN;01.12.2026;31.12.2026;;\r\nRuanda;RW;1653,3552;RWF;01.12.2026;31.12.2026;;\r\nSaudi-Arabien;SA;4,1895;SAR;01.12.2026;31.12.2026;;\r\nSenegal;SN;655,957;XOF;01.12.2026;31.12.2026;;\r\nSerbien;XS;117,5367;RSD;01.12.2026;31.12.2026;;\r\nSeychellen;SC;16,4982;SCR;01.12.2026;31.12.2026;;\r\nSri
+        Lanka;LK;372,40685;LKR;01.12.2026;31.12.2026;;\r\nSt. Kitts und Nevis;KN;3,0193;XCD;01.12.2026;31.12.2026;;\r\nSt.
+        Lucia;LC;3,0193;XCD;01.12.2026;31.12.2026;;\r\nSt. Vincent und die Grenadinen;VC;3,0193;XCD;01.12.2026;31.12.2026;;\r\nSudan;SD;5323,855;SDG;01.12.2026;31.12.2026;;\r\nSyrien
+        Arabische Republik;SY;135,835;SYP;01.12.2026;31.12.2026;;\r\nTadschikistan;TJ;10,3118;TJS;01.12.2026;31.12.2026;;\r\nTaiwan;TW;36,36;TWD;01.12.2026;31.12.2026;;\r\nTansania;TZ;2937,5503;TZS;01.12.2026;31.12.2026;;\r\nTogo;TG;655,957;XOF;01.12.2026;31.12.2026;;\r\nTschad;TD;655,957;XAF;01.12.2026;31.12.2026;;\r\nTunesien;TN;3,33815;TND;01.12.2026;31.12.2026;;\r\nTurkmenistan;TM;3,9172;TMT;01.12.2026;31.12.2026;;\r\nUganda;UG;4865,205;UGX;01.12.2026;31.12.2026;;\r\nUkraine;UA;50,6796;UAH;01.12.2026;31.12.2026;;\r\nUruguay;UY;44,8779;UYU;01.12.2026;31.12.2026;;\r\nUsbekistan;UZ;13444,18;UZS;01.12.2026;31.12.2026;;\r\nVenezuela;VE;990,0148;VES;01.12.2026;31.12.2026;;\r\nVereinigte
+        Arabische Emirate;AE;4,10292;AED;01.12.2026;31.12.2026;;\r\nVietnam;VN;29006,345;VND;01.12.2026;31.12.2026;;\r\nWallis
+        und Futuna;WF;119,33174;XPF;01.12.2026;31.12.2026;;\r\nWeißrussland;BY;3,2801;BYN;01.12.2026;31.12.2026;;\r\nZentralafrikanische
+        Republik;CF;655,957;XAF;01.12.2026;31.12.2026;;\r\n"
+  recorded_at: Tue, 29 Dec 2026 20:50:10 GMT
+recorded_with: VCR 6.4.1
