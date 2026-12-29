@@ -24,7 +24,13 @@ class Provider < Sequel::Model(:providers)
   plugin :static_cache
 
   # Reviewed non-currency labels remain available in provider history without triggering unknown-currency alerts.
-  NON_CURRENCY_CODES = { "NB" => ["I44", "TWI"], "RBA" => ["FXRTWI"], "RBNZ" => ["TWI"] }.freeze
+  # DOUANE's are its own labels for the Liechtenstein franc, Sahrawi peseta and the dollar of Ecuador.
+  NON_CURRENCY_CODES = {
+    "DOUANE" => ["CHL", "EHP", "USE"],
+    "NB" => ["I44", "TWI"],
+    "RBA" => ["FXRTWI"],
+    "RBNZ" => ["TWI"],
+  }.freeze
 
   # A fetched batch is ingested a slice at a time, each in its own transaction. A quarter of a provider's daily history
   # refreshes one blend chunk and holds the write lock well under the busy timeout; a year held it for minutes.

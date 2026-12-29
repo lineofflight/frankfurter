@@ -1,0 +1,375 @@
+---
+http_interactions:
+- request:
+    method: get
+    uri: https://www.douane.gouv.fr/debweb/cf.srv?etape=menuTaux
+    body:
+      encoding: ASCII-8BIT
+      string: ''
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Connection:
+      - close
+      Host:
+      - www.douane.gouv.fr
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Tue, 29 Dec 2026 20:50:46 GMT
+      Server:
+      - DGDDI-WS
+      Set-Cookie:
+      - JSESSIONID=CD00C7CC49EC10856A59542075FAD030.serv38_ideb_prod_ihm; Path=/debweb;
+        HttpOnly; Secure
+      Content-Length:
+      - '1824'
+      Cache-Control:
+      - max-age=0, no-cache, no-store, max-age=0, must-revalidate
+      Expires:
+      - Tue, 29 Dec 2026 20:50:46 GMT
+      Vary:
+      - Accept-Encoding
+      Pragma:
+      - no-cache
+      Content-Type:
+      - text/html;charset=ISO-8859-1
+      Connection:
+      - close
+    body:
+      encoding: ISO-8859-1
+      string: "<!DOCTYPE html>\n\n<html lang=\"fr\">\n<head>\n\n<link\n\thref=\"css/Appli.css\"\n\ttype=text/css\n\trel=stylesheet
+        />\n<link\n\thref=\"css/web.css\"\n\ttype=text/css\n\trel=stylesheet />\n<script\n\ttype=\"javascript\"\n\tsrc=\"js/Appli.js\"></script>\n\n<title>Accueil</title>\n</head>\n<body>\n\n<!--
+        table générale -->\n<!--  height=\"100%\" \t-->\n<table\n\twidth=\"100%\"\n\tborder=\"0\"\n\tcellpadding=\"0\"\n\tcellspacing=\"0\">\n\t<!--
+        ligne principale -->\n\t<tr class=\"PaddingLeft\">\n\t\t<td valign=\"top\"><!--
+        titre page -->\n\t\t<table\n\t\t\twidth=\"100%\"\n\t\t\tborder=\"0\"\n\t\t\tcellpadding=\"0\"\n\t\t\tcellspacing=\"0\">\n\t\t\t<tr>\n\t\t\t\t<td
+        class=\"Title1\">Les taux de change</td>\n\t\t\t</tr>\n\t\t</table>\n\t\t</td>\n\t</tr>\n\t<!--
+        fin ligne principale -->\n\t<tr>\n\t\t<td valign=\"top\">\n\t\t<table width=\"100%\">\n\t\t\t<tr>\n\t\t\t\t<!--
+        début explications menus -->\n\t\t\t\t<td>\n\t\t\t\t<br/>\n\t\t\t\t<br/>\n\t\t\t\t<ul
+        class=\"Menu1\">\n\t\t\t\t\t\n\t\t\t\t<li><a\n\t\t\t\t\tclass=\"LienServices\"\n\t\t\t\t\thref=\"cf.srv?etape=initRechTauxTaux\">Consultation
+        des taux et conversions (depuis le 01/01/2004)</a></li>\n\t\t\t\t<!-- \n\t\t\t\t<li><a\n\t\t\t\t\tclass=\"LienServices\"\n\t\t\t\t\thref=\"cf.srv?etape=initTelechargementTauxTaux\">Téléchargement
+        \ </a></li>\n\t\t\t\t\t-->\n\t\t\t\t<li><a\n\t\t\t\t\tclass=\"LienServices\"\n\t\t\t\t\thref=\"cf.srv?etape=initTelechargementTaux\">Téléchargement
+        \ </a></li>\t\t\t\t\t\n\t\t\t\t</ul>\n\t\t\t\t\n\t\t\t\t</td>\n\t\t\t\t<!--
+        fin explications menus -->\n\n\t\t\t</tr>\n\t\t</table>\n\t\t</td>\n\t</tr>\n\n\n</table>\n\n<center>\n<br/>\n<table>\n\t<tr
+        valign=\"middle\">\t\n\t\t<td>\n\t\t\t<a href=\"https://voxusagers.numerique.gouv.fr/Demarches/772?&view-mode=formulaire-avis&nd_mode=en-ligne-enti%C3%A8rement&nd_source=button&key=f8d223315b4bdfe39f376f49d74edee5\"
+        target=\"_blank\">\n\t\t\t  <img src=\"https://voxusagers.numerique.gouv.fr/static/bouton-bleu.svg\"
+        alt=\"Je donne mon avis\" title=\"Je donne mon avis sur cette démarche\" height=\"40\"/>\n\t\t\t</a>\n\t\t</td>\n\t</tr>\n</table>\n</center>\n<!--
+        fin table principale -->\n</body>\n</html>\n"
+  recorded_at: Tue, 29 Dec 2026 20:50:46 GMT
+- request:
+    method: get
+    uri: https://www.douane.gouv.fr/debweb/cf.srv?annee=2004&etape=traitementTauxTele&mois=01&suivant=Telecharger%20les%20Taux
+    body:
+      encoding: ASCII-8BIT
+      string: ''
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Cookie:
+      - JSESSIONID=CD00C7CC49EC10856A59542075FAD030.serv38_ideb_prod_ihm
+      Connection:
+      - close
+      Host:
+      - www.douane.gouv.fr
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Tue, 29 Dec 2026 20:50:46 GMT
+      Server:
+      - DGDDI-WS
+      Content-Disposition:
+      - attachment; filename="TAUX_20040101.csv";
+      Content-Length:
+      - '2776'
+      Cache-Control:
+      - max-age=0, no-cache, no-store, max-age=0, must-revalidate
+      Expires:
+      - Tue, 29 Dec 2026 20:50:46 GMT
+      Vary:
+      - Accept-Encoding
+      Pragma:
+      - no-cache
+      Content-Type:
+      - multipart/zip
+      Connection:
+      - close
+    body:
+      encoding: ASCII-8BIT
+      string: |
+        Libelle pays;Code Pays;Date Debut validite;Date Fin Validite;Cours;Code Monnaie
+        ANDORRE;AD;01/01/2004;;1;EUR;
+        EMI.ARAB;AE;01/01/2004;31/01/2004;4.39965000000000028279600883251987397670745849609375;AED;
+        ANTIGUA;AG;01/01/2004;31/01/2004;3.198389999999999844249032321386039257049560546875;XCD;
+        ANGUILLA;AI;01/01/2004;31/01/2004;3.198389999999999844249032321386039257049560546875;XCD;
+        AUTRICHE;AT;01/01/2004;;1;EUR;
+        AUSTRAL.;AU;01/01/2004;31/01/2004;1.6727000000000000756728013584506697952747344970703125;AUD;
+        BURKINA;BF;01/01/2004;31/07/2011;655.9569999999999936335370875895023345947265625;CFA;
+        BENIN;BJ;01/01/2004;31/07/2011;655.9569999999999936335370875895023345947265625;CFA;
+        CANADA;CA;01/01/2004;31/01/2004;1.6349000000000000198951966012828052043914794921875;CAD;
+        CEN.AFRI;CF;01/01/2004;31/07/2011;655.9569999999999936335370875895023345947265625;CFA;
+        CONGO(R);CG;01/01/2004;31/07/2011;655.9569999999999936335370875895023345947265625;CFA;
+        SUISSE;CH;01/01/2004;31/01/2004;1.5589999999999999413802242997917346656322479248046875;CHF;
+        CHINE;CN;01/01/2004;31/01/2004;9.9150200000000001665512172621674835681915283203125;CNY;
+        CUBA;CU;01/01/2004;31/01/2004;1.1978999999999999648281345798750407993793487548828125;CUP;
+        DANEMARK;DK;01/01/2004;31/01/2004;7.4429999999999996163069226895458996295928955078125;DKK;
+        EQUATEUR;EC;01/01/2004;31/01/2004;1.1994000000000000216715534406830556690692901611328125;USE;
+        FRANCE;FR;01/01/2004;;1;EUR;
+        GABON;GA;01/01/2004;31/07/2011;655.9569999999999936335370875895023345947265625;CFA;
+        ROY.UNI;GB;01/01/2004;31/01/2004;0.70174999999999998490096686509787105023860931396484375;GBP;
+        HONGKONG;HK;01/01/2004;31/01/2004;9.6349999999999997868371792719699442386627197265625;HKD;
+        IRAN;IR;01/01/2004;31/01/2004;10028.183399999999892315827310085296630859375;IRR;
+        JAPON;JP;01/01/2004;31/01/2004;133.1200000000000045474735088646411895751953125;JPY;
+        COR.ND;KP;01/01/2004;31/01/2004;1079.4600000000000363797880709171295166015625;KPW;
+        LIECHTEN;LI;01/01/2004;31/01/2004;1.54839999999999999857891452847979962825775146484375;CHL;
+        N.CALEDO;NC;01/01/2004;16/06/2013;119.331739999999996371116139926016330718994140625;CFP;
+        POLYNES.;PF;01/01/2004;16/06/2013;119.331739999999996371116139926016330718994140625;CFP;
+        STMARIN;SM;01/01/2004;;1;EUR;
+        SYRIE;SY;01/01/2004;31/01/2004;61.38340000000000173940861714072525501251220703125;SYP;
+        TURQUIE;TR;01/01/2004;27/01/2004;1770408;TRL;
+        TURQUIE;TR;28/01/2004;31/01/2004;1677660;TRL;
+        EUAN;US;01/01/2004;31/01/2004;1.240699999999999914024328973027877509593963623046875;USD;
+        VENEZUEL;VE;01/01/2004;31/01/2004;1914.240000000000009094947017729282379150390625;VEB;
+        R.AF.SUD;ZA;01/01/2004;20/01/2004;8.4762000000000004007461029686965048313140869140625;ZAR;
+        R.AF.SUD;ZA;21/01/2004;31/01/2004;9.062200000000000699174051987938582897186279296875;ZAR;
+  recorded_at: Tue, 29 Dec 2026 20:50:46 GMT
+- request:
+    method: get
+    uri: https://www.douane.gouv.fr/debweb/cf.srv?annee=2026&etape=traitementTauxTele&mois=12&suivant=Telecharger%20les%20Taux
+    body:
+      encoding: ASCII-8BIT
+      string: ''
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Cookie:
+      - JSESSIONID=CD00C7CC49EC10856A59542075FAD030.serv38_ideb_prod_ihm
+      Connection:
+      - close
+      Host:
+      - www.douane.gouv.fr
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Tue, 29 Dec 2026 20:50:46 GMT
+      Server:
+      - DGDDI-WS
+      Content-Disposition:
+      - attachment; filename="TAUX_20261201.csv";
+      Content-Length:
+      - '3081'
+      Cache-Control:
+      - max-age=0, no-cache, no-store, max-age=0, must-revalidate
+      Expires:
+      - Tue, 29 Dec 2026 20:50:46 GMT
+      Vary:
+      - Accept-Encoding
+      Pragma:
+      - no-cache
+      Content-Type:
+      - multipart/zip
+      Connection:
+      - close
+    body:
+      encoding: ASCII-8BIT
+      string: |-
+        Libelle pays;Code Pays;Date Debut validite;Date Fin Validite;Cours;Code Monnaie
+        ANDORRE;AD;01/01/2004;;1;EUR;
+        EMI.ARAB;AE;01/12/2026;31/12/2026;4.02958999999999978314235704601742327213287353515625;AED;
+        ANTIGUA;AG;01/12/2026;31/12/2026;2.970540000000000180335746335913427174091339111328125;XCD;
+        ANGUILLA;AI;01/12/2026;31/12/2026;2.970540000000000180335746335913427174091339111328125;XCD;
+        AUTRICHE;AT;01/01/2004;;1;EUR;
+        AUSTRAL.;AU;01/12/2026;31/12/2026;1.629399999999999959499064061674289405345916748046875;AUD;
+        BURKINA;BF;01/08/2011;;655.9569999999999936335370875895023345947265625;XOF;
+        BENIN;BJ;01/08/2011;;655.9569999999999936335370875895023345947265625;XOF;
+        CANADA;CA;01/12/2026;31/12/2026;1.56899999999999995026200849679298698902130126953125;CAD;
+        CEN.AFRI;CF;01/08/2011;;655.9569999999999936335370875895023345947265625;XAF;
+        CONGO(R);CG;01/08/2011;;655.9569999999999936335370875895023345947265625;XAF;
+        SUISSE;CH;01/12/2026;31/12/2026;0.92430000000000001048050535246147774159908294677734375;CHF;
+        CHINE;CN;01/12/2026;31/12/2026;7.31625999999999976353137753903865814208984375;CNH;
+        CHINE;CN;01/12/2026;31/12/2026;7.312599999999999766941982670687139034271240234375;CNY;
+        CUBA;CU;01/12/2026;31/12/2026;1.100000000000000088817841970012523233890533447265625;CUC;
+        DANEMARK;DK;01/12/2026;31/12/2026;7.47440000000000015489831639570184051990509033203125;DKK;
+        SAH.OCC.;EH;01/01/2013;;166.385999999999995679900166578590869903564453125;EHP;
+        SAH.OCC.;EH;01/12/2026;31/12/2026;10.9397999999999999687361196265555918216705322265625;MAD;
+        FRANCE;FR;01/01/2004;;1;EUR;
+        GABON;GA;01/08/2011;;655.9569999999999936335370875895023345947265625;XAF;
+        ROY.UNI;GB;01/12/2026;31/12/2026;0.832899999999999973709918776876293122768402099609375;GBP;
+        HONGKONG;HK;01/12/2026;31/12/2026;8.6062999999999991729282555752433836460113525390625;HKD;
+        IRAN;IR;01/12/2026;31/12/2026;1508507;IRR;
+        JAPON;JP;01/12/2026;31/12/2026;174.849999999999994315658113919198513031005859375;JPY;
+        COMORES;KM;01/01/2011;;491.967750000000023646862246096134185791015625;KMF;
+        COR.ND;KP;01/12/2026;31/12/2026;1461.029999999999972715158946812152862548828125;KPW;
+        LIECHTEN;LI;01/12/2026;31/12/2026;0.92430000000000001048050535246147774159908294677734375;CHF;
+        N.CALEDO;NC;01/08/2011;;119.331739999999996371116139926016330718994140625;XPF;
+        POLYNES.;PF;01/08/2011;;119.331739999999996371116139926016330718994140625;XPF;
+        STMARIN;SM;01/01/2004;;1;EUR;
+        SOUD.SUD;SS;01/12/2026;31/12/2026;658.54700000000002546585164964199066162109375;SSP;
+        SYRIE;SY;01/12/2026;31/12/2026;616.4052000000000361978891305625438690185546875;SYP;
+        TURQUIE;TR;01/12/2026;31/12/2026;55.3196999999999974306774674914777278900146484375;TRY;
+        EUAN;US;01/12/2026;31/12/2026;1.0967999999999999971578290569595992565155029296875;USD;
+        VENEZUEL;VE;01/12/2026;31/12/2026;1004.8600000000000136424205265939235687255859375;VES;
+        R.AF.SUD;ZA;01/12/2026;31/12/2026;18.889700000000001267608240596018731594085693359375;ZAR;
+        ZIMBABWE;ZW;01/12/2026;31/12/2026;1.0967999999999999971578290569595992565155029296875;USD;
+        ZIMBABWE;ZW;01/12/2026;31/12/2026;7.312599999999999766941982670687139034271240234375;CNY;
+  recorded_at: Tue, 29 Dec 2026 20:50:46 GMT
+- request:
+    method: get
+    uri: https://www.douane.gouv.fr/debweb/cf.srv?annee=2027&etape=traitementTauxTele&mois=01&suivant=Telecharger%20les%20Taux
+    body:
+      encoding: ASCII-8BIT
+      string: ''
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Cookie:
+      - JSESSIONID=CD00C7CC49EC10856A59542075FAD030.serv38_ideb_prod_ihm
+      Connection:
+      - close
+      Host:
+      - www.douane.gouv.fr
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Tue, 29 Dec 2026 20:50:46 GMT
+      Server:
+      - DGDDI-WS
+      Content-Disposition:
+      - attachment; filename="TAUX_20270101.csv";
+      Content-Length:
+      - '3100'
+      Cache-Control:
+      - max-age=0, no-cache, no-store, max-age=0, must-revalidate
+      Expires:
+      - Tue, 29 Dec 2026 20:50:46 GMT
+      Vary:
+      - Accept-Encoding
+      Pragma:
+      - no-cache
+      Content-Type:
+      - multipart/zip
+      Connection:
+      - close
+    body:
+      encoding: ASCII-8BIT
+      string: |-
+        Libelle pays;Code Pays;Date Debut validite;Date Fin Validite;Cours;Code Monnaie
+        ANDORRE;AD;01/01/2004;;1;EUR;
+        EMI.ARAB;AE;01/01/2027;31/01/2027;3.91997000000000017649881556280888617038726806640625;AED;
+        ANTIGUA;AG;01/01/2027;31/01/2027;2.888999999999999790389892950770445168018341064453125;XCD;
+        ANGUILLA;AI;01/01/2027;31/01/2027;2.888999999999999790389892950770445168018341064453125;XCD;
+        AUTRICHE;AT;01/01/2004;;1;EUR;
+        AUSTRAL.;AU;01/01/2027;31/01/2027;1.64369999999999993889332472463138401508331298828125;AUD;
+        BURKINA;BF;01/08/2011;;655.9569999999999936335370875895023345947265625;XOF;
+        BENIN;BJ;01/08/2011;;655.9569999999999936335370875895023345947265625;XOF;
+        CANADA;CA;01/01/2027;31/01/2027;1.535600000000000076028072726330719888210296630859375;CAD;
+        CEN.AFRI;CF;01/08/2011;;655.9569999999999936335370875895023345947265625;XAF;
+        CONGO(R);CG;01/08/2011;;655.9569999999999936335370875895023345947265625;XAF;
+        SUISSE;CH;01/01/2027;31/01/2027;0.92490000000000005542233338928781449794769287109375;CHF;
+        CHINE;CN;01/01/2027;31/01/2027;7.16190999999999977632114678272046148777008056640625;CNH;
+        CHINE;CN;01/01/2027;31/01/2027;7.15749999999999975131004248396493494510650634765625;CNY;
+        CUBA;CU;01/01/2027;31/01/2027;1.0700000000000000621724893790087662637233734130859375;CUC;
+        DANEMARK;DK;01/01/2027;31/01/2027;7.4756000000000000227373675443232059478759765625;DKK;
+        SAH.OCC.;EH;01/01/2013;;166.385999999999995679900166578590869903564453125;EHP;
+        SAH.OCC.;EH;01/01/2027;31/01/2027;11.0054999999999996163069226895458996295928955078125;MAD;
+        FRANCE;FR;01/01/2004;;1;EUR;
+        GABON;GA;01/08/2011;;655.9569999999999936335370875895023345947265625;XAF;
+        ROY.UNI;GB;01/01/2027;31/01/2027;0.836699999999999999289457264239899814128875732421875;GBP;
+        HONGKONG;HK;01/01/2027;31/01/2027;8.3684999999999991615595718030817806720733642578125;HKD;
+        IRAN;IR;01/01/2027;31/01/2027;2170309.21480000019073486328125;IRR;
+        JAPON;JP;01/01/2027;31/01/2027;172.729999999999989768184605054557323455810546875;JPY;
+        COMORES;KM;01/01/2011;;491.967750000000023646862246096134185791015625;KMF;
+        COR.ND;KP;01/01/2027;31/01/2027;1081.929100000000062209437601268291473388671875;KPW;
+        LIECHTEN;LI;01/01/2027;31/01/2027;0.92490000000000005542233338928781449794769287109375;CHF;
+        N.CALEDO;NC;01/08/2011;;119.331739999999996371116139926016330718994140625;XPF;
+        POLYNES.;PF;01/08/2011;;119.331739999999996371116139926016330718994140625;XPF;
+        STMARIN;SM;01/01/2004;;1;EUR;
+        SOUD.SUD;SS;01/01/2027;31/01/2027;640.6829999999999927240423858165740966796875;SSP;
+        SYRIE;SY;01/01/2027;31/01/2027;616.4052000000000361978891305625438690185546875;SYP;
+        TURQUIE;TR;01/01/2027;31/01/2027;54.9523999999999972487785271368920803070068359375;TRY;
+        EUAN;US;01/01/2027;31/01/2027;1.0678000000000000824229573481716215610504150390625;USD;
+        VENEZUEL;VE;01/01/2027;31/01/2027;1009.1100000000000136424205265939235687255859375;VES;
+        R.AF.SUD;ZA;01/01/2027;31/01/2027;18.9923000000000001818989403545856475830078125;ZAR;
+        ZIMBABWE;ZW;01/01/2027;31/01/2027;1.0678000000000000824229573481716215610504150390625;USD;
+        ZIMBABWE;ZW;01/01/2027;31/01/2027;7.15749999999999975131004248396493494510650634765625;CNY;
+  recorded_at: Tue, 29 Dec 2026 20:50:46 GMT
+- request:
+    method: get
+    uri: https://www.douane.gouv.fr/debweb/cf.srv?annee=2027&etape=traitementTauxTele&mois=02&suivant=Telecharger%20les%20Taux
+    body:
+      encoding: ASCII-8BIT
+      string: ''
+    headers:
+      User-Agent:
+      - Mozilla/5.0 (compatible; Frankfurter; +https://github.com/lineofflight/frankfurter)
+      Accept:
+      - "*/*"
+      Cookie:
+      - JSESSIONID=CD00C7CC49EC10856A59542075FAD030.serv38_ideb_prod_ihm
+      Connection:
+      - close
+      Host:
+      - www.douane.gouv.fr
+  response:
+    status:
+      code: 200
+      message: OK
+    headers:
+      Date:
+      - Tue, 29 Dec 2026 20:50:46 GMT
+      Server:
+      - DGDDI-WS
+      Content-Disposition:
+      - attachment; filename="TAUX_20270201.csv";
+      Content-Length:
+      - '890'
+      Cache-Control:
+      - max-age=0, no-cache, no-store, max-age=0, must-revalidate
+      Expires:
+      - Tue, 29 Dec 2026 20:50:46 GMT
+      Vary:
+      - Accept-Encoding
+      Pragma:
+      - no-cache
+      Content-Type:
+      - multipart/zip
+      Connection:
+      - close
+    body:
+      encoding: ASCII-8BIT
+      string: |
+        Libelle pays;Code Pays;Date Debut validite;Date Fin Validite;Cours;Code Monnaie
+        ANDORRE;AD;01/01/2004;;1;EUR;
+        AUTRICHE;AT;01/01/2004;;1;EUR;
+        BURKINA;BF;01/08/2011;;655.9569999999999936335370875895023345947265625;XOF;
+        BENIN;BJ;01/08/2011;;655.9569999999999936335370875895023345947265625;XOF;
+        CEN.AFRI;CF;01/08/2011;;655.9569999999999936335370875895023345947265625;XAF;
+        CONGO(R);CG;01/08/2011;;655.9569999999999936335370875895023345947265625;XAF;
+        SAH.OCC.;EH;01/01/2013;;166.385999999999995679900166578590869903564453125;EHP;
+        FRANCE;FR;01/01/2004;;1;EUR;
+        GABON;GA;01/08/2011;;655.9569999999999936335370875895023345947265625;XAF;
+        COMORES;KM;01/01/2011;;491.967750000000023646862246096134185791015625;KMF;
+        N.CALEDO;NC;01/08/2011;;119.331739999999996371116139926016330718994140625;XPF;
+        POLYNES.;PF;01/08/2011;;119.331739999999996371116139926016330718994140625;XPF;
+        STMARIN;SM;01/01/2004;;1;EUR;
+  recorded_at: Tue, 29 Dec 2026 20:50:46 GMT
+recorded_with: VCR 6.4.1
