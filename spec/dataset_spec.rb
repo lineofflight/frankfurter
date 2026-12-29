@@ -108,12 +108,14 @@ describe Dataset do
   end
 
   describe "#publishes_missed" do
-    def build_dataset(schedule, cadence: "daily")
-      Dataset.new do |d|
+    def build_dataset(schedule, cadence: "daily", country_code: nil)
+      dataset = Dataset.new do |d|
         d.key = "EXAMPLE"
         d.publish_schedule = schedule
         d.publish_cadence = cadence if schedule
       end
+      dataset.associations[:provider] = Provider.new { |p| p.country_code = country_code }
+      dataset
     end
 
     it "returns nil when publish_schedule is nil" do
@@ -184,6 +186,87 @@ describe Dataset do
         mondays.stub(:end_date, "2026-04-06") do
           _(mondays.publishes_missed(reference_date: Date.new(2026, 4, 24))).must_equal(2)
         end
+      end
+    end
+
+    describe "with daily cadence and public holidays" do
+      let(:weekdays) { "*/30 14-16 * * 1-5" }
+
+      def missed(schedule, country_code, last_date, reference_date, cadence: "daily")
+        build_dataset(schedule, cadence:, country_code:)
+          .publishes_missed(last_date:, reference_date: Date.parse(reference_date))
+      end
+
+      it "skips TARGET holidays for the ECB" do
+        # Wed 2025-12-24 to Wed 2025-12-31 exclusive: Thu 25 and Fri 26 are holidays, Mon 29 and Tue 30 are not.
+        _(missed(weekdays, "EU", "2025-12-24", "2025-12-31")).must_equal(2)
+      end
+
+      it "skips Federal Reserve holidays for the US" do
+        # Independence Day falls on Sat 2026-07-04 and is observed on Fri 3. Thanksgiving is Thu 2026-11-26.
+        _(missed(weekdays, "US", "2026-07-02", "2026-07-07")).must_equal(1)
+        _(missed(weekdays, "US", "2026-11-25", "2026-11-28")).must_equal(1)
+      end
+
+      it "skips substitute bank holidays for England" do
+        # Boxing Day falls on Sat 2026-12-26 and is observed on Mon 28.
+        _(missed(weekdays, "GB", "2026-12-24", "2026-12-30")).must_equal(1)
+      end
+
+      it "skips national holidays where the country has a calendar of its own" do
+        # Polish Independence Day, Wed 2026-11-11.
+        _(missed(weekdays, "PL", "2026-11-10", "2026-11-13")).must_equal(1)
+      end
+
+      it "counts informal holidays" do
+        # Tłusty czwartek, Thu 2026-02-12, is an informal holiday in Poland.
+        _(Holidays.on(Date.new(2026, 2, 12), :pl, :informal)).wont_be_empty
+        _(missed(weekdays, "PL", "2026-02-11", "2026-02-13")).must_equal(1)
+      end
+
+      it "counts national holidays on which the central bank follows TARGET" do
+        # Italian Republic Day, Tue 2026-06-02.
+        _(missed(weekdays, "IT", "2026-06-01", "2026-06-03")).must_equal(1)
+      end
+
+      it "counts holidays through which the source publishes" do
+        # Christmas, Fri 2026-12-25, is a holiday in Ukraine, but the NBU sets rates for it.
+        _(missed(weekdays, "UA", "2026-12-24", "2026-12-26")).must_equal(1)
+      end
+
+      it "counts holidays on a seven-day schedule" do
+        _(missed("*/30 1-3 * * *", "US", "2026-12-24", "2026-12-28")).must_equal(3)
+      end
+
+      it "counts every scheduled day when the country has no calendar or there is no country" do
+        ["GH", nil].each do |country_code|
+          _(missed(weekdays, country_code, "2025-12-24", "2025-12-31")).must_equal(4)
+        end
+      end
+
+      it "returns 0 without looking up holidays when caught up" do
+        Holidays.stub(:between, ->(*) { flunk("looked up holidays") }) do
+          _(missed(weekdays, "EU", "2025-12-23", "2025-12-24")).must_equal(0)
+          _(missed(weekdays, "EU", "2025-12-24", "2025-12-24")).must_equal(0)
+          _(missed(weekdays, "EU", "2025-12-26", "2025-12-24")).must_equal(0)
+        end
+      end
+
+      it "ignores holidays for coarser cadences" do
+        schedules = { "weekly" => "0 12 * * 4", "monthly" => "0 12 25 * *", "quarterly" => "0 12 1 1,4,7,10 *" }
+
+        Holidays.stub(:between, ->(*) { flunk("looked up holidays") }) do
+          schedules.each do |cadence, schedule|
+            with_country = missed(schedule, "EU", "2025-06-30", "2026-01-02", cadence:)
+
+            _(with_country).must_equal(missed(schedule, nil, "2025-06-30", "2026-01-02", cadence:))
+            _(with_country).must_be(:>, 0)
+          end
+        end
+      end
+
+      it "maps countries only to calendars the gem defines" do
+        _(Dataset::HOLIDAY_REGIONS.values.compact - Holidays.available_regions).must_be_empty
       end
     end
 
