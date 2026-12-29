@@ -1,0 +1,30 @@
+{
+  "key": "KCS",
+  "name": "Korea Customs Service",
+  "country_code": "KR",
+  "terms_url": "https://www.data.go.kr/data/15101230/openapi.do",
+  "datasets": [
+    {
+      "key": "KCS.IMPORT",
+      "default": true,
+      "rate_type": "import customs rate",
+      "frequency": "weekly",
+      "pivot_currency": "KRW",
+      "data_url": "https://unipass.customs.go.kr/clip/com/bsopcomn/baseinfo/otsd/COM0101049Q.do",
+      "publish_schedule": "0 3-12 * * 4-6",
+      "publish_cadence": "weekly",
+      "coverage_start": "1996-03-10"
+    },
+    {
+      "key": "KCS.EXPORT",
+      "default": false,
+      "rate_type": "export customs rate",
+      "frequency": "weekly",
+      "pivot_currency": "KRW",
+      "data_url": "https://unipass.customs.go.kr/clip/com/bsopcomn/baseinfo/otsd/COM0101049Q.do",
+      "publish_schedule": "0 3-12 * * 4-6",
+      "publish_cadence": "weekly",
+      "coverage_start": "1994-10-10"
+    }
+  ]
+}
