@@ -27,6 +27,7 @@ GEM
     hana (1.3.7)
     hashdiff (2.0.1)
     hashery (2.2.2)
+    holidays (11.9.1)
     http (6.0.7)
       http-cookie (~> 1.0)
       llhttp (~> 0.6.1)
@@ -226,6 +227,7 @@ DEPENDENCIES
   cgi
   csv
   foreman
+  holidays
   http
   irb
   json

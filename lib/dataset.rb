@@ -2,6 +2,7 @@
 
 require "db"
 require "fugit"
+require "holidays"
 require "rate"
 
 # A named rate series an institution publishes, with its own frequency, schedule and metadata. Rates, rollups, spikes,
@@ -18,6 +19,23 @@ class Dataset < Sequel::Model(:datasets)
   # Carry-forward window per observation frequency and publish cadence (#646). A daily value goes stale in two weeks; a
   # fortnightly, monthly or quarterly value stands for its whole period plus the lag before the next one lands.
   LOOKBACK_DAYS = { "daily" => 14, "weekly" => 14, "fortnightly" => 28, "monthly" => 45, "quarterly" => 120 }.freeze
+
+  # Countries whose sources don't follow the national calendar in the holidays gem, checked against the dates they
+  # published. Nil where a source publishes on holidays or the gem has the wrong ones.
+  HOLIDAY_REGIONS = {
+    "BY" => nil,
+    "CH" => nil,
+    "CR" => nil,
+    "EU" => :ecbtarget,
+    "GB" => :gb_eng,
+    "IL" => nil,
+    "IS" => :ecbtarget, # The gem's :is counts folk days such as Bolludagur
+    "IT" => :ecbtarget,
+    "KZ" => nil,
+    "LT" => :ecbtarget,
+    "UA" => nil,
+    "US" => :federalreserve,
+  }.freeze
 
   class << self
     # Keys of datasets whose values stand for longer than a day. Their rows never enter the blend or the currency
@@ -123,11 +141,30 @@ class Dataset < Sequel::Model(:datasets)
   private
 
   def count_fire_days(cron, last_date, reference_date)
-    count = 0
-    ((last_date + 1)..(reference_date - 1)).each do |date|
-      count += 1 if cron_fires_on?(cron, date)
+    from = last_date + 1
+    to = reference_date - 1
+    return 0 if from > to
+
+    holidays = holidays_between(cron, from, to)
+    (from..to).count { |date| !holidays.include?(date) && cron_fires_on?(cron, date) }
+  end
+
+  # A source that publishes seven days a week takes no holidays off either.
+  def holidays_between(cron, from, to)
+    region = holiday_region if cron.weekdays
+    return [] unless region
+
+    Holidays.between(from, to, region, :observed).to_set { |holiday| holiday[:date] }
+  end
+
+  def holiday_region
+    country_code = provider&.country_code
+    return unless country_code
+
+    HOLIDAY_REGIONS.fetch(country_code) do
+      region = country_code.downcase.to_sym
+      region if Holidays.available_regions.include?(region)
     end
-    count
   end
 
   def cron_fires_on?(cron, date)
