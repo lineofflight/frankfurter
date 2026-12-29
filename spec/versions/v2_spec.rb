@@ -523,6 +523,15 @@ describe Versions::V2 do
       end
     end
 
+    it "returns the slot when sending the first batch fails" do
+      Versions::V2::RateQuery.stub(:heavy_slots, slots) do
+        _, _, body = app.call(Rack::MockRequest.env_for(heavy_path, "HTTP_ACCEPT" => "application/x-ndjson"))
+
+        _ { body.each { |chunk| raise IOError unless chunk.empty? } }.must_raise(IOError)
+        _(slots.held).must_equal(0)
+      end
+    end
+
     it "does not touch the slots for table-served ranges" do
       BlendedRate.rebuild
       slots.try_acquire
@@ -1066,6 +1075,26 @@ describe Versions::V2 do
     parsed = Oj.load(lines.first)
 
     _(parsed["date"]).wont_be_nil
+  end
+
+  it "batches the stream without changing decimal or nested provider bytes" do
+    params = { from: year_start, to: year_end, expand: "providers", providers: "ECB,BOC" }
+    records = Versions::V2::RateQuery.new(params).to_a
+    lines = records.map { |record| PlainDecimal.dump(record) }
+    path = "/rates?#{Rack::Utils.build_query(params)}"
+    formats = {
+      "application/json" => "[#{lines.join(",")}]",
+      "application/x-ndjson" => "#{lines.join("\n")}\n",
+    }
+    formats.each do |type, expected|
+      status, _, body = app.call(Rack::MockRequest.env_for(path, "HTTP_ACCEPT" => type))
+      chunks = body.to_a
+
+      _(status).must_equal(200)
+      _(chunks.size).must_be(:>, 1)
+      _(chunks.size).must_be(:<, records.size)
+      _(chunks.join).must_equal(expected)
+    end
   end
 
   it "streams a valid JSON array for range queries" do

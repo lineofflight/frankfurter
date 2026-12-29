@@ -64,9 +64,11 @@ class BlendedRate < Sequel::Model(:blended_rates)
     end
 
     # The table serves reads only once it covers full history: an incremental refresh makes it non-empty long before
-    # blend:rebuild has run, and serving a partial table would silently truncate historical ranges.
+    # blend:rebuild has run, and serving a partial table would silently truncate historical ranges. Recheck both minima
+    # on every call. SQLite seeks the date indexes for MIN but can sort the entire filtered table for ORDER BY.
     def ready?
-      first_rate = Rate.blendable.min(:date)
+      first_rate = Rate.blendable.select(Sequel.function(:min, :date))
+        .prepare(:single_value, :first_blendable_date).call
       !first_rate.nil? && dataset.min(:date) == first_rate
     end
 
