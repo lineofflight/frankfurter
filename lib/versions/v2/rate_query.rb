@@ -166,10 +166,7 @@ module Versions
         window = (window - lookback)..window unless window.is_a?(Range)
         return raw_dataset.where(date: window).max(:date) if providers
 
-        # Walk the date index backwards and stop at the first eligible row. Binding the window lets SQLite reuse the
-        # compiled eligibility check across requests. Provider lists can require a sort, so keep MAX above.
-        raw_dataset.where(date: :$from..:$to).order(Sequel.desc(:date)).select(:date).limit(1)
-          .prepare(:single_value, :last_blendable_date).call(from: window.begin, to: window.end)
+        Rate.last_blendable_date(window)
       end
 
       def each_rollup_range(&)
@@ -206,31 +203,62 @@ module Versions
         !@force_live && !providers && !expand_providers? && BlendedRate.ready?
       end
 
-      # Mirrors each_daily_range on materialized rows: per-quote carry-forward reconstructs each anchor's batch (a
-      # snap-back echo keeps a silent quote visible), then emit applies derive, the quotes filter, the identity row, and
-      # rounding. Stored rows are canonical anchor-date values, so a snap-back row equals the value a range anchored at
-      # the row's own date would produce (#570).
-      def each_blended_range
-        seen = Set.new
+      # A carried quote can first become visible when the base arrives days later. Keep the whole snapshot for that
+      # case, but deduplicate before deriving, rounding or sorting. Only dates in the lookback can recur next chunk.
+      def each_blended_range(&)
+        seen = Hash.new { |hash, date| hash[date] = Set.new }
         each_chunk(date_scope) do |chunk_range|
           lookback_start = chunk_range.begin - CarryForward::LOOKBACK_DAYS
+          seen.delete_if { |date, _| date < lookback_start }
           rows = daily_rows(lookback_start..chunk_range.end, stored: true)
-          all_dates = rows.map { |r| r[:date] }.uniq
-          anchors = all_dates.select { |d| chunk_range.cover?(d) }.sort
-          anchors.unshift(chunk_range.begin) unless all_dates.include?(chunk_range.begin)
-          CarryForward.each_snapshot(rows, dates: anchors) do |_anchor, contributors|
-            next if contributors.empty?
-
-            blended = base == PIVOT ? contributors : derive(contributors, target: base)
-            emit_records(blended, contributors) do |record|
-              yield record if seen.add?([record[:quote], record[:date]])
-            end
+          CarryForward.each_blended_snapshot(rows, from: chunk_range.begin) do |snapshot|
+            emit_stored_range(snapshot, seen, &)
           end
         end
 
         # A rebuild that started mid-request deleted the table under our chunked reads. Failing the response keeps the
         # truncation out of caches; a retry lands on the capped live fallback.
         raise "materialized blend rebuilt mid-request" unless BlendedRate.ready?
+      end
+
+      def emit_stored_range(snapshot, seen)
+        target = base
+        selected = quotes
+        bridge = snapshot[target] unless target == PIVOT
+        return unless target == PIVOT || bridge
+
+        batches = Hash.new { |hash, date| hash[date] = {} }
+        newest = nil
+        snapshot.each_value do |row|
+          date = row[:date]
+          inverse = row.equal?(bridge)
+          # As in derive, an explicit pivot quote precedes the synthetic inverse on the same date.
+          next if inverse && snapshot.dig(PIVOT, :date) == date
+
+          quote = inverse ? PIVOT : row[:quote]
+          next if selected && !selected.include?(quote)
+
+          newest = date if !newest || date > newest
+          next unless seen[date].add?(quote)
+
+          rate = inverse ? 1.0 : row[:rate]
+          rate /= bridge[:rate] if bridge
+          batches[date][quote] = round(rate)
+        end
+
+        # Even a duplicate anchors the identity. Only fall back to hidden quotes when the filter hides every row.
+        explicit_identity = target == PIVOT && snapshot.key?(PIVOT)
+        if !explicit_identity && (!selected || selected.include?(target))
+          newest ||= snapshot.values.map { |row| row[:date] }.max
+          batches[newest][target] = 1.0 if seen[newest].add?(target)
+        end
+
+        batches.sort.each do |date, rates|
+          text = date.to_s
+          rates.keys.sort.each do |quote|
+            yield({ date: text, base: target, quote:, rate: rates[quote] })
+          end
+        end
       end
 
       # Latest and single-date mirror each_blended_range with a single anchor: the newest stored row per quote within

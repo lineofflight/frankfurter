@@ -702,7 +702,7 @@ module Versions
 
       it "reads only the requested quotes and the base for a daily range" do
         rebuild_blends
-        read = quotes_read(CarryForward, :each_snapshot, rows_from: :args) do
+        read = quotes_read(CarryForward, :each_blended_snapshot, rows_from: :args) do
           V2::RateQuery.new(base: "CHF", quotes: "GBP,JPY", from: from.to_s, to: to.to_s).to_a
         end
 
@@ -733,7 +733,7 @@ module Versions
 
       it "reads only the requested quotes when the base is the pivot" do
         rebuild_blends
-        read = quotes_read(CarryForward, :each_snapshot, rows_from: :args) do
+        read = quotes_read(CarryForward, :each_blended_snapshot, rows_from: :args) do
           V2::RateQuery.new(base: "USD", quotes: "GBP", from: from.to_s, to: to.to_s).to_a
         end
 
@@ -785,6 +785,40 @@ module Versions
         assert_narrowing_is_invisible(
           scopes[1, 2], [nil, "USD", "GBP", "CHF"], ["GBP", "JPY", "CHF,SEK", "USD", "USD,EUR", "EUR,GBP"],
         )
+      end
+
+      it "rounds each stored quote only when it first becomes visible through the base" do
+        day = to - 30
+        BlendedRate.dataset.multi_insert([
+          { date: Date.parse(Rate.blendable.min(:date)), quote: "JPY", rate: 150.0 },
+          { date: day, quote: "GBP", rate: 0.8 },
+          { date: day + 1, quote: "EUR", rate: 0.9 },
+          { date: day + 2, quote: "EUR", rate: 0.95 },
+        ])
+        query = V2::RateQuery.new(base: "EUR", from: day.to_s, to: (day + 2).to_s)
+        rounded = []
+        rows = query.stub(:round, ->(rate) { rate.tap { rounded << rate } }) { query.to_a }
+
+        _(rounded.size).must_equal(3)
+        _(rows.map { |row| row.values_at(:date, :quote, :rate) }).must_equal([
+          [day.to_s, "GBP", 0.8 / 0.9],
+          [(day + 1).to_s, "EUR", 1.0],
+          [(day + 1).to_s, "USD", 1.0 / 0.9],
+          [(day + 2).to_s, "EUR", 1.0],
+          [(day + 2).to_s, "USD", 1.0 / 0.95],
+        ])
+      end
+
+      it "keeps a stored pivot quote ahead of the inverse on the same date" do
+        day = to - 30
+        BlendedRate.dataset.multi_insert([
+          { date: Date.parse(Rate.blendable.min(:date)), quote: "JPY", rate: 150.0 },
+          { date: day, quote: "EUR", rate: 0.9 },
+          { date: day, quote: "USD", rate: 1.0001 },
+        ])
+        query = V2::RateQuery.new(base: "EUR", quotes: "USD", from: day.to_s, to: day.to_s)
+
+        _(query.to_a).must_equal([{ date: day.to_s, base: "EUR", quote: "USD", rate: 1.1112 }])
       end
 
       # The identity row takes its date from the newest row of the whole batch when the filter leaves nothing else to

@@ -5,6 +5,51 @@ require "rate"
 require "carry_forward"
 
 describe Rate do
+  it "invalidates blend dates on local writes, other connections, eligibility changes and rollbacks" do
+    require "tmpdir"
+    Dir.mktmpdir do |dir|
+      path = File.join(dir, "rates.sqlite3")
+      Sequel.sqlite(path) do |db|
+        db.run("PRAGMA journal_mode=WAL")
+        db.run("CREATE TABLE rates (date DATE, dataset_key TEXT, base TEXT, quote TEXT)")
+        model = Class.new(Rate)
+        model.set_dataset(db[:rates])
+        day = Date.new(2026, 1, 2)
+        window = (day - 1)..(day + 1)
+        pair = { dataset_key: "ECB", base: "USD", quote: "EUR" }
+
+        _(model.first_blendable_date).must_be_nil
+        db[:rates].insert(**pair, date: day)
+
+        _(model.first_blendable_date).must_equal(day.to_s)
+        _(model.last_blendable_date(window)).must_equal(day)
+
+        Sequel.sqlite(path) do |writer|
+          writer[:rates].insert(**pair, date: day - 1)
+          writer[:rates].insert(**pair, date: day + 1)
+        end
+
+        _(model.first_blendable_date).must_equal((day - 1).to_s)
+        _(model.last_blendable_date(window)).must_equal(day + 1)
+        _(model.last_blendable_date(day..day)).must_equal(day)
+
+        Money::Currency.stub(:table, Money::Currency.table.except(:eur)) do
+          _(model.first_blendable_date).must_be_nil
+          _(model.last_blendable_date(day..day)).must_be_nil
+        end
+
+        db.transaction(rollback: :always) do
+          db[:rates].delete
+
+          _(model.first_blendable_date).must_be_nil
+          _(model.last_blendable_date(window)).must_be_nil
+        end
+        _(model.first_blendable_date).must_equal((day - 1).to_s)
+        _(model.last_blendable_date(window)).must_equal(day + 1)
+      end
+    end
+  end
+
   describe CarryForward, ".apply" do
     it "returns latest available rates on given date" do
       date = Fixtures.latest_date
