@@ -163,6 +163,71 @@ describe Dataset do
       _(parsed.size).must_equal(1)
     end
 
+    describe "deciding whether a schedule fires on a date" do
+      let(:leap_year) { Date.new(2024, 1, 1)..Date.new(2024, 12, 31) }
+      let(:common_year) { Date.new(2026, 1, 1)..Date.new(2026, 12, 31) }
+
+      def searches(&)
+        count = 0
+        trace = TracePoint.new(:call) { count += 1 }
+        trace.enable(target: Fugit::Cron.instance_method(:next_time), &)
+        count
+      end
+
+      # Walks from one firing day to the next.
+      def search(cron, dates)
+        found = []
+        time = Time.utc(dates.begin.year, dates.begin.month, dates.begin.day) - 1
+        loop do
+          date = Time.at(cron.next_time(time).to_i).utc.to_date
+          return found if date > dates.end
+
+          found << date
+          time = Time.utc(date.year, date.month, date.day, 23, 59, 59)
+        end
+      end
+
+      def assert_agrees_with_search(cron, *spans)
+        dataset = build_dataset(cron.original)
+        spans.each do |dates|
+          fired = dates.select { |date| dataset.send(:cron_fires_on?, cron, date) }
+
+          _(fired).must_equal(search(cron, dates), cron.original)
+        end
+      end
+
+      it "agrees with a search for every pattern of days in the seeds" do
+        crons = Dataset.all.filter_map(&:publish_schedule).uniq.map { |schedule| Dataset.cron(schedule) }
+
+        crons.uniq { |cron| [cron.months, cron.monthdays, cron.weekdays] }.each do |cron|
+          assert_agrees_with_search(cron, leap_year, common_year)
+        end
+      end
+
+      it "agrees with a search when months, monthdays and weekdays combine" do
+        ["0 0 * * 0", "59 23 31 1,12 *", "30 4 1,15 * 5", "30 4 29 2 *", "0 12 13 6 7"].each do |schedule|
+          assert_agrees_with_search(Fugit::Cron.parse(schedule), leap_year, common_year)
+        end
+      end
+
+      it "agrees with a search on days the plain fields can't express" do
+        ["0 12 L * *", "0 12 -2 * *", "0 12 * * 1#1", "0 12 * * 5#L", "0 12 * * 1%2", "0 12 1-7& * 1",
+         "0 1 * * 1-5 Asia/Tokyo",].each do |schedule|
+          assert_agrees_with_search(Fugit::Cron.parse(schedule), Date.new(2024, 1, 1)..Date.new(2024, 2, 29))
+        end
+      end
+
+      it "reads every seeded schedule without searching" do
+        count = searches do
+          Dataset.all.select(&:publish_schedule).each do |dataset|
+            dataset.send(:cron_fires_on?, Dataset.cron(dataset.publish_schedule), Date.new(2026, 4, 17))
+          end
+        end
+
+        _(count).must_equal(0)
+      end
+    end
+
     describe "with daily cadence, Mon-Fri publishing (ECB-style)" do
       let(:mon_fri) { build_dataset("*/30 14-16 * * 1-5") }
 
