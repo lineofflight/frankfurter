@@ -142,6 +142,27 @@ describe Dataset do
       end
     end
 
+    it "parses a schedule once across datasets and threads" do
+      schedule = "7 3 * * 1-5"
+      parse = Fugit::Cron.method(:parse)
+      parsed = Queue.new
+      counted = lambda do |string|
+        parsed << string
+        parse.call(string)
+      end
+
+      missed = Fugit::Cron.stub(:parse, counted) do
+        Array.new(4) do
+          Thread.new do
+            build_dataset(schedule).publishes_missed(last_date: "2026-04-13", reference_date: Date.new(2026, 4, 17))
+          end
+        end.map(&:value)
+      end
+
+      _(missed).must_equal([3, 3, 3, 3])
+      _(parsed.size).must_equal(1)
+    end
+
     describe "with daily cadence, Mon-Fri publishing (ECB-style)" do
       let(:mon_fri) { build_dataset("*/30 14-16 * * 1-5") }
 

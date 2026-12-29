@@ -37,7 +37,17 @@ class Dataset < Sequel::Model(:datasets)
     "US" => :federalreserve,
   }.freeze
 
+  @crons = {}
+  @crons_lock = Mutex.new
+
   class << self
+    # The parsed schedule. Parsing costs a millisecond and a provider listing needs every dataset's, so each schedule is
+    # parsed once per process. A parsed cron keeps no state between calls, which freezing it enforces, so threads can
+    # share it.
+    def cron(schedule)
+      @crons_lock.synchronize { @crons[schedule] ||= Fugit::Cron.parse(schedule).freeze }
+    end
+
     # Keys of datasets whose values stand for longer than a day. Their rows never enter the blend or the currency
     # catalogue: a value that stands for a month or a quarter is observed once and served for the whole period, so on
     # most days it is weeks stale, and the recency decay, which counts from the row date, cannot see that.
@@ -121,7 +131,7 @@ class Dataset < Sequel::Model(:datasets)
     return unless publish_schedule
     return unless last_date
 
-    cron = Fugit::Cron.parse(publish_schedule)
+    cron = self.class.cron(publish_schedule)
     last_date = Date.parse(last_date.to_s)
 
     case publish_cadence

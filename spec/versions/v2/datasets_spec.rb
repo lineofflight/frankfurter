@@ -82,6 +82,35 @@ describe "Provider datasets" do
       _(dataset["default"]).must_equal(true)
       _(dataset.slice(*shared)).must_equal(ecb.slice(*shared))
     end
+
+    it "judges health once for a lone dataset and separately for pooled ones" do
+      judged = []
+      trace = TracePoint.new(:call) { |call| judged << call.self.key }
+      trace.enable(target: Dataset.instance_method(:publishes_missed)) do
+        get "/providers/ECB"
+        get "/providers/NBP"
+      end
+
+      _(judged.tally).must_equal({ "ECB" => 1, "NBP.A" => 2, "NBP.B" => 1 })
+    end
+
+    it "reads coverage and exclusions without building models" do
+      DB[:currency_exclusions].insert(
+        dataset_key: "NBP.B", iso_code: "ZZZ", start_date: "2025-02-25", end_date: "2025-02-26",
+      )
+      build = ->(*) { flunk("built a model") }
+
+      ["/providers", "/providers/NBP"].each do |path|
+        CurrencyCoverage.stub(:call, build) { CurrencyExclusion.stub(:call, build) { get path } }
+
+        _(last_response).must_be(:ok?)
+        nbp = [json].flatten.find { |provider| provider["key"] == "NBP" }
+
+        _(nbp["start_date"]).must_equal("2025-02-25")
+        _(nbp["unknown_currencies"]).must_equal(["ZZZ"])
+        _(nbp["datasets"].map { |dataset| dataset["unknown_currencies"] }).must_equal([[], ["ZZZ"]])
+      end
+    end
   end
 
   # Table B quotes neither the euro nor the dollar, so on its own it can't reach the default base.
