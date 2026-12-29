@@ -1,0 +1,14 @@
+{
+  "key": "CBSA",
+  "name": "Canada Border Services Agency",
+  "country_code": "CA",
+  "rate_type": "daily customs rate",
+  "pivot_currency": "CAD",
+  "data_url": "https://www.cbsa-asfc.gc.ca/eservices/api/er-tc-api-eng.html",
+  "terms_url": "https://www.cbsa-asfc.gc.ca/help-aide/in-ai-eng.html",
+  "publish_schedule": "*/30 5-7 * * *",
+  "publish_cadence": "daily",
+  "frequency": "daily",
+  "blends": false,
+  "coverage_start": "2018-01-03"
+}
