@@ -1,96 +1,64 @@
 # frozen_string_literal: true
 
+require "date"
 require "ox"
+require "zip"
 
 require "provider/adapters/adapter"
 
 class Provider
   module Adapters
-    # Magyar Nemzeti Bank. Publishes daily exchange rates for 30+ currencies against the Hungarian forint (HUF) via a
-    # SOAP/XML web service. Rates use unit multipliers (e.g. 100 JPY = X HUF) and Hungarian decimal format (comma). SOAP
-    # endpoint: http://www.mnb.hu/arfolyamok.asmx WSDL: http://www.mnb.hu/arfolyamok.asmx?WSDL
+    # Magyar Nemzeti Bank. Publishes daily official rates against the Hungarian forint (HUF) as one XLSX per calendar
+    # year. The first row holds the currency codes, the second the units each is quoted in (100 JPY = X HUF), and the
+    # rest one day each, with an Excel serial date in column A. Every workbook has the same columns whatever the year,
+    # with blank cells where a currency wasn't quoted. A year with no rates yet has just the first two rows.
     class MNB < Adapter
-      ENDPOINT = URI("http://www.mnb.hu/arfolyamok.asmx")
+      URL = "https://www.mnb.hu/arfolyam-letoltes"
+      EXCEL_EPOCH = Date.new(1899, 12, 30)
 
-      # Active currencies as of 2026. The GetExchangeRates operation requires explicit currency names — an empty list
-      # returns empty days.
-      CURRENCIES = "AUD,BRL,CAD,CHF,CNY,CZK,DKK,EUR,GBP,HKD,IDR,ILS,INR,ISK,JPY,KRW," \
-                   "MXN,MYR,NOK,NZD,PHP,PLN,RON,RSD,RUB,SEK,SGD,THB,TRY,UAH,USD,ZAR"
-
-      CHUNK_DAYS = 365
-
-      class << self
-        def backfill_range = CHUNK_DAYS
-      end
+      # Active currencies as of 2026. The workbooks also carry retired ones, some under codes that aren't ISO 4217.
+      CURRENCIES = [
+        "AUD", "BRL", "CAD", "CHF", "CNY", "CZK", "DKK", "EUR", "GBP", "HKD", "IDR", "ILS", "INR", "ISK", "JPY", "KRW",
+        "MXN", "MYR", "NOK", "NZD", "PHP", "PLN", "RON", "RSD", "RUB", "SEK", "SGD", "THB", "TRY", "UAH", "USD", "ZAR",
+      ].freeze
 
       def fetch(after: nil, upto: nil)
         end_date = upto || Date.today
-        xml = fetch_rates(after, end_date)
-        parse(xml)
+        years = (after || end_date).year..end_date.year
+        records = years.flat_map { |year| parse(http.get(URL, params: { year: }).to_s) }
+        records.select { |r| (after.nil? || r[:date] >= after) && r[:date] <= end_date }
       end
 
-      def parse(xml)
-        doc = Ox.load(xml)
-        doc.locate("Day").flat_map do |day|
-          date = Date.parse(day[:date])
-          day.locate("Rate").filter_map do |rate_node|
-            currency = rate_node[:curr]
-            next unless currency&.match?(/\A[A-Z]{3}\z/)
+      def parse(xlsx)
+        codes, units, *days = rows(xlsx)
+        columns = codes.to_h.select { |_, code| CURRENCIES.include?(code) }
+        raise "MNB: no currency codes in workbook" if columns.empty?
 
-            unit = rate_node[:unit].to_i
-            next if unit.zero?
+        units = columns.to_h { |column, _| [column, Integer(units[column])] }
+        days.flat_map do |day|
+          date = EXCEL_EPOCH + Integer(day["A"])
+          columns.filter_map do |column, base|
+            value = day[column].to_s
+            next if value.empty?
 
-            value = Float(rate_node.text.tr(",", "."))
-            next if value.zero?
-
-            rate = value / unit
-
-            { date:, base: currency, quote: "HUF", rate: }
+            rate = Float(value) / units[column]
+            { date:, base:, quote: "HUF", rate: } unless rate.zero?
           end
         end
       end
 
       private
 
-      def fetch_rates(start_date, end_date)
-        body = soap_envelope("GetExchangeRates") do
-          <<~XML.strip
-            <web:startDate>#{start_date}</web:startDate>
-            <web:endDate>#{end_date}</web:endDate>
-            <web:currencyNames>#{CURRENCIES}</web:currencyNames>
-          XML
+      # Each row's cell text by column letter.
+      def rows(xlsx)
+        zip = Zip::File.open_buffer(xlsx)
+        strings = Ox.parse(zip.read("xl/sharedStrings.xml")).locate("*/si").map { |si| si.locate("t").first&.text }
+        Ox.parse(zip.read("xl/worksheets/sheet1.xml")).locate("*/sheetData/row").map do |row|
+          row.locate("c").to_h do |cell|
+            text = cell.locate("v").first&.text
+            [cell["r"][/\A[A-Z]+/], cell["t"] == "s" ? strings[Integer(text)] : text]
+          end
         end
-
-        xml = post(body, "GetExchangeRates")
-        extract_result(xml, "GetExchangeRatesResult")
-      end
-
-      def soap_envelope(operation)
-        <<~XML
-          <?xml version="1.0" encoding="utf-8"?>
-          <soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"
-                         xmlns:web="http://www.mnb.hu/webservices/">
-            <soap:Body>
-              <web:#{operation}>
-                #{yield}
-              </web:#{operation}>
-            </soap:Body>
-          </soap:Envelope>
-        XML
-      end
-
-      def post(body, operation)
-        headers = {
-          "Content-Type" => "text/xml; charset=utf-8",
-          "SOAPAction" => "http://www.mnb.hu/webservices/MNBArfolyamServiceSoap/#{operation}",
-        }
-        http.post(ENDPOINT, body:, headers:).to_s
-      end
-
-      def extract_result(xml, tag)
-        doc = Ox.load(xml)
-        node = doc.locate("*/#{tag}").first
-        node&.text || ""
       end
     end
   end
