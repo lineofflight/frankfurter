@@ -156,16 +156,10 @@ module Versions
         # Browsers ignore <a download> on cross-origin links, so the header is what makes a linked CSV download.
         response["Content-Disposition"] = %(attachment; filename="#{query.csv_filename}")
         if query.range?
-          first, rest = eager_split(query)
-          response["Content-Type"] = "text/csv"
           headers = csv_headers(query)
-          stream_query(query) do |out|
-            out << CSV.generate_line(headers)
-            if first
-              out << CSV.generate_line(headers.map { |k| csv_value(first[k]) })
-              rest.each do |record|
-                out << CSV.generate_line(headers.map { |k| csv_value(record[k]) })
-              end
+          stream_query(query, "text/csv", prefix: CSV.generate_line(headers)) do |batch|
+            CSV.generate do |csv|
+              batch.each { |record| csv << headers.map { |key| csv_value(record[key]) } }
             end
           end
         else
@@ -174,31 +168,13 @@ module Versions
       end
 
       if format == "ndjson"
-        first, rest = eager_split(query)
-        response["Content-Type"] = "application/x-ndjson"
-        stream_query(query) do |out|
-          if first
-            out << PlainDecimal.dump(first)
-            out << "\n"
-            rest.each do |record|
-              out << PlainDecimal.dump(record)
-              out << "\n"
-            end
-          end
+        stream_query(query, "application/x-ndjson") do |batch|
+          # Only rate records start with date. Nested provider objects start with key and stay on the same line.
+          json_records(batch).gsub('},{"date":', "}\n{\"date\":") << "\n"
         end
       elsif query.range?
-        first, rest = eager_split(query)
-        response["Content-Type"] = "application/json; charset=utf-8"
-        stream_query(query) do |out|
-          out << "["
-          if first
-            out << PlainDecimal.dump(first)
-            rest.each do |record|
-              out << ","
-              out << PlainDecimal.dump(record)
-            end
-          end
-          out << "]"
+        stream_query(query, "application/json; charset=utf-8", prefix: "[", separator: ",", suffix: "]") do |batch|
+          json_records(batch)
         end
       else
         query.to_a
@@ -237,28 +213,47 @@ module Versions
       (Time.utc(now.year, now.month, now.day) + 86400 - now).ceil
     end
 
-    # Pull the first record before streaming so deterministic data errors raise in the route block (caught by
-    # error_handler) instead of mid-stream after response headers — including Cache-Control — have been flushed.
-    #
-    # `rest` continues draining the same fiber-backed enumerator via #next; iterating the enumerator with
-    # #each instead would restart it from the beginning and re-emit the
-    # already-consumed first record.
-    def eager_split(query)
-      enum = query.each
-      first = enum.next
-      rest = Enumerator.new do |y|
-        loop { y << enum.next }
-      end
-      [first, rest]
-    rescue StopIteration
-      [nil, [].each]
+    def json_records(batch)
+      PlainDecimal.dump(batch).byteslice(1...-1)
     end
 
-    # A heavy range holds a compute slot for as long as its enumerator runs. The fiber behind eager_split never runs its
-    # ensure once abandoned, so a client that disconnects mid-stream would strand the slot; Roda closes the stream body
-    # on every exit (drained, raised, or closed by the server), and the callback returns the slot there (#650).
-    def stream_query(query, &)
-      stream(callback: -> { query.release_slot }, &)
+    # Pull exactly one record before committing headers so deterministic errors reach error_handler without waiting for
+    # the next chunk of dates. Resume the same enumerator once per batch after that.
+    def eager_split(query)
+      batches = Enumerator.new do |out|
+        batch = []
+        size = 1
+        query.each do |record|
+          batch << record
+          next unless batch.size == size
+
+          out << batch
+          batch = []
+          size = 256
+        end
+        out << batch unless batch.empty?
+      end
+      [batches.next, batches]
+    rescue StopIteration
+      [nil, nil]
+    end
+
+    # A disconnect can strand the enumerator before its ensure runs. Roda closes the body on every exit (#650).
+    def stream_query(query, type, prefix: nil, separator: nil, suffix: nil)
+      first, rest = eager_split(query)
+      response["Content-Type"] = type
+      stream(callback: -> { query.release_slot }) do |out|
+        out << prefix if prefix
+        if first
+          out << yield(first)
+          loop do
+            batch = rest.next
+            out << separator if separator
+            out << yield(batch)
+          end
+        end
+        out << suffix if suffix
+      end
     end
 
     def csv_extension?

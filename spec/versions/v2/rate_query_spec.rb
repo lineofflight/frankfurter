@@ -6,6 +6,26 @@ require "versions/v2/rate_query"
 
 module Versions
   describe V2::RateQuery do
+    it "keys snapshots and ranges on eligible publications even when the blend only carries older rows" do
+      Rate.dataset.delete
+      Rate.dataset.multi_insert([
+        { dataset_key: "ECB", date: "2020-01-01", base: "USD", quote: "EUR", mid: 0.9 },
+        { dataset_key: "BOC", date: "2020-01-10", base: "GBP", quote: "JPY", mid: 140.0 },
+        { dataset_key: "ECB", date: "2020-01-11", base: "USD", quote: "BYR", mid: 2.0 },
+      ])
+      BlendedRate.rebuild
+
+      _(BlendedRate.ready?).must_equal(true)
+      _(BlendedRate.max(:date)).must_equal("2020-01-01")
+      [{ date: "2020-01-11" }, { from: "2020-01-10", to: "2020-01-11" }].each do |window|
+        query = V2::RateQuery.new(**window, base: "AED")
+        expanded = V2::RateQuery.new(**window, expand: "providers")
+
+        _(query.cache_key).must_equal(Digest::MD5.hexdigest("2020-01-10|"))
+        _(expanded.cache_key).must_equal(Digest::MD5.hexdigest("2020-01-10|providers"))
+      end
+    end
+
     describe "provider frequency" do
       let(:date) { Fixtures.latest_date }
 

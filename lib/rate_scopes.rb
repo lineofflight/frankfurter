@@ -38,9 +38,7 @@ module RateScopes
     # no table and holds when a caller re-aliases rates, as RateCoverage does. Nil until migration 045 creates the
     # table, since older migrations blend through these scopes too.
     def spiked(db)
-      @spikes ||= {}
-      @spikes[db] ||= db.tables.include?(:rate_spikes)
-      return unless @spikes[db]
+      return unless db.tables.include?(:rate_spikes)
 
       columns = [:dataset_key, :date, :base, :quote]
       flags = db[:rate_spikes].select(*columns.map { |column| Sequel.as(column, :"spike_#{column}") })
@@ -96,15 +94,20 @@ module RateScopes
 
     def blendable
       require "dataset"
-      scope = RateScopes.named_currencies(self)
-      keys = Dataset.non_blending_keys
-      scope = scope.exclude(dataset_key: keys) unless keys.empty?
-      precision = { weekly_rates: :week, monthly_rates: :month }[model.table_name]
-      scope = RateScopes.current_currencies(scope, model.date_column, precision:)
-      return RateScopes.eligible_rollups(scope, precision).labelled if precision
+      return build_blendable unless model.table_name == :rates && equal?(model.dataset)
 
-      spiked = RateScopes.spiked(db)
-      (spiked ? scope.exclude(spiked) : scope).labelled
+      # Sequel owns this cache per dataset. Keep just the current scope, never its results. SQLite changes the schema
+      # version when migrations add or remove rate_spikes, and Money can register codes in place.
+      schema = db.fetch("PRAGMA schema_version").single_value
+      inputs = [Dataset.cache, DefunctCurrency.all, Money::Currency.table.keys, schema]
+      previous, scope = cache_get(:blendable)
+      return scope if previous == inputs
+
+      scope = build_blendable
+      # Chaining a date filter would otherwise render the entire eligibility predicate again on every request.
+      scope = scope.unfiltered.where(Sequel.lit(scope.literal(scope.opts[:where])))
+      cache_set(:blendable, [inputs, scope])
+      scope
     end
 
     # Adds each row's Dataset#label as `provider`, the key blends group contributors by and responses report.
@@ -132,6 +135,20 @@ module RateScopes
       join(:datasets, key: :dataset_key)
         .where(Sequel.|({ base: pivot_currency, quote: currencies }, { quote: pivot_currency, base: currencies }))
         .select_all(model.table_name)
+    end
+
+    private
+
+    def build_blendable
+      scope = RateScopes.named_currencies(self)
+      keys = Dataset.non_blending_keys
+      scope = scope.exclude(dataset_key: keys) unless keys.empty?
+      precision = { weekly_rates: :week, monthly_rates: :month }[model.table_name]
+      scope = RateScopes.current_currencies(scope, model.date_column, precision:)
+      return RateScopes.eligible_rollups(scope, precision).labelled if precision
+
+      spiked = RateScopes.spiked(db)
+      (spiked ? scope.exclude(spiked) : scope).labelled
     end
   end
 end

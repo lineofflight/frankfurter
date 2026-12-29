@@ -161,12 +161,15 @@ module Versions
       end
 
       def max_date
-        ds = raw_dataset
-        if date_scope.is_a?(Range)
-          ds.where(date: date_scope).max(:date)
-        else
-          ds.where(date: (date_scope - lookback)..date_scope).max(:date)
-        end
+        # A disconnected publication can leave only carried-forward rows, so even a ready blend can omit its date.
+        window = date_scope
+        window = (window - lookback)..window unless window.is_a?(Range)
+        return raw_dataset.where(date: window).max(:date) if providers
+
+        # Walk the date index backwards and stop at the first eligible row. Binding the window lets SQLite reuse the
+        # compiled eligibility check across requests. Provider lists can require a sort, so keep MAX above.
+        raw_dataset.where(date: :$from..:$to).order(Sequel.desc(:date)).select(:date).limit(1)
+          .prepare(:single_value, :last_blendable_date).call(from: window.begin, to: window.end)
       end
 
       def each_rollup_range(&)
@@ -211,7 +214,7 @@ module Versions
         seen = Set.new
         each_chunk(date_scope) do |chunk_range|
           lookback_start = chunk_range.begin - CarryForward::LOOKBACK_DAYS
-          rows = stored_rows(lookback_start..chunk_range.end)
+          rows = daily_rows(lookback_start..chunk_range.end, stored: true)
           all_dates = rows.map { |r| r[:date] }.uniq
           anchors = all_dates.select { |d| chunk_range.cover?(d) }.sort
           anchors.unshift(chunk_range.begin) unless all_dates.include?(chunk_range.begin)
@@ -220,11 +223,7 @@ module Versions
 
             blended = base == PIVOT ? contributors : derive(contributors, target: base)
             emit_records(blended, contributors) do |record|
-              key = [record[:quote], record[:date]]
-              next if seen.include?(key)
-
-              seen << key
-              yield record
+              yield record if seen.add?([record[:quote], record[:date]])
             end
           end
         end
@@ -240,7 +239,7 @@ module Versions
       # rounding still happen in emit.
       def each_snapshot(date, stored:, &)
         window = (date - lookback)..date
-        rows = stored ? stored_rows(window) : raw_dataset.where(date: window).naked.all
+        rows = daily_rows(window, stored:)
         snapshot = CarryForward.apply(rows, date:, lookback:)
         if stored
           blended = base == PIVOT ? snapshot : derive(snapshot, target: base)
@@ -253,10 +252,25 @@ module Versions
         raise "materialized blend rebuilt mid-request" if stored && !BlendedRate.ready?
       end
 
-      def stored_rows(dates)
-        dataset = BlendedRate.dataset.where(date: dates)
-        dataset = dataset.where(quote: stored_quotes) if stored_quotes
-        dataset.naked.all.each { |r| r[:base] = PIVOT }
+      # SQLite stores ISO dates. Read them as text to avoid having Sequel parse the same date for every quote and
+      # provider. The cache lives only for this snapshot or range chunk.
+      def daily_rows(window, stored:)
+        if stored
+          source = BlendedRate.dataset
+          source = source.where(quote: stored_quotes) if stored_quotes
+          columns = []
+        else
+          source = raw_dataset
+          columns = [:base, Dataset.label_expression.as(:provider)]
+        end
+
+        dates = {}
+        date = Sequel.cast(:date, String).as(:date)
+        source.where(date: window).select(date, :quote, :rate, *columns).naked.all do |row|
+          row[:base] = PIVOT if stored
+          text = row[:date]
+          row[:date] = dates[text] ||= Sequel.string_to_date(text)
+        end
       end
 
       # The stored quotes a filtered request can show: the ones it names and the base derive divides them by. A stored
@@ -283,7 +297,7 @@ module Versions
         seen = Set.new
         each_chunk(date_scope) do |chunk_range|
           lookback_start = chunk_range.begin - lookback
-          rows = raw_dataset.where(date: lookback_start..chunk_range.end).naked.all
+          rows = daily_rows(lookback_start..chunk_range.end, stored: false)
           all_dates = rows.map { |r| r[:date] }.uniq
           anchors = all_dates.select { |d| chunk_range.cover?(d) }.sort
           anchors.unshift(chunk_range.begin) unless all_dates.include?(chunk_range.begin)
@@ -291,11 +305,7 @@ module Versions
             next if contributors.empty?
 
             emit_blended(contributors) do |record|
-              key = [record[:quote], record[:date]]
-              next if seen.include?(key)
-
-              seen << key
-              yield record
+              yield record if seen.add?([record[:quote], record[:date]])
             end
           end
         end
@@ -533,20 +543,18 @@ module Versions
         # Echo a single provider's own published digits, but only for native daily rows. Rollup buckets are
         # time-averages, so their extra precision is synthetic and stays rounded.
         passthrough_active = providers && providers.size == 1 && !rollup?
-        lookup = if passthrough_active
-                   rows.to_h { |row| [[row[:base], row[:quote]], row[:rate]] }
-                 else
-                   {}
-                 end
+        lookup = rows.to_h { |row| [[row[:base], row[:quote]], row[:rate]] } if passthrough_active
+        selected = quotes
+        expanded = expand_providers?
 
         records = blended.filter_map do |r|
-          next if quotes && !quotes.include?(r[:quote])
+          next if selected && !selected.include?(r[:quote])
 
-          stored_rate = lookup[[r[:base], r[:quote]]]
-          rate = passthrough_active && stored_rate ? stored_rate : round(r[:rate])
+          stored_rate = lookup && lookup[[r[:base], r[:quote]]]
+          rate = stored_rate || round(r[:rate])
 
           record = { date: r[:date].to_s, base: r[:base], quote: r[:quote], rate: }
-          if expand_providers? && r[:providers]
+          if expanded && r[:providers]
             record[:providers] = r[:providers].map do |p|
               p_rate = if passthrough_active && p[:key] == labels.first && stored_rate
                          stored_rate
@@ -564,7 +572,7 @@ module Versions
         # Synthesize the base's identity rate (#538), subject to the quotes filter like any other row. Anchored to the
         # newest visible record so its date never leaks a hidden pivot row the quotes filter dropped; when the filter
         # leaves no other rows, fall back to the blend's reference date.
-        if (!quotes || quotes.include?(base)) && records.none? { |r| r[:quote] == base }
+        if (!selected || selected.include?(base)) && records.none? { |r| r[:quote] == base }
           ref = records.map { |r| r[:date] }.max || blended.map { |r| r[:date] }.max.to_s
           records << { date: ref, base: base, quote: base, rate: 1.0 }
         end

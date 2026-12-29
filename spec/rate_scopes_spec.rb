@@ -7,6 +7,50 @@ require "blended_weekly_rate"
 require "blended_monthly_rate"
 
 describe RateScopes do
+  it "reuses the daily scope while following changes to both currency registries" do
+    pair = { base: "USD", quote: "BYR", date: "2017-01-01" }
+    Rate.dataset.insert(**pair, dataset_key: "ECB", mid: 1.0)
+    scope = Rate.blendable
+
+    _(Rate.blendable).must_be_same_as(scope)
+    _(scope.where(pair)).must_be_empty
+    DefunctCurrency.stub(:all, []) do
+      _(Rate.blendable.where(pair)).wont_be_empty
+      Money::Currency.stub(:table, Money::Currency.table.except(:byr)) do
+        _(Rate.blendable.where(pair)).must_be_empty
+      end
+      _(Rate.blendable.where(pair)).wont_be_empty
+    end
+    _(Rate.blendable.where(pair)).must_be_empty
+  end
+
+  it "follows the spike table across schema changes on the same connection" do
+    pair = { dataset_key: "ECB", date: Fixtures.latest_date, base: "EUR", quote: "USD" }
+    DB[:rate_spikes].insert(pair)
+
+    _(Rate.blendable.where(pair)).must_be_empty
+    DB.rename_table(:rate_spikes, :saved_spikes)
+
+    _(Rate.blendable.where(pair)).wont_be_empty
+    DB.rename_table(:saved_spikes, :rate_spikes)
+
+    _(Rate.blendable.where(pair)).must_be_empty
+  end
+
+  it "picks up dataset eligibility after a static cache reload" do
+    ecb = Dataset.dataset.where(key: "ECB")
+    original = ecb.get(:blends)
+
+    _(Rate.blendable.ecb).wont_be_empty
+    ecb.update(blends: false)
+    Dataset.load_cache
+
+    _(Rate.blendable.ecb).must_be_empty
+  ensure
+    ecb.update(blends: original)
+    Dataset.load_cache
+  end
+
   it "excludes unknown currencies on either side from daily blends" do
     rows = [
       { base: "USD", quote: "EUR", mid: 0.9 },
