@@ -49,9 +49,10 @@ class Provider
       HEADER = /(\d{1,2})\s+(#{MONTH_PATTERN})\s+(\d{4})(?:\s+VASTGESTELD\s+OMSTREEKS\s+(\d{1,2})[.:](\d{2}))?/
       NUMBER = /\d[\d.,]*/
       # "U.S. DOLLAR (USD)", "GUYANA DOLLAR (PER 100 GYD)", "GUYANA DOLLAR (GYD PER 100 )", "CHINESE YUAN RENMINBI (PER
-      # CNY)". A few rows lose the closing parenthesis to the text extraction.
+      # CNY)". A few rows lose the closing parenthesis to the text extraction. Since 24 December 2026 the last column
+      # extracts with a space after its first digit ("3 7,253").
       ROW = /\A[A-Z][A-Z .&]*?\s*\((?:PER\s+)?(?:(\d+)\s+)?([A-Z]{3})(?:\s+PER\s+(\d+))?\s*\)?\s+
-        (#{NUMBER})\s+(#{NUMBER})\s+(#{NUMBER})\s+(#{NUMBER})\z/x
+        (#{NUMBER})\s+(#{NUMBER})\s+#{NUMBER}\s+\d\s?[\d.,]*\z/x
       CLOSING_FIXING = "15:00"
       TITLE = "WISSELKOERSNOTERINGEN"
 
