@@ -122,6 +122,18 @@ class Provider < Sequel::Model(:providers)
             .must_equal([["XCG", 20.9745], ["XCD", 14.1385], ["GYD", 0.18139], ["CNY", 5.6885]])
         end
 
+        it "reads rows whose last column is split by a space" do
+          text = <<~TEXT
+                                               WISSELKOERSNOTERINGEN IN SRD
+                       29 DECEMBER 2026 VASTGESTELD OMSTREEKS 15:00U EN GELDIG TOT NADER ORDER
+            U.S. DOLLAR (USD)                                        37,178             37,663         37,180       3 7,253
+            BRAZILIAANSE REAL (BRL)                                   6,545              6,673          6,545       6 ,675
+          TEXT
+
+          _(adapter.parse_page(text)[:records].map { |r| [r[:base], r[:rate]] })
+            .must_equal([["USD", 37.4205], ["BRL", 6.609]])
+        end
+
         it "keeps the main table when the notice appends quotes at the maximum selling rate" do
           text = <<~TEXT
                                           WISSELKOERSNOTERINGEN IN SRD
