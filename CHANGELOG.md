@@ -12,6 +12,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 - Qatar Central Bank (QCB) as a data provider. (#446)
 - Korea Customs Service (KCS) as a data provider. (#899)
 - French Customs (DOUANE) as a data provider. (#900)
+- Canada Border Services Agency (CBSA) as a data provider.
 - `subunit_to_unit` on currencies. (#865)
 - Bahamian dollar, Comorian franc, Djiboutian franc, East Caribbean dollar, Lesotho loti, Namibian dollar and Swazi lilangeni pegs. (#892)
 
