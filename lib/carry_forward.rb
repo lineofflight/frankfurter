@@ -10,6 +10,22 @@ class CarryForward
       new(rows, date:, lookback:).apply
     end
 
+    # Stored blends have one series per quote and an anchor on each publication day. Replay the lookback first so even a
+    # silent range start sees the latest observation. The snapshot is updated in place between yields.
+    def each_blended_snapshot(rows, from:)
+      days = rows.group_by { |row| row[:date] }
+      days[from] ||= []
+      latest = {}
+      days.sort.each do |date, observations|
+        observations.each { |row| latest[row[:quote]] = row }
+        next if date < from
+
+        cutoff = date - LOOKBACK_DAYS
+        latest.delete_if { |_, row| row[:date] < cutoff }
+        yield latest unless latest.empty?
+      end
+    end
+
     # Sliding-window equivalent of calling .apply once per anchor date, for the common case where many ascending anchors
     # share the same row set (range queries). Rows are grouped by key once; a per-key cursor advances monotonically as
     # anchors increase, so the whole set isn't rescanned for every anchor. Yields [date, contributors] for each date —

@@ -202,12 +202,32 @@ class Dataset < Sequel::Model(:datasets)
     cron.next_time(start).to_i <= eod
   end
 
-  def count_missed_buckets(cron, last_date, reference_date, granularity)
-    today_utc = Time.utc(reference_date.year, reference_date.month, reference_date.day, 23, 59, 59)
-    prev_fire = cron.previous_time(today_utc)
-    return 0 unless prev_fire
+  # Plain schedules fire before the end of their matching day. Weekdays recur within seven days, and a monthday through
+  # the 28th guarantees a match this month or last. Leave other calendars and exact end-of-day fires to Fugit.
+  def previous_fire_date(cron, date)
+    if plain_day_fields?(cron) && !cron.months && cron.seconds == [0]
+      if !cron.monthdays
+        return date unless cron.weekdays
 
-    prev_fire_date = Date.new(prev_fire.year, prev_fire.month, prev_fire.day)
+        return date - cron.weekdays.map { |day| (date.wday - day.first) % 7 }.min
+      elsif !cron.weekdays && cron.monthdays.first <= 28
+        day = cron.monthdays.rfind { |d| d <= date.day }
+        return date - (date.day - day) if day
+
+        last = date - date.day
+        day = cron.monthdays.rfind { |d| d <= last.day }
+        return last - (last.day - day)
+      end
+    end
+
+    fire = cron.previous_time(Time.utc(date.year, date.month, date.day, 23, 59, 59))
+    Date.new(fire.year, fire.month, fire.day) if fire
+  end
+
+  def count_missed_buckets(cron, last_date, reference_date, granularity)
+    prev_fire_date = previous_fire_date(cron, reference_date)
+    return 0 unless prev_fire_date
+
     expected_data_end = bucket_start(prev_fire_date, granularity) - 1
     expected_bucket = bucket_start(expected_data_end, granularity)
     our_bucket = bucket_start(last_date, granularity)
@@ -225,16 +245,9 @@ class Dataset < Sequel::Model(:datasets)
   end
 
   def count_buckets_between(from_bucket, to_bucket, granularity)
-    count = 0
-    cursor = from_bucket
-    while cursor < to_bucket
-      cursor = case granularity
-               when :week  then cursor + 7
-               when :month then cursor.next_month
-               when :quarter then cursor >> 3
-               end
-      count += 1
-    end
-    count
+    return ((to_bucket - from_bucket) / 7).to_i if granularity == :week
+
+    months = ((to_bucket.year - from_bucket.year) * 12) + to_bucket.month - from_bucket.month
+    granularity == :quarter ? months / 3 : months
   end
 end

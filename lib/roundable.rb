@@ -14,13 +14,27 @@ module Roundable
     if value > 5000
       value.round
     elsif value > 80
-      Float(format("%<value>.2f", value:))
+      round_decimal(value, 100, "%.2f")
     elsif value > 20
-      Float(format("%<value>.3f", value:))
+      round_decimal(value, 1000, "%.3f")
     elsif value > 1
-      Float(format("%<value>.4f", value:))
+      round_decimal(value, 10000, "%.4f")
+    elsif value >= 0.1
+      round_decimal(value, 100000, "%.5g")
     else
-      Float(format("%<value>.5g", value:))
+      Float(format("%.5g", value))
     end
+  end
+
+  private
+
+  # Float#round (even with half: :even) disagrees with format at decimal ties and their neighbours. Keep format there.
+  # Scaled rates never exceed 500000, so 1e-8 leaves over 100 ulps of clearance for conversion and multiplication.
+  def round_decimal(value, scale, pattern)
+    scaled = value * scale
+    nearest = scaled.round
+    return Float(format(pattern, value)) if (scaled - nearest).abs >= 0.5 - 1e-8
+
+    nearest.fdiv(scale)
   end
 end

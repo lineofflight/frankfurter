@@ -217,6 +217,39 @@ describe Dataset do
         end
       end
 
+      it "finds the previous fire without searching for every seeded schedule" do
+        dates = ["2024-01-01", "2024-03-01", "2026-03-01", "2026-04-15", "2026-05-31"].map { |d| Date.parse(d) }
+        schedules = Dataset.all.filter_map(&:publish_schedule).uniq
+        count = 0
+        trace = TracePoint.new(:call) { count += 1 }
+        schedules.each do |schedule|
+          cron = Dataset.cron(schedule)
+          dataset = build_dataset(schedule)
+          actual = trace.enable(target: Fugit::Cron.instance_method(:previous_time)) do
+            dates.map { |date| dataset.send(:previous_fire_date, cron, date) }
+          end
+          expected = dates.map do |date|
+            fire = cron.previous_time(Time.utc(date.year, date.month, date.day, 23, 59, 59))
+            Date.new(fire.year, fire.month, fire.day)
+          end
+
+          _(actual).must_equal(expected, schedule)
+        end
+        _(count).must_equal(0)
+      end
+
+      it "uses Fugit for restricted months, sparse monthdays, compound days, time zones and second precision" do
+        date = Date.new(2026, 3, 1)
+        ["0 12 1 1,4 *", "0 0 31 * *", "0 0 * * 1#1", "0 12 1-7& * 1", "0 20 * * * America/New_York",
+         "59 59 23 * * *",].each do |schedule|
+          cron = Dataset.cron(schedule)
+          fire = cron.previous_time(Time.utc(2026, 3, 1, 23, 59, 59))
+
+          _(build_dataset(schedule).send(:previous_fire_date, cron, date))
+            .must_equal(Date.new(fire.year, fire.month, fire.day), schedule)
+        end
+      end
+
       it "reads every seeded schedule without searching" do
         count = searches do
           Dataset.all.select(&:publish_schedule).each do |dataset|
