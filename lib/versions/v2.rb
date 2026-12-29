@@ -315,22 +315,31 @@ module Versions
     end
 
     def providers
-      coverages = CurrencyCoverage.to_hash_groups(:dataset_key)
-      exclusions = CurrencyExclusion.to_hash_groups(:dataset_key)
+      coverages = coverage_groups(CurrencyCoverage)
+      exclusions = coverage_groups(CurrencyExclusion)
       Provider.all.sort_by(&:key).filter_map { |provider| provider_entry(provider, coverages:, exclusions:) }
     end
 
-    # Coverage rows come grouped by dataset key. The top level combines the default datasets a bare provider key
-    # selects, with metadata from the first of them; `datasets` lists every dataset on its own.
+    # Rows as hashes grouped by dataset key, with dates as ISO strings. Parsing thousands of dates only to print them
+    # again took most of the query's time.
+    def coverage_groups(rows)
+      dates = [:start_date, :end_date].map { |column| Sequel.function(:date, column).as(column) }
+      rows.naked.select(:dataset_key, :iso_code, *dates).to_hash_groups(:dataset_key)
+    end
+
+    # Coverage rows come from coverage_groups. The top level combines the default datasets a bare provider key selects,
+    # with metadata from the first of them; `datasets` lists every dataset on its own.
     def provider_entry(provider, coverages: nil, exclusions: nil)
-      keys = provider.datasets.map(&:key)
-      coverages ||= CurrencyCoverage.where(dataset_key: keys).to_hash_groups(:dataset_key)
-      exclusions ||= CurrencyExclusion.where(dataset_key: keys).to_hash_groups(:dataset_key)
+      all = provider.datasets
+      keys = all.map(&:key)
+      coverages ||= coverage_groups(CurrencyCoverage.where(dataset_key: keys))
+      exclusions ||= coverage_groups(CurrencyExclusion.where(dataset_key: keys))
       rows = ->(groups, datasets) { groups.values_at(*datasets.map(&:key)).compact.flatten }
-      defaults = provider.default_datasets
+      defaults = all.select(&:is_default)
       return if rows[coverages, defaults].empty? && rows[exclusions, defaults].empty?
 
-      primary = provider.primary_dataset
+      primary = defaults.first
+      combined = coverage_fields(provider, primary, rows[coverages, defaults], rows[exclusions, defaults])
       {
         key: provider.key,
         name: provider.name,
@@ -339,15 +348,18 @@ module Versions
         pivot_currency: primary.pivot_currency,
         data_url: primary.data_url,
         terms_url: provider.terms_url,
-        **coverage_fields(provider, primary, rows[coverages, defaults], rows[exclusions, defaults]),
-        datasets: provider.datasets.map do |dataset|
+        **combined,
+        datasets: all.map do |dataset|
+          # A lone default dataset has the provider's own fields.
+          fields = combined if defaults == [dataset]
+          fields ||= coverage_fields(provider, dataset, rows[coverages, [dataset]], rows[exclusions, [dataset]])
           {
             key: dataset.key,
             default: dataset.is_default,
             rate_type: dataset.rate_type,
             pivot_currency: dataset.pivot_currency,
             data_url: dataset.data_url,
-            **coverage_fields(provider, dataset, rows[coverages, [dataset]], rows[exclusions, [dataset]]),
+            **fields,
           }
         end,
       }
@@ -356,15 +368,15 @@ module Versions
     # Dates, cadence, health and currencies from coverage rows, judged on the given dataset's schedule.
     def coverage_fields(provider, schedule, coverages, exclusions)
       dated = coverages + exclusions
-      end_date = dated.map { |c| c.end_date.to_s }.max
+      end_date = dated.map { |row| row[:end_date] }.max
       {
-        start_date: dated.map { |c| c.start_date.to_s }.min,
+        start_date: dated.map { |row| row[:start_date] }.min,
         end_date:,
         publish_cadence: schedule.publish_cadence,
         frequency: schedule.frequency,
         publishes_missed: schedule.publishes_missed(last_date: end_date),
-        currencies: coverages.map(&:iso_code).uniq.sort,
-        unknown_currencies: provider.unknown_currencies(exclusions),
+        currencies: coverages.map { |row| row[:iso_code] }.uniq.sort,
+        unknown_currencies: provider.unknown_currencies(exclusions.map { |row| row[:iso_code] }),
       }
     end
   end

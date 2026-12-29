@@ -162,8 +162,8 @@ class Provider < Sequel::Model(:providers)
     CurrencyExclusion.where(dataset_key: default_datasets.map(&:key)).all
   end
 
-  def unknown_currencies(exclusions = currency_exclusions)
-    codes = exclusions.map(&:iso_code).uniq - NON_CURRENCY_CODES.fetch(key, [])
+  def unknown_currencies(codes = currency_exclusions.map(&:iso_code))
+    codes = codes.uniq - NON_CURRENCY_CODES.fetch(key, [])
     codes.reject { |code| Money::Currency.find(code) }.sort
   end
 

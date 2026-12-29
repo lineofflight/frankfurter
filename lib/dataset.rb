@@ -37,7 +37,17 @@ class Dataset < Sequel::Model(:datasets)
     "US" => :federalreserve,
   }.freeze
 
+  @crons = {}
+  @crons_lock = Mutex.new
+
   class << self
+    # The parsed schedule. Parsing costs a millisecond and a provider listing needs every dataset's, so each schedule is
+    # parsed once per process. A parsed cron keeps no state between calls, which freezing it enforces, so threads can
+    # share it.
+    def cron(schedule)
+      @crons_lock.synchronize { @crons[schedule] ||= Fugit::Cron.parse(schedule).freeze }
+    end
+
     # Keys of datasets whose values stand for longer than a day. Their rows never enter the blend or the currency
     # catalogue: a value that stands for a month or a quarter is observed once and served for the whole period, so on
     # most days it is weeks stale, and the recency decay, which counts from the row date, cannot see that.
@@ -121,7 +131,7 @@ class Dataset < Sequel::Model(:datasets)
     return unless publish_schedule
     return unless last_date
 
-    cron = Fugit::Cron.parse(publish_schedule)
+    cron = self.class.cron(publish_schedule)
     last_date = Date.parse(last_date.to_s)
 
     case publish_cadence
@@ -167,7 +177,26 @@ class Dataset < Sequel::Model(:datasets)
     end
   end
 
+  # Reads the date off the cron's day fields. Every cron has an hour and minute, so a matching day always fires.
   def cron_fires_on?(cron, date)
+    return cron_search_finds?(cron, date) unless plain_day_fields?(cron)
+    return false if cron.months&.none?(date.month)
+
+    # As in crontab, a schedule that restricts both monthdays and weekdays fires when either matches.
+    matches = [cron.monthdays&.include?(date.day), cron.weekdays&.include?([date.wday])].compact
+    matches.empty? || matches.any?
+  end
+
+  # Whether the day fields are bare numbers in UTC. Fugit also takes a timezone, days counted from the end of the month,
+  # nth weekdays and alternate weeks, and an `&` that requires both monthday and weekday.
+  def plain_day_fields?(cron)
+    !cron.timezone &&
+      !cron.original.include?("&") &&
+      (cron.monthdays.nil? || cron.monthdays.all?(&:positive?)) &&
+      (cron.weekdays.nil? || cron.weekdays.all?(&:one?))
+  end
+
+  def cron_search_finds?(cron, date)
     start = Time.utc(date.year, date.month, date.day) - 1
     eod = Time.utc(date.year, date.month, date.day, 23, 59, 59).to_i
     cron.next_time(start).to_i <= eod
