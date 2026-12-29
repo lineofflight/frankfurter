@@ -1,0 +1,13 @@
+{
+  "key": "DOUANE",
+  "name": "French Customs",
+  "country_code": "FR",
+  "rate_type": "monthly customs rate",
+  "pivot_currency": "EUR",
+  "data_url": "https://www.douane.gouv.fr/services-en-ligne/redirection/TAUX_DE_CHANGE",
+  "terms_url": "https://www.douane.gouv.fr/pied-de-page/mentions-legales",
+  "publish_schedule": "0 14-20 15-31 * *",
+  "publish_cadence": "monthly",
+  "frequency": "monthly",
+  "coverage_start": "2004-01-01"
+}
