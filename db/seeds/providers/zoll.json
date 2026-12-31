@@ -1,0 +1,13 @@
+{
+  "key": "ZOLL",
+  "name": "German Customs",
+  "country_code": "DE",
+  "rate_type": "monthly customs rate",
+  "pivot_currency": "EUR",
+  "data_url": "https://www.zoll.de/DE/Fachthemen/Zoelle/Zollwert/Aktuelle-Wechselkurse/aktuelle-wechselkurse_node.html",
+  "terms_url": "https://www.govdata.de/dl-de/by-2-0",
+  "publish_schedule": "0 8,16 2-4,15-31 * *",
+  "publish_cadence": "monthly",
+  "frequency": "monthly",
+  "coverage_start": "2004-01-01"
+}
