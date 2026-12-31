@@ -47,48 +47,68 @@ class Provider
       end
 
       describe "#parse" do
-        it "reads decimal commas behind a byte order mark, whatever the encoding tag" do
-          csv = "\uFEFFTürkei;TR;55,3197;TRY;01.12.2026;31.12.2026;;\r\n".b
+        def row(**fields)
+          { nr: 1, land: "Türkei", iso2: "TR", kurs: "55,3197", iso3: "TRY", startdatum: "01.12.2026",
+            enddatum: "31.12.2026", }.merge(fields)
+        end
 
-          _(adapter.parse(csv)).must_equal([
+        def parse(*rows)
+          adapter.parse(JSON.generate(rows))
+        end
+
+        it "reads decimal commas" do
+          _(parse(row)).must_equal([
             { date: Date.new(2026, 12, 1), base: "EUR", quote: "TRY", rate: BigDecimal("55.3197") },
           ])
         end
 
         it "keeps every digit of a hyperinflation rate" do
-          csv = "Venezuela;VE;4865532,40908;VES;01.10.2021;31.10.2021;;\r\n"
+          records = parse(row(iso3: "VES", kurs: "4865532,40908", startdatum: "01.10.2021"))
 
-          _(adapter.parse(csv).first[:rate]).must_equal(BigDecimal("4865532.40908"))
+          _(records.first[:rate]).must_equal(BigDecimal("4865532.40908"))
         end
 
         it "labels the old manat's last month as TMM" do
-          csv = "Turkmenistan;TM;20092,5;TMT;01.02.2009;28.02.2009;;\r\n" \
-                "Turkmenistan;TM;3,6765;TMT;01.03.2009;31.03.2009;;\r\n"
+          records = parse(
+            row(iso3: "TMT", kurs: "20092,5", startdatum: "01.02.2009"),
+            row(iso3: "TMT", kurs: "3,6765", startdatum: "01.03.2009"),
+          )
 
-          _(adapter.parse(csv).map { |r| r[:quote] }).must_equal(["TMM", "TMT"])
+          _(records.map { |r| r[:quote] }).must_equal(["TMM", "TMT"])
         end
 
-        it "accepts a separator inside the note" do
-          csv = "Turkmenistan;TM;18696;TMM;01.12.2008;31.12.2008;14.250,00 TMM geändert; dies entspricht 56,1%.;\r\n"
+        it "stores a currency shared by several countries once" do
+          records = parse(row(iso2: "BJ", iso3: "XOF", kurs: "655,957"), row(iso2: "SN", iso3: "XOF", kurs: "655,957"))
 
-          _(adapter.parse(csv).map { |r| r[:rate] }).must_equal([18_696])
+          _(records.map { |r| r[:quote] }).must_equal(["XOF"])
         end
 
-        it "skips rows without a rate" do
-          csv = "Russland;RU;;RUB;01.12.2026;31.12.2026;Die EZB setzt die Veröffentlichung aus.;\r\n" \
-                "Bulgarien;BG;;;01.01.2026;31.01.2026;;\r\n" \
-                "Nordkorea;KP;0;KPW;01.03.2010;31.03.2010;;\r\n"
-
-          _(adapter.parse(csv)).must_be_empty
+        it "skips rows without a positive rate" do
+          _(parse(row(kurs: ""), row(kurs: nil), row(kurs: "0"))).must_be_empty
         end
 
-        it "returns nothing for an empty export" do
-          _(adapter.parse("\uFEFF")).must_be_empty
+        it "skips rows without a currency code" do
+          _(parse(row(iso3: ""), row(iso3: nil), row(kurs: "").except(:iso3))).must_be_empty
         end
 
-        it "raises on a body that isn't the export" do
-          error = _ { adapter.parse("<!DOCTYPE html>\n<html></html>\n") }.must_raise(RuntimeError)
+        it "returns nothing for an empty array" do
+          _(adapter.parse("[]")).must_be_empty
+        end
+
+        it "raises on a payload that isn't an array" do
+          error = _ { adapter.parse('{"error":"nope"}') }.must_raise(RuntimeError)
           _(error.message).must_include("ZOLL")
+        end
+
+        it "raises on a row it doesn't recognize" do
+          ["TRY", row.except(:kurs), row.except(:startdatum), row.except(:iso3)].each do |invalid|
+            error = _ { parse(invalid) }.must_raise(RuntimeError)
+            _(error.message).must_include("ZOLL")
+          end
+        end
+
+        it "raises on HTML" do
+          _ { adapter.parse("<!DOCTYPE html>\n<html></html>\n") }.must_raise(JSON::ParserError)
         end
       end
     end
